@@ -1,0 +1,896 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST002783","ANALYSIS_ID":"AN004530","VERSION":"1","CREATED_ON":"July 18, 2023, 9:42 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Metabolic changes during normothermic isolated kidney perfusion","PROJECT_TYPE":"Experimental","PROJECT_SUMMARY":"Normothermic isolated kidney perfusion is being developed as a method to preserve donor kidneys and to assess their future function before they are transplanted. Donor kidneys can be exposed to different types and degrees of ischemic injury before they are preserved. This project studies how the metabolome changes in relation to different types and degrees of ischemia.","INSTITUTE":"KU Leuven","DEPARTMENT":"Microbiology, Immunology and Transplantation","LABORATORY":"Lab of Abdominal Transplantation","LAST_NAME":"Jochmans","FIRST_NAME":"Ina","ADDRESS":"Herestraat 49, Leuven, 3000, Belgium","EMAIL":"ina.jochmans@kuleuven.be","PHONE":"None","FUNDING_SOURCE":"FTBO, KOOR, FWO","CONTRIBUTORS":"Julie De Beule, Bart Ghesquière, Ina Jochmans"},
+
+"STUDY":{"STUDY_TITLE":"Metabolic changes of the pig kidney during isolated normothermic perfusion with autologous whole blood - perfusate","STUDY_SUMMARY":"This study investigates how glucose, lactate and 20 amino acids in the perfusate of normothermically perfused pig kidneys changes over time. It also studies how type and severity of ischemia before perfusion (cold or warm ischemia) change this profile.","INSTITUTE":"KU Leuven","DEPARTMENT":"Microbiology, Immunology and Transplantation","LABORATORY":"Lab of Abdominal Transplantation","LAST_NAME":"Jochmans","FIRST_NAME":"Ina","ADDRESS":"Herestraat 49, Leuven, 3000, Belgium","EMAIL":"ina.jochmans@kuleuven.be","NUM_GROUPS":"3","TOTAL_SUBJECTS":"18 kidneys","NUM_MALES":"9 male pigs","STUDY_TYPE":"Experimental","PHONE":"None"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mammal","SUBJECT_SPECIES":"Sus scrofa","TAXONOMY_ID":"9823","AGE_OR_AGE_RANGE":"~4 months","WEIGHT_OR_WEIGHT_RANGE":"35-45 kg","GENDER":"Male","ANIMAL_ANIMAL_SUPPLIER":"TOPIGS TN70, Tojapigs, the Netherlands","ANIMAL_LIGHT_CYCLE":"12 hours","ANIMAL_WATER":"ad libitum"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"19",
+"Sample ID":"19_T0",
+"Factors":{"Group":"Control","Timepoint":"0"},
+"Additional sample data":{"RAW_FILE_NAME":"19_T0.mzML"}
+},
+{
+"Subject ID":"19",
+"Sample ID":"19_T0.25",
+"Factors":{"Group":"Control","Timepoint":"15"},
+"Additional sample data":{"RAW_FILE_NAME":"19_T0.25.mzML"}
+},
+{
+"Subject ID":"19",
+"Sample ID":"19_T0.50",
+"Factors":{"Group":"Control","Timepoint":"30"},
+"Additional sample data":{"RAW_FILE_NAME":"19_T0.5.mzML"}
+},
+{
+"Subject ID":"19",
+"Sample ID":"19_T0.75",
+"Factors":{"Group":"Control","Timepoint":"45"},
+"Additional sample data":{"RAW_FILE_NAME":"19_T0.75.mzML"}
+},
+{
+"Subject ID":"19",
+"Sample ID":"19_T1",
+"Factors":{"Group":"Control","Timepoint":"60"},
+"Additional sample data":{"RAW_FILE_NAME":"19_T1.mzML"}
+},
+{
+"Subject ID":"19",
+"Sample ID":"19_T2",
+"Factors":{"Group":"Control","Timepoint":"120"},
+"Additional sample data":{"RAW_FILE_NAME":"19_T2.mzML"}
+},
+{
+"Subject ID":"19",
+"Sample ID":"19_T3",
+"Factors":{"Group":"Control","Timepoint":"180"},
+"Additional sample data":{"RAW_FILE_NAME":"19_T3.mzML"}
+},
+{
+"Subject ID":"19",
+"Sample ID":"19_T4",
+"Factors":{"Group":"Control","Timepoint":"240"},
+"Additional sample data":{"RAW_FILE_NAME":"19_T4.mzML"}
+},
+{
+"Subject ID":"31",
+"Sample ID":"31_T0",
+"Factors":{"Group":"Control","Timepoint":"0"},
+"Additional sample data":{"RAW_FILE_NAME":"31_T0.mzML"}
+},
+{
+"Subject ID":"31",
+"Sample ID":"31_T0.25",
+"Factors":{"Group":"Control","Timepoint":"15"},
+"Additional sample data":{"RAW_FILE_NAME":"31_T0.25.mzML"}
+},
+{
+"Subject ID":"31",
+"Sample ID":"31_T0.50",
+"Factors":{"Group":"Control","Timepoint":"30"},
+"Additional sample data":{"RAW_FILE_NAME":"31_T0.5.mzML"}
+},
+{
+"Subject ID":"31",
+"Sample ID":"31_T0.75",
+"Factors":{"Group":"Control","Timepoint":"45"},
+"Additional sample data":{"RAW_FILE_NAME":"31_T0.75.mzML"}
+},
+{
+"Subject ID":"31",
+"Sample ID":"31_T1",
+"Factors":{"Group":"Control","Timepoint":"60"},
+"Additional sample data":{"RAW_FILE_NAME":"31_T1.mzML"}
+},
+{
+"Subject ID":"31",
+"Sample ID":"31_T2",
+"Factors":{"Group":"Control","Timepoint":"120"},
+"Additional sample data":{"RAW_FILE_NAME":"31_T2.mzML"}
+},
+{
+"Subject ID":"31",
+"Sample ID":"31_T3",
+"Factors":{"Group":"Control","Timepoint":"180"},
+"Additional sample data":{"RAW_FILE_NAME":"31_T3.mzML"}
+},
+{
+"Subject ID":"31",
+"Sample ID":"31_T4",
+"Factors":{"Group":"Control","Timepoint":"240"},
+"Additional sample data":{"RAW_FILE_NAME":"31_T4.mzML"}
+},
+{
+"Subject ID":"34",
+"Sample ID":"34_T0",
+"Factors":{"Group":"Control","Timepoint":"0"},
+"Additional sample data":{"RAW_FILE_NAME":"34_T0.mzML"}
+},
+{
+"Subject ID":"34",
+"Sample ID":"34_T0.25",
+"Factors":{"Group":"Control","Timepoint":"15"},
+"Additional sample data":{"RAW_FILE_NAME":"34_T0.25.mzML"}
+},
+{
+"Subject ID":"34",
+"Sample ID":"34_T0.50",
+"Factors":{"Group":"Control","Timepoint":"30"},
+"Additional sample data":{"RAW_FILE_NAME":"34_T0.5.mzML"}
+},
+{
+"Subject ID":"34",
+"Sample ID":"34_T0.75",
+"Factors":{"Group":"Control","Timepoint":"45"},
+"Additional sample data":{"RAW_FILE_NAME":"34_T0.75.mzML"}
+},
+{
+"Subject ID":"34",
+"Sample ID":"34_T1",
+"Factors":{"Group":"Control","Timepoint":"60"},
+"Additional sample data":{"RAW_FILE_NAME":"34_T1.mzML"}
+},
+{
+"Subject ID":"34",
+"Sample ID":"34_T2",
+"Factors":{"Group":"Control","Timepoint":"120"},
+"Additional sample data":{"RAW_FILE_NAME":"34_T2.mzML"}
+},
+{
+"Subject ID":"34",
+"Sample ID":"34_T3",
+"Factors":{"Group":"Control","Timepoint":"180"},
+"Additional sample data":{"RAW_FILE_NAME":"34_T3.mzML"}
+},
+{
+"Subject ID":"34",
+"Sample ID":"34_T4",
+"Factors":{"Group":"Control","Timepoint":"240"},
+"Additional sample data":{"RAW_FILE_NAME":"34_T4.mzML"}
+},
+{
+"Subject ID":"67",
+"Sample ID":"67_T0",
+"Factors":{"Group":"Control","Timepoint":"0"},
+"Additional sample data":{"RAW_FILE_NAME":"67_T0.mzML"}
+},
+{
+"Subject ID":"67",
+"Sample ID":"67_T0.25",
+"Factors":{"Group":"Control","Timepoint":"15"},
+"Additional sample data":{"RAW_FILE_NAME":"67_T0.25.mzML"}
+},
+{
+"Subject ID":"67",
+"Sample ID":"67_T0.50",
+"Factors":{"Group":"Control","Timepoint":"30"},
+"Additional sample data":{"RAW_FILE_NAME":"67_T0.5.mzML"}
+},
+{
+"Subject ID":"67",
+"Sample ID":"67_T0.75",
+"Factors":{"Group":"Control","Timepoint":"45"},
+"Additional sample data":{"RAW_FILE_NAME":"67_T0.75.mzML"}
+},
+{
+"Subject ID":"67",
+"Sample ID":"67_T1",
+"Factors":{"Group":"Control","Timepoint":"60"},
+"Additional sample data":{"RAW_FILE_NAME":"67_T1.mzML"}
+},
+{
+"Subject ID":"67",
+"Sample ID":"67_T2",
+"Factors":{"Group":"Control","Timepoint":"120"},
+"Additional sample data":{"RAW_FILE_NAME":"67_T2.mzML"}
+},
+{
+"Subject ID":"67",
+"Sample ID":"67_T3",
+"Factors":{"Group":"Control","Timepoint":"180"},
+"Additional sample data":{"RAW_FILE_NAME":"67_T3.mzML"}
+},
+{
+"Subject ID":"67",
+"Sample ID":"67_T4",
+"Factors":{"Group":"Control","Timepoint":"240"},
+"Additional sample data":{"RAW_FILE_NAME":"67_T4.mzML"}
+},
+{
+"Subject ID":"70",
+"Sample ID":"70_T0",
+"Factors":{"Group":"Control","Timepoint":"0"},
+"Additional sample data":{"RAW_FILE_NAME":"70_T0.mzML"}
+},
+{
+"Subject ID":"70",
+"Sample ID":"70_T0.25",
+"Factors":{"Group":"Control","Timepoint":"15"},
+"Additional sample data":{"RAW_FILE_NAME":"70_T0.25.mzML"}
+},
+{
+"Subject ID":"70",
+"Sample ID":"70_T0.50",
+"Factors":{"Group":"Control","Timepoint":"30"},
+"Additional sample data":{"RAW_FILE_NAME":"70_T0.5.mzML"}
+},
+{
+"Subject ID":"70",
+"Sample ID":"70_T0.75",
+"Factors":{"Group":"Control","Timepoint":"45"},
+"Additional sample data":{"RAW_FILE_NAME":"70_T0.75.mzML"}
+},
+{
+"Subject ID":"70",
+"Sample ID":"70_T1",
+"Factors":{"Group":"Control","Timepoint":"60"},
+"Additional sample data":{"RAW_FILE_NAME":"70_T1.mzML"}
+},
+{
+"Subject ID":"70",
+"Sample ID":"70_T2",
+"Factors":{"Group":"Control","Timepoint":"120"},
+"Additional sample data":{"RAW_FILE_NAME":"70_T2.mzML"}
+},
+{
+"Subject ID":"70",
+"Sample ID":"70_T3",
+"Factors":{"Group":"Control","Timepoint":"180"},
+"Additional sample data":{"RAW_FILE_NAME":"70_T3.mzML"}
+},
+{
+"Subject ID":"70",
+"Sample ID":"70_T4",
+"Factors":{"Group":"Control","Timepoint":"240"},
+"Additional sample data":{"RAW_FILE_NAME":"70_T4.mzML"}
+},
+{
+"Subject ID":"76",
+"Sample ID":"76_T0",
+"Factors":{"Group":"Control","Timepoint":"0"},
+"Additional sample data":{"RAW_FILE_NAME":"76_T0.mzML"}
+},
+{
+"Subject ID":"76",
+"Sample ID":"76_T0.25",
+"Factors":{"Group":"Control","Timepoint":"15"},
+"Additional sample data":{"RAW_FILE_NAME":"76_T0.25.mzML"}
+},
+{
+"Subject ID":"76",
+"Sample ID":"76_T0.50",
+"Factors":{"Group":"Control","Timepoint":"30"},
+"Additional sample data":{"RAW_FILE_NAME":"76_T0.5.mzML"}
+},
+{
+"Subject ID":"76",
+"Sample ID":"76_T0.75",
+"Factors":{"Group":"Control","Timepoint":"45"},
+"Additional sample data":{"RAW_FILE_NAME":"76_T0.75.mzML"}
+},
+{
+"Subject ID":"76",
+"Sample ID":"76_T1",
+"Factors":{"Group":"Control","Timepoint":"60"},
+"Additional sample data":{"RAW_FILE_NAME":"76_T1.mzML"}
+},
+{
+"Subject ID":"76",
+"Sample ID":"76_T2",
+"Factors":{"Group":"Control","Timepoint":"120"},
+"Additional sample data":{"RAW_FILE_NAME":"76_T2.mzML"}
+},
+{
+"Subject ID":"76",
+"Sample ID":"76_T3",
+"Factors":{"Group":"Control","Timepoint":"180"},
+"Additional sample data":{"RAW_FILE_NAME":"76_T3.mzML"}
+},
+{
+"Subject ID":"76",
+"Sample ID":"76_T4",
+"Factors":{"Group":"Control","Timepoint":"240"},
+"Additional sample data":{"RAW_FILE_NAME":"76_T4.mzML"}
+},
+{
+"Subject ID":"20",
+"Sample ID":"20_T0",
+"Factors":{"Group":"WI","Timepoint":"0"},
+"Additional sample data":{"RAW_FILE_NAME":"20_T0.mzML"}
+},
+{
+"Subject ID":"20",
+"Sample ID":"20_T0.25",
+"Factors":{"Group":"WI","Timepoint":"15"},
+"Additional sample data":{"RAW_FILE_NAME":"20_T0.25.mzML"}
+},
+{
+"Subject ID":"20",
+"Sample ID":"20_T0.50",
+"Factors":{"Group":"WI","Timepoint":"30"},
+"Additional sample data":{"RAW_FILE_NAME":"20_T0.5.mzML"}
+},
+{
+"Subject ID":"20",
+"Sample ID":"20_T0.75",
+"Factors":{"Group":"WI","Timepoint":"45"},
+"Additional sample data":{"RAW_FILE_NAME":"20_T0.75.mzML"}
+},
+{
+"Subject ID":"20",
+"Sample ID":"20_T1",
+"Factors":{"Group":"WI","Timepoint":"60"},
+"Additional sample data":{"RAW_FILE_NAME":"20_T1.mzML"}
+},
+{
+"Subject ID":"20",
+"Sample ID":"20_T2",
+"Factors":{"Group":"WI","Timepoint":"120"},
+"Additional sample data":{"RAW_FILE_NAME":"20_T2.mzML"}
+},
+{
+"Subject ID":"20",
+"Sample ID":"20_T3",
+"Factors":{"Group":"WI","Timepoint":"180"},
+"Additional sample data":{"RAW_FILE_NAME":"20_T3.mzML"}
+},
+{
+"Subject ID":"20",
+"Sample ID":"20_T4",
+"Factors":{"Group":"WI","Timepoint":"240"},
+"Additional sample data":{"RAW_FILE_NAME":"20_T4.mzML"}
+},
+{
+"Subject ID":"28",
+"Sample ID":"28_T0",
+"Factors":{"Group":"WI","Timepoint":"0"},
+"Additional sample data":{"RAW_FILE_NAME":"28_T0.mzML"}
+},
+{
+"Subject ID":"28",
+"Sample ID":"28_T0.25",
+"Factors":{"Group":"WI","Timepoint":"15"},
+"Additional sample data":{"RAW_FILE_NAME":"28_T0.25.mzML"}
+},
+{
+"Subject ID":"28",
+"Sample ID":"28_T0.50",
+"Factors":{"Group":"WI","Timepoint":"30"},
+"Additional sample data":{"RAW_FILE_NAME":"28_T0.5.mzML"}
+},
+{
+"Subject ID":"28",
+"Sample ID":"28_T0.75",
+"Factors":{"Group":"WI","Timepoint":"45"},
+"Additional sample data":{"RAW_FILE_NAME":"28_T0.75.mzML"}
+},
+{
+"Subject ID":"28",
+"Sample ID":"28_T1",
+"Factors":{"Group":"WI","Timepoint":"60"},
+"Additional sample data":{"RAW_FILE_NAME":"28_T1.mzML"}
+},
+{
+"Subject ID":"28",
+"Sample ID":"28_T2",
+"Factors":{"Group":"WI","Timepoint":"120"},
+"Additional sample data":{"RAW_FILE_NAME":"28_T2.mzML"}
+},
+{
+"Subject ID":"28",
+"Sample ID":"28_T3",
+"Factors":{"Group":"WI","Timepoint":"180"},
+"Additional sample data":{"RAW_FILE_NAME":"28_T3.mzML"}
+},
+{
+"Subject ID":"28",
+"Sample ID":"28_T4",
+"Factors":{"Group":"WI","Timepoint":"240"},
+"Additional sample data":{"RAW_FILE_NAME":"28_T4.mzML"}
+},
+{
+"Subject ID":"32",
+"Sample ID":"32_T0",
+"Factors":{"Group":"WI","Timepoint":"0"},
+"Additional sample data":{"RAW_FILE_NAME":"32_T0.mzML"}
+},
+{
+"Subject ID":"32",
+"Sample ID":"32_T0.25",
+"Factors":{"Group":"WI","Timepoint":"15"},
+"Additional sample data":{"RAW_FILE_NAME":"32_T0.25.mzML"}
+},
+{
+"Subject ID":"32",
+"Sample ID":"32_T0.50",
+"Factors":{"Group":"WI","Timepoint":"30"},
+"Additional sample data":{"RAW_FILE_NAME":"32_T0.5.mzML"}
+},
+{
+"Subject ID":"32",
+"Sample ID":"32_T0.75",
+"Factors":{"Group":"WI","Timepoint":"45"},
+"Additional sample data":{"RAW_FILE_NAME":"32_T0.75.mzML"}
+},
+{
+"Subject ID":"32",
+"Sample ID":"32_T1",
+"Factors":{"Group":"WI","Timepoint":"60"},
+"Additional sample data":{"RAW_FILE_NAME":"32_T1.mzML"}
+},
+{
+"Subject ID":"32",
+"Sample ID":"32_T2",
+"Factors":{"Group":"WI","Timepoint":"120"},
+"Additional sample data":{"RAW_FILE_NAME":"32_T2.mzML"}
+},
+{
+"Subject ID":"32",
+"Sample ID":"32_T3",
+"Factors":{"Group":"WI","Timepoint":"180"},
+"Additional sample data":{"RAW_FILE_NAME":"32_T3.mzML"}
+},
+{
+"Subject ID":"32",
+"Sample ID":"32_T4",
+"Factors":{"Group":"WI","Timepoint":"240"},
+"Additional sample data":{"RAW_FILE_NAME":"32_T4.mzML"}
+},
+{
+"Subject ID":"68",
+"Sample ID":"68_T0",
+"Factors":{"Group":"WI","Timepoint":"0"},
+"Additional sample data":{"RAW_FILE_NAME":"68_T0.mzML"}
+},
+{
+"Subject ID":"68",
+"Sample ID":"68_T0.25",
+"Factors":{"Group":"WI","Timepoint":"15"},
+"Additional sample data":{"RAW_FILE_NAME":"68_T0.25.mzML"}
+},
+{
+"Subject ID":"68",
+"Sample ID":"68_T0.50",
+"Factors":{"Group":"WI","Timepoint":"30"},
+"Additional sample data":{"RAW_FILE_NAME":"68_T0.5.mzML"}
+},
+{
+"Subject ID":"68",
+"Sample ID":"68_T0.75",
+"Factors":{"Group":"WI","Timepoint":"45"},
+"Additional sample data":{"RAW_FILE_NAME":"68_T0.75.mzML"}
+},
+{
+"Subject ID":"68",
+"Sample ID":"68_T1",
+"Factors":{"Group":"WI","Timepoint":"60"},
+"Additional sample data":{"RAW_FILE_NAME":"68_T1.mzML"}
+},
+{
+"Subject ID":"68",
+"Sample ID":"68_T2",
+"Factors":{"Group":"WI","Timepoint":"120"},
+"Additional sample data":{"RAW_FILE_NAME":"68_T2.mzML"}
+},
+{
+"Subject ID":"68",
+"Sample ID":"68_T3",
+"Factors":{"Group":"WI","Timepoint":"180"},
+"Additional sample data":{"RAW_FILE_NAME":"68_T3.mzML"}
+},
+{
+"Subject ID":"68",
+"Sample ID":"68_T4",
+"Factors":{"Group":"WI","Timepoint":"240"},
+"Additional sample data":{"RAW_FILE_NAME":"68_T4.mzML"}
+},
+{
+"Subject ID":"69",
+"Sample ID":"69_T0",
+"Factors":{"Group":"WI","Timepoint":"0"},
+"Additional sample data":{"RAW_FILE_NAME":"69_T0.mzML"}
+},
+{
+"Subject ID":"69",
+"Sample ID":"69_T0.25",
+"Factors":{"Group":"WI","Timepoint":"15"},
+"Additional sample data":{"RAW_FILE_NAME":"69_T0.25.mzML"}
+},
+{
+"Subject ID":"69",
+"Sample ID":"69_T0.50",
+"Factors":{"Group":"WI","Timepoint":"30"},
+"Additional sample data":{"RAW_FILE_NAME":"69_T0.5.mzML"}
+},
+{
+"Subject ID":"69",
+"Sample ID":"69_T0.75",
+"Factors":{"Group":"WI","Timepoint":"45"},
+"Additional sample data":{"RAW_FILE_NAME":"69_T0.75.mzML"}
+},
+{
+"Subject ID":"69",
+"Sample ID":"69_T1",
+"Factors":{"Group":"WI","Timepoint":"60"},
+"Additional sample data":{"RAW_FILE_NAME":"69_T1.mzML"}
+},
+{
+"Subject ID":"69",
+"Sample ID":"69_T2",
+"Factors":{"Group":"WI","Timepoint":"120"},
+"Additional sample data":{"RAW_FILE_NAME":"69_T2.mzML"}
+},
+{
+"Subject ID":"69",
+"Sample ID":"69_T3",
+"Factors":{"Group":"WI","Timepoint":"180"},
+"Additional sample data":{"RAW_FILE_NAME":"69_T3.mzML"}
+},
+{
+"Subject ID":"69",
+"Sample ID":"69_T4",
+"Factors":{"Group":"WI","Timepoint":"240"},
+"Additional sample data":{"RAW_FILE_NAME":"69_T4.mzML"}
+},
+{
+"Subject ID":"73",
+"Sample ID":"73_T0",
+"Factors":{"Group":"WI","Timepoint":"0"},
+"Additional sample data":{"RAW_FILE_NAME":"73_T0.mzML"}
+},
+{
+"Subject ID":"73",
+"Sample ID":"73_T0.25",
+"Factors":{"Group":"WI","Timepoint":"15"},
+"Additional sample data":{"RAW_FILE_NAME":"73_T0.25.mzML"}
+},
+{
+"Subject ID":"73",
+"Sample ID":"73_T0.50",
+"Factors":{"Group":"WI","Timepoint":"30"},
+"Additional sample data":{"RAW_FILE_NAME":"73_T0.5.mzML"}
+},
+{
+"Subject ID":"73",
+"Sample ID":"73_T0.75",
+"Factors":{"Group":"WI","Timepoint":"45"},
+"Additional sample data":{"RAW_FILE_NAME":"73_T0.75.mzML"}
+},
+{
+"Subject ID":"73",
+"Sample ID":"73_T1",
+"Factors":{"Group":"WI","Timepoint":"60"},
+"Additional sample data":{"RAW_FILE_NAME":"73_T1.mzML"}
+},
+{
+"Subject ID":"73",
+"Sample ID":"73_T2",
+"Factors":{"Group":"WI","Timepoint":"120"},
+"Additional sample data":{"RAW_FILE_NAME":"73_T2.mzML"}
+},
+{
+"Subject ID":"73",
+"Sample ID":"73_T3",
+"Factors":{"Group":"WI","Timepoint":"180"},
+"Additional sample data":{"RAW_FILE_NAME":"73_T3.mzML"}
+},
+{
+"Subject ID":"73",
+"Sample ID":"73_T4",
+"Factors":{"Group":"WI","Timepoint":"240"},
+"Additional sample data":{"RAW_FILE_NAME":"73_T4.mzML"}
+},
+{
+"Subject ID":"29",
+"Sample ID":"29_T0",
+"Factors":{"Group":"CI","Timepoint":"0"},
+"Additional sample data":{"RAW_FILE_NAME":"29_T0.mzML"}
+},
+{
+"Subject ID":"29",
+"Sample ID":"29_T0.25",
+"Factors":{"Group":"CI","Timepoint":"15"},
+"Additional sample data":{"RAW_FILE_NAME":"29_T0.25.mzML"}
+},
+{
+"Subject ID":"29",
+"Sample ID":"29_T0.50",
+"Factors":{"Group":"CI","Timepoint":"30"},
+"Additional sample data":{"RAW_FILE_NAME":"29_T0.5.mzML"}
+},
+{
+"Subject ID":"29",
+"Sample ID":"29_T0.75",
+"Factors":{"Group":"CI","Timepoint":"45"},
+"Additional sample data":{"RAW_FILE_NAME":"29_T0.75.mzML"}
+},
+{
+"Subject ID":"29",
+"Sample ID":"29_T1",
+"Factors":{"Group":"CI","Timepoint":"60"},
+"Additional sample data":{"RAW_FILE_NAME":"29_T1.mzML"}
+},
+{
+"Subject ID":"29",
+"Sample ID":"29_T2",
+"Factors":{"Group":"CI","Timepoint":"120"},
+"Additional sample data":{"RAW_FILE_NAME":"29_T2.mzML"}
+},
+{
+"Subject ID":"29",
+"Sample ID":"29_T3",
+"Factors":{"Group":"CI","Timepoint":"180"},
+"Additional sample data":{"RAW_FILE_NAME":"29_T3.mzML"}
+},
+{
+"Subject ID":"29",
+"Sample ID":"29_T4",
+"Factors":{"Group":"CI","Timepoint":"240"},
+"Additional sample data":{"RAW_FILE_NAME":"29_T4.mzML"}
+},
+{
+"Subject ID":"30",
+"Sample ID":"30_T0",
+"Factors":{"Group":"CI","Timepoint":"0"},
+"Additional sample data":{"RAW_FILE_NAME":"30_T0.mzML"}
+},
+{
+"Subject ID":"30",
+"Sample ID":"30_T0.25",
+"Factors":{"Group":"CI","Timepoint":"15"},
+"Additional sample data":{"RAW_FILE_NAME":"30_T0.25.mzML"}
+},
+{
+"Subject ID":"30",
+"Sample ID":"30_T0.50",
+"Factors":{"Group":"CI","Timepoint":"30"},
+"Additional sample data":{"RAW_FILE_NAME":"30_T0.5.mzML"}
+},
+{
+"Subject ID":"30",
+"Sample ID":"30_T0.75",
+"Factors":{"Group":"CI","Timepoint":"45"},
+"Additional sample data":{"RAW_FILE_NAME":"30_T0.75.mzML"}
+},
+{
+"Subject ID":"30",
+"Sample ID":"30_T1",
+"Factors":{"Group":"CI","Timepoint":"60"},
+"Additional sample data":{"RAW_FILE_NAME":"30_T1.mzML"}
+},
+{
+"Subject ID":"30",
+"Sample ID":"30_T2",
+"Factors":{"Group":"CI","Timepoint":"120"},
+"Additional sample data":{"RAW_FILE_NAME":"30_T2.mzML"}
+},
+{
+"Subject ID":"30",
+"Sample ID":"30_T3",
+"Factors":{"Group":"CI","Timepoint":"180"},
+"Additional sample data":{"RAW_FILE_NAME":"30_T3.mzML"}
+},
+{
+"Subject ID":"30",
+"Sample ID":"30_T4",
+"Factors":{"Group":"CI","Timepoint":"240"},
+"Additional sample data":{"RAW_FILE_NAME":"30_T4.mzML"}
+},
+{
+"Subject ID":"33",
+"Sample ID":"33_T0",
+"Factors":{"Group":"CI","Timepoint":"0"},
+"Additional sample data":{"RAW_FILE_NAME":"33_T0.mzML"}
+},
+{
+"Subject ID":"33",
+"Sample ID":"33_T0.25",
+"Factors":{"Group":"CI","Timepoint":"15"},
+"Additional sample data":{"RAW_FILE_NAME":"33_T0.25.mzML"}
+},
+{
+"Subject ID":"33",
+"Sample ID":"33_T0.50",
+"Factors":{"Group":"CI","Timepoint":"30"},
+"Additional sample data":{"RAW_FILE_NAME":"33_T0.5.mzML"}
+},
+{
+"Subject ID":"33",
+"Sample ID":"33_T0.75",
+"Factors":{"Group":"CI","Timepoint":"45"},
+"Additional sample data":{"RAW_FILE_NAME":"33_T0.75.mzML"}
+},
+{
+"Subject ID":"33",
+"Sample ID":"33_T1",
+"Factors":{"Group":"CI","Timepoint":"60"},
+"Additional sample data":{"RAW_FILE_NAME":"33_T1.mzML"}
+},
+{
+"Subject ID":"33",
+"Sample ID":"33_T2",
+"Factors":{"Group":"CI","Timepoint":"120"},
+"Additional sample data":{"RAW_FILE_NAME":"33_T2.mzML"}
+},
+{
+"Subject ID":"33",
+"Sample ID":"33_T3",
+"Factors":{"Group":"CI","Timepoint":"180"},
+"Additional sample data":{"RAW_FILE_NAME":"33_T3.mzML"}
+},
+{
+"Subject ID":"33",
+"Sample ID":"33_T4",
+"Factors":{"Group":"CI","Timepoint":"240"},
+"Additional sample data":{"RAW_FILE_NAME":"33_T4.mzML"}
+},
+{
+"Subject ID":"71",
+"Sample ID":"71_T0",
+"Factors":{"Group":"CI","Timepoint":"0"},
+"Additional sample data":{"RAW_FILE_NAME":"71_T0.mzML"}
+},
+{
+"Subject ID":"71",
+"Sample ID":"71_T0.25",
+"Factors":{"Group":"CI","Timepoint":"15"},
+"Additional sample data":{"RAW_FILE_NAME":"71_T0.25.mzML"}
+},
+{
+"Subject ID":"71",
+"Sample ID":"71_T0.50",
+"Factors":{"Group":"CI","Timepoint":"30"},
+"Additional sample data":{"RAW_FILE_NAME":"71_T0.5.mzML"}
+},
+{
+"Subject ID":"71",
+"Sample ID":"71_T0.75",
+"Factors":{"Group":"CI","Timepoint":"45"},
+"Additional sample data":{"RAW_FILE_NAME":"71_T0.75.mzML"}
+},
+{
+"Subject ID":"71",
+"Sample ID":"71_T1",
+"Factors":{"Group":"CI","Timepoint":"60"},
+"Additional sample data":{"RAW_FILE_NAME":"71_T1.mzML"}
+},
+{
+"Subject ID":"71",
+"Sample ID":"71_T2",
+"Factors":{"Group":"CI","Timepoint":"120"},
+"Additional sample data":{"RAW_FILE_NAME":"71_T2.mzML"}
+},
+{
+"Subject ID":"71",
+"Sample ID":"71_T3",
+"Factors":{"Group":"CI","Timepoint":"180"},
+"Additional sample data":{"RAW_FILE_NAME":"71_T3.mzML"}
+},
+{
+"Subject ID":"71",
+"Sample ID":"71_T4",
+"Factors":{"Group":"CI","Timepoint":"240"},
+"Additional sample data":{"RAW_FILE_NAME":"71_T4.mzML"}
+},
+{
+"Subject ID":"72",
+"Sample ID":"72_T0",
+"Factors":{"Group":"CI","Timepoint":"0"},
+"Additional sample data":{"RAW_FILE_NAME":"72_T0.mzML"}
+},
+{
+"Subject ID":"72",
+"Sample ID":"72_T0.25",
+"Factors":{"Group":"CI","Timepoint":"15"},
+"Additional sample data":{"RAW_FILE_NAME":"72_T0.25.mzML"}
+},
+{
+"Subject ID":"72",
+"Sample ID":"72_T0.50",
+"Factors":{"Group":"CI","Timepoint":"30"},
+"Additional sample data":{"RAW_FILE_NAME":"72_T0.5.mzML"}
+},
+{
+"Subject ID":"72",
+"Sample ID":"72_T0.75",
+"Factors":{"Group":"CI","Timepoint":"45"},
+"Additional sample data":{"RAW_FILE_NAME":"72_T0.75.mzML"}
+},
+{
+"Subject ID":"72",
+"Sample ID":"72_T1",
+"Factors":{"Group":"CI","Timepoint":"60"},
+"Additional sample data":{"RAW_FILE_NAME":"72_T1.mzML"}
+},
+{
+"Subject ID":"72",
+"Sample ID":"72_T2",
+"Factors":{"Group":"CI","Timepoint":"120"},
+"Additional sample data":{"RAW_FILE_NAME":"72_T2.mzML"}
+},
+{
+"Subject ID":"72",
+"Sample ID":"72_T3",
+"Factors":{"Group":"CI","Timepoint":"180"},
+"Additional sample data":{"RAW_FILE_NAME":"72_T3.mzML"}
+},
+{
+"Subject ID":"72",
+"Sample ID":"72_T4",
+"Factors":{"Group":"CI","Timepoint":"240"},
+"Additional sample data":{"RAW_FILE_NAME":"72_T4.mzML"}
+},
+{
+"Subject ID":"75",
+"Sample ID":"75_T0",
+"Factors":{"Group":"CI","Timepoint":"0"},
+"Additional sample data":{"RAW_FILE_NAME":"75_T0.mzML"}
+},
+{
+"Subject ID":"75",
+"Sample ID":"75_T0.25",
+"Factors":{"Group":"CI","Timepoint":"15"},
+"Additional sample data":{"RAW_FILE_NAME":"75_T0.25.mzML"}
+},
+{
+"Subject ID":"75",
+"Sample ID":"75_T0.50",
+"Factors":{"Group":"CI","Timepoint":"30"},
+"Additional sample data":{"RAW_FILE_NAME":"75_T0.5.mzML"}
+},
+{
+"Subject ID":"75",
+"Sample ID":"75_T0.75",
+"Factors":{"Group":"CI","Timepoint":"45"},
+"Additional sample data":{"RAW_FILE_NAME":"75_T0.75.mzML"}
+},
+{
+"Subject ID":"75",
+"Sample ID":"75_T1",
+"Factors":{"Group":"CI","Timepoint":"60"},
+"Additional sample data":{"RAW_FILE_NAME":"75_T1.mzML"}
+},
+{
+"Subject ID":"75",
+"Sample ID":"75_T2",
+"Factors":{"Group":"CI","Timepoint":"120"},
+"Additional sample data":{"RAW_FILE_NAME":"75_T2.mzML"}
+},
+{
+"Subject ID":"75",
+"Sample ID":"75_T3",
+"Factors":{"Group":"CI","Timepoint":"180"},
+"Additional sample data":{"RAW_FILE_NAME":"75_T3.mzML"}
+},
+{
+"Subject ID":"75",
+"Sample ID":"75_T4",
+"Factors":{"Group":"CI","Timepoint":"240"},
+"Additional sample data":{"RAW_FILE_NAME":"75_T4.mzML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Perfusate samples were collected in ethylenediaminetetraacetic acid (EDTA) tubes, at baseline (before the kidney was mounted on the normothermic perfusion device), every 15 minutes during the first hour and hourly thereafter. One milliliter perfusate aliquots (centrifuged 1000g, 10 minutes, 4°C) were snap frozen in liquid nitrogen and stored at -80°C until analysis.","SAMPLE_TYPE":"Perfusate","COLLECTION_FREQUENCY":"Baseline (T0) and during perfusion at 15 min (T0.25), 30 min (T0.50), 45 min (T0.75), 1 hour (T1), 2 hours (T2), 3 hours (T3), 4 hours (T4)","STORAGE_CONDITIONS":"-80℃","ADDITIVES":"EDTA"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Three experimental conditions were investigated (n=6/group): (a) Controls; (b) warm ischemia (WI) simulating hypoxic acute kidney injury; (c) cold ischemia (CI) replicating clinical cold storage. Control kidneys were retrieved, flushed with cold IGL-1, and immediately reperfused. CI group, kidneys were exposed to 22h of CI by submerging them in IGL- 1 (a clinical preservation solution for cold storage) and storing them on ice. In WI, the renal artery and vein were clamped for 60 min before retrieval. In the All kidneys were flushed with 200 ml of Ringer’s solution before mounting them on the ex situ circuit to wash out IGL-1.","ANIMAL_ANESTHESIA":"Pigs were sedated by an intramuscular injection of Tiletamine/Zolazepam (8 mg/kg, Zoletil®, Virbac, Belgium) and Xylazine (2 mg/kg, Xylazine®, VMD pharma, Belgium) to allow orotracheal intubation. Anesthesia was maintained by inhalation of isoflurane (1% Isovet®, Piramal Critical Care B.V., Belgium) and continuous infusion of fentanyl (8 µg/kg, Fentanyl®, Janssen Pharmaceutica, Belgium).","ANIMAL_ACCLIMATION_DURATION":"Minimum of 2 days","ANIMAL_FASTING":"Overnight","ANIMAL_ENDP_EUTHANASIA":"Non-recovery study"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Samples were extracted in an 80% methanol (80:20 methanol:water) (Methanol ≥99.9%, HiPerSolv CHROMANORM®, ULTRA for LC-MS, suitable for UPLC/UHPLC-MS instruments, VWR, Belgium) extraction buffer containing 1 µM of deuterated D27 myristic acid, 5 µM D12 glucose, 3 µM 13C5-D5-15N Glutamic acid and 3 µM D7-15N4-Arginine as internal standards. 10 µl of sample was added to 990 µl of the extraction buffer and stored overnight at -80 °C. Insolubilities and precipitated proteins were removed by centrifugation at 20.000 g, for 15 min at 4 °C. 200 µL of the supernatant was transferred to an appropriate mass-spectrometry vial. 10 µl of sample was added to 990 µl of the extraction buffer and stored overnight at -80 °C.","EXTRACT_STORAGE":"-80℃"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"10 µl was loaded onto an Ultra Performance Liquid Chromatograph (UPLC) equipped with a Hydrophilic Interaction Liquid Chromatography (HILIC) column (InfinityLab Poroshell 120 HILIC-Z PEEK-lined 2.1 x 150 mm, 2.7 µm column; Agilent, Santa Clara, USA)) and connected in-line to a Q-exactive Orbitrap Focus (Thermo Fisher Scientific, Massachusetts, USA) mass spectrometer. A linear gradient was built up starting with 90% solvent A (LC-MS grade acetonitrile, Acetonitrile hypergrade for LC-MS LiChrosolv, Supelco (Merck), Germany) and 10% solvent B (10 mM ammonium acetate (LiChropur™, eluent additive for LC-MS, (Merck), Germany), pH 9.3). At 2 min the gradient increased to 60% of solvent B and maintained at 60% until 15 min. The gradient returned to 10% solvent B at 16 min and remained until 25 min. The flow rate was 250 µl/min and the column was kept at 25°C throughout the analysis. The MS operated in negative ion mode, with a spray voltage of 2.9 kV and a temperature of the capillary of 325 °C. Gas settings were as follows: sheath gas 40 and auxiliary gas 15. The vaporizer temperature was set at 300 °C. A full scan (resolution of 70.000 and scan range of m/z 70-1050) was applied. XCalibur version to operate the LC-MS was 4.2.47.","CHROMATOGRAPHY_TYPE":"HILIC","INSTRUMENT_NAME":"Agilent 1290 Infinity","COLUMN_NAME":"Agilent InfinityLab Poroshell 120 (2.1 x 150 mm, 2.7 um)","SOLVENT_A":"100% acetonitrile","SOLVENT_B":"100% water; 10 mM ammonium acetate, pH 9.3","FLOW_GRADIENT":"A linear gradient was built up starting with 90% solvent A and 10% solvent B. At 2 min the gradient increased to 60% of solvent B and maintained at 60% until 15 min.","FLOW_RATE":"250 µl/min","COLUMN_TEMPERATURE":"25°C"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","LABORATORY_NAME":"Laboratory of Applied Mass Spectrometry, KU Leuven"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive Focus","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"Raw MS data were converted into mzML using the MSConvert tool of Proteowizard (version 3.0.20247). Peak picking was performed with El_Maven (El_Maven, Elucidata, Massachusetts, USA, version 0.12.0). Metabolites were identified using an in-house library containing exact mass and retention time. The mass accuracy during data processing in El Maven was set at 10 ppm. Calculation of abundances was done in the LC-MS Workflow of El_Maven. Raw abundances (peak area values) for each metabolite were corrected for internal standard (Myristic acid d27)."},
+
+"MS_METABOLITE_DATA":{
+"Units":"Peak area",
+
+"Data":[{"Metabolite":"Glucose","19_T0":"0.308721321","19_T0.25":"1.296495093","19_T0.50":"1.445917395","19_T0.75":"1.453830346","19_T1":"1.54673487","19_T2":"1.390770361","19_T3":"1.109583992","19_T4":"0.658479161","20_T0":"1.219949369","20_T0.25":"1.010363776","20_T0.50":"1.107939753","20_T0.75":"1.225254754","20_T1":"0.959756447","20_T2":"0.811966277","20_T3":"0.721584913","20_T4":"0.56854029","28_T0":"1.349911481","28_T0.25":"1.352298396","28_T0.50":"1.167542127","28_T0.75":"1.371371737","28_T1":"1.190826728","28_T2":"1.231167979","28_T3":"1.107924971","28_T4":"0.898153895","29_T0":"0.716212208","29_T0.25":"1.370029475","29_T0.50":"1.245663692","29_T0.75":"1.461211542","29_T1":"1.828383374","29_T2":"1.241387839","29_T3":"1.214612894","29_T4":"0.667761003","30_T0":"1.197379562","30_T0.25":"1.323696997","30_T0.50":"1.27331539","30_T0.75":"1.415982835","30_T1":"1.122908699","30_T2":"1.340282998","30_T3":"1.045880448","30_T4":"0.612309728","31_T0":"0.374901755","31_T0.25":"0.856109438","31_T0.50":"1.209759545","31_T0.75":"1.372239272","31_T1":"1.662820939","31_T2":"1.308729914","31_T3":"1.302579681","31_T4":"0.985977139","32_T0":"0.846385084","32_T0.25":"0.774082882","32_T0.50":"0.832157306","32_T0.75":"0.763822763","32_T1":"0.859357327","32_T2":"0.940517468","32_T3":"0.436625799","32_T4":"0.923114578","33_T0":"0.851318484","33_T0.25":"1.227814684","33_T0.50":"1.193011726","33_T0.75":"1.101477101","33_T1":"1.201963292","33_T2":"0.759298619","33_T3":"0.425337251","33_T4":"0.379905312","34_T0":"0.912355384","34_T0.25":"1.282574206","34_T0.50":"1.368259849","34_T0.75":"1.586582624","34_T1":"1.445363453","34_T2":"1.43682621","34_T3":"1.245814703","34_T4":"0.556539742","67_T0":"0.856003116","67_T0.25":"0.947925277","67_T0.50":"1.154134745","67_T0.75":"1.247789282","67_T1":"1.212868613","67_T2":"1.301935664","67_T3":"1.10745834","67_T4":"1.112715017","68_T0":"0.799111821","68_T0.25":"0.640938774","68_T0.50":"0.679094865","68_T0.75":"0.73114587","68_T1":"0.750517283","68_T2":"0.864174259","68_T3":"0.785541976","68_T4":"0.598811522","69_T0":"0.804285066","69_T0.25":"0.603124952","69_T0.50":"0.598921269","69_T0.75":"0.637012844","69_T1":"0.674530597","69_T2":"0.683538043","69_T3":"0.480692006","69_T4":"0.31921882","70_T0":"0.87876741","70_T0.25":"0.908506059","70_T0.50":"1.13571251","70_T0.75":"1.157954117","70_T1":"1.172912465","70_T2":"1.264784989","70_T3":"1.263354819","70_T4":"0.977104335","71_T0":"0.96495871","71_T0.25":"0.998585455","71_T0.50":"1.075681781","71_T0.75":"1.335957258","71_T1":"1.406115313","71_T2":"1.394745381","71_T3":"1.281306238","71_T4":"0.796970626","72_T0":"0.876058349","72_T0.25":"1.011361","72_T0.50":"1.132554338","72_T0.75":"1.212056873","72_T1":"1.327521411","72_T2":"1.241487428","72_T3":"0.99497532","72_T4":"0.777171374","73_T0":"1.013115698","73_T0.25":"0.987460843","73_T0.50":"0.866163073","73_T0.75":"0.634176858","73_T1":"0.671679353","73_T2":"0.7338949","73_T3":"0.60478632","73_T4":"0.432001367","75_T0":"0.83260473","75_T0.25":"0.902972643","75_T0.50":"1.111678092","75_T0.75":"1.12989171","75_T1":"1.293864931","75_T2":"1.058280037","75_T3":"0.873654164","75_T4":"0.649860071","76_T0":"0.887089513","76_T0.25":"0.924295283","76_T0.50":"0.988877401","76_T0.75":"1.171910887","76_T1":"1.208845578","76_T2":"1.362676901","76_T3":"1.51955887","76_T4":"1.470712277"},{"Metabolite":"Lactate","19_T0":"1.183963625","19_T0.25":"3.682377597","19_T0.50":"3.375547147","19_T0.75":"2.40596111","19_T1":"2.42132538","19_T2":"4.361698434","19_T3":"6.545299494","19_T4":"8.037728662","20_T0":"3.222066097","20_T0.25":"4.186145559","20_T0.50":"6.444381933","20_T0.75":"8.703076755","20_T1":"9.019878044","20_T2":"12.38106045","20_T3":"14.7425451","20_T4":"20.12807026","28_T0":"2.926523681","28_T0.25":"6.797258439","28_T0.50":"7.097468108","28_T0.75":"9.566081144","28_T1":"9.529087095","28_T2":"11.54663348","28_T3":"16.4757707","28_T4":"20.71909633","29_T0":"3.026414971","29_T0.25":"6.595633223","29_T0.50":"6.56755606","29_T0.75":"7.53113916","29_T1":"9.749734474","29_T2":"7.856713269","29_T3":"14.21281079","29_T4":"14.92584162","30_T0":"4.234099225","30_T0.25":"6.374102915","30_T0.50":"6.829398203","30_T0.75":"8.520018444","30_T1":"6.614565327","30_T2":"8.695056725","30_T3":"11.64333464","30_T4":"11.63071475","31_T0":"1.126609374","31_T0.25":"2.038229813","31_T0.50":"2.360149165","31_T0.75":"2.38478296","31_T1":"2.351530951","31_T2":"3.585469735","31_T3":"8.186754345","31_T4":"11.97070657","32_T0":"1.622035975","32_T0.25":"3.26969496","32_T0.50":"5.231592495","32_T0.75":"6.217913771","32_T1":"7.168396637","32_T2":"7.770812302","32_T3":"4.824618502","32_T4":"14.45053675","33_T0":"2.484681013","33_T0.25":"7.169535493","33_T0.50":"9.080742608","33_T0.75":"8.958828318","33_T1":"9.412761652","33_T2":"8.814596192","33_T3":"11.12348231","33_T4":"25.91772503","34_T0":"1.255383803","34_T0.25":"1.964008095","34_T0.50":"1.354784572","34_T0.75":"1.755425691","34_T1":"2.078374474","34_T2":"4.966921932","34_T3":"14.52564352","34_T4":"13.67394081","67_T0":"1.310121657","67_T0.25":"1.163177911","67_T0.50":"0.51465814","67_T0.75":"0.39148444","67_T1":"0.484276754","67_T2":"1.741063298","67_T3":"3.370650785","67_T4":"3.795648765","68_T0":"1.036052064","68_T0.25":"5.127150411","68_T0.50":"4.957863772","68_T0.75":"5.552218199","68_T1":"5.666831004","68_T2":"6.087826113","68_T3":"8.207052157","68_T4":"11.506765","69_T0":"0.847554475","69_T0.25":"4.392009987","69_T0.50":"5.602603865","69_T0.75":"6.400057122","69_T1":"6.32482031","69_T2":"7.011221013","69_T3":"8.132260145","69_T4":"9.66659665","70_T0":"0.867332938","70_T0.25":"0.887919556","70_T0.50":"0.383483902","70_T0.75":"0.286113135","70_T1":"0.352095826","70_T2":"1.006717099","70_T3":"1.786601835","70_T4":"3.748960736","71_T0":"1.823252002","71_T0.25":"2.840984244","71_T0.50":"2.386962007","71_T0.75":"1.737441353","71_T1":"1.18769903","71_T2":"1.839241117","71_T3":"6.274894915","71_T4":"10.38412509","72_T0":"1.741660144","72_T0.25":"2.510724727","72_T0.50":"1.868977466","72_T0.75":"1.30759155","72_T1":"0.979654143","72_T2":"2.574859667","72_T3":"5.723488941","72_T4":"8.446861303","73_T0":"1.120673953","73_T0.25":"2.506208676","73_T0.50":"3.639686529","73_T0.75":"3.625077736","73_T1":"5.45347485","73_T2":"7.93784421","73_T3":"9.985089885","73_T4":"11.89136219","75_T0":"1.258983321","75_T0.25":"1.713113608","75_T0.50":"1.156948677","75_T0.75":"0.706786824","75_T1":"0.79416204","75_T2":"2.310319316","75_T3":"5.652013653","75_T4":"9.177698215","76_T0":"0.848792694","76_T0.25":"0.585892938","76_T0.50":"0.222005269","76_T0.75":"0.139779831","76_T1":"0.211050341","76_T2":"0.654951417","76_T3":"1.443623083","76_T4":"2.539046533"},{"Metabolite":"Gly","19_T0":"0.004553946","19_T0.25":"0.030976335","19_T0.50":"0.036234025","19_T0.75":"0.036997152","19_T1":"0.040078414","19_T2":"0.042567394","19_T3":"0.043663595","19_T4":"0.041686801","20_T0":"0.015697594","20_T0.25":"0.018727013","20_T0.50":"0.030368412","20_T0.75":"0.041110426","20_T1":"0.038575185","20_T2":"0.048165453","20_T3":"0.050159426","20_T4":"0.057367212","28_T0":"0.016597943","28_T0.25":"0.026890236","28_T0.50":"0.027781663","28_T0.75":"0.036780574","28_T1":"0.035861795","28_T2":"0.040371657","28_T3":"0.04480069","28_T4":"0.045879378","29_T0":"0.009310182","29_T0.25":"0.030879319","29_T0.50":"0.032310215","29_T0.75":"0.03830323","29_T1":"0.050208598","29_T2":"0.03526438","29_T3":"0.042995769","29_T4":"0.038806778","30_T0":"0.015381361","30_T0.25":"0.027504502","30_T0.50":"0.031487388","30_T0.75":"0.038464525","30_T1":"0.030876461","30_T2":"0.037564327","30_T3":"0.036184802","30_T4":"0.032540744","31_T0":"0.005567328","31_T0.25":"0.026131454","31_T0.50":"0.03790629","31_T0.75":"0.048538556","31_T1":"0.056062313","31_T2":"0.044162897","31_T3":"0.049653927","31_T4":"0.043669097","32_T0":"0.010773988","32_T0.25":"0.018711057","32_T0.50":"0.031322755","32_T0.75":"0.034487302","32_T1":"0.040088597","32_T2":"0.041958837","32_T3":"0.021219579","32_T4":"0.049098121","33_T0":"0.00908334","33_T0.25":"0.032312399","33_T0.50":"0.04110377","33_T0.75":"0.039016915","33_T1":"0.042582937","33_T2":"0.033187214","33_T3":"0.030818735","33_T4":"0.060691651","34_T0":"0.007830739","34_T0.25":"0.034322489","34_T0.50":"0.04140541","34_T0.75":"0.054590416","34_T1":"0.052854735","34_T2":"0.05413185","34_T3":"0.068162591","34_T4":"0.048851917","67_T0":"0.009706639","67_T0.25":"0.032010237","67_T0.50":"0.038159362","67_T0.75":"0.040274097","67_T1":"0.042786516","67_T2":"0.051562327","67_T3":"0.047816829","67_T4":"0.050314515","68_T0":"0.008183229","68_T0.25":"0.033365559","68_T0.50":"0.033948052","68_T0.75":"0.039526259","68_T1":"0.04125014","68_T2":"0.044376576","68_T3":"0.045422343","68_T4":"0.048416634","69_T0":"0.009045392","69_T0.25":"0.026934358","69_T0.50":"0.034436425","69_T0.75":"0.036964489","69_T1":"0.036737739","69_T2":"0.03951643","69_T3":"0.040699299","69_T4":"0.043535267","70_T0":"0.010167098","70_T0.25":"0.024515271","70_T0.50":"0.033325544","70_T0.75":"0.033855165","70_T1":"0.034550468","70_T2":"0.043970568","70_T3":"0.049379144","70_T4":"0.052214446","71_T0":"0.011768821","71_T0.25":"0.022560882","71_T0.50":"0.024429132","71_T0.75":"0.026825631","71_T1":"0.025814284","71_T2":"0.02494947","71_T3":"0.028708009","71_T4":"0.028415937","72_T0":"0.010597662","72_T0.25":"0.021625028","72_T0.50":"0.023716069","72_T0.75":"0.022613741","72_T1":"0.022988385","72_T2":"0.02093798","72_T3":"0.019817281","72_T4":"0.020220906","73_T0":"0.01243476","73_T0.25":"0.022780396","73_T0.50":"0.028035936","73_T0.75":"0.025928496","73_T1":"0.033721599","73_T2":"0.039861124","73_T3":"0.040159915","73_T4":"0.041885332","75_T0":"0.008843562","75_T0.25":"0.020732052","75_T0.50":"0.025398821","75_T0.75":"0.024824911","75_T1":"0.02727562","75_T2":"0.0252523","75_T3":"0.029728638","75_T4":"0.03095661","76_T0":"0.008454875","76_T0.25":"0.023584339","76_T0.50":"0.026179804","76_T0.75":"0.030291274","76_T1":"0.03152814","76_T2":"0.039057132","76_T3":"0.04310873","76_T4":"0.042376381"},{"Metabolite":"Gln","19_T0":"0.194000792","19_T0.25":"0.426089332","19_T0.50":"0.447392811","19_T0.75":"0.492878909","19_T1":"0.52334857","19_T2":"0.256785816","19_T3":"0.188950723","19_T4":"0.100932568","20_T0":"0.486521327","20_T0.25":"0.423667162","20_T0.50":"0.441959623","20_T0.75":"0.523552614","20_T1":"0.426009587","20_T2":"0.302153547","20_T3":"0.331980643","20_T4":"0.373730115","28_T0":"0.482857912","28_T0.25":"0.445879562","28_T0.50":"0.4032899","28_T0.75":"0.407363211","28_T1":"0.308441762","28_T2":"0.270222822","28_T3":"0.371574982","28_T4":"0.407128444","29_T0":"0.311093451","29_T0.25":"0.214189693","29_T0.50":"0.121998805","29_T0.75":"0.099820627","29_T1":"0.105402446","29_T2":"0.061240125","29_T3":"0.064939708","29_T4":"0.056239458","30_T0":"0.482052753","30_T0.25":"0.257737149","30_T0.50":"0.161519236","30_T0.75":"0.137780515","30_T1":"0.091253346","30_T2":"0.071591589","30_T3":"0.057657552","30_T4":"0.050349924","31_T0":"0.247755083","31_T0.25":"0.238553321","31_T0.50":"0.115505759","31_T0.75":"0.062108981","31_T1":"0.049662387","31_T2":"0.022510608","31_T3":"0.033114769","31_T4":"0.037923215","32_T0":"0.463109858","32_T0.25":"0.383760167","32_T0.50":"0.369237474","32_T0.75":"0.272057411","32_T1":"0.22946279","32_T2":"0.097189328","32_T3":"0.035792949","32_T4":"0.067350759","33_T0":"0.421877687","33_T0.25":"0.439002905","33_T0.50":"0.253683318","33_T0.75":"0.11489191","33_T1":"0.087507532","33_T2":"0.060412587","33_T3":"0.066099699","33_T4":"0.155049847","34_T0":"0.442317619","34_T0.25":"0.242735635","34_T0.50":"0.104904633","34_T0.75":"0.084048696","34_T1":"0.059879088","34_T2":"0.040996066","34_T3":"0.062897602","34_T4":"0.045467954","67_T0":"0.359813507","67_T0.25":"0.233284813","67_T0.50":"0.286738552","67_T0.75":"0.303466794","67_T1":"0.193605349","67_T2":"0.046511524","67_T3":"0.038977698","67_T4":"0.067019557","68_T0":"0.368307401","68_T0.25":"0.181624607","68_T0.50":"0.186546509","68_T0.75":"0.148571525","68_T1":"0.125172136","68_T2":"0.156153605","68_T3":"0.169387678","68_T4":"0.19206408","69_T0":"0.368041595","69_T0.25":"0.176370329","69_T0.50":"0.167793044","69_T0.75":"0.151191748","69_T1":"0.151982632","69_T2":"0.136162767","69_T3":"0.112510274","69_T4":"0.119814151","70_T0":"0.400652783","70_T0.25":"0.284023415","70_T0.50":"0.372810387","70_T0.75":"0.388587623","70_T1":"0.302562347","70_T2":"0.051222579","70_T3":"0.093560487","70_T4":"0.116782594","71_T0":"0.379974195","71_T0.25":"0.106772819","71_T0.50":"0.044491866","71_T0.75":"0.037656359","71_T1":"0.038077142","71_T2":"0.036552458","71_T3":"0.050621996","71_T4":"0.079849969","72_T0":"0.36796365","72_T0.25":"0.125521881","72_T0.50":"0.056281532","72_T0.75":"0.040242313","72_T1":"0.038966309","72_T2":"0.02701735","72_T3":"0.026214757","72_T4":"0.031428219","73_T0":"0.392178412","73_T0.25":"0.292500955","73_T0.50":"0.25452802","73_T0.75":"0.190194694","73_T1":"0.18476869","73_T2":"0.175511885","73_T3":"0.181084398","73_T4":"0.174666672","75_T0":"0.386853263","75_T0.25":"0.231963449","75_T0.50":"0.272291408","75_T0.75":"0.273952877","75_T1":"0.274961899","75_T2":"0.158569186","75_T3":"0.154455258","75_T4":"0.157031829","76_T0":"0.356220578","76_T0.25":"0.258301986","76_T0.50":"0.26625326","76_T0.75":"0.294974211","76_T1":"0.227935125","76_T2":"0.056768643","76_T3":"0.070577531","76_T4":"0.079530454"},{"Metabolite":"Lys","19_T0":"0.014097804","19_T0.25":"0.027783049","19_T0.50":"0.039510897","19_T0.75":"0.050973648","19_T1":"0.065318511","19_T2":"0.103458887","19_T3":"0.134847959","19_T4":"0.145739068","20_T0":"0.018181482","20_T0.25":"0.020477742","20_T0.50":"0.026015652","20_T0.75":"0.032525151","20_T1":"0.030638017","20_T2":"0.041402524","20_T3":"0.050242254","20_T4":"0.061721955","28_T0":"0.018163992","28_T0.25":"0.026635223","28_T0.50":"0.025759752","28_T0.75":"0.036451262","28_T1":"0.036929948","28_T2":"0.049023987","28_T3":"0.05716942","28_T4":"0.062634633","29_T0":"0.018398212","29_T0.25":"0.039751337","29_T0.50":"0.048263001","29_T0.75":"0.061737759","29_T1":"0.088264449","29_T2":"0.082256886","29_T3":"0.123716215","29_T4":"0.12355835","30_T0":"0.023441126","30_T0.25":"0.03594854","30_T0.50":"0.045494473","30_T0.75":"0.06049933","30_T1":"0.054393087","30_T2":"0.085670747","30_T3":"0.102526765","30_T4":"0.099812568","31_T0":"0.018761204","31_T0.25":"0.034158288","31_T0.50":"0.050935672","31_T0.75":"0.069144187","31_T1":"0.091108995","31_T2":"0.092576324","31_T3":"0.118951654","31_T4":"0.117564696","32_T0":"0.026335793","32_T0.25":"0.030938869","32_T0.50":"0.040190747","32_T0.75":"0.043084817","32_T1":"0.051384166","32_T2":"0.062433009","32_T3":"0.036008896","32_T4":"0.087805426","33_T0":"0.03149799","33_T0.25":"0.060222941","33_T0.50":"0.070520271","33_T0.75":"0.072126058","33_T1":"0.080250774","33_T2":"0.067868939","33_T3":"0.067941239","33_T4":"0.134257271","34_T0":"0.029989743","34_T0.25":"0.054379226","34_T0.50":"0.064449773","34_T0.75":"0.087382937","34_T1":"0.089320737","34_T2":"0.125818673","34_T3":"0.176942411","34_T4":"0.152973627","67_T0":"0.031587605","67_T0.25":"0.044535077","67_T0.50":"0.060625847","67_T0.75":"0.07228062","67_T1":"0.068752425","67_T2":"0.099743876","67_T3":"0.109247802","67_T4":"0.127973075","68_T0":"0.030263027","68_T0.25":"0.040416253","68_T0.50":"0.041301295","68_T0.75":"0.043118596","68_T1":"0.048588952","68_T2":"0.058995907","68_T3":"0.063535614","68_T4":"0.063717437","69_T0":"0.028228944","69_T0.25":"0.037106983","69_T0.50":"0.042427616","69_T0.75":"0.045636413","69_T1":"0.049201953","69_T2":"0.058490951","69_T3":"0.058943198","69_T4":"0.068301731","70_T0":"0.030153561","70_T0.25":"0.037609103","70_T0.50":"0.048812961","70_T0.75":"0.059405643","70_T1":"0.066569422","70_T2":"0.092948344","70_T3":"0.122912082","70_T4":"0.132604807","71_T0":"0.036410569","71_T0.25":"0.050781987","71_T0.50":"0.056464773","71_T0.75":"0.067235556","71_T1":"0.069993314","71_T2":"0.071608577","71_T3":"0.081271624","71_T4":"0.077711205","72_T0":"0.035716967","72_T0.25":"0.049684434","72_T0.50":"0.055332211","72_T0.75":"0.057243829","72_T1":"0.061902507","72_T2":"0.063499852","72_T3":"0.054450345","72_T4":"0.063695717","73_T0":"0.031411808","73_T0.25":"0.033207813","73_T0.50":"0.035317876","73_T0.75":"0.02470061","73_T1":"0.031590332","73_T2":"0.049961335","73_T3":"0.055474087","73_T4":"0.060888613","75_T0":"0.029445279","75_T0.25":"0.040035936","75_T0.50":"0.050305959","75_T0.75":"0.050463861","75_T1":"0.060788923","75_T2":"0.061969186","75_T3":"0.067352629","75_T4":"0.072460328","76_T0":"0.029805883","76_T0.25":"0.03708214","76_T0.50":"0.042933494","76_T0.75":"0.058356422","76_T1":"0.065313642","76_T2":"0.090447079","76_T3":"0.121394301","76_T4":"0.132932893"},{"Metabolite":"Met","19_T0":"0.002366568","19_T0.25":"0.023241043","19_T0.50":"0.03806907","19_T0.75":"0.053133172","19_T1":"0.072853073","19_T2":"0.123226417","19_T3":"0.174506567","19_T4":"0.204742193","20_T0":"0.010065069","20_T0.25":"0.010996067","20_T0.50":"0.019879235","20_T0.75":"0.028399342","20_T1":"0.028464125","20_T2":"0.050380121","20_T3":"0.068569823","20_T4":"0.086106575","28_T0":"0.008617649","28_T0.25":"0.019522564","28_T0.50":"0.019941298","28_T0.75":"0.029583466","28_T1":"0.034348734","28_T2":"0.054903702","28_T3":"0.065824459","28_T4":"0.075379022","29_T0":"0.006571899","29_T0.25":"0.031797948","29_T0.50":"0.045329494","29_T0.75":"0.066433517","29_T1":"0.101297873","29_T2":"0.102978202","29_T3":"0.166113089","29_T4":"0.161435553","30_T0":"0.010967511","30_T0.25":"0.027113674","30_T0.50":"0.041979452","30_T0.75":"0.064346059","30_T1":"0.059036712","30_T2":"0.109208841","30_T3":"0.134344171","30_T4":"0.128732419","31_T0":"0.004537324","31_T0.25":"0.018095369","31_T0.50":"0.033635646","31_T0.75":"0.052581727","31_T1":"0.076474271","31_T2":"0.086867583","31_T3":"0.120111269","31_T4":"0.134300104","32_T0":"0.009431901","32_T0.25":"0.015907488","32_T0.50":"0.025956587","32_T0.75":"0.032094887","32_T1":"0.044406858","32_T2":"0.064818963","32_T3":"0.036020849","32_T4":"0.106752094","33_T0":"0.013285577","33_T0.25":"0.033367794","33_T0.50":"0.0464398","33_T0.75":"0.054040976","33_T1":"0.068533367","33_T2":"0.069446701","33_T3":"0.08215254","33_T4":"0.169675864","34_T0":"0.012496468","34_T0.25":"0.030817343","34_T0.50":"0.043193495","34_T0.75":"0.064145054","34_T1":"0.068635168","34_T2":"0.112825948","34_T3":"0.181506132","34_T4":"0.154737283","67_T0":"0.011206227","67_T0.25":"0.027678699","67_T0.50":"0.049734269","67_T0.75":"0.067059808","67_T1":"0.076318201","67_T2":"0.104562491","67_T3":"0.120911644","67_T4":"0.142875443","68_T0":"0.009510787","68_T0.25":"0.029819091","68_T0.50":"0.030527449","68_T0.75":"0.038678456","68_T1":"0.046250875","68_T2":"0.065235231","68_T3":"0.073713747","68_T4":"0.07702566","69_T0":"0.007724385","69_T0.25":"0.020726632","69_T0.50":"0.029595361","69_T0.75":"0.039367601","69_T1":"0.045318112","69_T2":"0.064128874","69_T3":"0.071399366","69_T4":"0.081524519","70_T0":"0.008750039","70_T0.25":"0.020188098","70_T0.50":"0.039337736","70_T0.75":"0.048837824","70_T1":"0.057482179","70_T2":"0.094715156","70_T3":"0.137431989","70_T4":"0.154291214","71_T0":"0.015374714","71_T0.25":"0.034746958","71_T0.50":"0.049134852","71_T0.75":"0.067918309","71_T1":"0.076971991","71_T2":"0.092488663","71_T3":"0.113807976","71_T4":"0.106983816","72_T0":"0.014460756","72_T0.25":"0.032194194","72_T0.50":"0.046937993","72_T0.75":"0.056619013","72_T1":"0.067338793","72_T2":"0.084580306","72_T3":"0.097200629","72_T4":"0.107006045","73_T0":"0.010109204","73_T0.25":"0.0169464","73_T0.50":"0.021620499","73_T0.75":"0.019744158","73_T1":"0.028730532","73_T2":"0.051505152","73_T3":"0.060617994","73_T4":"0.069223388","75_T0":"0.0101984","75_T0.25":"0.028185979","75_T0.50":"0.046299406","75_T0.75":"0.054350964","75_T1":"0.070521769","75_T2":"0.079661634","75_T3":"0.090635442","75_T4":"0.101457084","76_T0":"0.010186405","76_T0.25":"0.022715084","76_T0.50":"0.034765847","76_T0.75":"0.052624854","76_T1":"0.065131557","76_T2":"0.102630108","76_T3":"0.147687646","76_T4":"0.176517345"},{"Metabolite":"Phe","19_T0":"0.011645969","19_T0.25":"0.089381766","19_T0.50":"0.149104518","19_T0.75":"0.201574311","19_T1":"0.262370289","19_T2":"0.409195113","19_T3":"0.550165081","19_T4":"0.625135621","20_T0":"0.04879581","20_T0.25":"0.05114313","20_T0.50":"0.07796543","20_T0.75":"0.102134256","20_T1":"0.093589389","20_T2":"0.139224981","20_T3":"0.173720401","20_T4":"0.216613998","28_T0":"0.050008437","28_T0.25":"0.089393789","28_T0.50":"0.085143093","28_T0.75":"0.116213651","28_T1":"0.117447659","28_T2":"0.169266316","28_T3":"0.193969253","28_T4":"0.223107956","29_T0":"0.032367517","29_T0.25":"0.122987522","29_T0.50":"0.170145596","29_T0.75":"0.241707178","29_T1":"0.357799852","29_T2":"0.344121287","29_T3":"0.543184956","29_T4":"0.534675978","30_T0":"0.054550367","30_T0.25":"0.107476692","30_T0.50":"0.152768988","30_T0.75":"0.227136116","30_T1":"0.206821442","30_T2":"0.372361424","30_T3":"0.45513351","30_T4":"0.420019446","31_T0":"0.027902535","31_T0.25":"0.094843648","31_T0.50":"0.171574051","31_T0.75":"0.249607967","31_T1":"0.350353301","31_T2":"0.371579224","31_T3":"0.494432211","31_T4":"0.558486825","32_T0":"0.063199581","32_T0.25":"0.087758422","32_T0.50":"0.118992768","32_T0.75":"0.132451137","32_T1":"0.170085249","32_T2":"0.230258713","32_T3":"0.126817357","32_T4":"0.368162175","33_T0":"0.070823158","33_T0.25":"0.155175703","33_T0.50":"0.197128853","33_T0.75":"0.22718475","33_T1":"0.28387233","33_T2":"0.254112655","33_T3":"0.248062184","33_T4":"0.518686621","34_T0":"0.066274732","34_T0.25":"0.140388506","34_T0.50":"0.194527797","34_T0.75":"0.280806358","34_T1":"0.299166598","34_T2":"0.45830876","34_T3":"0.672768095","34_T4":"0.548831176","67_T0":"0.056689681","67_T0.25":"0.117728143","67_T0.50":"0.203687359","67_T0.75":"0.269069461","67_T1":"0.299910033","67_T2":"0.403721277","67_T3":"0.466334923","67_T4":"0.543742899","68_T0":"0.049673317","68_T0.25":"0.11139277","68_T0.50":"0.10964728","68_T0.75":"0.134659115","68_T1":"0.155115998","68_T2":"0.208367462","68_T3":"0.2292903","68_T4":"0.246710099","69_T0":"0.066788028","69_T0.25":"0.119027792","69_T0.50":"0.140763488","69_T0.75":"0.170374946","69_T1":"0.185084974","69_T2":"0.240319053","69_T3":"0.269663432","69_T4":"0.303271481","70_T0":"0.071379711","70_T0.25":"0.11801974","70_T0.50":"0.209560959","70_T0.75":"0.247771679","70_T1":"0.276155905","70_T2":"0.438030416","70_T3":"0.621506801","70_T4":"0.676601474","71_T0":"0.07799795","71_T0.25":"0.13142418","71_T0.50":"0.176552035","71_T0.75":"0.232299379","71_T1":"0.255426501","71_T2":"0.301754453","71_T3":"0.352923119","71_T4":"0.328398866","72_T0":"0.071640238","72_T0.25":"0.12370335","72_T0.50":"0.175134727","72_T0.75":"0.203181611","72_T1":"0.233058485","72_T2":"0.269924327","72_T3":"0.303765362","72_T4":"0.333713118","73_T0":"0.06211117","73_T0.25":"0.07117183","73_T0.50":"0.080127008","73_T0.75":"0.070976033","73_T1":"0.097227747","73_T2":"0.164429443","73_T3":"0.197317746","73_T4":"0.233076624","75_T0":"0.045524893","75_T0.25":"0.107245794","75_T0.50":"0.174718917","75_T0.75":"0.204038687","75_T1":"0.256625624","75_T2":"0.26681014","75_T3":"0.300269749","75_T4":"0.335623522","76_T0":"0.045250948","76_T0.25":"0.094865695","76_T0.50":"0.144594826","76_T0.75":"0.215900751","76_T1":"0.267366256","76_T2":"0.436303579","76_T3":"0.642022467","76_T4":"0.776530833"},{"Metabolite":"Pro","19_T0":"0.006558646","19_T0.25":"0.037209862","19_T0.50":"0.046757588","19_T0.75":"0.050990289","19_T1":"0.055995455","19_T2":"0.061831201","19_T3":"0.067093775","19_T4":"0.070257009","20_T0":"0.025422652","20_T0.25":"0.023887483","20_T0.50":"0.03339804","20_T0.75":"0.042534654","20_T1":"0.038846338","20_T2":"0.050774771","20_T3":"0.056428038","20_T4":"0.067439087","28_T0":"0.021516325","28_T0.25":"0.030112175","28_T0.50":"0.030070071","28_T0.75":"0.039081691","28_T1":"0.038529986","28_T2":"0.047905508","28_T3":"0.054567068","28_T4":"0.059784405","29_T0":"0.012685382","29_T0.25":"0.035259966","29_T0.50":"0.041729245","29_T0.75":"0.054965454","29_T1":"0.077429516","29_T2":"0.063134766","29_T3":"0.089321389","29_T4":"0.085010671","30_T0":"0.021077101","30_T0.25":"0.032783933","30_T0.50":"0.040042528","30_T0.75":"0.054313023","30_T1":"0.04754265","30_T2":"0.06893932","30_T3":"0.075907192","30_T4":"0.069945254","31_T0":"0.00771279","31_T0.25":"0.023573042","31_T0.50":"0.036467374","31_T0.75":"0.050065943","31_T1":"0.064770606","31_T2":"0.056853528","31_T3":"0.070649454","31_T4":"0.077857423","32_T0":"0.016610118","32_T0.25":"0.019539112","32_T0.50":"0.027690949","32_T0.75":"0.03016504","32_T1":"0.037742619","32_T2":"0.046912136","32_T3":"0.025360976","32_T4":"0.066500945","33_T0":"0.018547907","33_T0.25":"0.039545873","33_T0.50":"0.049229052","33_T0.75":"0.050181759","33_T1":"0.058024439","33_T2":"0.048269142","33_T3":"0.048268561","33_T4":"0.096867864","34_T0":"0.017712208","34_T0.25":"0.039059687","34_T0.50":"0.046903149","34_T0.75":"0.060803786","34_T1":"0.059172365","34_T2":"0.068479512","34_T3":"0.101469168","34_T4":"0.082358119","67_T0":"0.01401835","67_T0.25":"0.026870669","67_T0.50":"0.038269324","67_T0.75":"0.042141911","67_T1":"0.040510683","67_T2":"0.036940649","67_T3":"0.037071261","67_T4":"0.04019293","68_T0":"0.011423377","68_T0.25":"0.024506406","68_T0.50":"0.024445813","68_T0.75":"0.028147928","68_T1":"0.029985476","68_T2":"0.034372203","68_T3":"0.034110541","68_T4":"0.03659375","69_T0":"0.013077905","69_T0.25":"0.024401901","69_T0.50":"0.0285151","69_T0.75":"0.033109837","69_T1":"0.034989759","69_T2":"0.040543449","69_T3":"0.040293219","69_T4":"0.041754104","70_T0":"0.014531415","70_T0.25":"0.023895122","70_T0.50":"0.035484368","70_T0.75":"0.036566487","70_T1":"0.035965384","70_T2":"0.037757817","70_T3":"0.035777276","70_T4":"0.033001373","71_T0":"0.01596524","71_T0.25":"0.023973472","71_T0.50":"0.02965406","71_T0.75":"0.036275567","71_T1":"0.03734641","71_T2":"0.03343872","71_T3":"0.038251722","71_T4":"0.037835925","72_T0":"0.014713307","72_T0.25":"0.022893444","72_T0.50":"0.028870357","72_T0.75":"0.031624627","72_T1":"0.033092728","72_T2":"0.030479275","72_T3":"0.032132731","72_T4":"0.035768492","73_T0":"0.015156123","73_T0.25":"0.019879405","73_T0.50":"0.022660977","73_T0.75":"0.020127315","73_T1":"0.0267457","73_T2":"0.037714632","73_T3":"0.041690483","73_T4":"0.046356799","75_T0":"0.011949129","75_T0.25":"0.02181429","75_T0.50":"0.031328137","75_T0.75":"0.03352082","75_T1":"0.038381993","75_T2":"0.034179547","75_T3":"0.037357908","75_T4":"0.042785099","76_T0":"0.011136417","76_T0.25":"0.021523967","76_T0.50":"0.027731026","76_T0.75":"0.035079117","76_T1":"0.038569824","76_T2":"0.046377556","76_T3":"0.050266713","76_T4":"0.048085806"},{"Metabolite":"Ser","19_T0":"0.002156948","19_T0.25":"0.041268367","19_T0.50":"0.071015362","19_T0.75":"0.091992902","19_T1":"0.120706058","19_T2":"0.156630783","19_T3":"0.15398568","19_T4":"0.148817944","20_T0":"0.006700392","20_T0.25":"0.007599515","20_T0.50":"0.014099033","20_T0.75":"0.021038067","20_T1":"0.023356114","20_T2":"0.056739926","20_T3":"0.073136609","20_T4":"0.090046197","28_T0":"0.005564486","28_T0.25":"0.013132441","28_T0.50":"0.016002302","28_T0.75":"0.028249875","28_T1":"0.039303919","28_T2":"0.069508611","28_T3":"0.077455142","28_T4":"0.08949341","29_T0":"0.004518652","29_T0.25":"0.04038164","29_T0.50":"0.064329894","29_T0.75":"0.09438487","29_T1":"0.138160253","29_T2":"0.116978796","29_T3":"0.147226782","29_T4":"0.118985608","30_T0":"0.006519915","30_T0.25":"0.032343086","30_T0.50":"0.057571326","30_T0.75":"0.089370927","30_T1":"0.083954191","30_T2":"0.127080831","30_T3":"0.124193292","30_T4":"0.099255034","31_T0":"0.003541239","31_T0.25":"0.02829982","31_T0.50":"0.060987587","31_T0.75":"0.094540723","31_T1":"0.126134731","31_T2":"0.112832376","31_T3":"0.120914836","31_T4":"0.105725477","32_T0":"0.006519452","32_T0.25":"0.010660637","32_T0.50":"0.02082088","32_T0.75":"0.031866403","32_T1":"0.048274303","32_T2":"0.074863906","32_T3":"0.044470438","32_T4":"0.10109225","33_T0":"0.007227767","33_T0.25":"0.032319264","33_T0.50":"0.068732731","33_T0.75":"0.08887156","33_T1":"0.110085792","33_T2":"0.098477521","33_T3":"0.094904623","33_T4":"0.179497459","34_T0":"0.006326946","34_T0.25":"0.057958419","34_T0.50":"0.100416779","34_T0.75":"0.147308989","34_T1":"0.148442318","34_T2":"0.181825446","34_T3":"0.207060988","34_T4":"0.163295383","67_T0":"0.004887389","67_T0.25":"0.041391361","67_T0.50":"0.081817368","67_T0.75":"0.103605199","67_T1":"0.110846653","67_T2":"0.138448202","67_T3":"0.129668297","67_T4":"0.137852218","68_T0":"0.004667638","68_T0.25":"0.014957333","68_T0.50":"0.022433844","68_T0.75":"0.033578395","68_T1":"0.041414613","68_T2":"0.056000077","68_T3":"0.065302143","68_T4":"0.068216601","69_T0":"0.005298695","69_T0.25":"0.014394844","69_T0.50":"0.024421173","69_T0.75":"0.032186876","69_T1":"0.037646297","69_T2":"0.054920813","69_T3":"0.059773261","69_T4":"0.06560319","70_T0":"0.00535178","70_T0.25":"0.034150698","70_T0.50":"0.07088999","70_T0.75":"0.087530856","70_T1":"0.099729192","70_T2":"0.132508357","70_T3":"0.133209763","70_T4":"0.118326892","71_T0":"0.006249233","71_T0.25":"0.031890637","71_T0.50":"0.053361345","71_T0.75":"0.075041329","71_T1":"0.082642777","71_T2":"0.083743546","71_T3":"0.088984489","71_T4":"0.07727092","72_T0":"0.005950813","72_T0.25":"0.036485594","72_T0.50":"0.058940236","72_T0.75":"0.070020423","72_T1":"0.07714074","72_T2":"0.067512453","72_T3":"0.059127208","72_T4":"0.057127438","73_T0":"0.019558666","73_T0.25":"0.00844782","73_T0.50":"0.012510799","73_T0.75":"0.012567587","73_T1":"0.02144105","73_T2":"0.041640466","73_T3":"0.048657893","73_T4":"0.055258007","75_T0":"0.003414138","75_T0.25":"0.030886423","75_T0.50":"0.055661754","75_T0.75":"0.066328823","75_T1":"0.082121711","75_T2":"0.075882635","75_T3":"0.075801975","75_T4":"0.074524132","76_T0":"0.0034808","76_T0.25":"0.028886675","76_T0.50":"0.046465169","76_T0.75":"0.066977967","76_T1":"0.077529985","76_T2":"0.101699893","76_T3":"0.103976627","76_T4":"0.090208597"},{"Metabolite":"Thr","19_T0":"0.00664271","19_T0.25":"0.041155964","19_T0.50":"0.06627489","19_T0.75":"0.090554544","19_T1":"0.11850707","19_T2":"0.187074324","19_T3":"0.241587406","19_T4":"0.270812367","20_T0":"0.027725062","20_T0.25":"0.026839821","20_T0.50":"0.038719471","20_T0.75":"0.051145379","20_T1":"0.044266671","20_T2":"0.058584557","20_T3":"0.075455474","20_T4":"0.09620641","28_T0":"0.015567409","28_T0.25":"0.028569999","28_T0.50":"0.027531192","28_T0.75":"0.036769586","28_T1":"0.037615064","28_T2":"0.056013469","28_T3":"0.068474728","28_T4":"0.081272998","29_T0":"0.007399302","29_T0.25":"0.032406465","29_T0.50":"0.049557084","29_T0.75":"0.078567514","29_T1":"0.122355778","29_T2":"0.125768205","29_T3":"0.1920802","29_T4":"0.192504629","30_T0":"0.012733808","30_T0.25":"0.030125626","30_T0.50":"0.050199784","30_T0.75":"0.075844936","30_T1":"0.072348988","30_T2":"0.133797041","30_T3":"0.162416185","30_T4":"0.156892606","31_T0":"0.013948225","31_T0.25":"0.039190515","31_T0.50":"0.06418104","31_T0.75":"0.099560811","31_T1":"0.135843539","31_T2":"0.144825633","31_T3":"0.193735236","31_T4":"0.214904933","32_T0":"0.029786335","32_T0.25":"0.036643638","32_T0.50":"0.048530698","32_T0.75":"0.050377626","32_T1":"0.061743393","32_T2":"0.086177789","32_T3":"0.049967686","32_T4":"0.133814086","33_T0":"0.033903495","33_T0.25":"0.066350617","33_T0.50":"0.083537846","33_T0.75":"0.088983731","33_T1":"0.108704097","33_T2":"0.091552805","33_T3":"0.098837473","33_T4":"0.215130281","34_T0":"0.031980907","34_T0.25":"0.065486901","34_T0.50":"0.083504364","34_T0.75":"0.121003525","34_T1":"0.123120791","34_T2":"0.172955008","34_T3":"0.257677166","34_T4":"0.22586695","67_T0":"0.016966314","67_T0.25":"0.043010214","67_T0.50":"0.076399617","67_T0.75":"0.088051291","67_T1":"0.090815401","67_T2":"0.137142311","67_T3":"0.144827641","67_T4":"0.186895503","68_T0":"0.015312684","68_T0.25":"0.035048518","68_T0.50":"0.035949852","68_T0.75":"0.039481919","68_T1":"0.047566323","68_T2":"0.063351933","68_T3":"0.078420312","68_T4":"0.080957302","69_T0":"0.013767776","69_T0.25":"0.02874954","69_T0.50":"0.037170967","69_T0.75":"0.040817656","69_T1":"0.049041704","69_T2":"0.061640978","69_T3":"0.064052655","69_T4":"0.075359452","70_T0":"0.014825216","70_T0.25":"0.031629548","70_T0.50":"0.049235344","70_T0.75":"0.059485104","70_T1":"0.076576168","70_T2":"0.116160226","70_T3":"0.152619823","70_T4":"0.169728016","71_T0":"0.024939427","71_T0.25":"0.042658392","71_T0.50":"0.052083699","71_T0.75":"0.068743313","71_T1":"0.070508327","71_T2":"0.077055388","71_T3":"0.10409058","71_T4":"0.090841973","72_T0":"0.021241039","72_T0.25":"0.037922885","72_T0.50":"0.050113467","72_T0.75":"0.057363054","72_T1":"0.062312593","72_T2":"0.067298423","72_T3":"0.072595933","72_T4":"0.080986893","73_T0":"0.029395321","73_T0.25":"0.028752126","73_T0.50":"0.032298791","73_T0.75":"0.024206558","73_T1":"0.032918227","73_T2":"0.056368053","73_T3":"0.064667855","73_T4":"0.07563799","75_T0":"0.014040014","75_T0.25":"0.033581957","75_T0.50":"0.0543725","75_T0.75":"0.056683858","75_T1":"0.072072357","75_T2":"0.078053755","75_T3":"0.085688806","75_T4":"0.094548373","76_T0":"0.014698932","76_T0.25":"0.028978443","76_T0.50":"0.043142334","76_T0.75":"0.066486756","76_T1":"0.0810063","76_T2":"0.12419812","76_T3":"0.158110381","76_T4":"0.18030425"},{"Metabolite":"Trp","19_T0":"0.004119897","19_T0.25":"0.029374951","19_T0.50":"0.043639333","19_T0.75":"0.062388626","19_T1":"0.085080169","19_T2":"0.146522859","19_T3":"0.200438805","19_T4":"0.215484426","20_T0":"0.017357712","20_T0.25":"0.017804736","20_T0.50":"0.0264998","20_T0.75":"0.034576812","20_T1":"0.031831105","20_T2":"0.04539806","20_T3":"0.05772141","20_T4":"0.071946871","28_T0":"0.012574705","28_T0.25":"0.022451405","28_T0.50":"0.021838981","28_T0.75":"0.029511782","28_T1":"0.030638189","28_T2":"0.045450441","28_T3":"0.054004091","28_T4":"0.059689391","29_T0":"0.009769383","29_T0.25":"0.036303804","29_T0.50":"0.048398681","29_T0.75":"0.070190526","29_T1":"0.112218454","29_T2":"0.111723993","29_T3":"0.163933557","29_T4":"0.147679883","30_T0":"0.017472442","30_T0.25":"0.031909427","30_T0.50":"0.045162237","30_T0.75":"0.066746685","30_T1":"0.062531083","30_T2":"0.117909385","30_T3":"0.132036431","30_T4":"0.117206998","31_T0":"0.013543118","31_T0.25":"0.03928284","31_T0.50":"0.06035792","31_T0.75":"0.082627793","31_T1":"0.119836844","31_T2":"0.126676889","31_T3":"0.16720545","31_T4":"0.161605581","32_T0":"0.030456791","32_T0.25":"0.035964855","32_T0.50":"0.046635147","32_T0.75":"0.048392862","32_T1":"0.061004876","32_T2":"0.079791143","32_T3":"0.040821833","32_T4":"0.120487919","33_T0":"0.031330422","33_T0.25":"0.057948999","33_T0.50":"0.069610422","33_T0.75":"0.072760628","33_T1":"0.087519418","33_T2":"0.081249225","33_T3":"0.080944325","33_T4":"0.15047807","34_T0":"0.030572906","34_T0.25":"0.053495366","34_T0.50":"0.064570054","34_T0.75":"0.090505478","34_T1":"0.097538969","34_T2":"0.149193823","34_T3":"0.214782225","34_T4":"0.162127674","67_T0":"0.030415034","67_T0.25":"0.045698294","67_T0.50":"0.071156602","67_T0.75":"0.097731743","67_T1":"0.1058016","67_T2":"0.142771895","67_T3":"0.160219317","67_T4":"0.178848762","68_T0":"0.025924009","68_T0.25":"0.041510565","68_T0.50":"0.041366892","68_T0.75":"0.049612226","68_T1":"0.053424542","68_T2":"0.076315987","68_T3":"0.082555309","68_T4":"0.0841342","69_T0":"0.031016183","69_T0.25":"0.04325253","69_T0.50":"0.049424384","69_T0.75":"0.059460328","69_T1":"0.063129241","69_T2":"0.090250877","69_T3":"0.096000688","69_T4":"0.102805821","70_T0":"0.035846348","70_T0.25":"0.042761284","70_T0.50":"0.070799006","70_T0.75":"0.086724632","70_T1":"0.094514716","70_T2":"0.146599832","70_T3":"0.208114712","70_T4":"0.224805555","71_T0":"0.03682517","71_T0.25":"0.050757097","71_T0.50":"0.063117434","71_T0.75":"0.081780899","71_T1":"0.095436236","71_T2":"0.112811714","71_T3":"0.124926488","71_T4":"0.106684789","72_T0":"0.035802934","72_T0.25":"0.048873725","72_T0.50":"0.062245688","72_T0.75":"0.072093097","72_T1":"0.087613571","72_T2":"0.103295227","72_T3":"0.10810437","72_T4":"0.108541181","73_T0":"0.026812314","73_T0.25":"0.033249354","73_T0.50":"0.033967518","73_T0.75":"0.027802888","73_T1":"0.036824933","73_T2":"0.05685032","73_T3":"0.068364012","73_T4":"0.076253572","75_T0":"0.028833202","75_T0.25":"0.042379676","75_T0.50":"0.061683159","75_T0.75":"0.076125183","75_T1":"0.097845797","75_T2":"0.101207064","75_T3":"0.10907679","75_T4":"0.113565039","76_T0":"0.027873181","76_T0.25":"0.038422658","76_T0.50":"0.050559572","76_T0.75":"0.074688212","76_T1":"0.092155319","76_T2":"0.147405758","76_T3":"0.216019767","76_T4":"0.27307498"},{"Metabolite":"Tyr","19_T0":"0.003941523","19_T0.25":"0.032548942","19_T0.50":"0.056249033","19_T0.75":"0.078457763","19_T1":"0.105866944","19_T2":"0.191442516","19_T3":"0.278972264","19_T4":"0.336509873","20_T0":"0.014915119","20_T0.25":"0.016527323","20_T0.50":"0.028102765","20_T0.75":"0.0391403","20_T1":"0.038241391","20_T2":"0.060425074","20_T3":"0.077165607","20_T4":"0.097410807","28_T0":"0.012360227","28_T0.25":"0.026484725","28_T0.50":"0.027590458","28_T0.75":"0.038469548","28_T1":"0.040836962","28_T2":"0.061371897","28_T3":"0.073704416","28_T4":"0.084431624","29_T0":"0.008369835","29_T0.25":"0.037009395","29_T0.50":"0.056184935","29_T0.75":"0.083212709","29_T1":"0.127967434","29_T2":"0.131048159","29_T3":"0.203655736","29_T4":"0.199837949","30_T0":"0.013957864","30_T0.25":"0.031763824","30_T0.50":"0.049854657","30_T0.75":"0.078822355","30_T1":"0.073129579","30_T2":"0.136835178","30_T3":"0.167065111","30_T4":"0.162938191","31_T0":"0.009039221","31_T0.25":"0.031688731","31_T0.50":"0.055419271","31_T0.75":"0.086147124","31_T1":"0.122352014","31_T2":"0.135946979","31_T3":"0.189953562","31_T4":"0.212102275","32_T0":"0.019618906","32_T0.25":"0.029520813","32_T0.50":"0.042913244","32_T0.75":"0.04921616","32_T1":"0.063403156","32_T2":"0.089229669","32_T3":"0.048379943","32_T4":"0.146609681","33_T0":"0.025270033","33_T0.25":"0.058354972","33_T0.50":"0.076187948","33_T0.75":"0.084206305","33_T1":"0.104889311","33_T2":"0.097580843","33_T3":"0.10331346","33_T4":"0.20499175","34_T0":"0.024585008","34_T0.25":"0.053270062","34_T0.50":"0.073435952","34_T0.75":"0.104199926","34_T1":"0.109877692","34_T2":"0.169079031","34_T3":"0.260454424","34_T4":"0.222093703","67_T0":"0.020344132","67_T0.25":"0.04581205","67_T0.50":"0.079088195","67_T0.75":"0.103375368","67_T1":"0.118011323","67_T2":"0.171132188","67_T3":"0.201460079","67_T4":"0.250781764","68_T0":"0.017342891","68_T0.25":"0.045225152","68_T0.50":"0.044592131","68_T0.75":"0.054047469","68_T1":"0.063004124","68_T2":"0.085127881","68_T3":"0.095314314","68_T4":"0.101799037","69_T0":"0.014515662","69_T0.25":"0.033870376","69_T0.50":"0.042931981","69_T0.75":"0.054108296","69_T1":"0.059090667","69_T2":"0.079076724","69_T3":"0.091126081","69_T4":"0.10296806","70_T0":"0.016421633","70_T0.25":"0.03234768","70_T0.50":"0.061117945","70_T0.75":"0.073149162","70_T1":"0.085130373","70_T2":"0.144169096","70_T3":"0.212057852","70_T4":"0.242439742","71_T0":"0.023030255","71_T0.25":"0.045246052","71_T0.50":"0.062734396","71_T0.75":"0.08503449","71_T1":"0.093632564","71_T2":"0.116480873","71_T3":"0.140631229","71_T4":"0.133884564","72_T0":"0.021483844","72_T0.25":"0.042822572","72_T0.50":"0.061671268","72_T0.75":"0.073437142","72_T1":"0.085951268","72_T2":"0.102395579","72_T3":"0.116280493","72_T4":"0.13003208","73_T0":"0.023430003","73_T0.25":"0.029196748","73_T0.50":"0.033570492","73_T0.75":"0.030188785","73_T1":"0.041363776","73_T2":"0.065728282","73_T3":"0.077493756","73_T4":"0.089329903","75_T0":"0.014208973","75_T0.25":"0.03649771","75_T0.50":"0.061304098","75_T0.75":"0.072870476","75_T1":"0.092715472","75_T2":"0.100307455","75_T3":"0.115073283","75_T4":"0.129659735","76_T0":"0.01407746","76_T0.25":"0.032542145","76_T0.50":"0.049553193","76_T0.75":"0.072701349","76_T1":"0.090450622","76_T2":"0.156520989","76_T3":"0.236946349","76_T4":"0.307148426"},{"Metabolite":"(Iso)Leu","19_T0":"0.069009265","19_T0.25":"0.387826755","19_T0.50":"0.576569224","19_T0.75":"0.712082411","19_T1":"0.88455065","19_T2":"1.192406502","19_T3":"1.567689149","19_T4":"1.821909583","20_T0":"0.250516786","20_T0.25":"0.254297419","20_T0.50":"0.372491977","20_T0.75":"0.48123136","20_T1":"0.441331117","20_T2":"0.621959107","20_T3":"0.739862838","20_T4":"0.897890947","28_T0":"0.222862806","28_T0.25":"0.371956529","28_T0.50":"0.355599794","28_T0.75":"0.479375624","28_T1":"0.487427798","28_T2":"0.650550329","28_T3":"0.737657177","28_T4":"0.838740249","29_T0":"0.162785541","29_T0.25":"0.492999418","29_T0.50":"0.619312916","29_T0.75":"0.83725343","29_T1":"1.131503777","29_T2":"0.988215408","29_T3":"1.474902579","29_T4":"1.405750656","30_T0":"0.259174669","30_T0.25":"0.449308827","30_T0.50":"0.60320817","30_T0.75":"0.820556913","30_T1":"0.726769941","30_T2":"1.065672053","30_T3":"1.228016519","30_T4":"1.137405622","31_T0":"0.162541021","31_T0.25":"0.445498341","31_T0.50":"0.711092439","31_T0.75":"0.925742002","31_T1":"1.199013054","31_T2":"1.080184351","31_T3":"1.31803546","31_T4":"1.423502024","32_T0":"0.318285213","32_T0.25":"0.419802705","32_T0.50":"0.564484673","32_T0.75":"0.613417608","32_T1":"0.75608382","32_T2":"0.88750272","32_T3":"0.485779109","32_T4":"1.188625638","33_T0":"0.402186372","33_T0.25":"0.817844253","33_T0.50":"0.999940688","33_T0.75":"1.035521988","33_T1":"1.19176543","33_T2":"0.972546007","33_T3":"0.954997124","33_T4":"1.896562069","34_T0":"0.382917739","34_T0.25":"0.699129694","34_T0.50":"0.84578144","34_T0.75":"1.107872987","34_T1":"1.1003283","34_T2":"1.427312735","34_T3":"1.90493386","34_T4":"1.601428802","67_T0":"0.322251595","67_T0.25":"0.550138529","67_T0.50":"0.839460899","67_T0.75":"1.00161292","67_T1":"1.026856744","67_T2":"1.180247539","67_T3":"1.250470664","67_T4":"1.358411659","68_T0":"0.279054848","68_T0.25":"0.568993589","68_T0.50":"0.546914009","68_T0.75":"0.634502062","68_T1":"0.684329363","68_T2":"0.81220917","68_T3":"0.875353473","68_T4":"0.947630715","69_T0":"0.284419469","69_T0.25":"0.520982488","69_T0.50":"0.602172125","69_T0.75":"0.699687386","69_T1":"0.729763007","69_T2":"0.842550801","69_T3":"0.899920218","69_T4":"0.965942245","70_T0":"0.31622396","70_T0.25":"0.489562133","70_T0.50":"0.773687185","70_T0.75":"0.850118625","70_T1":"0.86080483","70_T2":"0.950461159","70_T3":"1.119860015","70_T4":"1.219454136","71_T0":"0.383575144","71_T0.25":"0.599747995","71_T0.50":"0.742739683","71_T0.75":"0.925979692","71_T1":"0.986602223","71_T2":"1.050235244","71_T3":"1.173201959","71_T4":"1.092058863","72_T0":"0.359281206","72_T0.25":"0.564115892","72_T0.50":"0.725337422","72_T0.75":"0.797978847","72_T1":"0.877220053","72_T2":"0.936646318","72_T3":"0.946123613","72_T4":"0.996560999","73_T0":"0.279512373","73_T0.25":"0.352318342","73_T0.50":"0.385808144","73_T0.75":"0.335085725","73_T1":"0.441936475","73_T2":"0.644789826","73_T3":"0.727438242","73_T4":"0.833523158","75_T0":"0.20338028","75_T0.25":"0.428310494","75_T0.50":"0.635046276","75_T0.75":"0.702123072","75_T1":"0.855603186","75_T2":"0.867485439","75_T3":"0.966121486","75_T4":"1.073726391","76_T0":"0.203695541","76_T0.25":"0.383410602","76_T0.50":"0.528009826","76_T0.75":"0.738318804","76_T1":"0.846125317","76_T2":"1.129618389","76_T3":"1.473466507","76_T4":"1.681841332"},{"Metabolite":"Val","19_T0":"0.011575032","19_T0.25":"0.062994624","19_T0.50":"0.090380137","19_T0.75":"0.111672348","19_T1":"0.140695599","19_T2":"0.207428359","19_T3":"0.281538386","19_T4":"0.328895512","20_T0":"0.043675496","20_T0.25":"0.042634072","20_T0.50":"0.059420738","20_T0.75":"0.074266795","20_T1":"0.068853848","20_T2":"0.093416456","20_T3":"0.1114997","20_T4":"0.136534141","28_T0":"0.038714608","28_T0.25":"0.058965695","28_T0.50":"0.055963447","28_T0.75":"0.072336828","28_T1":"0.073072088","28_T2":"0.096732601","28_T3":"0.113757895","28_T4":"0.128564086","29_T0":"0.032555462","29_T0.25":"0.089928579","29_T0.50":"0.108099765","29_T0.75":"0.141668224","29_T1":"0.203075795","29_T2":"0.181483882","29_T3":"0.268826288","29_T4":"0.261630158","30_T0":"0.05415832","30_T0.25":"0.082316788","30_T0.50":"0.101782219","30_T0.75":"0.1395997","30_T1":"0.122693502","30_T2":"0.19382804","30_T3":"0.228784535","30_T4":"0.216854859","31_T0":"0.028722719","31_T0.25":"0.075446943","31_T0.50":"0.110325391","31_T0.75":"0.151738844","31_T1":"0.197558113","31_T2":"0.18711858","31_T3":"0.240654627","31_T4":"0.259976001","32_T0":"0.060166726","32_T0.25":"0.076223019","32_T0.50":"0.096919662","32_T0.75":"0.101955608","32_T1":"0.123602451","32_T2":"0.149463977","32_T3":"0.081265811","32_T4":"0.207574584","33_T0":"0.080628551","33_T0.25":"0.151089051","33_T0.50":"0.176635098","33_T0.75":"0.178183962","33_T1":"0.202459495","33_T2":"0.168703682","33_T3":"0.16674354","33_T4":"0.316893999","34_T0":"0.076894235","34_T0.25":"0.131370828","34_T0.50":"0.153979073","34_T0.75":"0.2023373","34_T1":"0.201179232","34_T2":"0.262726366","34_T3":"0.372233578","34_T4":"0.298837818","67_T0":"0.0592347","67_T0.25":"0.091245938","67_T0.50":"0.136218927","67_T0.75":"0.16241574","67_T1":"0.176151842","67_T2":"0.207411603","67_T3":"0.226240717","67_T4":"0.259049406","68_T0":"0.049858792","68_T0.25":"0.090146306","68_T0.50":"0.087112497","68_T0.75":"0.099789071","68_T1":"0.107585746","68_T2":"0.131559273","68_T3":"0.140338252","68_T4":"0.14860535","69_T0":"0.056485122","69_T0.25":"0.088954419","69_T0.50":"0.099815492","69_T0.75":"0.114604571","69_T1":"0.119946092","69_T2":"0.141210934","69_T3":"0.150521019","69_T4":"0.160929287","70_T0":"0.059503084","70_T0.25":"0.08236009","70_T0.50":"0.125824357","70_T0.75":"0.137470387","70_T1":"0.145236546","70_T2":"0.184388864","70_T3":"0.232669674","70_T4":"0.253027561","71_T0":"0.06950255","71_T0.25":"0.094728065","71_T0.50":"0.112951219","71_T0.75":"0.140715607","71_T1":"0.149892513","71_T2":"0.163919384","71_T3":"0.185228465","71_T4":"0.169980674","72_T0":"0.064317927","72_T0.25":"0.088824287","72_T0.50":"0.108308738","72_T0.75":"0.11974881","72_T1":"0.133810879","72_T2":"0.144602754","72_T3":"0.152577395","72_T4":"0.159814003","73_T0":"0.048478196","73_T0.25":"0.05809772","73_T0.50":"0.06101779","73_T0.75":"0.052422747","73_T1":"0.067140624","73_T2":"0.09487947","73_T3":"0.107215523","73_T4":"0.120703505","75_T0":"0.036116488","75_T0.25":"0.064247755","75_T0.50":"0.092721374","75_T0.75":"0.102747081","75_T1":"0.125097914","75_T2":"0.126784663","75_T3":"0.140736351","75_T4":"0.156251805","76_T0":"0.036246999","76_T0.25":"0.058624711","76_T0.50":"0.077345485","76_T0.75":"0.105477508","76_T1":"0.124808796","76_T2":"0.181595873","76_T3":"0.253440357","76_T4":"0.304954646"},{"Metabolite":"Ala","19_T0":"0.017802043","19_T0.25":"0.124231049","19_T0.50":"0.143641889","19_T0.75":"0.126569468","19_T1":"0.130265014","19_T2":"0.183662201","19_T3":"0.222601978","19_T4":"0.246220249","20_T0":"0.062908171","20_T0.25":"0.06148853","20_T0.50":"0.088739118","20_T0.75":"0.11690459","20_T1":"0.107710151","20_T2":"0.145029913","20_T3":"0.169625321","20_T4":"0.232165399","28_T0":"0.065003364","28_T0.25":"0.09647914","28_T0.50":"0.092914213","28_T0.75":"0.121912209","28_T1":"0.12296251","28_T2":"0.141136533","28_T3":"0.178453628","28_T4":"0.227466088","29_T0":"0.031941082","29_T0.25":"0.104748745","29_T0.50":"0.109970937","29_T0.75":"0.130145964","29_T1":"0.168232858","29_T2":"0.131333219","29_T3":"0.211008254","29_T4":"0.23132226","30_T0":"0.050433301","30_T0.25":"0.094915237","30_T0.50":"0.104448672","30_T0.75":"0.129786297","30_T1":"0.104642521","30_T2":"0.137324317","30_T3":"0.166649213","30_T4":"0.177740105","31_T0":"0.018149979","31_T0.25":"0.062956587","31_T0.50":"0.085560479","31_T0.75":"0.090724307","31_T1":"0.090677805","31_T2":"0.080813017","31_T3":"0.158006077","31_T4":"0.21617202","32_T0":"0.034453138","32_T0.25":"0.051227106","32_T0.50":"0.076725882","32_T0.75":"0.08716778","32_T1":"0.10851801","32_T2":"0.12279117","32_T3":"0.08293228","32_T4":"0.249948378","33_T0":"0.044129792","33_T0.25":"0.148681664","33_T0.50":"0.205027095","33_T0.75":"0.196540129","33_T1":"0.209844022","33_T2":"0.168126017","33_T3":"0.189852716","33_T4":"0.427484927","34_T0":"0.043270291","34_T0.25":"0.105656795","34_T0.50":"0.083843556","34_T0.75":"0.091661124","34_T1":"0.086721902","34_T2":"0.13087048","34_T3":"0.302847384","34_T4":"0.281001547","67_T0":"0.024665711","67_T0.25":"0.058062836","67_T0.50":"0.029644833","67_T0.75":"0.02177497","67_T1":"0.021825725","67_T2":"0.04494871","67_T3":"0.08196158","67_T4":"0.112569725","68_T0":"0.021007559","68_T0.25":"0.071916411","68_T0.50":"0.075777325","68_T0.75":"0.084214293","68_T1":"0.079322828","68_T2":"0.068969422","68_T3":"0.120433597","68_T4":"0.165387447","69_T0":"0.026919316","69_T0.25":"0.063811897","69_T0.50":"0.073943969","69_T0.75":"0.077558561","69_T1":"0.072892852","69_T2":"0.122111889","69_T3":"0.146135388","69_T4":"0.163481301","70_T0":"0.02901844","70_T0.25":"0.047037821","70_T0.50":"0.03156039","70_T0.75":"0.028109917","70_T1":"0.029847512","70_T2":"0.042408417","70_T3":"0.060737337","70_T4":"0.09267173","71_T0":"0.028187387","71_T0.25":"0.092812984","71_T0.50":"0.090265315","71_T0.75":"0.07335306","71_T1":"0.050082943","71_T2":"0.047640108","71_T3":"0.102758001","71_T4":"0.145389425","72_T0":"0.026831502","72_T0.25":"0.081130554","72_T0.50":"0.072818491","72_T0.75":"0.050536563","72_T1":"0.037570675","72_T2":"0.060170467","72_T3":"0.10290898","72_T4":"0.149980093","73_T0":"0.030003023","73_T0.25":"0.047502423","73_T0.50":"0.055357841","73_T0.75":"0.04782446","73_T1":"0.06628509","73_T2":"0.092889934","73_T3":"0.139274406","73_T4":"0.190618824","75_T0":"0.021603841","75_T0.25":"0.063256239","75_T0.50":"0.054306369","75_T0.75":"0.035241852","75_T1":"0.03695568","75_T2":"0.056893847","75_T3":"0.106689734","75_T4":"0.1707504","76_T0":"0.020942114","76_T0.25":"0.040817939","76_T0.50":"0.022872744","76_T0.75":"0.016808604","76_T1":"0.019184274","76_T2":"0.028617488","76_T3":"0.054233892","76_T4":"0.082976707"},{"Metabolite":"Arg","19_T0":"0.004053016","19_T0.25":"0.017288892","19_T0.50":"0.018137529","19_T0.75":"0.018689802","19_T1":"0.020839248","19_T2":"0.019414984","19_T3":"0.024609248","19_T4":"0.026454207","20_T0":"0.014181976","20_T0.25":"0.012345461","20_T0.50":"0.014128241","20_T0.75":"0.015097249","20_T1":"0.011852895","20_T2":"0.00826444","20_T3":"0.007009099","20_T4":"0.008046337","28_T0":"0.015494688","28_T0.25":"0.016716586","28_T0.50":"0.014241107","28_T0.75":"0.015551441","28_T1":"0.012830854","28_T2":"0.008218946","28_T3":"0.007414631","28_T4":"0.00684514","29_T0":"0.009097492","29_T0.25":"0.022091774","29_T0.50":"0.021639521","29_T0.75":"0.022865393","29_T1":"0.025262477","29_T2":"0.011636341","29_T3":"0.014575464","29_T4":"0.013271854","30_T0":"0.016184061","30_T0.25":"0.020471697","30_T0.50":"0.02193431","30_T0.75":"0.02549348","30_T1":"0.01769895","30_T2":"0.013453558","30_T3":"0.01284825","30_T4":"0.0112222","31_T0":"0.008512299","31_T0.25":"0.023392151","31_T0.50":"0.029433854","31_T0.75":"0.033435439","31_T1":"0.03737442","31_T2":"0.023590274","31_T3":"0.023895223","31_T4":"0.018710653","32_T0":"0.019450158","32_T0.25":"0.017824171","32_T0.50":"0.019800751","32_T0.75":"0.017810901","32_T1":"0.018321201","32_T2":"0.01039808","32_T3":"0.004224112","32_T4":"0.012208951","33_T0":"0.018720372","33_T0.25":"0.02949198","33_T0.50":"0.030580823","33_T0.75":"0.026649058","33_T1":"0.025507689","33_T2":"0.011394317","33_T3":"0.008835968","33_T4":"0.017947627","34_T0":"0.019071296","34_T0.25":"0.031694496","34_T0.50":"0.032877266","34_T0.75":"0.03951492","34_T1":"0.036927823","34_T2":"0.035781859","34_T3":"0.037186693","34_T4":"0.026407479","67_T0":"0.01654481","67_T0.25":"0.02441114","67_T0.50":"0.031443498","67_T0.75":"0.033073968","67_T1":"0.033090069","67_T2":"0.026492581","67_T3":"0.025262505","67_T4":"0.025555428","68_T0":"0.014478039","68_T0.25":"0.011836985","68_T0.50":"0.012122908","68_T0.75":"0.013812028","68_T1":"0.012975501","68_T2":"0.008375343","68_T3":"0.005520372","68_T4":"0.005699874","69_T0":"0.013925506","69_T0.25":"0.014420554","69_T0.50":"0.014774639","69_T0.75":"0.013552733","69_T1":"0.011771155","69_T2":"0.006619287","69_T3":"0.00545586","69_T4":"0.005820818","70_T0":"0.017238537","70_T0.25":"0.02018391","70_T0.50":"0.026690675","70_T0.75":"0.025626084","70_T1":"0.024053686","70_T2":"0.022606196","70_T3":"0.022241443","70_T4":"0.020348472","71_T0":"0.021749412","71_T0.25":"0.019991981","71_T0.50":"0.017187552","71_T0.75":"0.014366133","71_T1":"0.011408617","71_T2":"0.007245768","71_T3":"0.007793714","71_T4":"0.008374295","72_T0":"0.019301592","72_T0.25":"0.019959247","72_T0.50":"0.017930197","72_T0.75":"0.013381037","72_T1":"0.010572453","72_T2":"0.006128042","72_T3":"0.005441227","72_T4":"0.00668591","73_T0":"0.0211132","73_T0.25":"0.021496672","73_T0.50":"0.017136654","73_T0.75":"0.013483688","73_T1":"0.01318085","73_T2":"0.009014451","73_T3":"0.007048001","73_T4":"0.007263959","75_T0":"0.016167558","75_T0.25":"0.019198641","75_T0.50":"0.021641543","75_T0.75":"0.017662358","75_T1":"0.01516327","75_T2":"0.008574567","75_T3":"0.009060509","75_T4":"0.011498699","76_T0":"0.016471499","76_T0.25":"0.019321504","76_T0.50":"0.019498533","76_T0.75":"0.022392531","76_T1":"0.022260972","76_T2":"0.020493438","76_T3":"0.022447582","76_T4":"0.024392587"},{"Metabolite":"Asn","19_T0":"0.003373784","19_T0.25":"0.016757213","19_T0.50":"0.023353787","19_T0.75":"0.030179723","19_T1":"0.038039943","19_T2":"0.048583254","19_T3":"0.055169744","19_T4":"0.053518583","20_T0":"0.007542718","20_T0.25":"0.006252912","20_T0.50":"0.007446784","20_T0.75":"0.008746595","20_T1":"0.007825637","20_T2":"0.007999281","20_T3":"0.009431748","20_T4":"0.010799887","28_T0":"0.005331294","28_T0.25":"0.006239962","28_T0.50":"0.00606039","28_T0.75":"0.007500565","28_T1":"0.008004091","28_T2":"0.009993505","28_T3":"0.009854795","28_T4":"0.009398887","29_T0":"0.005078169","29_T0.25":"0.013166661","29_T0.50":"0.018037179","29_T0.75":"0.024299569","29_T1":"0.033343917","29_T2":"0.024268761","29_T3":"0.031512823","29_T4":"0.023592919","30_T0":"0.00669581","30_T0.25":"0.010340552","30_T0.50":"0.015109013","30_T0.75":"0.021943781","30_T1":"0.020246963","30_T2":"0.024715471","30_T3":"0.026427703","30_T4":"0.019640982","31_T0":"0.003024968","31_T0.25":"0.008305663","31_T0.50":"0.016478033","31_T0.75":"0.025536053","31_T1":"0.034746523","31_T2":"0.032006668","31_T3":"0.033142186","31_T4":"0.028984778","32_T0":"0.004291763","32_T0.25":"0.004647313","32_T0.50":"0.006311266","32_T0.75":"0.007448549","32_T1":"0.009717958","32_T2":"0.011850827","32_T3":"0.00734202","32_T4":"0.012235867","33_T0":"0.005353356","33_T0.25":"0.011599295","33_T0.50":"0.016112732","33_T0.75":"0.018351249","33_T1":"0.021356419","33_T2":"0.015969936","33_T3":"0.013321161","33_T4":"0.019652387","34_T0":"0.004827374","34_T0.25":"0.013289296","34_T0.50":"0.021613156","34_T0.75":"0.032895101","34_T1":"0.034023369","34_T2":"0.04401891","34_T3":"0.046456821","34_T4":"0.037968464","67_T0":"0.003090793","67_T0.25":"0.010917671","67_T0.50":"0.02489566","67_T0.75":"0.035039018","67_T1":"0.039073249","67_T2":"0.05338552","67_T3":"0.05799411","67_T4":"0.072461799","68_T0":"0.003668254","68_T0.25":"0.005755138","68_T0.50":"0.007103335","68_T0.75":"0.010931397","68_T1":"0.013511397","68_T2":"0.014839988","68_T3":"0.018085697","68_T4":"0.018987355","69_T0":"0.004114943","69_T0.25":"0.00557785","69_T0.50":"0.010791575","69_T0.75":"0.009903077","69_T1":"0.013099372","69_T2":"0.016136926","69_T3":"0.02085872","69_T4":"0.017260749","70_T0":"0.006122224","70_T0.25":"0.011575497","70_T0.50":"0.021649244","70_T0.75":"0.030974401","70_T1":"0.040333979","70_T2":"0.060103677","70_T3":"0.063788508","70_T4":"0.064400865","71_T0":"0.007175969","71_T0.25":"0.012816314","71_T0.50":"0.024086061","71_T0.75":"0.020804653","71_T1":"0.028036764","71_T2":"0.019226556","71_T3":"0.024100266","71_T4":"0.024948958","72_T0":"0.00694222","72_T0.25":"0.011155905","72_T0.50":"0.021184672","72_T0.75":"0.017433798","72_T1":"0.019884671","72_T2":"0.016401872","72_T3":"0.014501626","72_T4":"0.021656314","73_T0":"0.00706585","73_T0.25":"0.003380816","73_T0.50":"0.004146732","73_T0.75":"0.004967796","73_T1":"0.005299964","73_T2":"0.012492567","73_T3":"0.014978918","73_T4":"0.012125403","75_T0":"0.001877616","75_T0.25":"0.008270489","75_T0.50":"0.014083137","75_T0.75":"0.020127803","75_T1":"0.020648162","75_T2":"0.020373586","75_T3":"0.023008089","75_T4":"0.024996741","76_T0":"0.001625126","76_T0.25":"0.006851142","76_T0.50":"0.012985448","76_T0.75":"0.025703861","76_T1":"0.032826398","76_T2":"0.056009064","76_T3":"0.064721735","76_T4":"0.053768758"},{"Metabolite":"Glu","19_T0":"0.108118202","19_T0.25":"0.286628198","19_T0.50":"0.28526773","19_T0.75":"0.171060578","19_T1":"0.114579541","19_T2":"0.089409625","19_T3":"0.107396378","19_T4":"0.109920581","20_T0":"0.146876524","20_T0.25":"0.18695928","20_T0.50":"0.318680954","20_T0.75":"0.463601972","20_T1":"0.469121563","20_T2":"0.716197857","20_T3":"0.814762139","20_T4":"0.981069002","28_T0":"0.097590606","28_T0.25":"0.193258498","28_T0.50":"0.226288611","28_T0.75":"0.349147467","28_T1":"0.404215066","28_T2":"0.549434086","28_T3":"0.704212464","28_T4":"0.761029409","29_T0":"0.06304931","29_T0.25":"0.203145015","29_T0.50":"0.18898715","29_T0.75":"0.200586341","29_T1":"0.207223886","29_T2":"0.108529122","29_T3":"0.120926018","29_T4":"0.102156616","30_T0":"0.081888345","30_T0.25":"0.189083651","30_T0.50":"0.212519452","30_T0.75":"0.23834487","30_T1":"0.169941937","30_T2":"0.126072449","30_T3":"0.106376638","30_T4":"0.090756816","31_T0":"0.061003359","31_T0.25":"0.189829383","31_T0.50":"0.264101986","31_T0.75":"0.262402804","31_T1":"0.200965972","31_T2":"0.069995875","31_T3":"0.101548037","31_T4":"0.112046218","32_T0":"0.07213115","32_T0.25":"0.161809005","32_T0.50":"0.311752838","32_T0.75":"0.417354283","32_T1":"0.522953686","32_T2":"0.575656612","32_T3":"0.251356785","32_T4":"0.426595479","33_T0":"0.071454335","33_T0.25":"0.28136025","33_T0.50":"0.404700216","33_T0.75":"0.348302764","33_T1":"0.319919482","33_T2":"0.167844739","33_T3":"0.155508879","33_T4":"0.329905276","34_T0":"0.06353934","34_T0.25":"0.197958777","34_T0.50":"0.186555036","34_T0.75":"0.183645247","34_T1":"0.138440722","34_T2":"0.0833313","34_T3":"0.207725944","34_T4":"0.098882823","67_T0":"0.086785659","67_T0.25":"0.284617089","67_T0.50":"0.224379913","67_T0.75":"0.095722687","67_T1":"0.063913772","67_T2":"0.054869006","67_T3":"0.061059625","67_T4":"0.056930352","68_T0":"0.070143263","68_T0.25":"0.46606945","68_T0.50":"0.520904369","68_T0.75":"0.694113192","68_T1":"0.796683128","68_T2":"1.046173838","68_T3":"0.952064647","68_T4":"1.019099721","69_T0":"0.118896241","69_T0.25":"0.400989595","69_T0.50":"0.592745401","69_T0.75":"0.690653915","69_T1":"0.687694697","69_T2":"0.460284805","69_T3":"0.27529303","69_T4":"0.221580111","70_T0":"0.137089705","70_T0.25":"0.315687419","70_T0.50":"0.273438964","70_T0.75":"0.134468988","70_T1":"0.065210217","70_T2":"0.036528788","70_T3":"0.063163217","70_T4":"0.095070737","71_T0":"0.096147991","71_T0.25":"0.257691775","71_T0.50":"0.233843975","71_T0.75":"0.230396866","71_T1":"0.211253472","71_T2":"0.139635478","71_T3":"0.174250906","71_T4":"0.214121246","72_T0":"0.091102355","72_T0.25":"0.247690461","72_T0.50":"0.254766672","72_T0.75":"0.222994753","72_T1":"0.202311879","72_T2":"0.12148465","72_T3":"0.123725317","72_T4":"0.134589473","73_T0":"0.090230253","73_T0.25":"0.304637723","73_T0.50":"0.391128762","73_T0.75":"0.404069052","73_T1":"0.630247525","73_T2":"0.834846663","73_T3":"0.796985003","73_T4":"0.758303322","75_T0":"0.088402704","75_T0.25":"0.223868094","75_T0.50":"0.246344526","75_T0.75":"0.190565687","75_T1":"0.14861205","75_T2":"0.112308498","75_T3":"0.130349875","75_T4":"0.137448673","76_T0":"0.070762793","76_T0.25":"0.194582859","76_T0.50":"0.176016728","76_T0.75":"0.10485131","76_T1":"0.056513634","76_T2":"0.038493964","76_T3":"0.066432387","76_T4":"0.091676253"},{"Metabolite":"Citrulline","19_T0":"0.003776779","19_T0.25":"0.002976001","19_T0.50":"0.000615062","19_T0.75":"0.000251406","19_T1":"0.000750051","19_T2":"0.000554437","19_T3":"0.000189374","19_T4":"0.000490774","20_T0":"0.015756851","20_T0.25":"0.009857929","20_T0.50":"0.009142929","20_T0.75":"0.008124067","20_T1":"0.005357055","20_T2":"0.000884118","20_T3":"0.000252038","20_T4":"0.000197878","28_T0":"0.012946872","28_T0.25":"0.008278726","28_T0.50":"0.006261887","28_T0.75":"0.004634683","28_T1":"0.002185325","28_T2":"0.000434517","28_T3":"0.000285396","28_T4":"0.000220577","29_T0":"0.012789352","29_T0.25":"0.006524863","29_T0.50":"0.001795737","29_T0.75":"0.000907675","29_T1":"0.000660132","29_T2":"0.000350223","29_T3":"0.000365827","29_T4":"0.000375917","30_T0":"0.021078232","30_T0.25":"0.007386087","30_T0.50":"0.002759931","30_T0.75":"0.001380567","30_T1":"0.000576952","30_T2":"0.000345777","30_T3":"0.000360668","30_T4":"0.000346402","31_T0":"0.008053015","31_T0.25":"0.005328162","31_T0.50":"0.00196253","31_T0.75":"0.00068785","31_T1":"0.000375411","31_T2":"0.000228988","31_T3":"0.000306309","31_T4":"0.000333109","32_T0":"0.018168448","32_T0.25":"0.010199405","32_T0.50":"0.007176411","32_T0.75":"0.003710223","32_T1":"0.002385855","32_T2":"0.000318732","32_T3":"0.000204332","32_T4":"0.000253928","33_T0":"0.011437193","33_T0.25":"0.008463451","33_T0.50":"0.004250111","33_T0.75":"0.001612451","33_T1":"0.000952179","33_T2":"0.000300875","33_T3":"0.000206873","33_T4":"0.000471949","34_T0":"0.011010481","34_T0.25":"0.001935726","34_T0.50":"0.000449101","34_T0.75":"0.000303652","34_T1":"0.000227634","34_T2":"0.000233592","34_T3":"0.000253343","34_T4":"0.000243975","67_T0":"0.014355025","67_T0.25":"0.001617893","67_T0.50":"0.000261312","67_T0.75":"0.000251381","67_T1":"0.000138387","67_T2":"0.000259648","67_T3":"0.000231063","67_T4":"0.000241038","68_T0":"0.012558731","68_T0.25":"0.006657036","68_T0.50":"0.005444379","68_T0.75":"0.003843239","68_T1":"0.00215499","68_T2":"0.000388011","68_T3":"0.000257057","68_T4":"0.000229746","69_T0":"0.01046609","69_T0.25":"0.00650563","69_T0.50":"0.003700844","69_T0.75":"0.002591612","69_T1":"0.001539879","69_T2":"0.000252421","69_T3":"0.000195649","69_T4":"0.000241933","70_T0":"0.011975321","70_T0.25":"0.001692577","70_T0.50":"0.000194299","70_T0.75":"0.00023958","70_T1":"0.000244358","70_T2":"0.000252258","70_T3":"0.000250212","70_T4":"0.000240759","71_T0":"0.014529103","71_T0.25":"0.003006159","71_T0.50":"0.000620499","71_T0.75":"0.000322045","71_T1":"0.000315083","71_T2":"0.00027779","71_T3":"0.000306101","71_T4":"0.00029816","72_T0":"0.013674096","72_T0.25":"0.003155481","72_T0.50":"0.000691159","72_T0.75":"0.000270291","72_T1":"0.000284556","72_T2":"0.000277637","72_T3":"0.000190933","72_T4":"0.000265111","73_T0":"0.011827297","73_T0.25":"0.009883535","73_T0.50":"0.006697943","73_T0.75":"0.004011859","73_T1":"0.002143853","73_T2":"0.000353735","73_T3":"0.000230837","73_T4":"0.00023076","75_T0":"0.012491876","75_T0.25":"0.001496678","75_T0.50":"0.000248027","75_T0.75":"0.000212756","75_T1":"0.00150048","75_T2":"0.00024798","75_T3":"0.000235901","75_T4":"0.000225768","76_T0":"0.011882347","76_T0.25":"0.001049924","76_T0.50":"0.00019345","76_T0.75":"0.000240133","76_T1":"0.0002213","76_T2":"0.000221821","76_T3":"0.000231742","76_T4":"0.000194932"},{"Metabolite":"Ornithine","19_T0":"0.00228022","19_T0.25":"0.011529903","19_T0.50":"0.015976198","19_T0.75":"0.019613627","19_T1":"0.025478957","19_T2":"0.038863832","19_T3":"0.047353364","19_T4":"0.050339969","20_T0":"0.004159597","20_T0.25":"0.00527926","20_T0.50":"0.008449629","20_T0.75":"0.01149642","20_T1":"0.011141977","20_T2":"0.015723817","20_T3":"0.017950217","20_T4":"0.019614001","28_T0":"0.0042523","28_T0.25":"0.008746126","28_T0.50":"0.008922297","28_T0.75":"0.013510995","28_T1":"0.014137556","28_T2":"0.017752241","28_T3":"0.018682956","28_T4":"0.018794729","29_T0":"0.003260125","29_T0.25":"0.013596","29_T0.50":"0.017810734","29_T0.75":"0.02463393","29_T1":"0.037462554","29_T2":"0.031719304","29_T3":"0.040619365","29_T4":"0.036351599","30_T0":"0.004863018","30_T0.25":"0.011895343","30_T0.50":"0.015786653","30_T0.75":"0.023274188","30_T1":"0.021215822","30_T2":"0.033564335","30_T3":"0.034530343","30_T4":"0.028827292","31_T0":"0.003318388","31_T0.25":"0.011040151","31_T0.50":"0.018367308","31_T0.75":"0.027061434","31_T1":"0.037184212","31_T2":"0.038409338","31_T3":"0.052143782","31_T4":"0.054442177","32_T0":"0.005477609","32_T0.25":"0.008745592","32_T0.50":"0.013604867","32_T0.75":"0.015827344","32_T1":"0.020314817","32_T2":"0.025151883","32_T3":"0.0107926","32_T4":"0.029912875","33_T0":"0.005561489","33_T0.25":"0.014259622","33_T0.50":"0.018425216","33_T0.75":"0.020135114","33_T1":"0.023844756","33_T2":"0.019403515","33_T3":"0.017352045","33_T4":"0.032703904","34_T0":"0.004778345","34_T0.25":"0.013169116","34_T0.50":"0.017816843","34_T0.75":"0.025488478","34_T1":"0.026708429","34_T2":"0.041300724","34_T3":"0.060868022","34_T4":"0.046623562","67_T0":"0.003951492","67_T0.25":"0.013930937","67_T0.50":"0.022856351","67_T0.75":"0.029876762","67_T1":"0.035586932","67_T2":"0.046502808","67_T3":"0.052050998","67_T4":"0.057439711","68_T0":"0.003750517","68_T0.25":"0.01253211","68_T0.50":"0.013030789","68_T0.75":"0.016079122","68_T1":"0.018234469","68_T2":"0.022083582","68_T3":"0.020087752","68_T4":"0.019209928","69_T0":"0.003004542","69_T0.25":"0.008939602","69_T0.50":"0.012256526","69_T0.75":"0.015529974","69_T1":"0.016801841","69_T2":"0.018618545","69_T3":"0.017427557","69_T4":"0.017177082","70_T0":"0.003170412","70_T0.25":"0.01052003","70_T0.50":"0.019104765","70_T0.75":"0.022144576","70_T1":"0.025423001","70_T2":"0.040450015","70_T3":"0.054246398","70_T4":"0.056438653","71_T0":"0.004191379","71_T0.25":"0.013716739","71_T0.50":"0.019195138","71_T0.75":"0.023786437","71_T1":"0.024828153","71_T2":"0.023305747","71_T3":"0.023661428","71_T4":"0.020914277","72_T0":"0.004287624","72_T0.25":"0.012678444","72_T0.50":"0.017273448","72_T0.75":"0.019339391","72_T1":"0.021610896","72_T2":"0.017871282","72_T3":"0.015656609","72_T4":"0.015478081","73_T0":"0.009856793","73_T0.25":"0.007371463","73_T0.50":"0.009852747","73_T0.75":"0.009568309","73_T1":"0.013594838","73_T2":"0.019840771","73_T3":"0.019996014","73_T4":"0.01958554","75_T0":"0.003029873","75_T0.25":"0.011727424","75_T0.50":"0.018360614","75_T0.75":"0.021080221","75_T1":"0.02479691","75_T2":"0.021256914","75_T3":"0.022051566","75_T4":"0.023270955","76_T0":"0.003286794","76_T0.25":"0.011312584","76_T0.50":"0.015991916","76_T0.75":"0.022352844","76_T1":"0.027106498","76_T2":"0.041094521","76_T3":"0.057822244","76_T4":"0.066195924"}],
+
+"Metabolites":[{"metabolite_name":"Glucose"},{"metabolite_name":"Lactate"},{"metabolite_name":"Gly"},{"metabolite_name":"Gln"},{"metabolite_name":"Lys"},{"metabolite_name":"Met"},{"metabolite_name":"Phe"},{"metabolite_name":"Pro"},{"metabolite_name":"Ser"},{"metabolite_name":"Thr"},{"metabolite_name":"Trp"},{"metabolite_name":"Tyr"},{"metabolite_name":"(Iso)Leu"},{"metabolite_name":"Val"},{"metabolite_name":"Ala"},{"metabolite_name":"Arg"},{"metabolite_name":"Asn"},{"metabolite_name":"Glu"},{"metabolite_name":"Citrulline"},{"metabolite_name":"Ornithine"}]
+}
+
+}
+

@@ -1,0 +1,623 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST001003","ANALYSIS_ID":"AN001642","VERSION":"1","CREATED_ON":"July 11, 2018, 4:16 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Mayo Pilot and Feasibility: A pilot study of urine metabolomics towards an outpatient estimate of circadian phase","PROJECT_SUMMARY":"Although the effectiveness of several therapeutic interventions depend critically on their timing with respect to circadian phase, including the timing of light therapy for circadian rhythm sleep disorders, medications for high blood pressure, and chemotherapy treatments for cancer, no clinical test is available to reliably measure circadian phase rapidly, inexpensively, and non-invasively. This project will therefore provide the essential first steps toward the development and validation of a clinical test to estimate circadian phase from a single urine void via the identification of multiple rhythmic metabolites in urine using untargeted metabolomic profiling methods. Current methods to assess circadian phase in urine require serial measurement of a single compound (e.g., 6-sulphatoxymelatonin, the urinary metabolite of melatonin) over a 24- to 48-hour sampling window. Our approach proposes to assess many compounds in one sample to estimate circadian phase, based on the phase relationships across multiple parameters, an approach that is supported by our theoretical modeling framework. Using the untargeted metabolomics profiling services offered by the Mayo Clinic Metabolomics Resource Core, we will examine the 48-hour profiles of ~300 metabolites identified from urine samples collected in a randomly selected pilot sample of 12 healthy young volunteers (from >200 subjects) studied on an inpatient laboratory protocol that included both an ambulatory condition (i.e., habitual sleep-wake times under ordinary room light) and a constant routine procedure, the gold standard method for assessing circadian rhythms (i.e., 50-hour period during which subjects remain awake in a semi-recumbent posture in bed under dim light with equicaloric snacks served hourly). Cosinor analysis will be employed to determine which identified metabolites exhibit circadian rhythmicity, and comparisons between ambulatory and constantroutine conditions will further identify which metabolites are influenced by external factors such as sleep, meal timing, light, and posture. Finally, we will employ our theoretical modeling framework to estimate circadian phase from a single urine void using the concentration ratios of multiple metabolites that exhibit reliable and robust circadian rhythmicity. The accuracy of estimated circadian phase will be determined by comparison to actual circadian phase as defined by the peak of the 6-sulphatoxymelatonin rhythm. Once this approach has been established in a pilot set of subjects, future studies will focus on validation and testing of this approach in other data from our repository, including healthy young volunteers who have undergone rapid phase shift due to changes in sleep-wake schedule (i.e., simulated shift work) or in response to bright light exposure; patients with insomnia, who exhibit an 8-hour range in circadian phase; and blind participants without light perception, who exhibit non-entrained rhythms. Future studies will also test the efficacy of this method to a priori estimate circadian phase in patient populations that may benefit from improvements in circadian timing of treatment. The current proposal therefore represents the first essential step in developing a tool that can revolutionize medicine by adding an accurate measure of internal time – circadian medicine – into standard clinical practice.","INSTITUTE":"Mayo Clinic","LAST_NAME":"Hilaire","FIRST_NAME":"Melissa","ADDRESS":"221 Longwood Avenue, Suite BL438 Boston, Massachusetts 02115","EMAIL":"msthilaire@rics.bwh.harvard.edu","PHONE":"617-732-4013"},
+
+"STUDY":{"STUDY_TITLE":"A pilot study of urine metabolomics in a female subject towards an outpatient estimate of circadian phase","STUDY_SUMMARY":"Serial urine samples were collected at each void (approximately every 3 hours) from subjects during a 6-day inpatient protocol. The total volume of each sample was measured, and then 5 mL was aliquoted into a 7 mL tube and delivered on ice to the processing lab, where the samples were then stored at -80 degrees. At the end of the study, samples were transported (~2 blocks) from the processing lab to our -80 freezer for storage. The samples being sent represent samples from one female subject. This subject spent 6 days in the lab: 3 baseline days where the subject slept for 8 hours at night (at habitual times as determined during the screening period) and 16 hours of ambulatory wake in ambient light, followed by 50 hours of continuous wakefulness in which the subject was kept in a semi-recumbent position in bed under dim light and fed hourly isocaloric snacks (called a constant routine). We are requesting untargeted profiling of 25 samples (sample #: 52919-52943) to determine how the concentrations of different metabolites vary across the 24-hour period, and specifically to compare this circadian variation in each metabolite during a 48-hour ambulatory period versus a 48-hour constant routine period.","INSTITUTE":"Mayo Clinic","LAST_NAME":"Hilaire","FIRST_NAME":"Melissa","ADDRESS":"221 Longwood Avenue, Suite BL438 Boston, Massachusetts 02115","EMAIL":"msthilaire@rics.bwh.harvard.edu","PHONE":"617-732-4013"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-001",
+"Factors":{"Hour":"11","day":"day1","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-001",
+"Factors":{"Hour":"11","day":"day1","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-001",
+"Factors":{"Hour":"11","day":"day1","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-001",
+"Factors":{"Hour":"11","day":"day1","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-003",
+"Factors":{"Hour":"13","day":"day1","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-003",
+"Factors":{"Hour":"13","day":"day1","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-003",
+"Factors":{"Hour":"13","day":"day1","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-003",
+"Factors":{"Hour":"13","day":"day1","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-005",
+"Factors":{"Hour":"16","day":"day1","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-005",
+"Factors":{"Hour":"16","day":"day1","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-005",
+"Factors":{"Hour":"16","day":"day1","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-005",
+"Factors":{"Hour":"16","day":"day1","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-007",
+"Factors":{"Hour":"19","day":"day1","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-007",
+"Factors":{"Hour":"19","day":"day1","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-007",
+"Factors":{"Hour":"19","day":"day1","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-007",
+"Factors":{"Hour":"19","day":"day1","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-009",
+"Factors":{"Hour":"22","day":"day1","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-009",
+"Factors":{"Hour":"22","day":"day1","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-009",
+"Factors":{"Hour":"22","day":"day1","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-009",
+"Factors":{"Hour":"22","day":"day1","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-011",
+"Factors":{"Hour":"8","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-011",
+"Factors":{"Hour":"8","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-011",
+"Factors":{"Hour":"8","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-011",
+"Factors":{"Hour":"8","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-013",
+"Factors":{"Hour":"11","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-013",
+"Factors":{"Hour":"11","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-013",
+"Factors":{"Hour":"11","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-013",
+"Factors":{"Hour":"11","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-015",
+"Factors":{"Hour":"13","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-015",
+"Factors":{"Hour":"13","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-015",
+"Factors":{"Hour":"13","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-015",
+"Factors":{"Hour":"13","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-017",
+"Factors":{"Hour":"16","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-017",
+"Factors":{"Hour":"16","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-017",
+"Factors":{"Hour":"16","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-017",
+"Factors":{"Hour":"16","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-019",
+"Factors":{"Hour":"18","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-019",
+"Factors":{"Hour":"18","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-019",
+"Factors":{"Hour":"18","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-019",
+"Factors":{"Hour":"18","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-021",
+"Factors":{"Hour":"20","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-021",
+"Factors":{"Hour":"20","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-021",
+"Factors":{"Hour":"20","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-021",
+"Factors":{"Hour":"20","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-023",
+"Factors":{"Hour":"22","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-023",
+"Factors":{"Hour":"22","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-023",
+"Factors":{"Hour":"22","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-023",
+"Factors":{"Hour":"22","day":"day2","Group":"Baseline"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-002",
+"Factors":{"Hour":"7","day":"day2","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-002",
+"Factors":{"Hour":"7","day":"day2","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-002",
+"Factors":{"Hour":"7","day":"day2","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-002",
+"Factors":{"Hour":"7","day":"day2","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-004",
+"Factors":{"Hour":"10","day":"day2","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-004",
+"Factors":{"Hour":"10","day":"day2","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-004",
+"Factors":{"Hour":"10","day":"day2","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-004",
+"Factors":{"Hour":"10","day":"day2","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-006",
+"Factors":{"Hour":"13","day":"day2","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-006",
+"Factors":{"Hour":"13","day":"day2","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-006",
+"Factors":{"Hour":"13","day":"day2","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-006",
+"Factors":{"Hour":"13","day":"day2","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-008",
+"Factors":{"Hour":"16","day":"day2","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-008",
+"Factors":{"Hour":"16","day":"day2","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-008",
+"Factors":{"Hour":"16","day":"day2","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-008",
+"Factors":{"Hour":"16","day":"day2","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-010",
+"Factors":{"Hour":"19","day":"day2","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-010",
+"Factors":{"Hour":"19","day":"day2","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-010",
+"Factors":{"Hour":"19","day":"day2","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-010",
+"Factors":{"Hour":"19","day":"day2","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-012",
+"Factors":{"Hour":"22","day":"day2","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-012",
+"Factors":{"Hour":"22","day":"day2","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-012",
+"Factors":{"Hour":"22","day":"day2","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-012",
+"Factors":{"Hour":"22","day":"day2","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-014",
+"Factors":{"Hour":"6","day":"day3","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-014",
+"Factors":{"Hour":"6","day":"day3","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-014",
+"Factors":{"Hour":"6","day":"day3","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-014",
+"Factors":{"Hour":"6","day":"day3","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-016",
+"Factors":{"Hour":"10","day":"day3","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-016",
+"Factors":{"Hour":"10","day":"day3","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-016",
+"Factors":{"Hour":"10","day":"day3","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-016",
+"Factors":{"Hour":"10","day":"day3","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-018",
+"Factors":{"Hour":"13","day":"day3","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-018",
+"Factors":{"Hour":"13","day":"day3","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-018",
+"Factors":{"Hour":"13","day":"day3","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-018",
+"Factors":{"Hour":"13","day":"day3","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-020",
+"Factors":{"Hour":"16","day":"day3","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-020",
+"Factors":{"Hour":"16","day":"day3","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-020",
+"Factors":{"Hour":"16","day":"day3","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-020",
+"Factors":{"Hour":"16","day":"day3","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-022",
+"Factors":{"Hour":"19","day":"day3","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-022",
+"Factors":{"Hour":"19","day":"day3","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-022",
+"Factors":{"Hour":"19","day":"day3","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-022",
+"Factors":{"Hour":"19","day":"day3","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-024",
+"Factors":{"Hour":"-","day":"day4","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-024",
+"Factors":{"Hour":"-","day":"day4","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-024",
+"Factors":{"Hour":"-","day":"day4","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-024",
+"Factors":{"Hour":"-","day":"day4","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"philic-13oct16-025",
+"Factors":{"Hour":"7","day":"day4","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"philic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nhilic-12oct16-025",
+"Factors":{"Hour":"7","day":"day4","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nhilic"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pC18-14oct16-025",
+"Factors":{"Hour":"7","day":"day4","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"pC18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"nC18-18oct16-025",
+"Factors":{"Hour":"7","day":"day4","Group":"CR"},
+"Additional sample data":{"Type":"Urine","chromatography":"nC18"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Serial urine samples were collected at each void (approximately every 3 hours) from subjects during a 6-day inpatient protocol. The total volume of each sample was measured, and then 5 mL was aliquoted into a 7 mL tube and delivered on ice to the processing lab, where the samples were then stored at -80 degrees. At the end of the study, samples were transported (~2 blocks) from the processing lab to our -80 freezer for storage.","SAMPLE_TYPE":"Urine"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"This subject (subject code: 3635A) spent 6 days in the lab: 3 baseline days where the subject slept for 8 hours at night (at habitual times as determined during the screening period) and 16 hours of ambulatory wake in ambient light, followed by 50 hours of continuous wakefulness in which the subject was kept in a semi-recumbent position in bed under dim light and fed hourly isocaloric snacks (called a constant routine). In the study design, baseline and CR are used to group the 3 day baseline days and constant routine days."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"large scale profiling"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"HILIC","INSTRUMENT_NAME":"Agilent 1290 Infinity","COLUMN_NAME":"Waters Acquity BEH Amide (150 x 2.1mm, 1.7um)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Agilent 6550 QTOF","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_RESULTS_FILE":"ST001003_AN001642_Results.txt UNITS:intensity"}
+
+}

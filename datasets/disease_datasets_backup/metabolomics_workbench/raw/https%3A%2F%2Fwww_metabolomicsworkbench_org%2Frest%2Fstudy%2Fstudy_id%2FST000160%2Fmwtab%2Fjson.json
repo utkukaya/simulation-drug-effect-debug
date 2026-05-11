@@ -1,0 +1,82 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000160","ANALYSIS_ID":"AN000252","VERSION":"1","CREATED_ON":"2016-09-17"},
+
+"PROJECT":{"PROJECT_TITLE":"Basic Metabolism Studies","PROJECT_SUMMARY":"Comparing basic metabolism","INSTITUTE":"University of Michigan","DEPARTMENT":"Internal Medicine/Cardiology","LABORATORY":"Lawrence Lab","LAST_NAME":"Lawrence","FIRST_NAME":"Daniel","ADDRESS":"Ann Arbor, MI","EMAIL":"dlawrenc@umich.edu","PHONE":"734-763-7838"},
+
+"STUDY":{"STUDY_TITLE":"Basic Metabolism Studies (wt and TPA null)","STUDY_TYPE":"compare basic metabolism between wildtype and tPA null mice in brain tissue","STUDY_SUMMARY":"compare basic metabolism between wildtype and tPA null mice in brain tissue","INSTITUTE":"University of Michigan","DEPARTMENT":"Biomedical Research Core Facilities","LABORATORY":"Metabolomics core","LAST_NAME":"Kachman","FIRST_NAME":"Maureen","ADDRESS":"6300 Brehm Tower, 1000 Wall Street, Ann Arbor, MI 48105-5714","EMAIL":"mkachman@umich.edu","PHONE":"-","NUM_GROUPS":"1","TOTAL_SUBJECTS":"10"},
+
+"SUBJECT":{"SUBJECT_TYPE":"-","SUBJECT_SPECIES":"Mus musculus","TAXONOMY_ID":"10090"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"SU0005252",
+"Sample ID":"S00016753",
+"Factors":{"Tissue type":"brain"}
+},
+{
+"Subject ID":"SU0005253",
+"Sample ID":"S00016754",
+"Factors":{"Tissue type":"brain"}
+},
+{
+"Subject ID":"SU0005254",
+"Sample ID":"S00016755",
+"Factors":{"Tissue type":"brain"}
+},
+{
+"Subject ID":"SU0005255",
+"Sample ID":"S00016756",
+"Factors":{"Tissue type":"brain"}
+},
+{
+"Subject ID":"SU0005256",
+"Sample ID":"S00016757",
+"Factors":{"Tissue type":"brain"}
+},
+{
+"Subject ID":"SU0005257",
+"Sample ID":"S00016758",
+"Factors":{"Tissue type":"brain"}
+},
+{
+"Subject ID":"SU0005258",
+"Sample ID":"S00016759",
+"Factors":{"Tissue type":"brain"}
+},
+{
+"Subject ID":"SU0005259",
+"Sample ID":"S00016760",
+"Factors":{"Tissue type":"brain"}
+},
+{
+"Subject ID":"SU0005260",
+"Sample ID":"S00016761",
+"Factors":{"Tissue type":"brain"}
+},
+{
+"Subject ID":"SU0005261",
+"Sample ID":"S00016762",
+"Factors":{"Tissue type":"brain"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"-","SAMPLE_TYPE":"Brain"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"-"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"-","SAMPLEPREP_PROTOCOL_FILENAME":"Acyl-carnitines_analysis_protocol-2015-03-11.docx"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Agilent 1260","COLUMN_NAME":"Waters XBridge C18 (50 x 2.1mm, 3um)","METHODS_ID":"AQM040","METHODS_FILENAME":"QM-004-Xbridg2mm_ACar+_MRM-Insert.m"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","LABORATORY_NAME":"MRC2 (University of Michigan)","ACQUISITION_PARAMETERS_FILE":"QM-004-Xbridg2mm_ACar+_MRM-Insert.m","PROCESSING_PARAMETERS_FILE":"EX00374-AcylCarnitines-Quant.m"},
+
+"MS":{"MS_COMMENTS":"-","INSTRUMENT_NAME":"Agilent 6530 QTOF","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"POSITIVE"},
+
+"MS_METABOLITE_DATA":{
+"Units":"Std. response ratio",
+
+"Data":[{"Metabolite":"3-hydroxylauroylcarnitine","S00016753":"0.0340","S00016754":"0.0682","S00016755":"0.1455","S00016756":"0.0830","S00016757":"0.0801","S00016758":"0.0720","S00016759":"0.1226","S00016760":"0.0943","S00016761":"0.0894","S00016762":"0.0727"},{"Metabolite":"3-Hydroxylinoleoylcarnitine","S00016753":"0.0179","S00016754":"0.0161","S00016755":"0.0237","S00016756":"0.0200","S00016757":"0.0311","S00016758":"0.0195","S00016759":"0.0183","S00016760":"0.0180","S00016761":"0.0215","S00016762":"0.0240"},{"Metabolite":"3-hydroxymyristoylcarnitine","S00016753":"0.0560","S00016754":"0.1379","S00016755":"0.2909","S00016756":"0.1519","S00016757":"0.1623","S00016758":"0.1172","S00016759":"0.2167","S00016760":"0.1514","S00016761":"0.1625","S00016762":"0.1302"},{"Metabolite":"3-Hydroxypalmitoylcarnitine","S00016753":"0.0334","S00016754":"0.0859","S00016755":"0.2785","S00016756":"0.1109","S00016757":"0.1065","S00016758":"0.0757","S00016759":"0.1277","S00016760":"0.0956","S00016761":"0.1141","S00016762":"0.0962"},{"Metabolite":"Acetylcarnitine","S00016753":"10.4243","S00016754":"14.7027","S00016755":"27.7458","S00016756":"18.5171","S00016757":"17.7236","S00016758":"19.0080","S00016759":"20.8626","S00016760":"16.2513","S00016761":"15.5189","S00016762":"16.3571"},{"Metabolite":"arachidonoylcarnitine","S00016753":"0.0000","S00016754":"0.0000","S00016755":"0.0000","S00016756":"0.0000","S00016757":"0.0000","S00016758":"0.0000","S00016759":"0.0000","S00016760":"0.0000","S00016761":"0.0000","S00016762":"0.0000"},{"Metabolite":"butyrylcarnitine","S00016753":"0.9483","S00016754":"2.1999","S00016755":"5.0181","S00016756":"2.4836","S00016757":"3.2838","S00016758":"2.3506","S00016759":"2.8190","S00016760":"1.9933","S00016761":"2.0588","S00016762":"1.7993"},{"Metabolite":"Decanoylcarnitine","S00016753":"0.0807","S00016754":"0.2132","S00016755":"0.4582","S00016756":"0.1444","S00016757":"0.2157","S00016758":"0.1717","S00016759":"0.2328","S00016760":"0.1392","S00016761":"0.1578","S00016762":"0.1472"},{"Metabolite":"decenoylcarnitine","S00016753":"0.0055","S00016754":"0.0147","S00016755":"0.1373","S00016756":"0.0191","S00016757":"0.0192","S00016758":"0.0133","S00016759":"0.0209","S00016760":"0.0150","S00016761":"0.0239","S00016762":"0.0213"},{"Metabolite":"Dodecenoylcarnitine","S00016753":"0.0310","S00016754":"0.1323","S00016755":"0.1173","S00016756":"0.0913","S00016757":"0.0740","S00016758":"0.0958","S00016759":"0.0998","S00016760":"0.0723","S00016761":"0.0636","S00016762":"0.0718"},{"Metabolite":"Glutarylcarnitine","S00016753":"0.0001","S00016754":"0.0002","S00016755":"0.0000","S00016756":"0.0003","S00016757":"0.0002","S00016758":"0.0001","S00016759":"0.0002","S00016760":"0.0002","S00016761":"0.0001","S00016762":"0.0000"},{"Metabolite":"Hexanoylcarnitine","S00016753":"0.0516","S00016754":"0.1460","S00016755":"0.5262","S00016756":"0.1930","S00016757":"0.1692","S00016758":"0.1674","S00016759":"0.2252","S00016760":"0.2478","S00016761":"0.2026","S00016762":"0.1716"},{"Metabolite":"icosadienoylcarnitine","S00016753":"0.0161","S00016754":"0.0146","S00016755":"0.0164","S00016756":"0.0149","S00016757":"0.0152","S00016758":"0.0137","S00016759":"0.0135","S00016760":"0.0213","S00016761":"0.0127","S00016762":"0.0107"},{"Metabolite":"Icosanoylcarnitine","S00016753":"0.0024","S00016754":"0.0025","S00016755":"0.0032","S00016756":"0.0017","S00016757":"0.0029","S00016758":"0.0015","S00016759":"0.0031","S00016760":"0.0030","S00016761":"0.0028","S00016762":"0.0020"},{"Metabolite":"icosatrienoylcarnitine","S00016753":"0.0035","S00016754":"0.0027","S00016755":"0.0018","S00016756":"0.0021","S00016757":"0.0031","S00016758":"0.0025","S00016759":"0.0026","S00016760":"0.0033","S00016761":"0.0028","S00016762":"0.0028"},{"Metabolite":"icoseneoylcarnitine","S00016753":"0.0000","S00016754":"0.0010","S00016755":"0.0000","S00016756":"0.0024","S00016757":"0.0000","S00016758":"0.0000","S00016759":"0.0000","S00016760":"0.0000","S00016761":"0.0000","S00016762":"0.0021"},{"Metabolite":"isovalerylcarnitine","S00016753":"0.6709","S00016754":"1.2963","S00016755":"4.3469","S00016756":"1.8808","S00016757":"2.5405","S00016758":"1.7838","S00016759":"2.1345","S00016760":"1.4679","S00016761":"1.6756","S00016762":"1.1869"},{"Metabolite":"lauroylcarnitine","S00016753":"0.7741","S00016754":"1.7414","S00016755":"2.2009","S00016756":"1.4890","S00016757":"1.5266","S00016758":"1.6275","S00016759":"1.9764","S00016760":"1.3247","S00016761":"1.2224","S00016762":"1.3159"},{"Metabolite":"L-Carnitine","S00016753":"13.2021","S00016754":"23.7003","S00016755":"70.8479","S00016756":"35.8444","S00016757":"33.1219","S00016758":"35.8103","S00016759":"47.1823","S00016760":"27.6186","S00016761":"32.4953","S00016762":"36.3204"},{"Metabolite":"Linoelaidyl carnitine","S00016753":"0.1232","S00016754":"0.2295","S00016755":"0.3626","S00016756":"0.2436","S00016757":"0.2868","S00016758":"0.2814","S00016759":"0.3261","S00016760":"0.2405","S00016761":"0.2376","S00016762":"0.2895"},{"Metabolite":"myristoylcarnitine","S00016753":"5.1154","S00016754":"8.6139","S00016755":"10.0189","S00016756":"8.8389","S00016757":"7.7520","S00016758":"9.0549","S00016759":"9.5472","S00016760":"7.9287","S00016761":"7.0252","S00016762":"8.0565"},{"Metabolite":"octanoylcarnitine","S00016753":"0.0198","S00016754":"0.0405","S00016755":"0.1864","S00016756":"0.0578","S00016757":"0.0563","S00016758":"0.0567","S00016759":"0.0583","S00016760":"0.0549","S00016761":"0.0535","S00016762":"0.0520"},{"Metabolite":"Octenoylcarnitine","S00016753":"0.0028","S00016754":"0.0043","S00016755":"0.0161","S00016756":"0.0064","S00016757":"0.0065","S00016758":"0.0048","S00016759":"0.0105","S00016760":"0.0066","S00016761":"0.0086","S00016762":"0.0072"},{"Metabolite":"Oleoylcarnitine","S00016753":"0.0000","S00016754":"0.0000","S00016755":"0.0000","S00016756":"0.0000","S00016757":"0.0000","S00016758":"0.0000","S00016759":"0.0000","S00016760":"0.0000","S00016761":"0.0000","S00016762":"0.0000"},{"Metabolite":"Palmitoleylcarnitine","S00016753":"1.1568","S00016754":"2.1435","S00016755":"3.3138","S00016756":"2.0690","S00016757":"2.3094","S00016758":"2.5164","S00016759":"2.9192","S00016760":"1.9288","S00016761":"1.8232","S00016762":"2.2873"},{"Metabolite":"palmitoylcarnitine","S00016753":"5.3559","S00016754":"7.4167","S00016755":"9.3898","S00016756":"8.0322","S00016757":"8.3260","S00016758":"8.0608","S00016759":"9.0151","S00016760":"7.2766","S00016761":"7.5962","S00016762":"8.1692"},{"Metabolite":"propionylcarnitine","S00016753":"2.4430","S00016754":"5.2330","S00016755":"10.2877","S00016756":"4.5197","S00016757":"7.3419","S00016758":"4.7068","S00016759":"6.7430","S00016760":"3.6296","S00016761":"4.6336","S00016762":"3.8235"},{"Metabolite":"Stearoylcarnitine","S00016753":"0.0127","S00016754":"0.0104","S00016755":"0.0094","S00016756":"0.0092","S00016757":"0.0132","S00016758":"0.0099","S00016759":"0.0132","S00016760":"0.0118","S00016761":"0.0136","S00016762":"0.0114"},{"Metabolite":"Tetradecadiencarnitine","S00016753":"0.0329","S00016754":"0.0895","S00016755":"0.2552","S00016756":"0.0828","S00016757":"0.0812","S00016758":"0.0699","S00016759":"0.1014","S00016760":"0.0646","S00016761":"0.0745","S00016762":"0.0678"},{"Metabolite":"Tetradecenoylcarnitine","S00016753":"0.7301","S00016754":"1.6660","S00016755":"2.6446","S00016756":"1.3288","S00016757":"1.4070","S00016758":"1.5145","S00016759":"1.9350","S00016760":"1.1889","S00016761":"1.1646","S00016762":"1.2204"}],
+
+"Metabolites":[{"Metabolite":"3-hydroxylauroylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"71464535","inchi_key":"","kegg_id":"","other_id":"C12-OH","other_id_type":"UM_Target_ID"},{"Metabolite":"3-Hydroxylinoleoylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"78076335","inchi_key":"","kegg_id":"","other_id":"C18:2-OH","other_id_type":"UM_Target_ID"},{"Metabolite":"3-hydroxymyristoylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"71464541","inchi_key":"","kegg_id":"","other_id":"C14-OH","other_id_type":"UM_Target_ID"},{"Metabolite":"3-Hydroxypalmitoylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"71464553","inchi_key":"","kegg_id":"","other_id":"C16-OH","other_id_type":"UM_Target_ID"},{"Metabolite":"Acetylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"1","inchi_key":"","kegg_id":"","other_id":"C2","other_id_type":"UM_Target_ID"},{"Metabolite":"arachidonoylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"71464486","inchi_key":"","kegg_id":"","other_id":"C20:4","other_id_type":"UM_Target_ID"},{"Metabolite":"butyrylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"439829","inchi_key":"","kegg_id":"","other_id":"C4","other_id_type":"UM_Target_ID"},{"Metabolite":"Decanoylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"3332882","inchi_key":"","kegg_id":"","other_id":"C10:0","other_id_type":"UM_Target_ID"},{"Metabolite":"decenoylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"54074509","inchi_key":"","kegg_id":"","other_id":"C10:1","other_id_type":"UM_Target_ID"},{"Metabolite":"Dodecenoylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"53481671","inchi_key":"","kegg_id":"","other_id":"C12:1","other_id_type":"UM_Target_ID"},{"Metabolite":"Glutarylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"71317118","inchi_key":"","kegg_id":"","other_id":"C5:0-DC","other_id_type":"UM_Target_ID"},{"Metabolite":"Hexanoylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"6426853","inchi_key":"","kegg_id":"","other_id":"C6:0","other_id_type":"UM_Target_ID"},{"Metabolite":"icosadienoylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"163425699","inchi_key":"","kegg_id":"","other_id":"C20:2","other_id_type":"UM_Target_ID"},{"Metabolite":"Icosanoylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"53477833","inchi_key":"","kegg_id":"","other_id":"C20","other_id_type":"UM_Target_ID"},{"Metabolite":"icosatrienoylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"","inchi_key":"","kegg_id":"","other_id":"C20:3","other_id_type":"UM_Target_ID"},{"Metabolite":"icoseneoylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"71464507","inchi_key":"","kegg_id":"","other_id":"C20:1","other_id_type":"UM_Target_ID"},{"Metabolite":"isovalerylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"6426852","inchi_key":"","kegg_id":"","other_id":"C5:0","other_id_type":"UM_Target_ID"},{"Metabolite":"lauroylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"168381","inchi_key":"","kegg_id":"","other_id":"C12:0","other_id_type":"UM_Target_ID"},{"Metabolite":"L-Carnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"10917","inchi_key":"","kegg_id":"","other_id":"L-Carnitine","other_id_type":"UM_Target_ID"},{"Metabolite":"Linoelaidyl carnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"53477834","inchi_key":"","kegg_id":"","other_id":"C18:2","other_id_type":"UM_Target_ID"},{"Metabolite":"myristoylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"3413344","inchi_key":"","kegg_id":"","other_id":"C14:0","other_id_type":"UM_Target_ID"},{"Metabolite":"octanoylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"123701","inchi_key":"","kegg_id":"","other_id":"C8:0","other_id_type":"UM_Target_ID"},{"Metabolite":"Octenoylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"71464472","inchi_key":"","kegg_id":"","other_id":"C8:1","other_id_type":"UM_Target_ID"},{"Metabolite":"Oleoylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"166952","inchi_key":"","kegg_id":"","other_id":"C18:1","other_id_type":"UM_Target_ID"},{"Metabolite":"Palmitoleylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"76040365","inchi_key":"","kegg_id":"","other_id":"C16:1","other_id_type":"UM_Target_ID"},{"Metabolite":"palmitoylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"461","inchi_key":"","kegg_id":"","other_id":"C16:0","other_id_type":"UM_Target_ID"},{"Metabolite":"propionylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"107738","inchi_key":"","kegg_id":"","other_id":"C3","other_id_type":"UM_Target_ID"},{"Metabolite":"Stearoylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5282","inchi_key":"","kegg_id":"","other_id":"C18:0","other_id_type":"UM_Target_ID"},{"Metabolite":"Tetradecadiencarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"53481681","inchi_key":"","kegg_id":"","other_id":"C14:2","other_id_type":"UM_Target_ID"},{"Metabolite":"Tetradecenoylcarnitine","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"22833575","inchi_key":"","kegg_id":"","other_id":"C14:1","other_id_type":"UM_Target_ID"}]
+}
+
+}
+

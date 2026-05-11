@@ -1,0 +1,768 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003189","ANALYSIS_ID":"AN005237","PROJECT_ID":"PR001985","VERSION":"1","CREATED_ON":"May 6, 2024, 7:50 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Serum metabolites for septic shock detection in emergency department","PROJECT_TYPE":"Untargeted metabolomics analysis","PROJECT_SUMMARY":"Septic shock is a life-threatening condition that arises from a dysregulated host response to infection, resulting in the failure of multiple organ systems and the rapid decline of the patient’s health status. As a medical emergency, early recognition and timely interventions are crucial for improving patient outcomes, particularly in the emergency department setting where septic patients are initially treated. Despite the importance of early identification, current diagnostic tools remain challenges in predicting septic shock at the time of admission. To address these limitations, this study aimed to develop a highly sensitive and specific platform for predicting septic shock in the emergency department using machine learning techniques applied to the metabolic profile. This approach has the potential to optimize the clinical management of septic shock.","INSTITUTE":"National Taiwan University","DEPARTMENT":"Department of Chemistry","LABORATORY":"Cheng-Chih Hsu''s lab","LAST_NAME":"Hong","FIRST_NAME":"Yu","ADDRESS":"No. 1, Sec. 4, Roosevelt Rd., Taipei, Taipei, 106, Taiwan","EMAIL":"f07223179@ntu.edu.tw","PHONE":"+886-2-3366-1681"},
+
+"STUDY":{"STUDY_TITLE":"Untargeted Metabolomic Profile of Septic Shock in the Emergency Department","STUDY_SUMMARY":"Septic shock is a life-threatening condition that arises from a dysregulated host response to infection, resulting in the failure of multiple organ systems and the rapid decline of the patient’s health status. As a medical emergency, early recognition and timely interventions are crucial for improving patient outcomes, particularly in the emergency department setting where septic patients are initially treated. Despite the importance of early identification, current diagnostic tools remain challenges in predicting septic shock at the time of admission. To address these limitations, this study aimed to develop a highly sensitive and specific platform for predicting septic shock in the emergency department. By implementing a supervised algorithm to the metabolic profile, a model based on a 22-metabolite panel was developed to accurately predict septic shock. This approach has the potential to optimize the clinical management of septic shock in the emergency department.","INSTITUTE":"National Taiwan University","DEPARTMENT":"Department of Chemistry","LABORATORY":"Cheng-Chih Hsu''s lab","LAST_NAME":"Hong","FIRST_NAME":"Yu","ADDRESS":"No. 1, Sec. 4, Roosevelt Rd., Taipei, Taipei, 106, Taiwan","EMAIL":"f07223179@ntu.edu.tw","PHONE":"+886-2-3366-1681","NUM_GROUPS":"2","TOTAL_SUBJECTS":"124"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","GENDER":"Male and female","HUMAN_RACE":"Asian"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"1",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"1.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"2",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"2.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"4",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"4.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"17",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"17.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"23",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"23.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"32",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"32.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"36",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"36.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"38",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"38.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"42",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"42.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"43",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"43.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"46",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"46.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"52",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"52.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"61",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"61.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"63",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"63.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"64",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"64.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"67",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"67.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"70",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"70.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"74",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"74.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"76",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"76.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"79",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"79.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"80",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"80.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"97",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"97.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"100",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"100.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"105",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"105r.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"109",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"109.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"116",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"116.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"123",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"123.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"126",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"126.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"127",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"127.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"133",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"133.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"145",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"145.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"151",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"151.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"153",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"153.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"155",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"155.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"161",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"161.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"162",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"162.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"165",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"165.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"166",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"166.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"167",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"167.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"168",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"168.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"169",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"169.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"172",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"172.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"174",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"174.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"175",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"175.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"177",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"177.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"180",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"180.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"184",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"184.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"186",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"186.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"191",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"191.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"192",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"192.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"194",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"194.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"196",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"196.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"200",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"200.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"204",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"204.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"205",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"205.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"206",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"206.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"210",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"210.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"212",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"212.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"214",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"214.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"220",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"220.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"222",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"222.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"223",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"223.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"224",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"224.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"226",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"226.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"227",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"227.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"235",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"235.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"238",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"238.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"241",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"241.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"242",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"242.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"248",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"248.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"272",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"272.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"274",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"274.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"281",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"281.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"286",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"286.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"289",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"289.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"293",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"293.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"294",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"294.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"295",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"295.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"298",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"298.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"299",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"299.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"308",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"308.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"309",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"309.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"311",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"311.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"316",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"316.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"317",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"317.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"323",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"323.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"328",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"328.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"336",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"336.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"339",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"339.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"353",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"353.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"355",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"355.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"356",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"356.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"361",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"361.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"362",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"362.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"368",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"368.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"375",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"375.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"383",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"383.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"384",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"384.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"388",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"388.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"400",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Negative control","RAW_FILE_NAME(Raw file name)":"400.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"405",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"405.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"411",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"411.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"430",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"430.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"431",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"431.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"432",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"432.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"433",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"433.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"452",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"452.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"463",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"463.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"464",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"464.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"492",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"492.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"495",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"495.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"499",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"499.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"502",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Sepsis","RAW_FILE_NAME(Raw file name)":"502.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"503",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"503.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"504",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"504.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"505",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"505.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"508",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"508.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"509",
+"Factors":{"Subject_ID":"Non-septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Infection","RAW_FILE_NAME(Raw file name)":"509.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"510",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"510.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"511",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"511.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"512",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"512.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"513",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"513.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"514",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"514.mzXML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"515",
+"Factors":{"Subject_ID":"Septic shock","Sample source":"Serum"},
+"Additional sample data":{"Disease":"Septic shock","RAW_FILE_NAME(Raw file name)":"515.mzXML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Adult patients who visited the emergency department of Taipei Veterans General Hospital between Nov. 2018 and Feb. 2019 were prospectively enrolled with approval from the Institutional Review Board. Blood samples were obtained during routine clinical testing upon admission before initial treatment. These samples were collected in serum separator tubes, left to clot at room temperature for 1 h, and then centrifuged at 3000 rpm at 4 °C for 20 min. The resulting supernatant sera were promptly stored at -80°C before subsequent analysis.","SAMPLE_TYPE":"Blood (serum)"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"The samples detailed in this study did not undergo any treatment."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"An aliquot of 5uL serum was extracted by 50 µL of methanol. After vortexing for 10 s, samples were centrifuged for 2 min at 12,000 rpm to precipitate proteins, and the supernatant was collected for mass spectrometry-based metabolomics analysis."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"Chromatography methods for serum extract","CHROMATOGRAPHY_TYPE":"HILIC","INSTRUMENT_NAME":"Thermo Dionex Ultimate 3000","COLUMN_NAME":"Waters ACQUITY UPLC BEH Amide (150 x 2.1mm,1.7um)","SOLVENT_A":"100% water; 0.1% formic acid; 5 mM ammonium acetate","SOLVENT_B":"90% acetonitrile + 10% water; 0.1% formic acid; 5 mM ammonium acetate","FLOW_GRADIENT":"0-0.5 min, 95% B; 0.5-11 min, 95-50% B; 11-14 min, 50% B; 14-14.5 min, 50-95% B; 14.5-20 min, 95% B","FLOW_RATE":"0.3 mL/min","COLUMN_TEMPERATURE":"30 °C","SAMPLE_INJECTION":"5 μL"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"Compound Discoverer 2.1 software (Thermo Fisher Scientific) was used for peak area integration.","CAPILLARY_TEMPERATURE":"250 °C","ION_SOURCE_TEMPERATURE":"200 °C","ION_SPRAY_VOLTAGE":"3.5 kV","SOURCE_TEMPERATURE":"200 °C","SPRAY_VOLTAGE":"3.5 kV","MS_RESULTS_FILE":"ST003189_AN005237_Results.txt UNITS:peak area Has m/z:Neutral masses Has RT:Yes RT units:Minutes"}
+
+}
+

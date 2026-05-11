@@ -1,0 +1,68 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST002372","ANALYSIS_ID":"AN003867","VERSION":"1","CREATED_ON":"November 29, 2022, 6:41 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Extracellular pyruvate secretion by activated CD8+ T cells revealed by [U-13C]glucose tracing","PROJECT_SUMMARY":"WT OT-I CD8+ T cells were activated in [U-13C]glucose for 24 hours. Blank [U-13C]glucose media or media post cell culture were collected for mass spectrometry analysis. Percent contribution of carbon flux from [U-13C]glucose to pyruvate were analyzed.","INSTITUTE":"Johns Hopkins University","LAST_NAME":"Xu","FIRST_NAME":"Wei","ADDRESS":"1650 Orleans Street, Baltimore, MD 21287, USA.","EMAIL":"wxu29@jhmi.edu","PHONE":"443-220-9936"},
+
+"STUDY":{"STUDY_TITLE":"Extracellular pyruvate secretion by activated CD8+ T cells revealed by [U-13C]glucose tracing","STUDY_SUMMARY":"WT OT-I CD8+ T cells were activated in [U-13C]glucose for 24 hours. Blank [U-13C]glucose media or media post cell culture were collected for mass spectrometry analysis. Percent contribution of carbon flux from [U-13C]glucose to pyruvate were analyzed.","INSTITUTE":"Johns Hopkins University","LAST_NAME":"Xu","FIRST_NAME":"Wei","ADDRESS":"1650 Orleans Street, Baltimore, MD 21287, USA.","EMAIL":"wxu29@jhmi.edu","PHONE":"443-220-9936"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Cultured cells","SUBJECT_SPECIES":"Mus musculus","TAXONOMY_ID":"10090","GENOTYPE_STRAIN":"C57BL/6J","AGE_OR_AGE_RANGE":"6-8 weeks","GENDER":"Male and female"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"blk_001",
+"Factors":{"Treatment":"blank media"},
+"Additional sample data":{"RAW_FILE_NAME":"blk_001.d"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"blk_002",
+"Factors":{"Treatment":"blank media"},
+"Additional sample data":{"RAW_FILE_NAME":"blk_002.d"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"blk_003",
+"Factors":{"Treatment":"blank media"},
+"Additional sample data":{"RAW_FILE_NAME":"blk_003.d"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Act_001",
+"Factors":{"Treatment":"media post cell culture"},
+"Additional sample data":{"RAW_FILE_NAME":"Act_001.d"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Act_002",
+"Factors":{"Treatment":"media post cell culture"},
+"Additional sample data":{"RAW_FILE_NAME":"Act_002.d"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Act_003",
+"Factors":{"Treatment":"media post cell culture"},
+"Additional sample data":{"RAW_FILE_NAME":"Act_003.d"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Blank media or media post cell culture were collected and centrifuged at 1200rpm for 5min. Supernatant were flash frozen in liquid nitrogen until further analysis.","SAMPLE_TYPE":"Cultured cells"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"CD8+ T cells were isolated from spleens and lymph nodes from WT mice. Cells were activated with plate-bound anti-CD3 and soluble anti-CD28 for 24 hours in the presence of 11mM [U-13C]glucose. Blank media post 24 hours in the incubator or media post 24 hr activated CD8+ T cell culture were collected for MS analysis."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"For measurement of extracellular metabolome, 625 µL of media was added to 375 µL acetonitrile ACN. Samples were stored at -20 °C for at least two hours followed by centrifugation at 14,000xg to precipitate any proteins. 250 µL of the supernatant was mixed with 250 µL of water and added to a 3 kDa molecular weight cut-off filter spin column (Microcon YM-3 Centrifugal Filter, Millipore). Samples were centrifuged at 14,000xg at 4 °C for 30 min. The flow-through was saved for LC-MS/MS analysis."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Ion pair","INSTRUMENT_NAME":"Agilent 1290 Infinity","COLUMN_NAME":"Agilent Zorbax Extend C18, 2.1 x 150 mm, 1.8 μm"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Agilent 6520 QTOF","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"The optimized ESI Q-TOF parameters for MS experiments were: ion polarity, negative; gas temperature, 325 °C; drying gas, 10 L min-1; nebulizer pressure, 45 psig; capillary voltage, 4,000 V; fragmentor, 140 V; skimmer, 65 V; mass range, 50-1100 m/z; acquisition rate, 1.5 spectra s-1; instrument state, extended dynamic range (1700 m/z, 2 GHz). Spectra were internally mass calibrated in real time by continuous infusion of a reference mass solution using an isocratic pump connected to a dual sprayer feeding into an electrospray ionization source. Data were acquired with MassHunter Acquisition software. A metabolite database with retention times based on the ion-pairing method was developed using Agilent MassHunter PCDL manager software. The isotopologue peak extractions were achieved by Agilent MassHunter Profinder software."},
+
+"MS_METABOLITE_DATA":{
+"Units":"AUC",
+
+"Data":[{"Metabolite":"Pyruvate_M+0","blk_001":"11494.03","blk_002":"8603.97","blk_003":"11166.14","Act_001":"16120.2","Act_002":"16511.59","Act_003":"14695.48"},{"Metabolite":"Pyruvate_M+1","blk_001":"0","blk_002":"0","blk_003":"0","Act_001":"520.94","Act_002":"322.83","Act_003":"338.93"},{"Metabolite":"Pyruvate_M+2","blk_001":"0","blk_002":"0","blk_003":"0","Act_001":"0","Act_002":"0","Act_003":"0"},{"Metabolite":"Pyruvate_M+3","blk_001":"0","blk_002":"0","blk_003":"0","Act_001":"72436.97","Act_002":"70512.51","Act_003":"70118.68"}],
+
+"Metabolites":[{"Metabolite":"Pyruvate_M+0","quantified m/z":"87.0088","PubChem ID":"107735","KEGG ID":"C00022"},{"Metabolite":"Pyruvate_M+1","quantified m/z":"88.0122","PubChem ID":"107735","KEGG ID":"C00022"},{"Metabolite":"Pyruvate_M+2","quantified m/z":"89.0155","PubChem ID":"107735","KEGG ID":"C00022"},{"Metabolite":"Pyruvate_M+3","quantified m/z":"90.0189","PubChem ID":"107735","KEGG ID":"C00022"}]
+}
+
+}
+

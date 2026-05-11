@@ -1,0 +1,544 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003530","ANALYSIS_ID":"AN005798","PROJECT_ID":"PR002172","VERSION":"1","CREATED_ON":"October 24, 2024, 9:48 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Microbiome and metabolome association network analysis identifies Clostridium_sensu_stricto_1 and Paraprevotella as putative keystone genera in the gut of common marmosets","PROJECT_SUMMARY":"The common marmoset (Callithrix jacchus), a nonhuman primate species, is a model organism that has garnered interest in recent years for its potential translational value in a variety of research settings including the field of microbiomics. While the composition of the marmoset’s gut microbiome has been described in captivity, little is known about how gut microbiota interact with each other over time and how they relate to metabolite productions. To help answer this, we characterized interactions in the gut microbiome of the common marmoset by calculating the Spearman correlation coefficient between 16S rDNA-derived relative genera abundance data and targeted metabolomics data collected longitudinally from 10 marmosets (6 males and 4 females). Association network graphs were used to visualize significant correlations and identify genera and metabolites that exhibit a high degree of associations, marking them as more influential within the microbiome. Clostridium_sensu_stricto_1, among the highest-degree genera for bacterial and metabololomic associations, also had a high relative betweenness centrality and negatively associated with high-degree Paraprevotella, indicating that it potentially plays a gatekeeping role within the bacteria-bacteria interaction and communication network. Corresponding metabolites with more numerous bacterial associations, including bile acids and taurine, are known regulators of bacterial growth that provide a potential mechanism through which Clostridium_sensu_stricto_1 and others exert their influence. To further characterize microbiome interactions, we performed hierarchical clustering on significant within-dataset associations and developed a new “Keystone Candidate Score” metric that identified Clostridium_sensu_stricto_1 and Paraprevotella as the most influential bacteria (so-called candidate keystone genera) in the marmoset gut microbiome.","INSTITUTE":"University of Nebraska-Lincoln","LAST_NAME":"Alvarez","FIRST_NAME":"Sophie","ADDRESS":"1901 Vine St","EMAIL":"salvarez@unl.edu","PHONE":"4024724575"},
+
+"STUDY":{"STUDY_TITLE":"Microbiome and metabolome association network analysis identifies Clostridium_sensu_stricto_1 and Paraprevotella as putative keystone genera in the gut of common marmosets","STUDY_SUMMARY":"The common marmoset (Callithrix jacchus), a nonhuman primate species, is a model organism that has garnered interest in recent years for its potential translational value in a variety of research settings including the field of microbiomics. While the composition of the marmoset’s gut microbiome has been described in captivity, little is known about how gut microbiota interact with each other over time and how they relate to metabolite productions. To help answer this, we characterized interactions in the gut microbiome of the common marmoset by calculating the Spearman correlation coefficient between 16S rDNA-derived relative genera abundance data and targeted metabolomics data collected longitudinally from 10 marmosets (6 males and 4 females). Association network graphs were used to visualize significant correlations and identify genera and metabolites that exhibit a high degree of associations, marking them as more influential within the microbiome. Clostridium_sensu_stricto_1, among the highest-degree genera for bacterial and metabololomic associations, also had a high relative betweenness centrality and negatively associated with high-degree Paraprevotella, indicating that it potentially plays a gatekeeping role within the bacteria-bacteria interaction and communication network. Corresponding metabolites with more numerous bacterial associations, including bile acids and taurine, are known regulators of bacterial growth that provide a potential mechanism through which Clostridium_sensu_stricto_1 and others exert their influence. To further characterize microbiome interactions, we performed hierarchical clustering on significant within-dataset associations and developed a new “Keystone Candidate Score” metric that identified Clostridium_sensu_stricto_1 and Paraprevotella as the most influential bacteria (so-called candidate keystone genera) in the marmoset gut microbiome.","INSTITUTE":"University of Nebraska-Lincoln","LAST_NAME":"Alvarez","FIRST_NAME":"Sophie","ADDRESS":"2020 ryons st","EMAIL":"salvarez@unl.edu","PHONE":"4024724575"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mammal","SUBJECT_SPECIES":"Callithrix jacchus","TAXONOMY_ID":"9483"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"Dexter",
+"Sample ID":"643",
+"Factors":{"Sample source":"feces","Treatment":"Pre"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_643.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-643.mzML"}
+},
+{
+"Subject ID":"Dexter",
+"Sample ID":"671",
+"Factors":{"Sample source":"feces","Treatment":"Stress"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_671.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-671.mzML"}
+},
+{
+"Subject ID":"Dexter",
+"Sample ID":"745",
+"Factors":{"Sample source":"feces","Treatment":"Post"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_745.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-745.mzML"}
+},
+{
+"Subject ID":"Dexter",
+"Sample ID":"915",
+"Factors":{"Sample source":"feces","Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_915.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-915.mzML"}
+},
+{
+"Subject ID":"Hamlet",
+"Sample ID":"680",
+"Factors":{"Sample source":"feces","Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_680.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-680.mzML"}
+},
+{
+"Subject ID":"Hamlet",
+"Sample ID":"940",
+"Factors":{"Sample source":"feces","Treatment":"Pre"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_940.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-940.mzML"}
+},
+{
+"Subject ID":"Hamlet",
+"Sample ID":"1028",
+"Factors":{"Sample source":"feces","Treatment":"Stress"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1028.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1028.mzML"}
+},
+{
+"Subject ID":"Hamlet",
+"Sample ID":"1075",
+"Factors":{"Sample source":"feces","Treatment":"Post"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1075.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1075.mzML"}
+},
+{
+"Subject ID":"Indiana",
+"Sample ID":"1124",
+"Factors":{"Sample source":"feces","Treatment":"Pre"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1124.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1124.mzML"}
+},
+{
+"Subject ID":"Indiana",
+"Sample ID":"1161",
+"Factors":{"Sample source":"feces","Treatment":"Stress"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1161.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1161.mzML"}
+},
+{
+"Subject ID":"Indiana",
+"Sample ID":"1192",
+"Factors":{"Sample source":"feces","Treatment":"Post"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1192.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1192.mzML"}
+},
+{
+"Subject ID":"Indiana",
+"Sample ID":"1223",
+"Factors":{"Sample source":"feces","Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1223.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1223.mzML"}
+},
+{
+"Subject ID":"Izla",
+"Sample ID":"641",
+"Factors":{"Sample source":"feces","Treatment":"Pre"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_641.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-641.mzML"}
+},
+{
+"Subject ID":"Izla",
+"Sample ID":"676",
+"Factors":{"Sample source":"feces","Treatment":"Stress"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_676.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-676.mzML"}
+},
+{
+"Subject ID":"Izla",
+"Sample ID":"711",
+"Factors":{"Sample source":"feces","Treatment":"Post"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_711.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-711.mzML"}
+},
+{
+"Subject ID":"Izla",
+"Sample ID":"920",
+"Factors":{"Sample source":"feces","Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_920.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-920.mzML"}
+},
+{
+"Subject ID":"Joans",
+"Sample ID":"677",
+"Factors":{"Sample source":"feces","Treatment":"Pre"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_677.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-677.mzML"}
+},
+{
+"Subject ID":"Joans",
+"Sample ID":"748",
+"Factors":{"Sample source":"feces","Treatment":"Stress"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_748.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-748.mzML"}
+},
+{
+"Subject ID":"Joans",
+"Sample ID":"794",
+"Factors":{"Sample source":"feces","Treatment":"Post"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_794.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-794.mzML"}
+},
+{
+"Subject ID":"Joans",
+"Sample ID":"958",
+"Factors":{"Sample source":"feces","Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_958.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-958.mzML"}
+},
+{
+"Subject ID":"Leia",
+"Sample ID":"843",
+"Factors":{"Sample source":"feces","Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_843.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-843.mzML"}
+},
+{
+"Subject ID":"Leia",
+"Sample ID":"1087",
+"Factors":{"Sample source":"feces","Treatment":"Pre"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1087.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1087.mzML"}
+},
+{
+"Subject ID":"Leia",
+"Sample ID":"1160",
+"Factors":{"Sample source":"feces","Treatment":"Stress"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1160.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1160.mzML"}
+},
+{
+"Subject ID":"Leia",
+"Sample ID":"1189",
+"Factors":{"Sample source":"feces","Treatment":"Post"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1189.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1189.mzML"}
+},
+{
+"Subject ID":"Nikko",
+"Sample ID":"751",
+"Factors":{"Sample source":"feces","Treatment":"Pre"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_751.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-751.mzML"}
+},
+{
+"Subject ID":"Nikko",
+"Sample ID":"829",
+"Factors":{"Sample source":"feces","Treatment":"Stress"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_829.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-829.mzML"}
+},
+{
+"Subject ID":"Nikko",
+"Sample ID":"877",
+"Factors":{"Sample source":"feces","Treatment":"Post"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_877.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-877.mzML"}
+},
+{
+"Subject ID":"Nikko",
+"Sample ID":"1024",
+"Factors":{"Sample source":"feces","Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1024.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1024.mzML"}
+},
+{
+"Subject ID":"Quinoa",
+"Sample ID":"764",
+"Factors":{"Sample source":"feces","Treatment":"Pre"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_764.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-764.mzML"}
+},
+{
+"Subject ID":"Quinoa",
+"Sample ID":"816",
+"Factors":{"Sample source":"feces","Treatment":"Stress"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_816.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-816.mzML"}
+},
+{
+"Subject ID":"Quinoa",
+"Sample ID":"875",
+"Factors":{"Sample source":"feces","Treatment":"Post"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_875.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-875.mzML"}
+},
+{
+"Subject ID":"Quinoa",
+"Sample ID":"1022",
+"Factors":{"Sample source":"feces","Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1022.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1022.mzML"}
+},
+{
+"Subject ID":"Tank",
+"Sample ID":"640",
+"Factors":{"Sample source":"feces","Treatment":"Pre"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_640.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-640.mzML"}
+},
+{
+"Subject ID":"Tank",
+"Sample ID":"667",
+"Factors":{"Sample source":"feces","Treatment":"Stress"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_667.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-667.mzML"}
+},
+{
+"Subject ID":"Tank",
+"Sample ID":"716",
+"Factors":{"Sample source":"feces","Treatment":"Post"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_716.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-716.mzML"}
+},
+{
+"Subject ID":"Tank",
+"Sample ID":"970",
+"Factors":{"Sample source":"feces","Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_970.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-970.mzML"}
+},
+{
+"Subject ID":"Yoshi",
+"Sample ID":"790",
+"Factors":{"Sample source":"feces","Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_790.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-790.mzML"}
+},
+{
+"Subject ID":"Yoshi",
+"Sample ID":"1026",
+"Factors":{"Sample source":"feces","Treatment":"Pre"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1026.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1026.mzML"}
+},
+{
+"Subject ID":"Yoshi",
+"Sample ID":"1097",
+"Factors":{"Sample source":"feces","Treatment":"Stress"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1097.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1097.mzML"}
+},
+{
+"Subject ID":"Yoshi",
+"Sample ID":"1140",
+"Factors":{"Sample source":"feces","Treatment":"Post"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1140.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1140.mzML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Fecal samples were collected from captive marmosets approximately 2 days before the isolation challenge (Pre-Stress or Pre), 2 days into the challenge (Stress), 2 days after the end of the challenge (Post-Stress or Post), and 1 month afterward (Control). A total of 40 fecal samples collected (4 time points/marmoset × 10 marmosets) were used for metabolomics analysis. Collected fecal samples were aliquoted and frozen before being stored at -80°C.","SAMPLE_TYPE":"Feces"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"The antibiotic regimen (vancomycin = 30 mg/kg, enrofloxacin = 10 mg/kg and neomycin = 20 mg/kg) was administered orally using marshmallows and marshmallow fluff once daily for 28 days. Fecal samples were collected from captive marmosets approximately 2 days before the isolation challenge (Pre-Stress or Pre), 2 days into the challenge (Stress), 2 days after the end of the challenge (Post-Stress or Post), and 1 month afterward (Control)."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"For SCFAs, an aliquot of 50 mg of fecal sample was extracted using 0.5% phosphoric acid spiked with 83.7 µg of D3-acetate as the internal standard. The samples were disrupted and homogenized by adding 2 stainless steel beads (SSB 32) using the TissueLyserII at 20 Hz for 2 min. The samples were additionally sonicated for 5 min. After centrifugation at 16,000 g for 10 min, the supernatants were transferred to a new tube. Butanol was added to the supernatant, and samples were extracted one more time using the TissueLyserII at 2 Hz for 2 min. The samples were centrifuged at 16,000 g for 10 min and the upper phase was transferred to a new tube. For Bile Acids, an aliquot of 50 mg of fecal samples was extracted by adding 2 stainless steel beads (SSB 32) and chilled methanol:acetonitrile (1:1) solution using the TissueLyserII at 20 Hz for 3 min. The internal standard used is a mixture of several isotope labelled bile acids (D4-taurochenodeoxycholic acid; D4-taurocholic acid; D4-glycocholic acid; D4-glycochenodeoxycholic acid; D4-chenodeoxycholic acid; D4-deoxycholic acid). Samples were centrifuged at 4°C at 16,000 g for 10 min, and supernatants were transferred to new tubes. Samples were extracted the same way a second time with supernatants combined to the first one and then dried down using a SAVANT speed-vac. Pellets were resuspended using 30% methanol and transferred to HPLC vials."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"for SCFAs","CHROMATOGRAPHY_TYPE":"GC","INSTRUMENT_NAME":"Agilent 7890B","COLUMN_NAME":"Agilent VF-WAXms (30m x 0.25mm, 0.25um)","SOLVENT_A":"none","SOLVENT_B":"none","FLOW_GRADIENT":"none","FLOW_RATE":"1.2 mL/min","COLUMN_TEMPERATURE":"70"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Agilent 5977A","INSTRUMENT_TYPE":"Single quadrupole","MS_TYPE":"EI","ION_MODE":"POSITIVE","MS_COMMENTS":"The acquisition was set up as a SIM (Single Ion Monitoring) scan method using selected ions to analyze the detectable SCFAs (D3-acetate, 46-63 ions; acetate, 43-60 ions; propionate, 45-74 ions; butyric acid, 60-73 ions; isovaleric acid, 60-74 ions; valeric acid, 60-73 ions). The data was acquired at a scan speed of 3.125 u/s with a dwell time of 30 ms for each ion selected. The generated data was analyzed with Agilent Mass Hunter Quantitative Analysis. For quantification, an external standard curve was prepared using a series of standard samples containing different concentrations of SCFAs and fixed concentration of the internal standard."},
+
+"MS_METABOLITE_DATA":{
+"Units":"concentration in mg/g wet feces",
+
+"Data":[{"Metabolite":"Acetic acid","640":"2.47","641":"3.04","643":"6.59","677":"4.17","671":"3.13","676":"2.35","680":"3.30","711":"3.69","716":"2.89","745":"4.11","748":"2.89","751":"3.00","764":"3.99","790":"2.41","794":"3.25","816":"3.60","829":"3.03","843":"3.99","875":"2.37","877":"3.23","915":"2.40","920":"3.25","940":"2.30","958":"3.01","970":"2.71","1022":"3.73","1024":"4.09","1026":"2.65","1028":"2.72","1075":"2.37","1087":"1.91","1097":"3.56","1124":"2.54","1140":"3.04","1160":"2.83","1161":"3.27","1189":"1.53","1192":"2.66","1223":"2.76"},{"Metabolite":"Propionic acid","640":"1.77","641":"1.73","643":"5.93","677":"1.40","671":"1.72","676":"1.10","680":"1.85","711":"1.71","716":"1.37","745":"3.60","748":"1.64","751":"1.42","764":"1.55","790":"1.72","794":"1.72","816":"2.45","829":"1.96","843":"2.21","875":"1.66","877":"1.32","915":"2.95","920":"0.57","940":"0.84","958":"1.75","970":"1.31","1022":"3.24","1024":"2.50","1026":"1.14","1028":"0.72","1075":"1.05","1087":"1.74","1097":"1.33","1124":"1.09","1140":"1.67","1160":"1.84","1161":"1.48","1189":"1.17","1192":"1.43","1223":"1.10"},{"Metabolite":"Butyric acid","640":"1.71","641":"1.68","643":"2.46","677":"0.49","671":"0.97","676":"0.27","680":"1.19","711":"1.60","716":"0.98","745":"1.45","748":"0.98","751":"1.00","764":"0.46","790":"1.24","794":"1.10","816":"0.85","829":"0.86","843":"1.10","875":"0.72","877":"0.69","915":"0.81","920":"0.74","940":"0.40","958":"0.79","970":"0.58","1022":"0.64","1024":"2.24","1026":"0.54","1028":"0.64","1075":"0.48","1087":"0.45","1097":"1.59","1124":"0.82","1140":"1.05","1160":"0.88","1161":"1.25","1189":"0.38","1192":"1.03","1223":"1.19"},{"Metabolite":"Isovaleric acid","640":"0.77","641":"0.27","643":"0.33","677":"0.07","671":"0.06","676":"ND","680":"0.14","711":"ND","716":"0.05","745":"0.05","748":"0.10","751":"0.03","764":"ND","790":"0.08","794":"0.02","816":"0.02","829":"0.06","843":"ND","875":"0.18","877":"ND","915":"0.15","920":"ND","940":"0.03","958":"0.04","970":"0.06","1022":"ND","1024":"0.08","1026":"0.04","1028":"ND","1075":"0.03","1087":"0.07","1097":"0.07","1124":"0.05","1140":"0.15","1160":"0.11","1161":"0.09","1189":"0.13","1192":"0.10","1223":"0.07"},{"Metabolite":"Valeric acid","640":"1.75","641":"1.50","643":"1.83","677":"0.10","671":"0.20","676":"0.06","680":"0.10","711":"ND","716":"0.11","745":"0.24","748":"0.13","751":"0.18","764":"ND","790":"0.15","794":"0.07","816":"ND","829":"0.15","843":"0.05","875":"0.29","877":"0.14","915":"0.42","920":"ND","940":"0.05","958":"0.06","970":"0.08","1022":"ND","1024":"0.09","1026":"0.05","1028":"ND","1075":"0.05","1087":"0.10","1097":"0.05","1124":"0.18","1140":"0.17","1160":"0.30","1161":"0.31","1189":"0.21","1192":"0.35","1223":"0.26"}],
+
+"Metabolites":[{"Metabolite":"Acetic acid","SIM":"43-60","Pubchem ID":"176"},{"Metabolite":"Propionic acid","SIM":"45-74","Pubchem ID":"1032"},{"Metabolite":"Butyric acid","SIM":"60-73","Pubchem ID":"264"},{"Metabolite":"Isovaleric acid","SIM":"60-74","Pubchem ID":"10430"},{"Metabolite":"Valeric acid","SIM":"60-73","Pubchem ID":"7991"}]
+}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003530","ANALYSIS_ID":"AN005799","PROJECT_ID":"PR002172","VERSION":"1","CREATED_ON":"October 24, 2024, 9:48 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Microbiome and metabolome association network analysis identifies Clostridium_sensu_stricto_1 and Paraprevotella as putative keystone genera in the gut of common marmosets","PROJECT_SUMMARY":"The common marmoset (Callithrix jacchus), a nonhuman primate species, is a model organism that has garnered interest in recent years for its potential translational value in a variety of research settings including the field of microbiomics. While the composition of the marmoset’s gut microbiome has been described in captivity, little is known about how gut microbiota interact with each other over time and how they relate to metabolite productions. To help answer this, we characterized interactions in the gut microbiome of the common marmoset by calculating the Spearman correlation coefficient between 16S rDNA-derived relative genera abundance data and targeted metabolomics data collected longitudinally from 10 marmosets (6 males and 4 females). Association network graphs were used to visualize significant correlations and identify genera and metabolites that exhibit a high degree of associations, marking them as more influential within the microbiome. Clostridium_sensu_stricto_1, among the highest-degree genera for bacterial and metabololomic associations, also had a high relative betweenness centrality and negatively associated with high-degree Paraprevotella, indicating that it potentially plays a gatekeeping role within the bacteria-bacteria interaction and communication network. Corresponding metabolites with more numerous bacterial associations, including bile acids and taurine, are known regulators of bacterial growth that provide a potential mechanism through which Clostridium_sensu_stricto_1 and others exert their influence. To further characterize microbiome interactions, we performed hierarchical clustering on significant within-dataset associations and developed a new “Keystone Candidate Score” metric that identified Clostridium_sensu_stricto_1 and Paraprevotella as the most influential bacteria (so-called candidate keystone genera) in the marmoset gut microbiome.","INSTITUTE":"University of Nebraska-Lincoln","LAST_NAME":"Alvarez","FIRST_NAME":"Sophie","ADDRESS":"1901 Vine St","EMAIL":"salvarez@unl.edu","PHONE":"4024724575"},
+
+"STUDY":{"STUDY_TITLE":"Microbiome and metabolome association network analysis identifies Clostridium_sensu_stricto_1 and Paraprevotella as putative keystone genera in the gut of common marmosets","STUDY_SUMMARY":"The common marmoset (Callithrix jacchus), a nonhuman primate species, is a model organism that has garnered interest in recent years for its potential translational value in a variety of research settings including the field of microbiomics. While the composition of the marmoset’s gut microbiome has been described in captivity, little is known about how gut microbiota interact with each other over time and how they relate to metabolite productions. To help answer this, we characterized interactions in the gut microbiome of the common marmoset by calculating the Spearman correlation coefficient between 16S rDNA-derived relative genera abundance data and targeted metabolomics data collected longitudinally from 10 marmosets (6 males and 4 females). Association network graphs were used to visualize significant correlations and identify genera and metabolites that exhibit a high degree of associations, marking them as more influential within the microbiome. Clostridium_sensu_stricto_1, among the highest-degree genera for bacterial and metabololomic associations, also had a high relative betweenness centrality and negatively associated with high-degree Paraprevotella, indicating that it potentially plays a gatekeeping role within the bacteria-bacteria interaction and communication network. Corresponding metabolites with more numerous bacterial associations, including bile acids and taurine, are known regulators of bacterial growth that provide a potential mechanism through which Clostridium_sensu_stricto_1 and others exert their influence. To further characterize microbiome interactions, we performed hierarchical clustering on significant within-dataset associations and developed a new “Keystone Candidate Score” metric that identified Clostridium_sensu_stricto_1 and Paraprevotella as the most influential bacteria (so-called candidate keystone genera) in the marmoset gut microbiome.","INSTITUTE":"University of Nebraska-Lincoln","LAST_NAME":"Alvarez","FIRST_NAME":"Sophie","ADDRESS":"2020 ryons st","EMAIL":"salvarez@unl.edu","PHONE":"4024724575"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mammal","SUBJECT_SPECIES":"Callithrix jacchus","TAXONOMY_ID":"9483"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"Dexter",
+"Sample ID":"643",
+"Factors":{"Sample source":"feces","Treatment":"Pre"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_643.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-643.mzML"}
+},
+{
+"Subject ID":"Dexter",
+"Sample ID":"671",
+"Factors":{"Sample source":"feces","Treatment":"Stress"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_671.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-671.mzML"}
+},
+{
+"Subject ID":"Dexter",
+"Sample ID":"745",
+"Factors":{"Sample source":"feces","Treatment":"Post"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_745.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-745.mzML"}
+},
+{
+"Subject ID":"Dexter",
+"Sample ID":"915",
+"Factors":{"Sample source":"feces","Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_915.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-915.mzML"}
+},
+{
+"Subject ID":"Hamlet",
+"Sample ID":"680",
+"Factors":{"Sample source":"feces","Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_680.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-680.mzML"}
+},
+{
+"Subject ID":"Hamlet",
+"Sample ID":"940",
+"Factors":{"Sample source":"feces","Treatment":"Pre"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_940.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-940.mzML"}
+},
+{
+"Subject ID":"Hamlet",
+"Sample ID":"1028",
+"Factors":{"Sample source":"feces","Treatment":"Stress"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1028.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1028.mzML"}
+},
+{
+"Subject ID":"Hamlet",
+"Sample ID":"1075",
+"Factors":{"Sample source":"feces","Treatment":"Post"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1075.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1075.mzML"}
+},
+{
+"Subject ID":"Indiana",
+"Sample ID":"1124",
+"Factors":{"Sample source":"feces","Treatment":"Pre"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1124.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1124.mzML"}
+},
+{
+"Subject ID":"Indiana",
+"Sample ID":"1161",
+"Factors":{"Sample source":"feces","Treatment":"Stress"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1161.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1161.mzML"}
+},
+{
+"Subject ID":"Indiana",
+"Sample ID":"1192",
+"Factors":{"Sample source":"feces","Treatment":"Post"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1192.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1192.mzML"}
+},
+{
+"Subject ID":"Indiana",
+"Sample ID":"1223",
+"Factors":{"Sample source":"feces","Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1223.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1223.mzML"}
+},
+{
+"Subject ID":"Izla",
+"Sample ID":"641",
+"Factors":{"Sample source":"feces","Treatment":"Pre"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_641.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-641.mzML"}
+},
+{
+"Subject ID":"Izla",
+"Sample ID":"676",
+"Factors":{"Sample source":"feces","Treatment":"Stress"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_676.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-676.mzML"}
+},
+{
+"Subject ID":"Izla",
+"Sample ID":"711",
+"Factors":{"Sample source":"feces","Treatment":"Post"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_711.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-711.mzML"}
+},
+{
+"Subject ID":"Izla",
+"Sample ID":"920",
+"Factors":{"Sample source":"feces","Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_920.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-920.mzML"}
+},
+{
+"Subject ID":"Joans",
+"Sample ID":"677",
+"Factors":{"Sample source":"feces","Treatment":"Pre"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_677.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-677.mzML"}
+},
+{
+"Subject ID":"Joans",
+"Sample ID":"748",
+"Factors":{"Sample source":"feces","Treatment":"Stress"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_748.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-748.mzML"}
+},
+{
+"Subject ID":"Joans",
+"Sample ID":"794",
+"Factors":{"Sample source":"feces","Treatment":"Post"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_794.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-794.mzML"}
+},
+{
+"Subject ID":"Joans",
+"Sample ID":"958",
+"Factors":{"Sample source":"feces","Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_958.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-958.mzML"}
+},
+{
+"Subject ID":"Leia",
+"Sample ID":"843",
+"Factors":{"Sample source":"feces","Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_843.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-843.mzML"}
+},
+{
+"Subject ID":"Leia",
+"Sample ID":"1087",
+"Factors":{"Sample source":"feces","Treatment":"Pre"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1087.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1087.mzML"}
+},
+{
+"Subject ID":"Leia",
+"Sample ID":"1160",
+"Factors":{"Sample source":"feces","Treatment":"Stress"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1160.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1160.mzML"}
+},
+{
+"Subject ID":"Leia",
+"Sample ID":"1189",
+"Factors":{"Sample source":"feces","Treatment":"Post"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1189.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1189.mzML"}
+},
+{
+"Subject ID":"Nikko",
+"Sample ID":"751",
+"Factors":{"Sample source":"feces","Treatment":"Pre"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_751.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-751.mzML"}
+},
+{
+"Subject ID":"Nikko",
+"Sample ID":"829",
+"Factors":{"Sample source":"feces","Treatment":"Stress"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_829.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-829.mzML"}
+},
+{
+"Subject ID":"Nikko",
+"Sample ID":"877",
+"Factors":{"Sample source":"feces","Treatment":"Post"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_877.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-877.mzML"}
+},
+{
+"Subject ID":"Nikko",
+"Sample ID":"1024",
+"Factors":{"Sample source":"feces","Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1024.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1024.mzML"}
+},
+{
+"Subject ID":"Quinoa",
+"Sample ID":"764",
+"Factors":{"Sample source":"feces","Treatment":"Pre"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_764.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-764.mzML"}
+},
+{
+"Subject ID":"Quinoa",
+"Sample ID":"816",
+"Factors":{"Sample source":"feces","Treatment":"Stress"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_816.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-816.mzML"}
+},
+{
+"Subject ID":"Quinoa",
+"Sample ID":"875",
+"Factors":{"Sample source":"feces","Treatment":"Post"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_875.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-875.mzML"}
+},
+{
+"Subject ID":"Quinoa",
+"Sample ID":"1022",
+"Factors":{"Sample source":"feces","Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1022.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1022.mzML"}
+},
+{
+"Subject ID":"Tank",
+"Sample ID":"640",
+"Factors":{"Sample source":"feces","Treatment":"Pre"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_640.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-640.mzML"}
+},
+{
+"Subject ID":"Tank",
+"Sample ID":"667",
+"Factors":{"Sample source":"feces","Treatment":"Stress"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_667.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-667.mzML"}
+},
+{
+"Subject ID":"Tank",
+"Sample ID":"716",
+"Factors":{"Sample source":"feces","Treatment":"Post"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_716.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-716.mzML"}
+},
+{
+"Subject ID":"Tank",
+"Sample ID":"970",
+"Factors":{"Sample source":"feces","Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_970.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-970.mzML"}
+},
+{
+"Subject ID":"Yoshi",
+"Sample ID":"790",
+"Factors":{"Sample source":"feces","Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_790.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-790.mzML"}
+},
+{
+"Subject ID":"Yoshi",
+"Sample ID":"1026",
+"Factors":{"Sample source":"feces","Treatment":"Pre"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1026.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1026.mzML"}
+},
+{
+"Subject ID":"Yoshi",
+"Sample ID":"1097",
+"Factors":{"Sample source":"feces","Treatment":"Stress"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1097.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1097.mzML"}
+},
+{
+"Subject ID":"Yoshi",
+"Sample ID":"1140",
+"Factors":{"Sample source":"feces","Treatment":"Post"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name CDF)":"20210623_SIM_SCFA_SH_1140.CDF","RAW_FILE_NAME(Raw file name mzML)":"SH_samples_1ul_BA_20210215-1140.mzML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Fecal samples were collected from captive marmosets approximately 2 days before the isolation challenge (Pre-Stress or Pre), 2 days into the challenge (Stress), 2 days after the end of the challenge (Post-Stress or Post), and 1 month afterward (Control). A total of 40 fecal samples collected (4 time points/marmoset × 10 marmosets) were used for metabolomics analysis. Collected fecal samples were aliquoted and frozen before being stored at -80°C.","SAMPLE_TYPE":"Feces"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"The antibiotic regimen (vancomycin = 30 mg/kg, enrofloxacin = 10 mg/kg and neomycin = 20 mg/kg) was administered orally using marshmallows and marshmallow fluff once daily for 28 days. Fecal samples were collected from captive marmosets approximately 2 days before the isolation challenge (Pre-Stress or Pre), 2 days into the challenge (Stress), 2 days after the end of the challenge (Post-Stress or Post), and 1 month afterward (Control)."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"For SCFAs, an aliquot of 50 mg of fecal sample was extracted using 0.5% phosphoric acid spiked with 83.7 µg of D3-acetate as the internal standard. The samples were disrupted and homogenized by adding 2 stainless steel beads (SSB 32) using the TissueLyserII at 20 Hz for 2 min. The samples were additionally sonicated for 5 min. After centrifugation at 16,000 g for 10 min, the supernatants were transferred to a new tube. Butanol was added to the supernatant, and samples were extracted one more time using the TissueLyserII at 2 Hz for 2 min. The samples were centrifuged at 16,000 g for 10 min and the upper phase was transferred to a new tube. For Bile Acids, an aliquot of 50 mg of fecal samples was extracted by adding 2 stainless steel beads (SSB 32) and chilled methanol:acetonitrile (1:1) solution using the TissueLyserII at 20 Hz for 3 min. The internal standard used is a mixture of several isotope labelled bile acids (D4-taurochenodeoxycholic acid; D4-taurocholic acid; D4-glycocholic acid; D4-glycochenodeoxycholic acid; D4-chenodeoxycholic acid; D4-deoxycholic acid). Samples were centrifuged at 4°C at 16,000 g for 10 min, and supernatants were transferred to new tubes. Samples were extracted the same way a second time with supernatants combined to the first one and then dried down using a SAVANT speed-vac. Pellets were resuspended using 30% methanol and transferred to HPLC vials."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"for BAs","CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Shimadzu Nexera X2","COLUMN_NAME":"Waters ACCQ-TAG ULTRA C18 (100 x 2.1mm, 1.7um)","SOLVENT_A":"100% water; 2 mM ammonium formate; 0.5% formic acid","SOLVENT_B":"10% isopropanol/90% acetonitrile; 0.5% formic acid","FLOW_GRADIENT":"30% B for 1.5 min, to 55% B in 0.2 min, to 98% B in 3.3 min, hold at 98% B for 5 min, to 30% B in 0.5 min","FLOW_RATE":"0.4 mL/min","COLUMN_TEMPERATURE":"55"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"ABI Sciex 6500+ Qtrap","INSTRUMENT_TYPE":"QTRAP","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"The bile acids were detected using MRM transitions that were optimized using standards. The MRM transition (Q1-Q3) for the compounds are as follow: α-muricholic acid (407-387), β-muricholic acid (407-371), chenodeoxycholic acid (391-373), cholic acid (407-343), deoxycholic acid (391-345), glycochenodeoxylic acid (448-74), glycocholic acid (464-74), glycodeoxycholic acid (448-74), glycolithocholic acid (432-74), hyocholic acid (407-389), lithocholic acid (375-357), ω-muricholic acid (407-387), taurochenodeoxycholic acid (498-80), taurocholic acid (514-80), taurodeoxycholic acid (498-80), taurolithocholic acid (482-80). For quantification, an external standard curve was prepared using a series of standard samples containing different concentrations of unlabeled compounds and fixed concentrations of the internal standards."},
+
+"MS_METABOLITE_DATA":{
+"Units":"concentration in ng/g wet feces",
+
+"Data":[{"Metabolite":"α-muricholic acid","640":"625.4","641":"593.8","643":"703.7","667":"269.8","671":"440.6","676":"383.5","677":"490.0","680":"2096.2","711":"1348.2","716":"428.8","745":"591.1","748":"442.3","751":"452.6","764":"323.3","790":"1069.1","794":"867.2","816":"343.1","829":"667.8","843":"1462.6","875":"393.5","877":"235.6","915":"1253.9","920":"375.4","940":"382.3","958":"633.4","970":"189.7","1022":"2313.3","1024":"2337.9","1026":"245.4","1028":"1244.8","1075":"345.9","1087":"293.6","1097":"1269.3","1124":"646.2","1140":"295.9","1160":"271.0","1161":"444.6","1189":"457.6","1192":"230.7","1223":"615.8"},{"Metabolite":"cholic acid","640":"2082.6","641":"3103.2","643":"1460.3","667":"1155.1","671":"426.9","676":"718.2","677":"304.6","680":"103289.7","711":"130916.3","716":"4614.5","745":"6787.8","748":"207.8","751":"9374.6","764":"7616.4","790":"9596.4","794":"10248.1","816":"2188.2","829":"4193.8","843":"17044.7","875":"99.6","877":"359.4","915":"4507.5","920":"10621.6","940":"719.9","958":"1666.3","970":"81.7","1022":"105942.3","1024":"91345.9","1026":"2295.8","1028":"9491.6","1075":"804.0","1087":"242.8","1097":"23211.2","1124":"2926.4","1140":"1829.8","1160":"368.9","1161":"940.5","1189":"244.1","1192":"390.0","1223":"3633.4"},{"Metabolite":"hyocholic acid","640":"2452.0","641":"1836.4","643":"2048.0","667":"836.0","671":"679.2","676":"1725.8","677":"1735.0","680":"2556.8","711":"ND","716":"1024.7","745":"1857.7","748":"1345.1","751":"829.7","764":"597.7","790":"2233.7","794":"1012.9","816":"1029.7","829":"2231.4","843":"3997.9","875":"1284.6","877":"1102.8","915":"4431.4","920":"1347.8","940":"2407.9","958":"1512.9","970":"727.6","1022":"3396.2","1024":"3689.0","1026":"806.5","1028":"4327.0","1075":"1948.8","1087":"703.2","1097":"1557.9","1124":"2367.1","1140":"912.8","1160":"1632.7","1161":"1655.0","1189":"1807.5","1192":"936.1","1223":"2083.5"},{"Metabolite":"lithocholic acid","640":"112092.6","641":"177072.8","643":"514025.0","667":"73507.4","671":"67932.6","676":"208317.9","677":"56689.8","680":"75429.4","711":"ND","716":"53960.1","745":"191300.4","748":"26255.3","751":"83425.0","764":"133682.2","790":"180815.8","794":"20725.3","816":"91809.0","829":"154289.3","843":"271149.0","875":"133853.6","877":"120608.5","915":"905218.2","920":"76103.8","940":"238063.2","958":"89541.9","970":"67724.2","1022":"37929.5","1024":"75619.9","1026":"194767.6","1028":"187687.4","1075":"237354.5","1087":"102547.4","1097":"93869.3","1124":"147477.7","1140":"98920.5","1160":"109122.5","1161":"66674.9","1189":"190691.1","1192":"124635.2","1223":"108175.1"},{"Metabolite":"chenodeoxycholic acid","640":"37351.3","641":"21852.0","643":"15171.7","667":"7773.4","671":"8583.2","676":"3850.7","677":"1796.5","680":"375080.2","711":"161383.9","716":"35631.7","745":"26109.3","748":"ND","751":"35780.5","764":"45433.3","790":"31812.5","794":"24786.5","816":"13765.6","829":"36369.2","843":"45345.3","875":"ND","877":"8098.4","915":"82336.9","920":"21677.0","940":"17263.8","958":"6267.7","970":"2592.5","1022":"162235.0","1024":"240960.7","1026":"4652.6","1028":"85742.3","1075":"32036.6","1087":"4663.0","1097":"89335.2","1124":"36156.8","1140":"7670.9","1160":"4969.9","1161":"16380.7","1189":"2093.1","1192":"8390.1","1223":"18466.2"},{"Metabolite":"deoxycholic acid","640":"486975.8","641":"799022.9","643":"829072.7","667":"217645.3","671":"198910.5","676":"548900.5","677":"437327.7","680":"918407.4","711":"536664.9","716":"333441.1","745":"628674.1","748":"186483.4","751":"453173.0","764":"422222.3","790":"908429.0","794":"891294.2","816":"682282.6","829":"447816.5","843":"1582834.0","875":"435014.0","877":"320993.4","915":"2727283.7","920":"759048.8","940":"700957.5","958":"929817.0","970":"117170.4","1022":"990794.3","1024":"855450.4","1026":"404408.8","1028":"1355751.3","1075":"724994.7","1087":"428599.4","1097":"954808.9","1124":"589778.1","1140":"391173.8","1160":"479363.3","1161":"361466.0","1189":"613934.1","1192":"271095.9","1223":"466444.5"},{"Metabolite":"glycocholic acid","640":"19.4","641":"42.4","643":"6.9","667":"9.4","671":"5.6","676":"ND","677":"17.9","680":"234.7","711":"139.2","716":"20.8","745":"25.0","748":"ND","751":"38.5","764":"16.8","790":"284.9","794":"57.3","816":"34.8","829":"57.8","843":"107.3","875":"15.0","877":"11.8","915":"66.6","920":"37.4","940":"58.2","958":"64.9","970":"10.6","1022":"249.1","1024":"287.4","1026":"57.9","1028":"89.5","1075":"72.8","1087":"21.6","1097":"107.9","1124":"26.8","1140":"17.0","1160":"18.5","1161":"13.0","1189":"26.8","1192":"11.1","1223":"14.9"},{"Metabolite":"glycochenodeoxylic acid","640":"16.5","641":"15.5","643":"12.0","667":"7.9","671":"ND","676":"ND","677":"ND","680":"130.2","711":"35.2","716":"13.7","745":"13.5","748":"ND","751":"17.8","764":"8.7","790":"73.3","794":"22.2","816":"10.6","829":"39.4","843":"22.0","875":"ND","877":"ND","915":"34.0","920":"14.6","940":"ND","958":"ND","970":"8.4","1022":"54.5","1024":"139.1","1026":"ND","1028":"10.6","1075":"20.7","1087":"ND","1097":"31.2","1124":"11.8","1140":"ND","1160":"ND","1161":"ND","1189":"ND","1192":"ND","1223":"ND"},{"Metabolite":"glycodeoxycholic acid","640":"110.6","641":"279.6","643":"118.0","667":"38.9","671":"34.1","676":"66.1","677":"176.0","680":"215.7","711":"83.2","716":"73.2","745":"192.2","748":"24.9","751":"79.0","764":"41.0","790":"671.1","794":"231.6","816":"144.0","829":"221.7","843":"219.9","875":"169.7","877":"126.8","915":"527.4","920":"166.6","940":"179.4","958":"290.8","970":"44.0","1022":"303.0","1024":"405.6","1026":"84.2","1028":"159.0","1075":"181.3","1087":"121.0","1097":"177.8","1124":"169.5","1140":"84.9","1160":"133.3","1161":"55.8","1189":"250.4","1192":"82.8","1223":"118.0"},{"Metabolite":"glycolithocholic acid","640":"9.4","641":"9.5","643":"ND","667":"ND","671":"ND","676":"19.8","677":"4.9","680":"ND","711":"ND","716":"3.3","745":"8.8","748":"ND","751":"ND","764":"ND","790":"18.8","794":"ND","816":"8.1","829":"16.1","843":"ND","875":"7.5","877":"6.7","915":"8.8","920":"3.0","940":"15.1","958":"ND","970":"ND","1022":"3.4","1024":"9.0","1026":"ND","1028":"7.3","1075":"6.0","1087":"4.9","1097":"ND","1124":"7.3","1140":"ND","1160":"9.2","1161":"ND","1189":"18.2","1192":"6.3","1223":"8.6"},{"Metabolite":"taurocholic acid","640":"544.8","641":"426.1","643":"57.8","667":"1097.8","671":"135.0","676":"2376.4","677":"523.9","680":"53759.1","711":"462644.6","716":"476.5","745":"175.6","748":"216.4","751":"4092.2","764":"294.1","790":"28274.0","794":"4098.2","816":"188.7","829":"1681.0","843":"2530.5","875":"126.3","877":"156.0","915":"132.2","920":"8746.5","940":"526.7","958":"22851.9","970":"281.2","1022":"26315.4","1024":"104167.0","1026":"6684.4","1028":"5916.7","1075":"273.9","1087":"354.0","1097":"23564.1","1124":"538.5","1140":"891.6","1160":"896.4","1161":"871.7","1189":"502.9","1192":"343.7","1223":"2947.7"},{"Metabolite":"taurochenodeoxycholic acid","640":"2313.3","641":"819.6","643":"16.4","667":"425.3","671":"42.5","676":"1423.5","677":"110.6","680":"81425.0","711":"113482.5","716":"417.1","745":"137.0","748":"191.9","751":"1755.9","764":"78.1","790":"2558.8","794":"864.1","816":"349.3","829":"477.0","843":"424.5","875":"27.9","877":"171.5","915":"39.5","920":"892.1","940":"945.9","958":"824.5","970":"140.6","1022":"2079.2","1024":"77530.1","1026":"791.2","1028":"1117.4","1075":"173.1","1087":"315.8","1097":"4907.5","1124":"721.4","1140":"154.7","1160":"605.4","1161":"1160.5","1189":"136.5","1192":"305.8","1223":"2771.6"},{"Metabolite":"taurolithocholic acid","640":"131.8","641":"41.8","643":"4.5","667":"43.8","671":"15.7","676":"172.7","677":"64.0","680":"2837.4","711":"1660.0","716":"114.2","745":"91.6","748":"29.6","751":"236.3","764":"ND","790":"427.6","794":"250.2","816":"55.6","829":"263.7","843":"200.8","875":"37.9","877":"75.2","915":"47.4","920":"25.5","940":"94.8","958":"48.1","970":"29.8","1022":"205.0","1024":"5368.1","1026":"50.0","1028":"102.6","1075":"30.9","1087":"15.6","1097":"528.5","1124":"227.5","1140":"19.9","1160":"73.3","1161":"274.0","1189":"53.8","1192":"91.9","1223":"140.4"},{"Metabolite":"taurodeoxycholic acid","640":"3474.1","641":"2842.4","643":"157.3","667":"812.5","671":"124.4","676":"3376.1","677":"762.8","680":"87203.9","711":"203869.8","716":"550.9","745":"859.0","748":"588.5","751":"2233.9","764":"239.0","790":"11670.4","794":"6869.0","816":"1437.0","829":"1401.5","843":"8085.7","875":"284.3","877":"613.3","915":"794.7","920":"2050.1","940":"1386.9","958":"6580.1","970":"235.7","1022":"26828.3","1024":"140192.1","1026":"2075.6","1028":"2583.6","1075":"543.1","1087":"798.6","1097":"16803.2","1124":"1585.2","1140":"552.1","1160":"2067.0","1161":"4712.8","1189":"837.5","1192":"1063.8","1223":"6838.6"}],
+
+"Metabolites":[{"Metabolite":"α-muricholic acid","MRM":"407-387","Pubchem ID":"5283852"},{"Metabolite":"cholic acid","MRM":"407-343","Pubchem ID":"221493"},{"Metabolite":"hyocholic acid","MRM":"407-389","Pubchem ID":"92805"},{"Metabolite":"lithocholic acid","MRM":"375-357","Pubchem ID":"9903"},{"Metabolite":"chenodeoxycholic acid","MRM":"391-373","Pubchem ID":"10133"},{"Metabolite":"deoxycholic acid","MRM":"391-345","Pubchem ID":"222528"},{"Metabolite":"glycocholic acid","MRM":"464-74","Pubchem ID":"10140"},{"Metabolite":"glycochenodeoxylic acid","MRM":"448-74","Pubchem ID":"12544"},{"Metabolite":"glycodeoxycholic acid","MRM":"448-74","Pubchem ID":"3035026"},{"Metabolite":"glycolithocholic acid","MRM":"432-74","Pubchem ID":"115245"},{"Metabolite":"taurocholic acid","MRM":"514-80","Pubchem ID":"6675"},{"Metabolite":"taurochenodeoxycholic acid","MRM":"498-80","Pubchem ID":"387316"},{"Metabolite":"taurolithocholic acid","MRM":"482-80","Pubchem ID":"439763"},{"Metabolite":"taurodeoxycholic acid","MRM":"498-80","Pubchem ID":"2733768"}]
+}
+
+}
+

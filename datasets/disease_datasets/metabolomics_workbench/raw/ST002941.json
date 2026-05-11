@@ -1,0 +1,707 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST002941","ANALYSIS_ID":"AN004826","VERSION":"1","CREATED_ON":"October 25, 2023, 4:57 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Targeted analyses of microbial metabolism for the XMaS clinical trial","PROJECT_SUMMARY":"The Xanthohumol microbiome and signature (XMaS) study in healthy adults was a phase I, triple-masked, placebo-controlled clinical trial in healthy adults investigating effects of a natural product supplement of gut microbiome composition and metabolism. Xanthohumol, a flavonoid from the hops plant or placebo was administered to 27 healthy adults daily for eight weeks. Fecal, plasma, and 24-hr urine collections were obtained from participants at baseline and 2-week intervals. The main objective was to examine clinical safety and subjective tolerability of xanthohumol compared to placebo. Additional aims were to monitor biomarkers of inflammation, gut permeability, bile acid metabolism, short-chain fatty acids, and metabolism of xanthohumol.","INSTITUTE":"Oregon State University","LAST_NAME":"Jamieson","FIRST_NAME":"Paige","ADDRESS":"307 LINUS PAULING SCIENCE CTR","EMAIL":"jamiesop@oregonstate.edu","PHONE":"5417379804"},
+
+"STUDY":{"STUDY_TITLE":"Targeted analyses of microbial metabolites of xanthohumol","STUDY_SUMMARY":"The Xanthohumol microbiome and signature (XMaS) study in healthy adults was a phase I, triple-masked, placebo-controlled clinical trial in healthy adults investigating effects of a natural product supplement of gut microbiome composition and metabolism. Xanthohumol, a flavonoid from the hops plant or placebo was administered to 27 healthy adults daily for eight weeks. Fecal, plasma, and 24-hr urine collections were obtained from participants at baseline and 2-week intervals. The aim of this study was to quantify major microbial metabolites of xanthohumol.","INSTITUTE":"Oregon State University","LAST_NAME":"Jamieson","FIRST_NAME":"Paige","ADDRESS":"307 LINUS PAULING SCIENCE CTR","EMAIL":"jamiesop@oregonstate.edu","PHONE":"5417379804","NUM_GROUPS":"2","TOTAL_SUBJECTS":"27"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"XMaS101",
+"Sample ID":"s101-1",
+"Factors":{"time_weeks":"0","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS101",
+"Sample ID":"s101-2",
+"Factors":{"time_weeks":"2","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS101",
+"Sample ID":"s101-3",
+"Factors":{"time_weeks":"4","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS101",
+"Sample ID":"s101-4",
+"Factors":{"time_weeks":"6","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS101",
+"Sample ID":"s101-5",
+"Factors":{"time_weeks":"8","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS102",
+"Sample ID":"s102-1",
+"Factors":{"time_weeks":"0","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS102",
+"Sample ID":"s102-2",
+"Factors":{"time_weeks":"2","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS102",
+"Sample ID":"s102-3",
+"Factors":{"time_weeks":"4","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS102",
+"Sample ID":"s102-4",
+"Factors":{"time_weeks":"6","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS102",
+"Sample ID":"s102-5",
+"Factors":{"time_weeks":"8","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS103",
+"Sample ID":"s103-1",
+"Factors":{"time_weeks":"0","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS103",
+"Sample ID":"s103-2",
+"Factors":{"time_weeks":"2","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS103",
+"Sample ID":"s103-3",
+"Factors":{"time_weeks":"4","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS103",
+"Sample ID":"s103-4",
+"Factors":{"time_weeks":"6","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS103",
+"Sample ID":"s103-5",
+"Factors":{"time_weeks":"8","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS104",
+"Sample ID":"s104-1",
+"Factors":{"time_weeks":"0","intervention":"control"}
+},
+{
+"Subject ID":"XMaS104",
+"Sample ID":"s104-2",
+"Factors":{"time_weeks":"2","intervention":"control"}
+},
+{
+"Subject ID":"XMaS104",
+"Sample ID":"s104-3",
+"Factors":{"time_weeks":"4","intervention":"control"}
+},
+{
+"Subject ID":"XMaS104",
+"Sample ID":"s104-4",
+"Factors":{"time_weeks":"6","intervention":"control"}
+},
+{
+"Subject ID":"XMaS104",
+"Sample ID":"s104-5",
+"Factors":{"time_weeks":"8","intervention":"control"}
+},
+{
+"Subject ID":"XMaS105",
+"Sample ID":"s105-1",
+"Factors":{"time_weeks":"0","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS105",
+"Sample ID":"s105-2",
+"Factors":{"time_weeks":"2","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS105",
+"Sample ID":"s105-3",
+"Factors":{"time_weeks":"4","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS105",
+"Sample ID":"s105-4",
+"Factors":{"time_weeks":"6","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS105",
+"Sample ID":"s105-5",
+"Factors":{"time_weeks":"8","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS106",
+"Sample ID":"s106-1",
+"Factors":{"time_weeks":"0","intervention":"control"}
+},
+{
+"Subject ID":"XMaS106",
+"Sample ID":"s106-2",
+"Factors":{"time_weeks":"2","intervention":"control"}
+},
+{
+"Subject ID":"XMaS106",
+"Sample ID":"s106-3",
+"Factors":{"time_weeks":"4","intervention":"control"}
+},
+{
+"Subject ID":"XMaS106",
+"Sample ID":"s106-4",
+"Factors":{"time_weeks":"6","intervention":"control"}
+},
+{
+"Subject ID":"XMaS106",
+"Sample ID":"s106-5",
+"Factors":{"time_weeks":"8","intervention":"control"}
+},
+{
+"Subject ID":"XMaS107",
+"Sample ID":"s107-1",
+"Factors":{"time_weeks":"0","intervention":"control"}
+},
+{
+"Subject ID":"XMaS107",
+"Sample ID":"s107-2",
+"Factors":{"time_weeks":"2","intervention":"control"}
+},
+{
+"Subject ID":"XMaS107",
+"Sample ID":"s107-3",
+"Factors":{"time_weeks":"4","intervention":"control"}
+},
+{
+"Subject ID":"XMaS107",
+"Sample ID":"s107-4",
+"Factors":{"time_weeks":"6","intervention":"control"}
+},
+{
+"Subject ID":"XMaS107",
+"Sample ID":"s107-5",
+"Factors":{"time_weeks":"8","intervention":"control"}
+},
+{
+"Subject ID":"XMaS109",
+"Sample ID":"s109-1",
+"Factors":{"time_weeks":"0","intervention":"control"}
+},
+{
+"Subject ID":"XMaS109",
+"Sample ID":"s109-2",
+"Factors":{"time_weeks":"2","intervention":"control"}
+},
+{
+"Subject ID":"XMaS109",
+"Sample ID":"s109-3",
+"Factors":{"time_weeks":"4","intervention":"control"}
+},
+{
+"Subject ID":"XMaS109",
+"Sample ID":"s109-4",
+"Factors":{"time_weeks":"6","intervention":"control"}
+},
+{
+"Subject ID":"XMaS109",
+"Sample ID":"s109-5",
+"Factors":{"time_weeks":"8","intervention":"control"}
+},
+{
+"Subject ID":"XMaS110",
+"Sample ID":"s110-1",
+"Factors":{"time_weeks":"0","intervention":"control"}
+},
+{
+"Subject ID":"XMaS110",
+"Sample ID":"s110-2",
+"Factors":{"time_weeks":"2","intervention":"control"}
+},
+{
+"Subject ID":"XMaS110",
+"Sample ID":"s110-3",
+"Factors":{"time_weeks":"4","intervention":"control"}
+},
+{
+"Subject ID":"XMaS110",
+"Sample ID":"s110-4",
+"Factors":{"time_weeks":"6","intervention":"control"}
+},
+{
+"Subject ID":"XMaS110",
+"Sample ID":"s110-5",
+"Factors":{"time_weeks":"8","intervention":"control"}
+},
+{
+"Subject ID":"XMaS111",
+"Sample ID":"s111-1",
+"Factors":{"time_weeks":"0","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS111",
+"Sample ID":"s111-2",
+"Factors":{"time_weeks":"2","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS111",
+"Sample ID":"s111-3",
+"Factors":{"time_weeks":"4","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS111",
+"Sample ID":"s111-4",
+"Factors":{"time_weeks":"6","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS111",
+"Sample ID":"s111-5",
+"Factors":{"time_weeks":"8","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS112",
+"Sample ID":"s112-1",
+"Factors":{"time_weeks":"0","intervention":"control"}
+},
+{
+"Subject ID":"XMaS112",
+"Sample ID":"s112-2",
+"Factors":{"time_weeks":"2","intervention":"control"}
+},
+{
+"Subject ID":"XMaS112",
+"Sample ID":"s112-3",
+"Factors":{"time_weeks":"4","intervention":"control"}
+},
+{
+"Subject ID":"XMaS112",
+"Sample ID":"s112-4",
+"Factors":{"time_weeks":"6","intervention":"control"}
+},
+{
+"Subject ID":"XMaS112",
+"Sample ID":"s112-5",
+"Factors":{"time_weeks":"8","intervention":"control"}
+},
+{
+"Subject ID":"XMaS113",
+"Sample ID":"s113-1",
+"Factors":{"time_weeks":"0","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS113",
+"Sample ID":"s113-2",
+"Factors":{"time_weeks":"2","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS113",
+"Sample ID":"s113-3",
+"Factors":{"time_weeks":"4","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS113",
+"Sample ID":"s113-4",
+"Factors":{"time_weeks":"6","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS113",
+"Sample ID":"s113-5",
+"Factors":{"time_weeks":"8","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS114",
+"Sample ID":"s114-1",
+"Factors":{"time_weeks":"0","intervention":"control"}
+},
+{
+"Subject ID":"XMaS114",
+"Sample ID":"s114-2",
+"Factors":{"time_weeks":"2","intervention":"control"}
+},
+{
+"Subject ID":"XMaS114",
+"Sample ID":"s114-3",
+"Factors":{"time_weeks":"4","intervention":"control"}
+},
+{
+"Subject ID":"XMaS114",
+"Sample ID":"s114-4",
+"Factors":{"time_weeks":"6","intervention":"control"}
+},
+{
+"Subject ID":"XMaS114",
+"Sample ID":"s114-5",
+"Factors":{"time_weeks":"8","intervention":"control"}
+},
+{
+"Subject ID":"XMaS115",
+"Sample ID":"s115-1",
+"Factors":{"time_weeks":"0","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS115",
+"Sample ID":"s115-2",
+"Factors":{"time_weeks":"2","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS115",
+"Sample ID":"s115-3",
+"Factors":{"time_weeks":"4","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS115",
+"Sample ID":"s115-4",
+"Factors":{"time_weeks":"6","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS115",
+"Sample ID":"s115-5",
+"Factors":{"time_weeks":"8","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS116",
+"Sample ID":"s116-1",
+"Factors":{"time_weeks":"0","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS116",
+"Sample ID":"s116-2",
+"Factors":{"time_weeks":"2","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS116",
+"Sample ID":"s116-3",
+"Factors":{"time_weeks":"4","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS116",
+"Sample ID":"s116-4",
+"Factors":{"time_weeks":"6","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS116",
+"Sample ID":"s116-5",
+"Factors":{"time_weeks":"8","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS117",
+"Sample ID":"s117-1",
+"Factors":{"time_weeks":"0","intervention":"control"}
+},
+{
+"Subject ID":"XMaS117",
+"Sample ID":"s117-2",
+"Factors":{"time_weeks":"2","intervention":"control"}
+},
+{
+"Subject ID":"XMaS117",
+"Sample ID":"s117-3",
+"Factors":{"time_weeks":"4","intervention":"control"}
+},
+{
+"Subject ID":"XMaS117",
+"Sample ID":"s117-4",
+"Factors":{"time_weeks":"6","intervention":"control"}
+},
+{
+"Subject ID":"XMaS117",
+"Sample ID":"s117-5",
+"Factors":{"time_weeks":"8","intervention":"control"}
+},
+{
+"Subject ID":"XMaS118",
+"Sample ID":"s118-1",
+"Factors":{"time_weeks":"0","intervention":"control"}
+},
+{
+"Subject ID":"XMaS118",
+"Sample ID":"s118-2",
+"Factors":{"time_weeks":"2","intervention":"control"}
+},
+{
+"Subject ID":"XMaS118",
+"Sample ID":"s118-3",
+"Factors":{"time_weeks":"4","intervention":"control"}
+},
+{
+"Subject ID":"XMaS118",
+"Sample ID":"s118-4",
+"Factors":{"time_weeks":"6","intervention":"control"}
+},
+{
+"Subject ID":"XMaS118",
+"Sample ID":"s118-5",
+"Factors":{"time_weeks":"8","intervention":"control"}
+},
+{
+"Subject ID":"XMaS119",
+"Sample ID":"s119-1",
+"Factors":{"time_weeks":"0","intervention":"control"}
+},
+{
+"Subject ID":"XMaS119",
+"Sample ID":"s119-2",
+"Factors":{"time_weeks":"2","intervention":"control"}
+},
+{
+"Subject ID":"XMaS119",
+"Sample ID":"s119-3",
+"Factors":{"time_weeks":"4","intervention":"control"}
+},
+{
+"Subject ID":"XMaS119",
+"Sample ID":"s119-4",
+"Factors":{"time_weeks":"6","intervention":"control"}
+},
+{
+"Subject ID":"XMaS119",
+"Sample ID":"s119-5",
+"Factors":{"time_weeks":"8","intervention":"control"}
+},
+{
+"Subject ID":"XMaS121",
+"Sample ID":"s121-1",
+"Factors":{"time_weeks":"0","intervention":"control"}
+},
+{
+"Subject ID":"XMaS121",
+"Sample ID":"s121-2",
+"Factors":{"time_weeks":"2","intervention":"control"}
+},
+{
+"Subject ID":"XMaS121",
+"Sample ID":"s121-3",
+"Factors":{"time_weeks":"4","intervention":"control"}
+},
+{
+"Subject ID":"XMaS121",
+"Sample ID":"s121-4",
+"Factors":{"time_weeks":"6","intervention":"control"}
+},
+{
+"Subject ID":"XMaS121",
+"Sample ID":"s121-5",
+"Factors":{"time_weeks":"8","intervention":"control"}
+},
+{
+"Subject ID":"XMaS122",
+"Sample ID":"s122-1",
+"Factors":{"time_weeks":"0","intervention":"control"}
+},
+{
+"Subject ID":"XMaS122",
+"Sample ID":"s122-2",
+"Factors":{"time_weeks":"2","intervention":"control"}
+},
+{
+"Subject ID":"XMaS122",
+"Sample ID":"s122-3",
+"Factors":{"time_weeks":"4","intervention":"control"}
+},
+{
+"Subject ID":"XMaS122",
+"Sample ID":"s122-4",
+"Factors":{"time_weeks":"6","intervention":"control"}
+},
+{
+"Subject ID":"XMaS122",
+"Sample ID":"s122-5",
+"Factors":{"time_weeks":"8","intervention":"control"}
+},
+{
+"Subject ID":"XMaS123",
+"Sample ID":"s123-1",
+"Factors":{"time_weeks":"0","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS123",
+"Sample ID":"s123-2",
+"Factors":{"time_weeks":"2","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS123",
+"Sample ID":"s123-3",
+"Factors":{"time_weeks":"4","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS123",
+"Sample ID":"s123-4",
+"Factors":{"time_weeks":"6","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS123",
+"Sample ID":"s123-5",
+"Factors":{"time_weeks":"8","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS124",
+"Sample ID":"s124-1",
+"Factors":{"time_weeks":"0","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS124",
+"Sample ID":"s124-2",
+"Factors":{"time_weeks":"2","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS124",
+"Sample ID":"s124-3",
+"Factors":{"time_weeks":"4","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS124",
+"Sample ID":"s124-4",
+"Factors":{"time_weeks":"6","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS124",
+"Sample ID":"s124-5",
+"Factors":{"time_weeks":"8","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS126",
+"Sample ID":"s126-1",
+"Factors":{"time_weeks":"0","intervention":"control"}
+},
+{
+"Subject ID":"XMaS126",
+"Sample ID":"s126-2",
+"Factors":{"time_weeks":"2","intervention":"control"}
+},
+{
+"Subject ID":"XMaS126",
+"Sample ID":"s126-3",
+"Factors":{"time_weeks":"4","intervention":"control"}
+},
+{
+"Subject ID":"XMaS126",
+"Sample ID":"s126-4",
+"Factors":{"time_weeks":"6","intervention":"control"}
+},
+{
+"Subject ID":"XMaS126",
+"Sample ID":"s126-5",
+"Factors":{"time_weeks":"8","intervention":"control"}
+},
+{
+"Subject ID":"XMaS127",
+"Sample ID":"s127-1",
+"Factors":{"time_weeks":"0","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS127",
+"Sample ID":"s127-2",
+"Factors":{"time_weeks":"2","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS127",
+"Sample ID":"s127-3",
+"Factors":{"time_weeks":"4","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS127",
+"Sample ID":"s127-4",
+"Factors":{"time_weeks":"6","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS127",
+"Sample ID":"s127-5",
+"Factors":{"time_weeks":"8","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS129",
+"Sample ID":"s129-1",
+"Factors":{"time_weeks":"0","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS129",
+"Sample ID":"s129-2",
+"Factors":{"time_weeks":"2","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS129",
+"Sample ID":"s129-3",
+"Factors":{"time_weeks":"4","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS129",
+"Sample ID":"s129-4",
+"Factors":{"time_weeks":"6","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS129",
+"Sample ID":"s129-5",
+"Factors":{"time_weeks":"8","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS130",
+"Sample ID":"s130-1",
+"Factors":{"time_weeks":"0","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS130",
+"Sample ID":"s130-2",
+"Factors":{"time_weeks":"2","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS130",
+"Sample ID":"s130-3",
+"Factors":{"time_weeks":"4","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS130",
+"Sample ID":"s130-4",
+"Factors":{"time_weeks":"6","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS130",
+"Sample ID":"s130-5",
+"Factors":{"time_weeks":"8","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS131",
+"Sample ID":"s131-1",
+"Factors":{"time_weeks":"0","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS131",
+"Sample ID":"s131-2",
+"Factors":{"time_weeks":"2","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS131",
+"Sample ID":"s131-3",
+"Factors":{"time_weeks":"4","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS131",
+"Sample ID":"s131-4",
+"Factors":{"time_weeks":"6","intervention":"treated"}
+},
+{
+"Subject ID":"XMaS131",
+"Sample ID":"s131-5",
+"Factors":{"time_weeks":"8","intervention":"treated"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Fecal samples were collected longitudinally at 2-week intervals during the 8-week study. Samples were kept on ice immediately after collection and snap-frozen, then stored in -80 freezers until processing.","SAMPLE_TYPE":"Feces"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Participants were randomly allocated to intervention arms to receive either 24 mg or a rice protein placebo capsule daily for 8 weeks. Clinic check-in and sample collections occurred at baseline and 2-week intervals until study close-out (week 8)."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Fecal samples were dried using vacuum desiccator and 70% methanol:water (1:4 w/v) was added for fecal homogenate. Samples were centrifuged and supernatant was collected. Metabolites were extracted with MTBE (3x with 200 uL) and organic layers were combined and evaporated under gentle nitrogen stream before reconstitution in 100 uL 50% methanol:water."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Shimadzu LC","COLUMN_NAME":"Agilent ZORBAX 300SB C8 reversed phase column (2.1 x 50 mm, 3.5 µm)","SOLVENT_A":"water with 0.1% formic acid (v/v)","SOLVENT_B":"acetonitrile with 0.1% formic acid (v/v)","FLOW_GRADIENT":"from 0 to 0.5 min, 5% B; from 0.5 to 3 min, B increased to 100%; for 1 min, B was held at 100%; and following the column was allowed to re-equilibrate at 5% B for 2 min","FLOW_RATE":"0.4 mL/min","COLUMN_TEMPERATURE":"40"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"ABI Sciex 4000 QTrap","INSTRUMENT_TYPE":"Triple quadrupole","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"All metabolites were verified by matching m/z value, retention times, and product ions of SRM transitions with those of authenticated standards."},
+
+"MS_METABOLITE_DATA":{
+"Units":"ng/g",
+
+"Data":[{"Metabolite":"f_xn","s101-1":"0","s101-2":"173328.5307","s101-3":"122768.8801","s101-4":"116403.4482","s101-5":"39243.0323","s102-1":"0","s102-2":"73218.81689","s102-3":"85609.48638","s102-4":"147321.7309","s102-5":"101743.7041","s103-1":"12.8852976","s103-2":"92355.84396","s103-3":"117027.9755","s103-4":"112754.7175","s103-5":"104117.5015","s104-1":"47.22255672","s104-2":"0","s104-3":"0","s104-4":"449.2981797","s104-5":"90.26994591","s105-1":"285.5434287","s105-2":"57510.55352","s105-3":"83903.48191","s105-4":"46849.16511","s105-5":"52828.24066","s106-1":"67.85672058","s106-2":"824.0837215","s106-3":"76.25127975","s106-4":"510.4012103","s106-5":"49.00927198","s107-1":"269.5570086","s107-2":"709.2446177","s107-3":"149.8688596","s107-4":"106.891966","s107-5":"336.1505517","s109-1":"0","s109-2":"39.02071423","s109-3":"137.738572","s109-4":"0","s109-5":"0","s110-1":"45.6887791","s110-2":"61.98027579","s110-3":"107.4112634","s110-4":"71.21704763","s110-5":"0","s111-1":"13.47831922","s111-2":"93558.86718","s111-3":"142717.8828","s111-4":"148104.9434","s111-5":"136890.3944","s112-1":"58.3040045","s112-2":"40.37512286","s112-3":"0","s112-4":"107.2508604","s112-5":"0","s113-1":"479.0088034","s113-2":"137662.2365","s113-3":"162966.1039","s113-4":"228.1627518","s113-5":"21501.60583","s114-1":"0","s114-2":"0","s114-3":"0","s114-4":"283.972373","s114-5":"0","s115-1":"71.72788597","s115-2":"51947.4759","s115-3":"118338.5471","s115-4":"46539.25939","s115-5":"41236.37889","s116-1":"0","s116-2":"66886.14064","s116-3":"48298.03452","s116-4":"41577.71877","s116-5":"36977.37895","s117-1":"0","s117-2":"0","s117-3":"293.678776","s117-4":"0","s117-5":"0","s118-1":"0","s118-2":"0","s118-3":"0","s118-4":"72.2307422","s118-5":"29.23790451","s119-1":"76.62055506","s119-2":"0","s119-3":"0","s119-4":"0","s119-5":"0","s121-1":"0","s121-2":"0","s121-3":"0","s121-4":"0","s121-5":"0","s122-1":"75.61191558","s122-2":"40.82824096","s122-3":"22.64305473","s122-4":"57.06568165","s122-5":"77.2460858","s123-1":"0","s123-2":"56582.01766","s123-3":"94844.89188","s123-4":"47180.88362","s123-5":"104749.6997","s124-1":"15.00275745","s124-2":"64135.18108","s124-3":"58371.59769","s124-4":"90773.59143","s124-5":"74780.11279","s126-1":"141.9278915","s126-2":"0","s126-3":"0","s126-4":"436.4912072","s126-5":"119.8527333","s127-1":"51.0304288","s127-2":"80877.2303","s127-3":"66010.79728","s127-4":"87420.86701","s127-5":"108220.0406","s129-1":"0","s129-2":"75348.05474","s129-3":"68512.71204","s129-4":"61259.32108","s129-5":"175236.0051","s130-1":"11.96509946","s130-2":"47098.60723","s130-3":"146255.9387","s130-4":"128086.6463","s130-5":"77787.64965","s131-1":"36.48717417","s131-2":"92407.06977","s131-3":"156176.7569","s131-4":"76648.98782","s131-5":"107938.8002"},{"Metabolite":"f_ixn","s101-1":"0","s101-2":"21916.50393","s101-3":"7570.411862","s101-4":"4926.306114","s101-5":"13211.9376","s102-1":"0","s102-2":"15745.17008","s102-3":"17468.25479","s102-4":"27356.07883","s102-5":"21536.86069","s103-1":"3.898265276","s103-2":"13508.81817","s103-3":"31765.39485","s103-4":"27579.13659","s103-5":"34375.74363","s104-1":"0","s104-2":"0","s104-3":"1075.983909","s104-4":"42.72775966","s104-5":"0","s105-1":"1505.121075","s105-2":"24949.70506","s105-3":"10499.94938","s105-4":"17207.72658","s105-5":"4231.682062","s106-1":"182.5809146","s106-2":"2662.977083","s106-3":"1705.060851","s106-4":"3161.169542","s106-5":"110.5768718","s107-1":"308.7218976","s107-2":"197.6391891","s107-3":"215.2764138","s107-4":"520.6428042","s107-5":"884.9623361","s109-1":"0","s109-2":"0","s109-3":"0","s109-4":"0","s109-5":"0","s110-1":"0","s110-2":"0","s110-3":"0","s110-4":"0","s110-5":"0","s111-1":"10.78258807","s111-2":"29256.07234","s111-3":"36830.03905","s111-4":"27957.02106","s111-5":"29136.13004","s112-1":"0","s112-2":"0","s112-3":"0","s112-4":"0","s112-5":"0","s113-1":"4908.086481","s113-2":"18691.55763","s113-3":"12101.86755","s113-4":"131.9719961","s113-5":"1574.627797","s114-1":"0","s114-2":"0","s114-3":"0","s114-4":"193.078001","s114-5":"0","s115-1":"16.58494003","s115-2":"9908.825176","s115-3":"12791.57849","s115-4":"15731.98468","s115-5":"7878.021491","s116-1":"0","s116-2":"13927.04486","s116-3":"4075.393925","s116-4":"3711.901676","s116-5":"4748.75044","s117-1":"0","s117-2":"0","s117-3":"21.71594079","s117-4":"0","s117-5":"0","s118-1":"25.39961524","s118-2":"0","s118-3":"0","s118-4":"0","s118-5":"0","s119-1":"1062.792485","s119-2":"35.60900026","s119-3":"82.87071095","s119-4":"0","s119-5":"0","s121-1":"0","s121-2":"0","s121-3":"0","s121-4":"0","s121-5":"0","s122-1":"85.79025238","s122-2":"0","s122-3":"69.40555653","s122-4":"252.0253593","s122-5":"14.10383041","s123-1":"0","s123-2":"11570.63002","s123-3":"12598.59006","s123-4":"5649.114074","s123-5":"10963.25966","s124-1":"14.91745737","s124-2":"7652.915868","s124-3":"10339.53428","s124-4":"10872.81421","s124-5":"13232.10249","s126-1":"0","s126-2":"0","s126-3":"0","s126-4":"0","s126-5":"0","s127-1":"0","s127-2":"4048.280113","s127-3":"6176.906049","s127-4":"8786.30631","s127-5":"6610.304715","s129-1":"0","s129-2":"28283.76314","s129-3":"14526.8035","s129-4":"14797.81993","s129-5":"84167.79476","s130-1":"0","s130-2":"9500.435371","s130-3":"48241.11251","s130-4":"55188.82627","s130-5":"24619.77682","s131-1":"47.03367465","s131-2":"8162.414708","s131-3":"32109.70415","s131-4":"24493.08871","s131-5":"9564.978672"},{"Metabolite":"f_6pn","s101-1":"0","s101-2":"127.2135021","s101-3":"66.6468272","s101-4":"63.4374358","s101-5":"40.88685381","s102-1":"0","s102-2":"8.880850313","s102-3":"10.93403171","s102-4":"42.22614926","s102-5":"26.93517561","s103-1":"0","s103-2":"53.82474921","s103-3":"68.03249654","s103-4":"52.80509121","s103-5":"26.20171427","s104-1":"15.26263864","s104-2":"0","s104-3":"12.98430575","s104-4":"0","s104-5":"0","s105-1":"58.39964424","s105-2":"46.45059166","s105-3":"49.1137229","s105-4":"23.05616811","s105-5":"33.91041018","s106-1":"9.591210034","s106-2":"50.58566847","s106-3":"128.089227","s106-4":"66.51872264","s106-5":"0","s107-1":"44.61382994","s107-2":"388.5774568","s107-3":"30.29854961","s107-4":"31.756995","s107-5":"73.87778361","s109-1":"0","s109-2":"0","s109-3":"56.93929295","s109-4":"0","s109-5":"0","s110-1":"0","s110-2":"0","s110-3":"0","s110-4":"0","s110-5":"0","s111-1":"0","s111-2":"39.66965698","s111-3":"879.2717323","s111-4":"27.69330871","s111-5":"133.8224694","s112-1":"0","s112-2":"0","s112-3":"0","s112-4":"0","s112-5":"0","s113-1":"90.91179766","s113-2":"181.8954078","s113-3":"139.3115663","s113-4":"11.30186578","s113-5":"27.68790171","s114-1":"8.103776756","s114-2":"0","s114-3":"0","s114-4":"0","s114-5":"3.646799782","s115-1":"17.13436793","s115-2":"30.09500919","s115-3":"133.8415001","s115-4":"60.21657818","s115-5":"16.32435705","s116-1":"0","s116-2":"41.40723391","s116-3":"37.32253865","s116-4":"33.29256556","s116-5":"68.19708242","s117-1":"0","s117-2":"0","s117-3":"0","s117-4":"0","s117-5":"0","s118-1":"41.78727499","s118-2":"0","s118-3":"0","s118-4":"0","s118-5":"13.38541568","s119-1":"39.97788028","s119-2":"7.357519412","s119-3":"8.881457592","s119-4":"0","s119-5":"0","s121-1":"0","s121-2":"0","s121-3":"0","s121-4":"0","s121-5":"0","s122-1":"31.28193778","s122-2":"0","s122-3":"17.76362988","s122-4":"56.96132712","s122-5":"10.43183654","s123-1":"0","s123-2":"54.42259877","s123-3":"108.8043143","s123-4":"221.0613938","s123-5":"502.2927868","s124-1":"7.470972272","s124-2":"73.31197589","s124-3":"54.73096829","s124-4":"198.4842764","s124-5":"93.58853955","s126-1":"55.38736815","s126-2":"6.447151951","s126-3":"0","s126-4":"0","s126-5":"0","s127-1":"0","s127-2":"189.644779","s127-3":"112.1070594","s127-4":"73.89000543","s127-5":"77.62629677","s129-1":"0","s129-2":"77.81522759","s129-3":"67.97312123","s129-4":"217.0792639","s129-5":"241.9488126","s130-1":"0","s130-2":"12.64490633","s130-3":"30.88948661","s130-4":"45.48925152","s130-5":"37.06944492","s131-1":"4.527590088","s131-2":"37.10547152","s131-3":"38.75963178","s131-4":"4.527590088","s131-5":"25.01287057"},{"Metabolite":"f_8pn","s101-1":"0","s101-2":"10953.18833","s101-3":"10336.43376","s101-4":"1887.952049","s101-5":"2113.538384","s102-1":"0","s102-2":"45.44821582","s102-3":"287.5553684","s102-4":"465.0082802","s102-5":"119.7947688","s103-1":"0","s103-2":"4051.435039","s103-3":"1336.963","s103-4":"2835.469978","s103-5":"1297.425797","s104-1":"45.34674295","s104-2":"0","s104-3":"56.55932915","s104-4":"0","s104-5":"0","s105-1":"80.50435068","s105-2":"93.26736101","s105-3":"80.75269359","s105-4":"149.7991628","s105-5":"16.64612225","s106-1":"22.64262064","s106-2":"301.524119","s106-3":"253.1502171","s106-4":"166.4780576","s106-5":"97.62694331","s107-1":"342.6877335","s107-2":"2342.470152","s107-3":"317.0066098","s107-4":"70.60558988","s107-5":"221.9995177","s109-1":"0","s109-2":"0","s109-3":"69.36320406","s109-4":"0","s109-5":"12.92095205","s110-1":"0","s110-2":"0","s110-3":"0","s110-4":"0","s110-5":"0","s111-1":"0","s111-2":"316.8650245","s111-3":"958.3173176","s111-4":"197.1491565","s111-5":"297.9754478","s112-1":"0","s112-2":"0","s112-3":"0","s112-4":"0","s112-5":"0","s113-1":"268.5309753","s113-2":"2025.216084","s113-3":"220.784127","s113-4":"54.04062419","s113-5":"110.4215352","s114-1":"0","s114-2":"0","s114-3":"0","s114-4":"0","s114-5":"0","s115-1":"21.70656179","s115-2":"352.5507073","s115-3":"692.7996445","s115-4":"248.9706176","s115-5":"208.8702477","s116-1":"0","s116-2":"2691.91815","s116-3":"2321.723335","s116-4":"2312.061864","s116-5":"1384.897753","s117-1":"0","s117-2":"0","s117-3":"0","s117-4":"0","s117-5":"0","s118-1":"49.74746791","s118-2":"0","s118-3":"0","s118-4":"0","s118-5":"0","s119-1":"24.76714048","s119-2":"87.86943653","s119-3":"72.21796215","s119-4":"0","s119-5":"0","s121-1":"0","s121-2":"0","s121-3":"0","s121-4":"0","s121-5":"0","s122-1":"261.7578806","s122-2":"21.71370727","s122-3":"144.5440191","s122-4":"184.8249806","s122-5":"23.25222587","s123-1":"0","s123-2":"1424.661771","s123-3":"1189.624052","s123-4":"548.2029771","s123-5":"1545.816803","s124-1":"40.78064451","s124-2":"1004.558483","s124-3":"1134.873221","s124-4":"1693.323571","s124-5":"978.1618943","s126-1":"367.5606023","s126-2":"0","s126-3":"0","s126-4":"0","s126-5":"0","s127-1":"0","s127-2":"5174.924762","s127-3":"8015.634176","s127-4":"5718.899533","s127-5":"6133.680563","s129-1":"0","s129-2":"1515.134901","s129-3":"459.5341717","s129-4":"5876.885688","s129-5":"8015.166927","s130-1":"0","s130-2":"142.8767259","s130-3":"625.8146194","s130-4":"1022.377161","s130-5":"1324.822134","s131-1":"0","s131-2":"193.9646063","s131-3":"812.3450117","s131-4":"854.1948499","s131-5":"616.9492531"},{"Metabolite":"f_dxn","s101-1":"0","s101-2":"3155.265922","s101-3":"4615.001228","s101-4":"1410.423923","s101-5":"986.0363456","s102-1":"0","s102-2":"481.5114691","s102-3":"982.7753895","s102-4":"1488.185729","s102-5":"600.4985904","s103-1":"0","s103-2":"5864.212548","s103-3":"5337.751187","s103-4":"3050.368461","s103-5":"5217.373886","s104-1":"0","s104-2":"0","s104-3":"0","s104-4":"0","s104-5":"0","s105-1":"47.55313107","s105-2":"3491.056718","s105-3":"2917.586918","s105-4":"2558.096722","s105-5":"3576.237498","s106-1":"32.32176011","s106-2":"144.5941289","s106-3":"27.93187556","s106-4":"115.4847055","s106-5":"0","s107-1":"29.427135","s107-2":"150.8492347","s107-3":"0","s107-4":"0","s107-5":"0","s109-1":"0","s109-2":"0","s109-3":"17.58953386","s109-4":"0","s109-5":"0","s110-1":"0","s110-2":"0","s110-3":"0","s110-4":"0","s110-5":"0","s111-1":"0","s111-2":"2669.992317","s111-3":"3637.061099","s111-4":"1768.51801","s111-5":"2153.52004","s112-1":"0","s112-2":"0","s112-3":"0","s112-4":"0","s112-5":"0","s113-1":"36.28012652","s113-2":"4147.379482","s113-3":"2719.730314","s113-4":"62.26834983","s113-5":"198.1856813","s114-1":"0","s114-2":"0","s114-3":"0","s114-4":"0","s114-5":"0","s115-1":"15.09153901","s115-2":"6296.552136","s115-3":"4973.273981","s115-4":"1875.722924","s115-5":"1892.162379","s116-1":"0","s116-2":"1290.320781","s116-3":"1464.679881","s116-4":"744.4813363","s116-5":"1281.966049","s117-1":"0","s117-2":"0","s117-3":"0","s117-4":"0","s117-5":"0","s118-1":"0","s118-2":"0","s118-3":"0","s118-4":"0","s118-5":"0","s119-1":"14.56729081","s119-2":"0","s119-3":"0","s119-4":"0","s119-5":"0","s121-1":"0","s121-2":"0","s121-3":"0","s121-4":"0","s121-5":"0","s122-1":"16.84946927","s122-2":"0","s122-3":"0","s122-4":"0","s122-5":"0","s123-1":"0","s123-2":"2786.65145","s123-3":"3294.284324","s123-4":"1756.087257","s123-5":"4070.178358","s124-1":"0","s124-2":"844.2781982","s124-3":"959.9089755","s124-4":"1821.551604","s124-5":"1828.488276","s126-1":"40.44034494","s126-2":"0","s126-3":"0","s126-4":"0","s126-5":"0","s127-1":"0","s127-2":"901.8663587","s127-3":"1014.163652","s127-4":"667.9234501","s127-5":"994.2973156","s129-1":"0","s129-2":"1245.791409","s129-3":"723.0590042","s129-4":"1808.503843","s129-5":"3199.383761","s130-1":"0","s130-2":"687.165739","s130-3":"1868.909648","s130-4":"1926.44005","s130-5":"3271.449428","s131-1":"0","s131-2":"1889.119272","s131-3":"2575.722561","s131-4":"2217.736453","s131-5":"3019.063709"},{"Metabolite":"f_ddxn","s101-1":"0","s101-2":"2514.597166","s101-3":"1202.200715","s101-4":"241.4667697","s101-5":"599.8848632","s102-1":"8.828073347","s102-2":"5.473240332","s102-3":"54.62504937","s102-4":"62.26740272","s102-5":"31.7911995","s103-1":"8.226047041","s103-2":"624.586494","s103-3":"206.4828952","s103-4":"252.2325495","s103-5":"125.3836162","s104-1":"28.6726582","s104-2":"0","s104-3":"25.65036216","s104-4":"0","s104-5":"23.5959032","s105-1":"107.1840485","s105-2":"55.20422198","s105-3":"63.83275969","s105-4":"34.43600001","s105-5":"12.65054243","s106-1":"9.948509956","s106-2":"101.0832729","s106-3":"147.1530644","s106-4":"133.1659571","s106-5":"41.25500562","s107-1":"63.81300162","s107-2":"645.8205861","s107-3":"59.46267342","s107-4":"40.65422304","s107-5":"104.1087641","s109-1":"0","s109-2":"0","s109-3":"57.57929312","s109-4":"11.60052921","s109-5":"7.384175823","s110-1":"15.9142433","s110-2":"0","s110-3":"0","s110-4":"0","s110-5":"13.10166799","s111-1":"0","s111-2":"91.08098782","s111-3":"1237.553442","s111-4":"38.61249089","s111-5":"119.6192773","s112-1":"0","s112-2":"0","s112-3":"0","s112-4":"0","s112-5":"7.229390812","s113-1":"72.15127316","s113-2":"197.4520681","s113-3":"60.68714356","s113-4":"16.59101285","s113-5":"26.0579016","s114-1":"5.912252825","s114-2":"0","s114-3":"0","s114-4":"0","s114-5":"0","s115-1":"20.95257254","s115-2":"113.5632609","s115-3":"299.55783","s115-4":"86.68069763","s115-5":"40.23296064","s116-1":"5.442884218","s116-2":"372.2667542","s116-3":"286.9124856","s116-4":"165.1320672","s116-5":"146.5539403","s117-1":"0","s117-2":"0","s117-3":"0","s117-4":"0","s117-5":"0","s118-1":"50.87264171","s118-2":"0","s118-3":"0","s118-4":"0","s118-5":"20.99349995","s119-1":"9.559769795","s119-2":"0","s119-3":"14.9882951","s119-4":"0","s119-5":"0","s121-1":"0","s121-2":"0","s121-3":"0","s121-4":"0","s121-5":"0","s122-1":"184.1551695","s122-2":"12.25246146","s122-3":"106.9218829","s122-4":"126.3877271","s122-5":"9.201614939","s123-1":"12.20895213","s123-2":"835.7072228","s123-3":"637.060948","s123-4":"85.20498521","s123-5":"1008.000058","s124-1":"10.83398602","s124-2":"282.7119041","s124-3":"438.7220102","s124-4":"558.27833","s124-5":"268.2516008","s126-1":"151.4599761","s126-2":"9.966568727","s126-3":"0","s126-4":"0","s126-5":"0","s127-1":"0","s127-2":"951.6612103","s127-3":"1461.675426","s127-4":"644.9265755","s127-5":"853.1538528","s129-1":"21.67518022","s129-2":"578.1196505","s129-3":"284.0453273","s129-4":"1158.6667","s129-5":"2614.957415","s130-1":"0","s130-2":"25.59563909","s130-3":"36.09777111","s130-4":"96.34199739","s130-5":"49.33342938","s131-1":"7.068759964","s131-2":"82.0135749","s131-3":"131.6798029","s131-4":"117.0711175","s131-5":"134.3178445"}],
+
+"Metabolites":[{"Metabolite":"f_xn","Full_name":"xanthohumol","PubChem ID":"639665"},{"Metabolite":"f_ixn","Full_name":"isoxanthohumol","PubChem ID":"513197"},{"Metabolite":"f_6pn","Full_name":"6-prenylnaringenin","PubChem ID":"155094"},{"Metabolite":"f_8pn","Full_name":"8-prenylnaringenin","PubChem ID":"480764 "},{"Metabolite":"f_dxn","Full_name":"alpha,beta-dihydroxanthohumol","PubChem ID":"10450920"},{"Metabolite":"f_ddxn","Full_name":"O-desmethyl-dihydroxanthohumol","PubChem ID":""}]
+}
+
+}
+

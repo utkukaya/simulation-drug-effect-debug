@@ -1,0 +1,1224 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003654","ANALYSIS_ID":"AN006004","PROJECT_ID":"PR002264","VERSION":"1","CREATED_ON":"January 8, 2025, 2:07 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Identifying the lipidomic signature from human blood reveals human sex.","PROJECT_SUMMARY":"We used paper spray ionization mass spectrometry (PSI-MS) to develop a rapid reagent-free blood test for human sex identification by analyzing sex-discriminatory lipid profiles from 200 dried blood spot (DBS) samples comprising 100 males and 100 females. Following an in-house Python-based peak-picking program, we could identify 664 prominent peaks (m/z values) from the TIC (Total Ion Current) normalized positive ion mode PSI-MS dataset comprised of all DBS samples on paper. We performed a supervised machine learning analysis on all detected lipid signals to identify sex biomarkers within the dataset. This study revealed significant differences in the level of specific sphingomyelin and phospholipid species between male and female DBS samples.","INSTITUTE":"Indian Institute of Science Education and Research Tirupati","DEPARTMENT":"Chemistry","LABORATORY":"SBlab","LAST_NAME":"Mondal","FIRST_NAME":"Supratim","ADDRESS":"Venkatagiri Road, Yerpedu Mandal, Tirupati, Andhra Pradesh - 517619, India","EMAIL":"supratimmondal@students.iisertirupati.ac.in","PHONE":"9051034727"},
+
+"STUDY":{"STUDY_TITLE":"Rapid and Reagent-free Analysis of Dried Blood Spot by Paper Spray Mass Spectrometry Reveals Sex: Implications in Forensic Investigations.","STUDY_SUMMARY":"Identifying sex from an unknown dried blood spot (DBS), especially when the corpse remains undiscovered, often provides valuable evidence in forensic casework. While DNA-based sex determination is a reliable method in forensic settings, it requires ex-pensive reagents and is time-consuming. To develop a rapid reagent-free blood test for sex, we employed paper spray ionization mass spectrometry (PSI-MS) to capture sex-discriminatory lipid profiles from 200 DBS samples comprising 100 males and 100 females. We conducted a supervised machine learning (ML) analysis on all detected lipid signals to hunt biomarkers of sex within the dataset. This analysis unveiled significant differences in specific sphingomyelin and phospholipid species levels between male and female DBS samples. Using the parsimonious set of 60 lipid signals, we constructed a classifier that achieved 100% overall accuracy in predicting sex from DBS on paper. Additionally, we assessed three-day-old air-exposed DBS on glass and granite surfaces, simulating the typical blood samples available for forensic investigations. Consequently, we achieved ~92% overall sex prediction accuracy from the holdout test dataset of DBS on glass and granite surfaces. As a highly sensitive detection tool, PSI-MS combined with ML has the potential to revolutionize forensic methods by rapidly analyzing blood molecules encoding personal information.","INSTITUTE":"Indian Institute of Science Education and Research Tirupati","DEPARTMENT":"Chemistry","LABORATORY":"SBlab","LAST_NAME":"Mondal","FIRST_NAME":"Supratim","ADDRESS":"Venkatagiri Road, Yerpedu Mandal, Tirupati, Andhra Pradesh - 517619, India","EMAIL":"supratimmondal@students.iisertirupati.ac.in","PHONE":"9051034727","TOTAL_SUBJECTS":"200","NUM_MALES":"100","NUM_FEMALES":"100"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","GENDER":"Male and female"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"H1",
+"Sample ID":"HF1",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF1.mzML"}
+},
+{
+"Subject ID":"H2",
+"Sample ID":"HF2",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF2.mzML"}
+},
+{
+"Subject ID":"H3",
+"Sample ID":"HF3",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF3.mzML"}
+},
+{
+"Subject ID":"H4",
+"Sample ID":"HF4",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF4.mzML"}
+},
+{
+"Subject ID":"H5",
+"Sample ID":"HF5",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF5.mzML"}
+},
+{
+"Subject ID":"H6",
+"Sample ID":"HF6",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF6.mzML"}
+},
+{
+"Subject ID":"H7",
+"Sample ID":"HF7",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF7.mzML"}
+},
+{
+"Subject ID":"H8",
+"Sample ID":"HF8",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF8.mzML"}
+},
+{
+"Subject ID":"H9",
+"Sample ID":"HF9",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF9.mzML"}
+},
+{
+"Subject ID":"H10",
+"Sample ID":"HF10",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF10.mzML"}
+},
+{
+"Subject ID":"H11",
+"Sample ID":"HF11",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF11.mzML"}
+},
+{
+"Subject ID":"H12",
+"Sample ID":"HF12",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF12.mzML"}
+},
+{
+"Subject ID":"H13",
+"Sample ID":"HF13",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF13.mzML"}
+},
+{
+"Subject ID":"H14",
+"Sample ID":"HF14",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF14.mzML"}
+},
+{
+"Subject ID":"H15",
+"Sample ID":"HF15",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF15.mzML"}
+},
+{
+"Subject ID":"H16",
+"Sample ID":"HF16",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF16.mzML"}
+},
+{
+"Subject ID":"H17",
+"Sample ID":"HF17",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF17.mzML"}
+},
+{
+"Subject ID":"H18",
+"Sample ID":"HF18",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF18.mzML"}
+},
+{
+"Subject ID":"H19",
+"Sample ID":"HF19",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF19.mzML"}
+},
+{
+"Subject ID":"H20",
+"Sample ID":"HF20",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF20.mzML"}
+},
+{
+"Subject ID":"H21",
+"Sample ID":"HF21",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF21.mzML"}
+},
+{
+"Subject ID":"H22",
+"Sample ID":"HF22",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF22.mzML"}
+},
+{
+"Subject ID":"H23",
+"Sample ID":"HF23",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF23.mzML"}
+},
+{
+"Subject ID":"H24",
+"Sample ID":"HF24",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF24.mzML"}
+},
+{
+"Subject ID":"H25",
+"Sample ID":"HF25",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF25.mzML"}
+},
+{
+"Subject ID":"H26",
+"Sample ID":"HF26",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF26.mzML"}
+},
+{
+"Subject ID":"H27",
+"Sample ID":"HF27",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF27.mzML"}
+},
+{
+"Subject ID":"H28",
+"Sample ID":"HF28",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF28.mzML"}
+},
+{
+"Subject ID":"H29",
+"Sample ID":"HF29",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF29.mzML"}
+},
+{
+"Subject ID":"H30",
+"Sample ID":"HF30",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF30.mzML"}
+},
+{
+"Subject ID":"H31",
+"Sample ID":"HF31",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF31.mzML"}
+},
+{
+"Subject ID":"H32",
+"Sample ID":"HF32",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF32.mzML"}
+},
+{
+"Subject ID":"H33",
+"Sample ID":"HF33",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF33.mzML"}
+},
+{
+"Subject ID":"H34",
+"Sample ID":"HF34",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF34.mzML"}
+},
+{
+"Subject ID":"H35",
+"Sample ID":"HF35",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF35.mzML"}
+},
+{
+"Subject ID":"H36",
+"Sample ID":"HF36",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF36.mzML"}
+},
+{
+"Subject ID":"H37",
+"Sample ID":"HF37",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF37.mzML"}
+},
+{
+"Subject ID":"H38",
+"Sample ID":"HF38",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF38.mzML"}
+},
+{
+"Subject ID":"H39",
+"Sample ID":"HF39",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF39.mzML"}
+},
+{
+"Subject ID":"H40",
+"Sample ID":"HF40",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF40.mzML"}
+},
+{
+"Subject ID":"H41",
+"Sample ID":"HF41",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF41.mzML"}
+},
+{
+"Subject ID":"H42",
+"Sample ID":"HF42",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF42.mzML"}
+},
+{
+"Subject ID":"H43",
+"Sample ID":"HF43",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF43.mzML"}
+},
+{
+"Subject ID":"H44",
+"Sample ID":"HF44",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF44.mzML"}
+},
+{
+"Subject ID":"H45",
+"Sample ID":"HF45",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF45.mzML"}
+},
+{
+"Subject ID":"H46",
+"Sample ID":"HF46",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF46.mzML"}
+},
+{
+"Subject ID":"H47",
+"Sample ID":"HF47",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF47.mzML"}
+},
+{
+"Subject ID":"H48",
+"Sample ID":"HF48",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF48.mzML"}
+},
+{
+"Subject ID":"H49",
+"Sample ID":"HF49",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF49.mzML"}
+},
+{
+"Subject ID":"H50",
+"Sample ID":"HF50",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF50.mzML"}
+},
+{
+"Subject ID":"H51",
+"Sample ID":"HF51",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF51.mzML"}
+},
+{
+"Subject ID":"H52",
+"Sample ID":"HF52",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF52.mzML"}
+},
+{
+"Subject ID":"H53",
+"Sample ID":"HF53",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF53.mzML"}
+},
+{
+"Subject ID":"H54",
+"Sample ID":"HF54",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF54.mzML"}
+},
+{
+"Subject ID":"H55",
+"Sample ID":"HF55",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF55.mzML"}
+},
+{
+"Subject ID":"H56",
+"Sample ID":"HF56",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF56.mzML"}
+},
+{
+"Subject ID":"H57",
+"Sample ID":"HF57",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF57.mzML"}
+},
+{
+"Subject ID":"H58",
+"Sample ID":"HF58",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF58.mzML"}
+},
+{
+"Subject ID":"H59",
+"Sample ID":"HF59",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF59.mzML"}
+},
+{
+"Subject ID":"H60",
+"Sample ID":"HF60",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF60.mzML"}
+},
+{
+"Subject ID":"H61",
+"Sample ID":"HF61",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF61.mzML"}
+},
+{
+"Subject ID":"H62",
+"Sample ID":"HF62",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF62.mzML"}
+},
+{
+"Subject ID":"H63",
+"Sample ID":"HF63",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF63.mzML"}
+},
+{
+"Subject ID":"H64",
+"Sample ID":"HF64",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF64.mzML"}
+},
+{
+"Subject ID":"H65",
+"Sample ID":"HF65",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF65.mzML"}
+},
+{
+"Subject ID":"H66",
+"Sample ID":"HF66",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF66.mzML"}
+},
+{
+"Subject ID":"H67",
+"Sample ID":"HF67",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF67.mzML"}
+},
+{
+"Subject ID":"H68",
+"Sample ID":"HF68",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF68.mzML"}
+},
+{
+"Subject ID":"H69",
+"Sample ID":"HF69",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF69.mzML"}
+},
+{
+"Subject ID":"H70",
+"Sample ID":"HF70",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF70.mzML"}
+},
+{
+"Subject ID":"H71",
+"Sample ID":"HF71_glass",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF71_glass.mzML"}
+},
+{
+"Subject ID":"H72",
+"Sample ID":"HF72_glass",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF72_glass.mzML"}
+},
+{
+"Subject ID":"H73",
+"Sample ID":"HF73_glass",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF73_glass.mzML"}
+},
+{
+"Subject ID":"H74",
+"Sample ID":"HF74_glass",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF74_glass.mzML"}
+},
+{
+"Subject ID":"H75",
+"Sample ID":"HF75_glass",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF75_glass.mzML"}
+},
+{
+"Subject ID":"H76",
+"Sample ID":"HF76_glass",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF76_glass.mzML"}
+},
+{
+"Subject ID":"H77",
+"Sample ID":"HF77_glass",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF77_glass.mzML"}
+},
+{
+"Subject ID":"H78",
+"Sample ID":"HF78_glass",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF78_glass.mzML"}
+},
+{
+"Subject ID":"H79",
+"Sample ID":"HF79_glass",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF79_glass.mzML"}
+},
+{
+"Subject ID":"H80",
+"Sample ID":"HF80_glass",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF80_glass.mzML"}
+},
+{
+"Subject ID":"H81",
+"Sample ID":"HF81_glass",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF81_glass.mzML"}
+},
+{
+"Subject ID":"H82",
+"Sample ID":"HF82_glass",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF82_glass.mzML"}
+},
+{
+"Subject ID":"H83",
+"Sample ID":"HF83_glass",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF83_glass.mzML"}
+},
+{
+"Subject ID":"H84",
+"Sample ID":"HF84_glass",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF84_glass.mzML"}
+},
+{
+"Subject ID":"H85",
+"Sample ID":"HF85_glass",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF85_glass.mzML"}
+},
+{
+"Subject ID":"H86",
+"Sample ID":"HF86_granite",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF86_granite.mzML"}
+},
+{
+"Subject ID":"H87",
+"Sample ID":"HF87_granite",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF87_granite.mzML"}
+},
+{
+"Subject ID":"H88",
+"Sample ID":"HF88_granite",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF88_granite.mzML"}
+},
+{
+"Subject ID":"H89",
+"Sample ID":"HF89_granite",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF89_granite.mzML"}
+},
+{
+"Subject ID":"H90",
+"Sample ID":"HF90_granite",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF90_granite.mzML"}
+},
+{
+"Subject ID":"H91",
+"Sample ID":"HF91_granite",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF91_granite.mzML"}
+},
+{
+"Subject ID":"H92",
+"Sample ID":"HF92_granite",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF92_granite.mzML"}
+},
+{
+"Subject ID":"H93",
+"Sample ID":"HF93_granite",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF93_granite.mzML"}
+},
+{
+"Subject ID":"H94",
+"Sample ID":"HF94_granite",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF94_granite.mzML"}
+},
+{
+"Subject ID":"H95",
+"Sample ID":"HF95_granite",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF95_granite.mzML"}
+},
+{
+"Subject ID":"H96",
+"Sample ID":"HF96_granite",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF96_granite.mzML"}
+},
+{
+"Subject ID":"H97",
+"Sample ID":"HF97_granite",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF97_granite.mzML"}
+},
+{
+"Subject ID":"H98",
+"Sample ID":"HF98_granite",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF98_granite.mzML"}
+},
+{
+"Subject ID":"H99",
+"Sample ID":"HF99_granite",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF99_granite.mzML"}
+},
+{
+"Subject ID":"H100",
+"Sample ID":"HF100_granite",
+"Factors":{"Sample source":"Blood","Sex":"Female"},
+"Additional sample data":{"RAW_FILE_NAME":"HF100_granite.mzML"}
+},
+{
+"Subject ID":"H101",
+"Sample ID":"HM1",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM1.mzML"}
+},
+{
+"Subject ID":"H102",
+"Sample ID":"HM2",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM2.mzML"}
+},
+{
+"Subject ID":"H103",
+"Sample ID":"HM3",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM3.mzML"}
+},
+{
+"Subject ID":"H104",
+"Sample ID":"HM4",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM4.mzML"}
+},
+{
+"Subject ID":"H105",
+"Sample ID":"HM5",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM5.mzML"}
+},
+{
+"Subject ID":"H106",
+"Sample ID":"HM6",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM6.mzML"}
+},
+{
+"Subject ID":"H107",
+"Sample ID":"HM7",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM7.mzML"}
+},
+{
+"Subject ID":"H108",
+"Sample ID":"HM8",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM8.mzML"}
+},
+{
+"Subject ID":"H109",
+"Sample ID":"HM9",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM9.mzML"}
+},
+{
+"Subject ID":"H110",
+"Sample ID":"HM10",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM10.mzML"}
+},
+{
+"Subject ID":"H111",
+"Sample ID":"HM11",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM11.mzML"}
+},
+{
+"Subject ID":"H112",
+"Sample ID":"HM12",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM12.mzML"}
+},
+{
+"Subject ID":"H113",
+"Sample ID":"HM13",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM13.mzML"}
+},
+{
+"Subject ID":"H114",
+"Sample ID":"HM14",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM14.mzML"}
+},
+{
+"Subject ID":"H115",
+"Sample ID":"HM15",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM15.mzML"}
+},
+{
+"Subject ID":"H116",
+"Sample ID":"HM16",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM16.mzML"}
+},
+{
+"Subject ID":"H117",
+"Sample ID":"HM17",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM17.mzML"}
+},
+{
+"Subject ID":"H118",
+"Sample ID":"HM18",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM18.mzML"}
+},
+{
+"Subject ID":"H119",
+"Sample ID":"HM19",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM19.mzML"}
+},
+{
+"Subject ID":"H120",
+"Sample ID":"HM20",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM20.mzML"}
+},
+{
+"Subject ID":"H121",
+"Sample ID":"HM21",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM21.mzML"}
+},
+{
+"Subject ID":"H122",
+"Sample ID":"HM22",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM22.mzML"}
+},
+{
+"Subject ID":"H123",
+"Sample ID":"HM23",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM23.mzML"}
+},
+{
+"Subject ID":"H124",
+"Sample ID":"HM24",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM24.mzML"}
+},
+{
+"Subject ID":"H125",
+"Sample ID":"HM25",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM25.mzML"}
+},
+{
+"Subject ID":"H126",
+"Sample ID":"HM26",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM26.mzML"}
+},
+{
+"Subject ID":"H127",
+"Sample ID":"HM27",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM27.mzML"}
+},
+{
+"Subject ID":"H128",
+"Sample ID":"HM28",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM28.mzML"}
+},
+{
+"Subject ID":"H129",
+"Sample ID":"HM29",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM29.mzML"}
+},
+{
+"Subject ID":"H130",
+"Sample ID":"HM30",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM30.mzML"}
+},
+{
+"Subject ID":"H131",
+"Sample ID":"HM31",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM31.mzML"}
+},
+{
+"Subject ID":"H132",
+"Sample ID":"HM32",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM32.mzML"}
+},
+{
+"Subject ID":"H133",
+"Sample ID":"HM33",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM33.mzML"}
+},
+{
+"Subject ID":"H134",
+"Sample ID":"HM34",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM34.mzML"}
+},
+{
+"Subject ID":"H135",
+"Sample ID":"HM35",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM35.mzML"}
+},
+{
+"Subject ID":"H136",
+"Sample ID":"HM36",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM36.mzML"}
+},
+{
+"Subject ID":"H137",
+"Sample ID":"HM37",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM37.mzML"}
+},
+{
+"Subject ID":"H138",
+"Sample ID":"HM38",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM38.mzML"}
+},
+{
+"Subject ID":"H139",
+"Sample ID":"HM39",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM39.mzML"}
+},
+{
+"Subject ID":"H140",
+"Sample ID":"HM40",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM40.mzML"}
+},
+{
+"Subject ID":"H141",
+"Sample ID":"HM41",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM41.mzML"}
+},
+{
+"Subject ID":"H142",
+"Sample ID":"HM42",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM42.mzML"}
+},
+{
+"Subject ID":"H143",
+"Sample ID":"HM43",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM43.mzML"}
+},
+{
+"Subject ID":"H144",
+"Sample ID":"HM44",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM44.mzML"}
+},
+{
+"Subject ID":"H145",
+"Sample ID":"HM45",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM45.mzML"}
+},
+{
+"Subject ID":"H146",
+"Sample ID":"HM46",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM46.mzML"}
+},
+{
+"Subject ID":"H147",
+"Sample ID":"HM47",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM47.mzML"}
+},
+{
+"Subject ID":"H148",
+"Sample ID":"HM48",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM48.mzML"}
+},
+{
+"Subject ID":"H149",
+"Sample ID":"HM49",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM49.mzML"}
+},
+{
+"Subject ID":"H150",
+"Sample ID":"HM50",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM50.mzML"}
+},
+{
+"Subject ID":"H151",
+"Sample ID":"HM51",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM51.mzML"}
+},
+{
+"Subject ID":"H152",
+"Sample ID":"HM52",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM52.mzML"}
+},
+{
+"Subject ID":"H153",
+"Sample ID":"HM53",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM53.mzML"}
+},
+{
+"Subject ID":"H154",
+"Sample ID":"HM54",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM54.mzML"}
+},
+{
+"Subject ID":"H155",
+"Sample ID":"HM55",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM55.mzML"}
+},
+{
+"Subject ID":"H156",
+"Sample ID":"HM56",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM56.mzML"}
+},
+{
+"Subject ID":"H157",
+"Sample ID":"HM57",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM57.mzML"}
+},
+{
+"Subject ID":"H158",
+"Sample ID":"HM58",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM58.mzML"}
+},
+{
+"Subject ID":"H159",
+"Sample ID":"HM59",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM59.mzML"}
+},
+{
+"Subject ID":"H160",
+"Sample ID":"HM60",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM60.mzML"}
+},
+{
+"Subject ID":"H161",
+"Sample ID":"HM61",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM61.mzML"}
+},
+{
+"Subject ID":"H162",
+"Sample ID":"HM62",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM62.mzML"}
+},
+{
+"Subject ID":"H163",
+"Sample ID":"HM63",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM63.mzML"}
+},
+{
+"Subject ID":"H164",
+"Sample ID":"HM64",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM64.mzML"}
+},
+{
+"Subject ID":"H165",
+"Sample ID":"HM65",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM65.mzML"}
+},
+{
+"Subject ID":"H166",
+"Sample ID":"HM66",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM66.mzML"}
+},
+{
+"Subject ID":"H167",
+"Sample ID":"HM67",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM67.mzML"}
+},
+{
+"Subject ID":"H168",
+"Sample ID":"HM68",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM68.mzML"}
+},
+{
+"Subject ID":"H169",
+"Sample ID":"HM69",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM69.mzML"}
+},
+{
+"Subject ID":"H170",
+"Sample ID":"HM70",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM70.mzML"}
+},
+{
+"Subject ID":"H171",
+"Sample ID":"HM71_glass",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM71_glass.mzML"}
+},
+{
+"Subject ID":"H172",
+"Sample ID":"HM72_glass",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM72_glass.mzML"}
+},
+{
+"Subject ID":"H173",
+"Sample ID":"HM73_glass",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM73_glass.mzML"}
+},
+{
+"Subject ID":"H174",
+"Sample ID":"HM74_glass",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM74_glass.mzML"}
+},
+{
+"Subject ID":"H175",
+"Sample ID":"HM75_glass",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM75_glass.mzML"}
+},
+{
+"Subject ID":"H176",
+"Sample ID":"HM76_glass",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM76_glass.mzML"}
+},
+{
+"Subject ID":"H177",
+"Sample ID":"HM77_glass",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM77_glass.mzML"}
+},
+{
+"Subject ID":"H178",
+"Sample ID":"HM78_glass",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM78_glass.mzML"}
+},
+{
+"Subject ID":"H179",
+"Sample ID":"HM79_glass",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM79_glass.mzML"}
+},
+{
+"Subject ID":"H180",
+"Sample ID":"HM80_glass",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM80_glass.mzML"}
+},
+{
+"Subject ID":"H181",
+"Sample ID":"HM81_glass",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM81_glass.mzML"}
+},
+{
+"Subject ID":"H182",
+"Sample ID":"HM82_glass",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM82_glass.mzML"}
+},
+{
+"Subject ID":"H183",
+"Sample ID":"HM83_glass",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM83_glass.mzML"}
+},
+{
+"Subject ID":"H184",
+"Sample ID":"HM84_glass",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM84_glass.mzML"}
+},
+{
+"Subject ID":"H185",
+"Sample ID":"HM85_glass",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM85_glass.mzML"}
+},
+{
+"Subject ID":"H186",
+"Sample ID":"HM86_granite",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM86_granite.mzML"}
+},
+{
+"Subject ID":"H187",
+"Sample ID":"HM87_granite",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM87_granite.mzML"}
+},
+{
+"Subject ID":"H188",
+"Sample ID":"HM88_granite",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM88_granite.mzML"}
+},
+{
+"Subject ID":"H189",
+"Sample ID":"HM89_granite",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM89_granite.mzML"}
+},
+{
+"Subject ID":"H190",
+"Sample ID":"HM90_granite",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM90_granite.mzML"}
+},
+{
+"Subject ID":"H191",
+"Sample ID":"HM91_granite",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM91_granite.mzML"}
+},
+{
+"Subject ID":"H192",
+"Sample ID":"HM92_granite",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM92_granite.mzML"}
+},
+{
+"Subject ID":"H193",
+"Sample ID":"HM93_granite",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM93_granite.mzML"}
+},
+{
+"Subject ID":"H194",
+"Sample ID":"HM94_granite",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM94_granite.mzML"}
+},
+{
+"Subject ID":"H195",
+"Sample ID":"HM95_granite",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM95_granite.mzML"}
+},
+{
+"Subject ID":"H196",
+"Sample ID":"HM96_granite",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM96_granite.mzML"}
+},
+{
+"Subject ID":"H197",
+"Sample ID":"HM97_granite",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM97_granite.mzML"}
+},
+{
+"Subject ID":"H198",
+"Sample ID":"HM98_granite",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM98_granite.mzML"}
+},
+{
+"Subject ID":"H199",
+"Sample ID":"HM99_granite",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM99_granite.mzML"}
+},
+{
+"Subject ID":"H200",
+"Sample ID":"HM100_granite",
+"Factors":{"Sample source":"Blood","Sex":"Male"},
+"Additional sample data":{"RAW_FILE_NAME":"HM100_granite.mzML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"We have collected finger-pricked blood from 200 volunteers (human participants) following the approval of the Human Ethics Committee and Institution Review Board (IRB). The left index fingers of all volunteers (human participants) were cleaned with the hand-rubbing alcoholic solution and dried in air for one minute prior to the blood collection. The finger was pricked using a commercially available lancing device pen with sterile disposable lancet needles. The freshly come-out fingerprick blood was immediately spotted on the previously incised triangular (isosceles with 10 mm in height and 5 mm in the base) Whatman filter paper (grade 1) and kept for drying in the open air for 5 min followed by preserving in a tightly sealed container at 4 oC. Thus, 140 human dried blood spot (DBS) samples were collected directly on the paper. Analogously, another set of blood spots was collected from 60 volunteers (30 males and 30 females) on two other solid surfaces, such as glass and granite, which were then kept for drying in the open air and at room temperature for three days before extracting for MS study.","SAMPLE_TYPE":"Blood (whole)","COLLECTION_METHOD":"Dried blood spot from finger prick blood drop","STORAGE_CONDITIONS":"4℃"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"No further post-sampling treatment was performed with the dried blood spot (DBS) samples. The collected DBS were directly sprayed toward the MS inlet capillary following the paper spray ionization technique."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"No further steps of sample pre-treatment/preparation were followed for the dried blood spot (DBS) collected on the paper sample. However, the DBS collected from other solid surfaces (e.g. glass or granite) encounters another step of the sample preparation. Such DBS samples were extracted in approximately 200 µL of methanol (MeOH) containing 0.1% formic acid (HCOOH) solution using a pipette. In this extraction process, the above methanolic solvent was dispensed onto the dried blood spot. The spot was then allowed to swell for a couple of minutes. After that, the liquid above the spot was repeatedly pipetted in and out multiple times (at least five times) to extract the blood lipids/metabolites in methanol while keeping blood cells insoluble. Thus, the ex-tracted methanolic solutions from individual blood samples were collected in microcentrifuge tubes for aliquoting (15 µL) on the triangular Whatman filter papers followed by PSI-MS analysis.","PROCESSING_STORAGE_CONDITIONS":"4℃","EXTRACT_STORAGE":"4℃"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"None (Direct infusion)","INSTRUMENT_NAME":"none","COLUMN_NAME":"none","SOLVENT_A":"none","SOLVENT_B":"none","FLOW_GRADIENT":"none","FLOW_RATE":"none","COLUMN_TEMPERATURE":"none"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","LABORATORY_NAME":"SBlab","OPERATOR_NAME":"Supratim Mondal"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Orbitrap Elite Hybrid Ion Trap-Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"PSI","ION_MODE":"POSITIVE","MS_COMMENTS":"All the dried blood spot (DBS) samples were considered for paper spray ionization mass spectrometry (PSI-MS) scanning under positive ion mode. The MS data were extracted from each .raw file by averaging the scans over a time of 1-minute data recording. All mass spectral data were subjected to the total ion current (TIC) and mean normalization method to surpass any random effect that could influence the data and make samples comparable. Since there was no noticeable spectral difference between the average spectra (across all samples) resulting from TIC and mean normalized data in each group (data not shown), we opted to consider the TIC normalized (a widely used normalization method) data only for further data processing and analysis. In total, we collected 200 MS data from different samples. In the initial phase, 140 TIC-normalized PSI-MS data obtained from direct DBS on paper (70 male and 70 female candidates) were divided randomly into two sets using random stratified sampling. The first set (Set-I) comprised 112 samples (56 males and 56 females). Set-I data were used to pinpoint the most prominent signals (peaks) in the MS dataset and determine the most important features (peaks) for building the machine learning (ML) model. The second set (Set-II) consists of the remaining 28 samples (14 males and 14 females), which were separated and kept as a holdout test set to evaluate the performances of the final machine learning models at a later stage. In the second phase, 60 TIC-normalized PSI-MS data (30 males and 30 females) obtained from dried blood on other solid surfaces (glass and granite) were included to develop another ML classifier. Following the similar stratified sampling scheme used for the DBS on paper samples, these samples were randomly partitioned into two sets. At first, 48 samples (24 male and 24 female) were sorted following stratified sampling and referred to as Set-III. The remaining 12 samples (6 males and 6 females) were considered for another holdout test set and labeled as Set-IV. Thus, another ML model was built using the Set-I and Set-III samples, considering the previously identified features from Set-I and Set-II. The performance of this model was then evaluated using the Set-II and Set-IV samples as holdout test sets. Peak picking Each TIC normalized mass spectrum comprised hundreds to thousands of ion signals within the m/z range of 150-1000. However, most of these signals appeared to have very low intensity and were considered noise signals. Thus, we employed an in-house Python program to remove noises and find the most prominent peaks in the MS dataset, as described below. At first, the entire m/z range (150 to 1000) for each MS data in Set-I was divided into equidistant bins (Δm/z) of width 0.05 m/z. The signal with the highest intensity in each bin was located, and the corresponding m/z values were stored. Then, the most probable position (m/z value) of the most intense signal inside a bin for all MS spectra in Set-I was determined using the following ways: Only those MS samples for a bin were considered for which the maximum intensities were higher than a cutoff value. This cutoff value in a bin was defined as the average value of the median and the mean of the maximum height (intensity value) for that particular bin across all the samples in Set-I. In the next step, the most prominent peak positions were obtained from the distribution of the positions (m/z values) of the maximum intensities in each bin from those MS samples satisfying the abovementioned criteria. However, in some cases, more than one peak was found to be present in a single bin. In that case, the second peak was only considered if the distribution height for the second peak was at least 60% of the most prominent peak. Two peaks found within the 0.02 m/z range were considered to be a single peak, and its position was recalculated as the mean of the peak positions within the 0.02 m/z interval. This resulted in a large number of peak positions (11,000). However, most of the peak positions (m/z) appeared as noises and had very low signal intensities. Those m/z values were removed from the list of prominent peaks following the procedure described below. The maximum intensities for the selected peak positions (11,000) were determined within the ±0.01 m/z for all MS samples in Set-I. A given peak position was considered to be a prominent peak if, at least for five spectra in Set-I, the maximum intensities of that specific peak were higher than 5⨉10-5 (baseline). This constraint reduced the number of prominent peaks to 1753. These 1753 peaks were further examined by plotting all Set-I spectra for each prominent peak, for some of the broad peaks that were assigned more than once in consecutive two or three bins were corrected. The baseline was too high for some peaks to be comparable with the selected peak. Those peaks were excluded, and finally, only 664 peaks were chosen as the most prominent peaks in the Set-I dataset. Feature selection The discriminatory peaks are those features (peaks) that can be used to classify a sample belonging to a particular cohort. Maximum intensities for the selected 664 peaks across all Set-I samples were determined within the ±Δx m/z. As the width of the ion signals increases with the increase of m/z value, Δx was expressed as a function of m/z (x), which linearly increases from 0.005 at 150 m/z to 0.02 at 1000 m/z and written as Δx(x) =0.005 + 0.015 * (x-150)/1000 . The importance score of each of these 664 selected peaks was computed by constructing a binary classification model using the extra trees classifier (ETC) supervised learning algorithm. The ‘ExtraTreeClassifier’ class, as defined in the scikit-learn package, was used in this work. The number of trees in the ETC model was 16, and the maximum depth was 8. The ETC model was trained 20,000 times using randomly selected 80 peaks/features each time. Set-I MS data were used for training and validation purposes of the ETC model. In each iteration, the ETC model was initiated randomly, and each time, the Set-I samples were randomly divided into training and validation sets in a 4:1 ratio. The importance scores of the input features (prominent peaks) were computed and stored only when the model achieved good accuracy in training and validation sets (&gt; 95% for the training set and &gt; 85% for the validation set). The normalized feature importances obtained following the abovementioned procedure are listed for all 664 prominent peaks in Table 3 of the PSIMSresults file. Here, it is worth mentioning that during the training of the models, the input features were standardized using the training data and following the standard procedure: xij = (xij - 𝜇j)/𝜎j, where xij is the value of the j-th feature for the i-th sample, 𝜇j is the mean value of the j-th feature and 𝜎j is the standard deviation of the j-th feature. Machine learning To classify the MS dataset, ML classification models were constructed using the support vector machine (SVM) supervised learning algorithm using the top 60 important signals (based on feature importance). The support vector classification (SVC) method, as implemented in the scikit-learn package, was used in this analysis. It uses the LIBSVM library. The radial basis function (RBF) was chosen as the kernel function for the SVC model. The RBF kernel hyperparameter ‘γ’ (gamma) and regularization parameter ‘C’ were optimized by running several times with different values. Finally, the values for γ and C were set at 0.015 and 10. Set-I data were randomly divided into training and validation sets following a stratified sampling scheme with a 4:1 ratio and used for model training and validation purposes. Set-II (14 males and 14 females) data, i.e., the holdout test set, was used for performance measurement of the optimized ML models. The procedure was repeated 1000 times. The ML model shows the highest prediction accuracy in classifying the MS samples and is considered the best SVM-based ML model. The best SVM model obtained from the abovementioned procedure was subjected to retraining using Set-I and Set-III data based on those top 60 important features to classify the dried blood samples obtained from different solid surfaces (Set-III and Set-IV). Therefore, the new SVM model was optimized using the samples, including Set-I and Set-III. Stratified sampling was used to divide the samples into training and validation sets to avoid class imbalances in the dataset. Thus, in total, 130 samples (90 samples from Set-I and 40 samples from Set-III) were used for training, and 30 samples (22 samples from Set-I and 8 samples from Set-III) were used for validation purposes. Classification results from the best-optimized model are reported in Tables 4-6 of the PSIMSresults file for the training, validation, and test sets, respectively.","CAPILLARY_TEMPERATURE":"300 degrees Celsius","ION_SPRAY_VOLTAGE":"+5kV","MASS_ACCURACY":"5ppm","MS_RESULTS_FILE":"ST003654_AN006004_Results.txt UNITS:Total ion current normalized intensity Has m/z:Yes Has RT:No RT units:No RT data"}
+
+}
+

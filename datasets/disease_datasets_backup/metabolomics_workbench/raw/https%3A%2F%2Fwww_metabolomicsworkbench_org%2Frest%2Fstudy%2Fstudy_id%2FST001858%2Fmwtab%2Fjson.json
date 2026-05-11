@@ -1,0 +1,864 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST001858","ANALYSIS_ID":"AN003011","VERSION":"1","CREATED_ON":"June 28, 2021, 1:00 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Proteasome Inhibitor Related Cardiotoxicity","PROJECT_TYPE":"MS Untargeted Metabolomics from Murine Plasma","PROJECT_SUMMARY":"In this study we aimed to examine the acute metabolomic changes following proteasome inhibition with Bortezomib or Carfilzomib in murine plasma.","INSTITUTE":"University of Zurich","DEPARTMENT":"Department of Hematology-Oncology. Kantonsspital St. Gallen","LABORATORY":"Experimental Hematolgy-KSSG","LAST_NAME":"Mendez","FIRST_NAME":"Max","ADDRESS":"Rorschacherstrasse 95, 9007, St. Gallen.","EMAIL":"maxmendez@runbox.com","PHONE":"+41 71 494 10 67"},
+
+"STUDY":{"STUDY_TITLE":"Proteasome Inhibitor Related Cardiotoxicity (part II)","STUDY_SUMMARY":"BALB/c mice were injected with CFZ (16 mg/kg, iv), BTZ (1 mg/kg, iv), CFZ/atRA (CFZ: 16 mg/kg iv, atRA: 1 mg/kg iv) or Captisol (Vehicle, iv) (6 mice per cohort). ECGs were recorded under anesthesia at the end of 1h treatment and the mice were sacrificed by cervical dislocation. Plasma was obtained after centrifugation by heart puncture. Samples were immediately frozen and stored at -80°C until analysis","INSTITUTE":"University of Zurich","LAST_NAME":"Mendez","FIRST_NAME":"Max","ADDRESS":"Rorschacherstrasse 95. 9007, St.Gallen","EMAIL":"maxmendez@runbox.com","NUM_GROUPS":"4","TOTAL_SUBJECTS":"24","NUM_FEMALES":"24","PHONE":"+41 71 494 10 67"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mammal","SUBJECT_SPECIES":"Mus musculus","TAXONOMY_ID":"10090","GENOTYPE_STRAIN":"Balb/c","AGE_OR_AGE_RANGE":"8-12 weeks old","WEIGHT_OR_WEIGHT_RANGE":"20-25 g","GENDER":"Female","ANIMAL_FEED":"ad libitum","ANIMAL_WATER":"ad libitum"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"QC_06_NEG",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_06_NEG","order":"1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_07_NEG",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_07_NEG","order":"2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_08_NEG",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_08_NEG","order":"3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_09_NEG",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_09_NEG","order":"4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_10_NEG",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_10_NEG","order":"5"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCTRL1_NEG",
+"Factors":{"class":"Pcontrol"},
+"Additional sample data":{"RAW_FILE_NAME":"pCTRL1_NEG","order":"6"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ1_NEG",
+"Factors":{"class":"PcaseB"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ1_NEG","order":"7"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ.ATRA1_NEG",
+"Factors":{"class":"PcaseC"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ.ATRA1_NEG","order":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pBTZ1_NEG",
+"Factors":{"class":"PcaseD"},
+"Additional sample data":{"RAW_FILE_NAME":"pBTZ1_NEG","order":"9"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCTRL2_NEG",
+"Factors":{"class":"Pcontrol"},
+"Additional sample data":{"RAW_FILE_NAME":"pCTRL2_NEG","order":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ2_NEG",
+"Factors":{"class":"PcaseB"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ2_NEG","order":"11"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ.ATRA2_NEG",
+"Factors":{"class":"PcaseC"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ.ATRA2_NEG","order":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pBTZ2_NEG",
+"Factors":{"class":"PcaseD"},
+"Additional sample data":{"RAW_FILE_NAME":"pBTZ2_NEG","order":"13"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCTRL3_NEG",
+"Factors":{"class":"Pcontrol"},
+"Additional sample data":{"RAW_FILE_NAME":"pCTRL3_NEG","order":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ3_NEG",
+"Factors":{"class":"PcaseB"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ3_NEG","order":"15"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_11_NEG",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_11_NEG","order":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ.ATRA3_NEG",
+"Factors":{"class":"PcaseC"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ.ATRA3_NEG","order":"17"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pBTZ3_NEG",
+"Factors":{"class":"PcaseD"},
+"Additional sample data":{"RAW_FILE_NAME":"pBTZ3_NEG","order":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCTRL4_NEG",
+"Factors":{"class":"Pcontrol"},
+"Additional sample data":{"RAW_FILE_NAME":"pCTRL4_NEG","order":"19"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ4_NEG",
+"Factors":{"class":"PcaseB"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ4_NEG","order":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ.ATRA4_NEG",
+"Factors":{"class":"PcaseC"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ.ATRA4_NEG","order":"21"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pBTZ4_NEG",
+"Factors":{"class":"PcaseD"},
+"Additional sample data":{"RAW_FILE_NAME":"pBTZ4_NEG","order":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCTRL5_NEG",
+"Factors":{"class":"Pcontrol"},
+"Additional sample data":{"RAW_FILE_NAME":"pCTRL5_NEG","order":"23"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ5_NEG",
+"Factors":{"class":"PcaseB"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ5_NEG","order":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ.ATRA5_NEG",
+"Factors":{"class":"PcaseC"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ.ATRA5_NEG","order":"25"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pBTZ5_NEG",
+"Factors":{"class":"PcaseD"},
+"Additional sample data":{"RAW_FILE_NAME":"pBTZ5_NEG","order":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_12_NEG",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_12_NEG","order":"27"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCTRL6_NEG",
+"Factors":{"class":"Pcontrol"},
+"Additional sample data":{"RAW_FILE_NAME":"pCTRL6_NEG","order":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ6_NEG",
+"Factors":{"class":"PcaseB"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ6_NEG","order":"29"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ.ATRA6_NEG",
+"Factors":{"class":"PcaseC"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ.ATRA6_NEG","order":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pBTZ6_NEG",
+"Factors":{"class":"PcaseD"},
+"Additional sample data":{"RAW_FILE_NAME":"pBTZ6_NEG","order":"31"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_13_NEG",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_13_NEG","order":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_14_NEG",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_14_NEG","order":"33"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_15_NEG",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_15_NEG","order":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_06_POS",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_06_POS","order":"1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_07_POS",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_07_POS","order":"2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_08_POS",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_08_POS","order":"3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_09_POS",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_09_POS","order":"4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_10_POS",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_10_POS","order":"5"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCTRL1_POS",
+"Factors":{"class":"Pcontrol"},
+"Additional sample data":{"RAW_FILE_NAME":"pCTRL1_POS","order":"6"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ1_POS",
+"Factors":{"class":"PcaseB"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ1_POS","order":"7"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ.ATRA1_POS",
+"Factors":{"class":"PcaseC"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ.ATRA1_POS","order":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pBTZ1_POS",
+"Factors":{"class":"PcaseD"},
+"Additional sample data":{"RAW_FILE_NAME":"pBTZ1_POS","order":"9"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCTRL2_POS",
+"Factors":{"class":"Pcontrol"},
+"Additional sample data":{"RAW_FILE_NAME":"pCTRL2_POS","order":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ2_POS",
+"Factors":{"class":"PcaseB"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ2_POS","order":"11"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ.ATRA2_POS",
+"Factors":{"class":"PcaseC"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ.ATRA2_POS","order":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pBTZ2_POS",
+"Factors":{"class":"PcaseD"},
+"Additional sample data":{"RAW_FILE_NAME":"pBTZ2_POS","order":"13"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCTRL3_POS",
+"Factors":{"class":"Pcontrol"},
+"Additional sample data":{"RAW_FILE_NAME":"pCTRL3_POS","order":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ3_POS",
+"Factors":{"class":"PcaseB"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ3_POS","order":"15"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_11_POS",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_11_POS","order":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ.ATRA3_POS",
+"Factors":{"class":"PcaseC"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ.ATRA3_POS","order":"17"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pBTZ3_POS",
+"Factors":{"class":"PcaseD"},
+"Additional sample data":{"RAW_FILE_NAME":"pBTZ3_POS","order":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCTRL4_POS",
+"Factors":{"class":"Pcontrol"},
+"Additional sample data":{"RAW_FILE_NAME":"pCTRL4_POS","order":"19"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ4_POS",
+"Factors":{"class":"PcaseB"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ4_POS","order":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ.ATRA4_POS",
+"Factors":{"class":"PcaseC"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ.ATRA4_POS","order":"21"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pBTZ4_POS",
+"Factors":{"class":"PcaseD"},
+"Additional sample data":{"RAW_FILE_NAME":"pBTZ4_POS","order":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCTRL5_POS",
+"Factors":{"class":"Pcontrol"},
+"Additional sample data":{"RAW_FILE_NAME":"pCTRL5_POS","order":"23"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ5_POS",
+"Factors":{"class":"PcaseB"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ5_POS","order":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ.ATRA5_POS",
+"Factors":{"class":"PcaseC"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ.ATRA5_POS","order":"25"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pBTZ5_POS",
+"Factors":{"class":"PcaseD"},
+"Additional sample data":{"RAW_FILE_NAME":"pBTZ5_POS","order":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_12_POS",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_12_POS","order":"27"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCTRL6_POS",
+"Factors":{"class":"Pcontrol"},
+"Additional sample data":{"RAW_FILE_NAME":"pCTRL6_POS","order":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ6_POS",
+"Factors":{"class":"PcaseB"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ6_POS","order":"29"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ.ATRA6_POS",
+"Factors":{"class":"PcaseC"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ.ATRA6_POS","order":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pBTZ6_POS",
+"Factors":{"class":"PcaseD"},
+"Additional sample data":{"RAW_FILE_NAME":"pBTZ6_POS","order":"31"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_13_POS",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_13_POS","order":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_14_POS",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_14_POS","order":"33"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_15_POS",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_15_POS","order":"34"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Anesthesia was induced with Ketamine 80 mg/kg intramuscular and maintained with Isoflurane 0.5%. Plasma was obtained by centrifugation after cervical dislocation under anesthesia. Samples were snap frozen in dry ice and kept at -80°C until analysis.","SAMPLE_TYPE":"Blood (plasma)","STORAGE_CONDITIONS":"Described in summary"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Injections with CFZ (16 mg/kg, iv), BTZ (1 mg/kg, iv), CFZ+atRA (CFZ: 16 mg/kg iv, atRA: 1 mg/kg iv) or Captisol (Vehicle, iv)","TREATMENT_ROUTE":"i.v","TREATMENT_DOSE":"As described in treatment summary","TREATMENT_VEHICLE":"Captisol","ANIMAL_ANESTHESIA":"Induction with Ketamine 80 mg/kg intramuscular and maintained with Isoflurane 0.5%","ANIMAL_ENDP_EUTHANASIA":"1h","ANIMAL_ENDP_TISSUE_COLL_LIST":"1h","TREATMENT_COMPOUND":"Bortezomib (PS-34, Selleck Chemicals, S1013); Carfilzomib (PR-171, Selleck Chemicals, S2853); all-trans-Retinoic-Acid (Sigma-Aldrich, R2625); Captisol (Ligand Pharmaceuticals"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"1 Take 100 μL of each sample (including QC) into the corresponding 96-well plate; 2 Add 400 μL of precipitant (methanol: acetonitrile = 2:1, V/V) to the sample, seal the membrane with a film sealer, and shake for 1 min; 3 Place the sample in ice water for ultrasonication for 10 min; 4 Place the sonicated sample at -20°C for 2h; 5 Centrifuge the sample in a centrifuge (4,000 rpm * 4°C, 30 min), each sample taken 300 μL to the new 96-well plate; 6 Put the 96-well plate into a freeze dryer and drain it; 7 On the drained plate, add 300 μL of 10% methanol, mix with a Multi-Tube vorterer (parameter setting 2,500HZ, 3 min), and place in ice water for 10 min; 8 Centrifuge for 20 min (4,000 rpm * 4°C), take 250 μL of the supernatant on a new plate; 9 For each sample (excluding preparation QC), take 50 μL of each sample and mix into a QC sample, and the prepared supernatant is ready to be used.","PROCESSING_STORAGE_CONDITIONS":"-80℃","EXTRACT_STORAGE":"-80℃"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Waters Acquity","COLUMN_NAME":"Waters Acquity BEH HSS T3 (100 x 2.1mm, 1.8um)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Waters Xevo-TQ","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"capillary and sampling cone voltages were set at 2.0 kV and 40.0 V. TOF mass range was from 50 to 1200 Da and the scan time was 0.2 s.","MS_RESULTS_FILE":"ST001858_AN003011_Results.txt UNITS:Peak Area Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST001858","ANALYSIS_ID":"AN003012","VERSION":"1","CREATED_ON":"June 28, 2021, 1:00 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Proteasome Inhibitor Related Cardiotoxicity","PROJECT_TYPE":"MS Untargeted Metabolomics from Murine Plasma","PROJECT_SUMMARY":"In this study we aimed to examine the acute metabolomic changes following proteasome inhibition with Bortezomib or Carfilzomib in murine plasma.","INSTITUTE":"University of Zurich","DEPARTMENT":"Department of Hematology-Oncology. Kantonsspital St. Gallen","LABORATORY":"Experimental Hematolgy-KSSG","LAST_NAME":"Mendez","FIRST_NAME":"Max","ADDRESS":"Rorschacherstrasse 95, 9007, St. Gallen.","EMAIL":"maxmendez@runbox.com","PHONE":"+41 71 494 10 67"},
+
+"STUDY":{"STUDY_TITLE":"Proteasome Inhibitor Related Cardiotoxicity (part II)","STUDY_SUMMARY":"BALB/c mice were injected with CFZ (16 mg/kg, iv), BTZ (1 mg/kg, iv), CFZ/atRA (CFZ: 16 mg/kg iv, atRA: 1 mg/kg iv) or Captisol (Vehicle, iv) (6 mice per cohort). ECGs were recorded under anesthesia at the end of 1h treatment and the mice were sacrificed by cervical dislocation. Plasma was obtained after centrifugation by heart puncture. Samples were immediately frozen and stored at -80°C until analysis","INSTITUTE":"University of Zurich","LAST_NAME":"Mendez","FIRST_NAME":"Max","ADDRESS":"Rorschacherstrasse 95. 9007, St.Gallen","EMAIL":"maxmendez@runbox.com","NUM_GROUPS":"4","TOTAL_SUBJECTS":"24","NUM_FEMALES":"24","PHONE":"+41 71 494 10 67"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mammal","SUBJECT_SPECIES":"Mus musculus","TAXONOMY_ID":"10090","GENOTYPE_STRAIN":"Balb/c","AGE_OR_AGE_RANGE":"8-12 weeks old","WEIGHT_OR_WEIGHT_RANGE":"20-25 g","GENDER":"Female","ANIMAL_FEED":"ad libitum","ANIMAL_WATER":"ad libitum"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"QC_06_NEG",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_06_NEG","order":"1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_07_NEG",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_07_NEG","order":"2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_08_NEG",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_08_NEG","order":"3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_09_NEG",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_09_NEG","order":"4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_10_NEG",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_10_NEG","order":"5"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCTRL1_NEG",
+"Factors":{"class":"Pcontrol"},
+"Additional sample data":{"RAW_FILE_NAME":"pCTRL1_NEG","order":"6"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ1_NEG",
+"Factors":{"class":"PcaseB"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ1_NEG","order":"7"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ.ATRA1_NEG",
+"Factors":{"class":"PcaseC"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ.ATRA1_NEG","order":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pBTZ1_NEG",
+"Factors":{"class":"PcaseD"},
+"Additional sample data":{"RAW_FILE_NAME":"pBTZ1_NEG","order":"9"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCTRL2_NEG",
+"Factors":{"class":"Pcontrol"},
+"Additional sample data":{"RAW_FILE_NAME":"pCTRL2_NEG","order":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ2_NEG",
+"Factors":{"class":"PcaseB"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ2_NEG","order":"11"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ.ATRA2_NEG",
+"Factors":{"class":"PcaseC"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ.ATRA2_NEG","order":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pBTZ2_NEG",
+"Factors":{"class":"PcaseD"},
+"Additional sample data":{"RAW_FILE_NAME":"pBTZ2_NEG","order":"13"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCTRL3_NEG",
+"Factors":{"class":"Pcontrol"},
+"Additional sample data":{"RAW_FILE_NAME":"pCTRL3_NEG","order":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ3_NEG",
+"Factors":{"class":"PcaseB"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ3_NEG","order":"15"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_11_NEG",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_11_NEG","order":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ.ATRA3_NEG",
+"Factors":{"class":"PcaseC"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ.ATRA3_NEG","order":"17"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pBTZ3_NEG",
+"Factors":{"class":"PcaseD"},
+"Additional sample data":{"RAW_FILE_NAME":"pBTZ3_NEG","order":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCTRL4_NEG",
+"Factors":{"class":"Pcontrol"},
+"Additional sample data":{"RAW_FILE_NAME":"pCTRL4_NEG","order":"19"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ4_NEG",
+"Factors":{"class":"PcaseB"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ4_NEG","order":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ.ATRA4_NEG",
+"Factors":{"class":"PcaseC"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ.ATRA4_NEG","order":"21"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pBTZ4_NEG",
+"Factors":{"class":"PcaseD"},
+"Additional sample data":{"RAW_FILE_NAME":"pBTZ4_NEG","order":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCTRL5_NEG",
+"Factors":{"class":"Pcontrol"},
+"Additional sample data":{"RAW_FILE_NAME":"pCTRL5_NEG","order":"23"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ5_NEG",
+"Factors":{"class":"PcaseB"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ5_NEG","order":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ.ATRA5_NEG",
+"Factors":{"class":"PcaseC"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ.ATRA5_NEG","order":"25"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pBTZ5_NEG",
+"Factors":{"class":"PcaseD"},
+"Additional sample data":{"RAW_FILE_NAME":"pBTZ5_NEG","order":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_12_NEG",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_12_NEG","order":"27"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCTRL6_NEG",
+"Factors":{"class":"Pcontrol"},
+"Additional sample data":{"RAW_FILE_NAME":"pCTRL6_NEG","order":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ6_NEG",
+"Factors":{"class":"PcaseB"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ6_NEG","order":"29"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ.ATRA6_NEG",
+"Factors":{"class":"PcaseC"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ.ATRA6_NEG","order":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pBTZ6_NEG",
+"Factors":{"class":"PcaseD"},
+"Additional sample data":{"RAW_FILE_NAME":"pBTZ6_NEG","order":"31"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_13_NEG",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_13_NEG","order":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_14_NEG",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_14_NEG","order":"33"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_15_NEG",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_15_NEG","order":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_06_POS",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_06_POS","order":"1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_07_POS",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_07_POS","order":"2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_08_POS",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_08_POS","order":"3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_09_POS",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_09_POS","order":"4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_10_POS",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_10_POS","order":"5"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCTRL1_POS",
+"Factors":{"class":"Pcontrol"},
+"Additional sample data":{"RAW_FILE_NAME":"pCTRL1_POS","order":"6"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ1_POS",
+"Factors":{"class":"PcaseB"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ1_POS","order":"7"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ.ATRA1_POS",
+"Factors":{"class":"PcaseC"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ.ATRA1_POS","order":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pBTZ1_POS",
+"Factors":{"class":"PcaseD"},
+"Additional sample data":{"RAW_FILE_NAME":"pBTZ1_POS","order":"9"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCTRL2_POS",
+"Factors":{"class":"Pcontrol"},
+"Additional sample data":{"RAW_FILE_NAME":"pCTRL2_POS","order":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ2_POS",
+"Factors":{"class":"PcaseB"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ2_POS","order":"11"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ.ATRA2_POS",
+"Factors":{"class":"PcaseC"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ.ATRA2_POS","order":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pBTZ2_POS",
+"Factors":{"class":"PcaseD"},
+"Additional sample data":{"RAW_FILE_NAME":"pBTZ2_POS","order":"13"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCTRL3_POS",
+"Factors":{"class":"Pcontrol"},
+"Additional sample data":{"RAW_FILE_NAME":"pCTRL3_POS","order":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ3_POS",
+"Factors":{"class":"PcaseB"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ3_POS","order":"15"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_11_POS",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_11_POS","order":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ.ATRA3_POS",
+"Factors":{"class":"PcaseC"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ.ATRA3_POS","order":"17"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pBTZ3_POS",
+"Factors":{"class":"PcaseD"},
+"Additional sample data":{"RAW_FILE_NAME":"pBTZ3_POS","order":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCTRL4_POS",
+"Factors":{"class":"Pcontrol"},
+"Additional sample data":{"RAW_FILE_NAME":"pCTRL4_POS","order":"19"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ4_POS",
+"Factors":{"class":"PcaseB"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ4_POS","order":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ.ATRA4_POS",
+"Factors":{"class":"PcaseC"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ.ATRA4_POS","order":"21"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pBTZ4_POS",
+"Factors":{"class":"PcaseD"},
+"Additional sample data":{"RAW_FILE_NAME":"pBTZ4_POS","order":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCTRL5_POS",
+"Factors":{"class":"Pcontrol"},
+"Additional sample data":{"RAW_FILE_NAME":"pCTRL5_POS","order":"23"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ5_POS",
+"Factors":{"class":"PcaseB"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ5_POS","order":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ.ATRA5_POS",
+"Factors":{"class":"PcaseC"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ.ATRA5_POS","order":"25"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pBTZ5_POS",
+"Factors":{"class":"PcaseD"},
+"Additional sample data":{"RAW_FILE_NAME":"pBTZ5_POS","order":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_12_POS",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_12_POS","order":"27"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCTRL6_POS",
+"Factors":{"class":"Pcontrol"},
+"Additional sample data":{"RAW_FILE_NAME":"pCTRL6_POS","order":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ6_POS",
+"Factors":{"class":"PcaseB"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ6_POS","order":"29"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pCFZ.ATRA6_POS",
+"Factors":{"class":"PcaseC"},
+"Additional sample data":{"RAW_FILE_NAME":"pCFZ.ATRA6_POS","order":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pBTZ6_POS",
+"Factors":{"class":"PcaseD"},
+"Additional sample data":{"RAW_FILE_NAME":"pBTZ6_POS","order":"31"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_13_POS",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_13_POS","order":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_14_POS",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_14_POS","order":"33"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC_15_POS",
+"Factors":{"class":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC_15_POS","order":"34"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Anesthesia was induced with Ketamine 80 mg/kg intramuscular and maintained with Isoflurane 0.5%. Plasma was obtained by centrifugation after cervical dislocation under anesthesia. Samples were snap frozen in dry ice and kept at -80°C until analysis.","SAMPLE_TYPE":"Blood (plasma)","STORAGE_CONDITIONS":"Described in summary"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Injections with CFZ (16 mg/kg, iv), BTZ (1 mg/kg, iv), CFZ+atRA (CFZ: 16 mg/kg iv, atRA: 1 mg/kg iv) or Captisol (Vehicle, iv)","TREATMENT_ROUTE":"i.v","TREATMENT_DOSE":"As described in treatment summary","TREATMENT_VEHICLE":"Captisol","ANIMAL_ANESTHESIA":"Induction with Ketamine 80 mg/kg intramuscular and maintained with Isoflurane 0.5%","ANIMAL_ENDP_EUTHANASIA":"1h","ANIMAL_ENDP_TISSUE_COLL_LIST":"1h","TREATMENT_COMPOUND":"Bortezomib (PS-34, Selleck Chemicals, S1013); Carfilzomib (PR-171, Selleck Chemicals, S2853); all-trans-Retinoic-Acid (Sigma-Aldrich, R2625); Captisol (Ligand Pharmaceuticals"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"1 Take 100 μL of each sample (including QC) into the corresponding 96-well plate; 2 Add 400 μL of precipitant (methanol: acetonitrile = 2:1, V/V) to the sample, seal the membrane with a film sealer, and shake for 1 min; 3 Place the sample in ice water for ultrasonication for 10 min; 4 Place the sonicated sample at -20°C for 2h; 5 Centrifuge the sample in a centrifuge (4,000 rpm * 4°C, 30 min), each sample taken 300 μL to the new 96-well plate; 6 Put the 96-well plate into a freeze dryer and drain it; 7 On the drained plate, add 300 μL of 10% methanol, mix with a Multi-Tube vorterer (parameter setting 2,500HZ, 3 min), and place in ice water for 10 min; 8 Centrifuge for 20 min (4,000 rpm * 4°C), take 250 μL of the supernatant on a new plate; 9 For each sample (excluding preparation QC), take 50 μL of each sample and mix into a QC sample, and the prepared supernatant is ready to be used.","PROCESSING_STORAGE_CONDITIONS":"-80℃","EXTRACT_STORAGE":"-80℃"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Waters Acquity","COLUMN_NAME":"Waters Acquity BEH HSS T3 (100 x 2.1mm, 1.8um)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Waters Xevo-TQ","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"capillary and sampling cone voltages were set at 3.0 kV and 40.0 V, respectively","MS_RESULTS_FILE":"ST001858_AN003012_Results.txt UNITS:Peak Area Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+

@@ -1,0 +1,991 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST002283","ANALYSIS_ID":"AN003729","VERSION":"1","CREATED_ON":"September 21, 2022, 12:19 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"ForensOMICS","PROJECT_TYPE":"Untargeted metabolomics","PROJECT_SUMMARY":"Analysis of bone biomolecules for post mortem and age at death estimation in forensic contexts","INSTITUTE":"University of Central Lancashire","LAST_NAME":"Bonicelli","FIRST_NAME":"Andrea","ADDRESS":"Fylde Rd, Preston, Lancashire, PR1 2HE, United Kingdom","EMAIL":"abonicelli@uclan.ac.uk","PHONE":"07383974949","PROJECT_COMMENTS":"raw data ID DataTrackID3449","CONTRIBUTORS":"Andrea Bonicelli"},
+
+"STUDY":{"STUDY_TITLE":"The “ForensOMICS” approach to forensic post-mortem interval estimation: combining metabolomics, lipidomics and proteomics for the analysis human skeletal remains","STUDY_SUMMARY":"The combined use of multiple omics methods to answer complex system biology questions is growing in biological and medical sciences, as the importance of studying interrelated biological processes in their entirety is increasingly recognized. We applied a combination of metabolomics, lipidomics and proteomics to human bone to investigate the potential of this multi-omics approach to estimate the time elapsed since death (i.e., the post-mortem interval, PMI). This “ForensOMICS” approach has the potential to improve accuracy and precision of PMI estimation of skeletonized human remains, thereby helping forensic investigators to establish the timeline of events surrounding death. Anterior midshaft tibial bone was collected from four female body donors in a fresh stage of decomposition before placement of the bodies to decompose outdoors at the human taphonomy facility managed by the Forensic Anthropological Center at Texas State (FACTS). Bone samples were again collected at selected PMIs (219, 790, 834 and 872 days). Liquid chromatography mass spectrometry (LC-MS) was used to obtain untargeted metabolomic, lipidomic and proteomic profiles from the pre- and post-placement bone samples. Multivariate analysis was used to investigate the three omics blocks by means of Data Integration Analysis for Biomarker discovery using Latent variable approaches for Omics studies (DIABLO), to identify the reduced number of markers that could effectively describe post-mortem changes and classify the individuals based on their PMI. The resulting model showed that pre-placement bone metabolome, lipidome and proteome profiles were clearly distinguishable from post-placement profiles. Metabolites associated with the pre-placement samples, suggested an extinction of the energetic metabolism and a switch towards another source of fuelling (e.g., structural proteins). We were able to identify certain biomolecules from the three groups that show excellent potential for estimation of the PMI, predominantly the biomolecules from the metabolomics block. Our findings suggest that, by targeting a combination of compounds with different post-mortem stability, in future studies we could be able to estimate both short PMIs, by using metabolites and lipids, and longer PMIs, by including more stable proteins.","INSTITUTE":"University of Central Lancashire","LAST_NAME":"Bonicelli","FIRST_NAME":"Andrea","ADDRESS":"Fylde Rd, Preston PR1 2HE","EMAIL":"abonicelli@uclan.ac.uk","PHONE":"07383974949","NUM_GROUPS":"5","TOTAL_SUBJECTS":"4","NUM_FEMALES":"4"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","AGE_OR_AGE_RANGE":"61-91","GENDER":"Female"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"D1_Fresh",
+"Sample ID":"D1_TF_A_Hilic_Pos",
+"Factors":{"Age":"91","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TF_A_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D1_Fresh",
+"Sample ID":"D1_TF_B_Hilic_Pos",
+"Factors":{"Age":"91","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TF_B_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D1_Fresh",
+"Sample ID":"D1_TF_C_Hilic_Pos",
+"Factors":{"Age":"91","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TF_C_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D1_Fresh",
+"Sample ID":"D1_TF_D_Hilic_Pos",
+"Factors":{"Age":"91","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TF_D_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D1_Fresh",
+"Sample ID":"D1_TF_E_Hilic_Pos",
+"Factors":{"Age":"91","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TF_E_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D1_Decomposed",
+"Sample ID":"D1_TS_A_Hilic_Pos",
+"Factors":{"Age":"91","PMI":"219","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TS_A_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D1_Decomposed",
+"Sample ID":"D1_TS_B_Hilic_Pos",
+"Factors":{"Age":"91","PMI":"219","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TS_B_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D1_Decomposed",
+"Sample ID":"D1_TS_C_Hilic_Pos",
+"Factors":{"Age":"91","PMI":"219","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TS_C_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D1_Decomposed",
+"Sample ID":"D1_TS_D_Hilic_Pos",
+"Factors":{"Age":"91","PMI":"219","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TS_D_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D1_Decomposed",
+"Sample ID":"D1_TS_E_Hilic_Pos",
+"Factors":{"Age":"91","PMI":"219","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TS_E_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D2_Fresh",
+"Sample ID":"D2_TF_A_Hilic_Pos",
+"Factors":{"Age":"67","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TF_A_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D2_Fresh",
+"Sample ID":"D2_TF_B_Hilic_Pos",
+"Factors":{"Age":"67","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TF_B_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D2_Fresh",
+"Sample ID":"D2_TF_C_Hilic_Pos",
+"Factors":{"Age":"67","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TF_C_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D2_Fresh",
+"Sample ID":"D2_TF_D_Hilic_Pos",
+"Factors":{"Age":"67","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TF_D_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D2_Fresh",
+"Sample ID":"D2_TF_E_Hilic_Pos",
+"Factors":{"Age":"67","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TF_E_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D2_Decomposed",
+"Sample ID":"D2_TS_A_Hilic_Pos",
+"Factors":{"Age":"67","PMI":"790","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TS_A_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D2_Decomposed",
+"Sample ID":"D2_TS_B_Hilic_Pos",
+"Factors":{"Age":"67","PMI":"790","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TS_B_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D2_Decomposed",
+"Sample ID":"D2_TS_C_Hilic_Pos",
+"Factors":{"Age":"67","PMI":"790","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TS_C_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D2_Decomposed",
+"Sample ID":"D2_TS_D_Hilic_Pos",
+"Factors":{"Age":"67","PMI":"790","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TS_D_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D2_Decomposed",
+"Sample ID":"D2_TS_E_Hilic_Pos",
+"Factors":{"Age":"67","PMI":"790","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TS_E_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D3_Fresh",
+"Sample ID":"D3_TF_A_Hilic_Pos",
+"Factors":{"Age":"61","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TF_A_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D3_Fresh",
+"Sample ID":"D3_TF_B_Hilic_Pos",
+"Factors":{"Age":"61","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TF_B_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D3_Fresh",
+"Sample ID":"D3_TF_C_Hilic_Pos",
+"Factors":{"Age":"61","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TF_C_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D3_Fresh",
+"Sample ID":"D3_TF_D_Hilic_Pos",
+"Factors":{"Age":"61","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TF_D_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D3_Fresh",
+"Sample ID":"D3_TF_E_Hilic_Pos",
+"Factors":{"Age":"61","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TF_E_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D3_Decomposed",
+"Sample ID":"D3_TS_A_Hilic_Pos",
+"Factors":{"Age":"61","PMI":"834","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TS_A_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D3_Decomposed",
+"Sample ID":"D3_TS_B_Hilic_Pos",
+"Factors":{"Age":"61","PMI":"834","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TS_B_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D3_Decomposed",
+"Sample ID":"D3_TS_C_Hilic_Pos",
+"Factors":{"Age":"61","PMI":"834","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TS_C_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D3_Decomposed",
+"Sample ID":"D3_TS_D_Hilic_Pos",
+"Factors":{"Age":"61","PMI":"834","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TS_D_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D3_Decomposed",
+"Sample ID":"D3_TS_E_Hilic_Pos",
+"Factors":{"Age":"61","PMI":"834","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TS_E_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D4_Fresh",
+"Sample ID":"D4_TF_A_Hilic_Pos",
+"Factors":{"Age":"77","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TF_A_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D4_Fresh",
+"Sample ID":"D4_TF_B_Hilic_Pos",
+"Factors":{"Age":"77","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TF_B_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D4_Fresh",
+"Sample ID":"D4_TF_C_Hilic_Pos",
+"Factors":{"Age":"77","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TF_C_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D4_Fresh",
+"Sample ID":"D4_TF_D_Hilic_Pos",
+"Factors":{"Age":"77","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TF_D_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D4_Fresh",
+"Sample ID":"D4_TF_E_Hilic_Pos",
+"Factors":{"Age":"77","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TF_E_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D4_Decomposed",
+"Sample ID":"D4_TS_A_Hilic_Pos",
+"Factors":{"Age":"77","PMI":"872","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TS_A_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D4_Decomposed",
+"Sample ID":"D4_TS_B_Hilic_Pos",
+"Factors":{"Age":"77","PMI":"872","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TS_B_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D4_Decomposed",
+"Sample ID":"D4_TS_C_Hilic_Pos",
+"Factors":{"Age":"77","PMI":"872","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TS_C_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D4_Decomposed",
+"Sample ID":"D4_TS_D_Hilic_Pos",
+"Factors":{"Age":"77","PMI":"872","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TS_D_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D4_Decomposed",
+"Sample ID":"D4_TS_E_Hilic_Pos",
+"Factors":{"Age":"77","PMI":"872","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TS_E_Hilic_Pos.mzML"}
+},
+{
+"Subject ID":"D1_Fresh",
+"Sample ID":"D1_TF_A_Hilic_Neg",
+"Factors":{"Age":"91","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TF_A_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D1_Fresh",
+"Sample ID":"D1_TF_B_Hilic_Neg",
+"Factors":{"Age":"91","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TF_B_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D1_Fresh",
+"Sample ID":"D1_TF_C_Hilic_Neg",
+"Factors":{"Age":"91","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TF_C_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D1_Fresh",
+"Sample ID":"D1_TF_D_Hilic_Neg",
+"Factors":{"Age":"91","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TF_D_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D1_Fresh",
+"Sample ID":"D1_TF_E_Hilic_Neg",
+"Factors":{"Age":"91","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TF_E_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D1_Decomposed",
+"Sample ID":"D1_TS_A_Hilic_Neg",
+"Factors":{"Age":"91","PMI":"219","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TS_A_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D1_Decomposed",
+"Sample ID":"D1_TS_B_Hilic_Neg",
+"Factors":{"Age":"91","PMI":"219","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TS_B_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D1_Decomposed",
+"Sample ID":"D1_TS_C_Hilic_Neg",
+"Factors":{"Age":"91","PMI":"219","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TS_C_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D1_Decomposed",
+"Sample ID":"D1_TS_D_Hilic_Neg",
+"Factors":{"Age":"91","PMI":"219","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TS_D_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D1_Decomposed",
+"Sample ID":"D1_TS_E_Hilic_Neg",
+"Factors":{"Age":"91","PMI":"219","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TS_E_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D2_Fresh",
+"Sample ID":"D2_TF_A_Hilic_Neg",
+"Factors":{"Age":"67","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TF_A_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D2_Fresh",
+"Sample ID":"D2_TF_B_Hilic_Neg",
+"Factors":{"Age":"67","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TF_B_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D2_Fresh",
+"Sample ID":"D2_TF_C_Hilic_Neg",
+"Factors":{"Age":"67","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TF_C_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D2_Fresh",
+"Sample ID":"D2_TF_D_Hilic_Neg",
+"Factors":{"Age":"67","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TF_D_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D2_Fresh",
+"Sample ID":"D2_TF_E_Hilic_Neg",
+"Factors":{"Age":"67","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TF_E_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D2_Decomposed",
+"Sample ID":"D2_TS_A_Hilic_Neg",
+"Factors":{"Age":"67","PMI":"790","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TS_A_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D2_Decomposed",
+"Sample ID":"D2_TS_B_Hilic_Neg",
+"Factors":{"Age":"67","PMI":"790","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TS_B_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D2_Decomposed",
+"Sample ID":"D2_TS_C_Hilic_Neg",
+"Factors":{"Age":"67","PMI":"790","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TS_C_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D2_Decomposed",
+"Sample ID":"D2_TS_D_Hilic_Neg",
+"Factors":{"Age":"67","PMI":"790","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TS_D_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D2_Decomposed",
+"Sample ID":"D2_TS_E_Hilic_Neg",
+"Factors":{"Age":"67","PMI":"790","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TS_E_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D3_Fresh",
+"Sample ID":"D3_TF_A_Hilic_Neg",
+"Factors":{"Age":"61","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TF_A_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D3_Fresh",
+"Sample ID":"D3_TF_B_Hilic_Neg",
+"Factors":{"Age":"61","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TF_B_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D3_Fresh",
+"Sample ID":"D3_TF_C_Hilic_Neg",
+"Factors":{"Age":"61","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TF_C_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D3_Fresh",
+"Sample ID":"D3_TF_D_Hilic_Neg",
+"Factors":{"Age":"61","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TF_D_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D3_Fresh",
+"Sample ID":"D3_TF_E_Hilic_Neg",
+"Factors":{"Age":"61","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TF_E_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D3_Decomposed",
+"Sample ID":"D3_TS_A_Hilic_Neg",
+"Factors":{"Age":"61","PMI":"834","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TS_A_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D3_Decomposed",
+"Sample ID":"D3_TS_B_Hilic_Neg",
+"Factors":{"Age":"61","PMI":"834","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TS_B_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D3_Decomposed",
+"Sample ID":"D3_TS_C_Hilic_Neg",
+"Factors":{"Age":"61","PMI":"834","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TS_C_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D3_Decomposed",
+"Sample ID":"D3_TS_D_Hilic_Neg",
+"Factors":{"Age":"61","PMI":"834","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TS_D_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D3_Decomposed",
+"Sample ID":"D3_TS_E_Hilic_Neg",
+"Factors":{"Age":"61","PMI":"834","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TS_E_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D4_Fresh",
+"Sample ID":"D4_TF_A_Hilic_Neg",
+"Factors":{"Age":"77","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TF_A_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D4_Fresh",
+"Sample ID":"D4_TF_B_Hilic_Neg",
+"Factors":{"Age":"77","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TF_B_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D4_Fresh",
+"Sample ID":"D4_TF_C_Hilic_Neg",
+"Factors":{"Age":"77","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TF_C_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D4_Fresh",
+"Sample ID":"D4_TF_D_Hilic_Neg",
+"Factors":{"Age":"77","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TF_D_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D4_Fresh",
+"Sample ID":"D4_TF_E_Hilic_Neg",
+"Factors":{"Age":"77","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TF_E_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D4_Decomposed",
+"Sample ID":"D4_TS_A_Hilic_Neg",
+"Factors":{"Age":"77","PMI":"872","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TS_A_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D4_Decomposed",
+"Sample ID":"D4_TS_B_Hilic_Neg",
+"Factors":{"Age":"77","PMI":"872","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TS_B_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D4_Decomposed",
+"Sample ID":"D4_TS_C_Hilic_Neg",
+"Factors":{"Age":"77","PMI":"872","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TS_C_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D4_Decomposed",
+"Sample ID":"D4_TS_D_Hilic_Neg",
+"Factors":{"Age":"77","PMI":"872","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TS_D_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D4_Decomposed",
+"Sample ID":"D4_TS_E_Hilic_Neg",
+"Factors":{"Age":"77","PMI":"872","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TS_E_Hilic_Neg.mzML"}
+},
+{
+"Subject ID":"D1_Fresh",
+"Sample ID":"D1_TF_A_Lip_Pos",
+"Factors":{"Age":"91","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TF_A_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D1_Fresh",
+"Sample ID":"D1_TF_B_Lip_Pos",
+"Factors":{"Age":"91","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TF_B_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D1_Fresh",
+"Sample ID":"D1_TF_C_Lip_Pos",
+"Factors":{"Age":"91","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TF_C_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D1_Fresh",
+"Sample ID":"D1_TF_D_Lip_Pos",
+"Factors":{"Age":"91","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TF_D_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D1_Fresh",
+"Sample ID":"D1_TF_E_Lip_Pos",
+"Factors":{"Age":"91","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TF_E_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D1_Decomposed",
+"Sample ID":"D1_TS_A_Lip_Pos",
+"Factors":{"Age":"91","PMI":"219","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TS_A_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D1_Decomposed",
+"Sample ID":"D1_TS_B_Lip_Pos",
+"Factors":{"Age":"91","PMI":"219","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TS_B_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D1_Decomposed",
+"Sample ID":"D1_TS_C_Lip_Pos",
+"Factors":{"Age":"91","PMI":"219","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TS_C_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D1_Decomposed",
+"Sample ID":"D1_TS_D_Lip_Pos",
+"Factors":{"Age":"91","PMI":"219","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TS_D_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D1_Decomposed",
+"Sample ID":"D1_TS_E_Lip_Pos",
+"Factors":{"Age":"91","PMI":"219","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TS_E_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D2_Fresh",
+"Sample ID":"D2_TF_A_Lip_Pos",
+"Factors":{"Age":"67","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TF_A_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D2_Fresh",
+"Sample ID":"D2_TF_B_Lip_Pos",
+"Factors":{"Age":"67","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TF_B_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D2_Fresh",
+"Sample ID":"D2_TF_C_Lip_Pos",
+"Factors":{"Age":"67","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TF_C_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D2_Fresh",
+"Sample ID":"D2_TF_D_Lip_Pos",
+"Factors":{"Age":"67","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TF_D_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D2_Fresh",
+"Sample ID":"D2_TF_E_Lip_Pos",
+"Factors":{"Age":"67","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TF_E_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D2_Decomposed",
+"Sample ID":"D2_TS_A_Lip_Pos",
+"Factors":{"Age":"67","PMI":"790","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TS_A_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D2_Decomposed",
+"Sample ID":"D2_TS_B_Lip_Pos",
+"Factors":{"Age":"67","PMI":"790","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TS_B_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D2_Decomposed",
+"Sample ID":"D2_TS_C_Lip_Pos",
+"Factors":{"Age":"67","PMI":"790","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TS_C_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D2_Decomposed",
+"Sample ID":"D2_TS_D_Lip_Pos",
+"Factors":{"Age":"67","PMI":"790","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TS_D_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D2_Decomposed",
+"Sample ID":"D2_TS_E_Lip_Pos",
+"Factors":{"Age":"67","PMI":"790","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TS_E_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D3_Fresh",
+"Sample ID":"D3_TF_A_Lip_Pos",
+"Factors":{"Age":"61","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TF_A_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D3_Fresh",
+"Sample ID":"D3_TF_B_Lip_Pos",
+"Factors":{"Age":"61","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TF_B_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D3_Fresh",
+"Sample ID":"D3_TF_C_Lip_Pos",
+"Factors":{"Age":"61","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TF_C_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D3_Fresh",
+"Sample ID":"D3_TF_D_Lip_Pos",
+"Factors":{"Age":"61","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TF_D_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D3_Fresh",
+"Sample ID":"D3_TF_E_Lip_Pos",
+"Factors":{"Age":"61","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TF_E_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D3_Decomposed",
+"Sample ID":"D3_TS_A_Lip_Pos",
+"Factors":{"Age":"61","PMI":"834","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TS_A_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D3_Decomposed",
+"Sample ID":"D3_TS_B_Lip_Pos",
+"Factors":{"Age":"61","PMI":"834","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TS_B_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D3_Decomposed",
+"Sample ID":"D3_TS_C_Lip_Pos",
+"Factors":{"Age":"61","PMI":"834","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TS_C_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D3_Decomposed",
+"Sample ID":"D3_TS_D_Lip_Pos",
+"Factors":{"Age":"61","PMI":"834","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TS_D_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D3_Decomposed",
+"Sample ID":"D3_TS_E_Lip_Pos",
+"Factors":{"Age":"61","PMI":"834","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TS_E_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D4_Fresh",
+"Sample ID":"D4_TF_A_Lip_Pos",
+"Factors":{"Age":"77","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TF_A_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D4_Fresh",
+"Sample ID":"D4_TF_B_Lip_Pos",
+"Factors":{"Age":"77","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TF_B_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D4_Fresh",
+"Sample ID":"D4_TF_C_Lip_Pos",
+"Factors":{"Age":"77","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TF_C_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D4_Fresh",
+"Sample ID":"D4_TF_D_Lip_Pos",
+"Factors":{"Age":"77","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TF_D_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D4_Fresh",
+"Sample ID":"D4_TF_E_Lip_Pos",
+"Factors":{"Age":"77","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TF_E_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D4_Decomposed",
+"Sample ID":"D4_TS_A_Lip_Pos",
+"Factors":{"Age":"77","PMI":"872","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TS_A_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D4_Decomposed",
+"Sample ID":"D4_TS_B_Lip_Pos",
+"Factors":{"Age":"77","PMI":"872","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TS_B_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D4_Decomposed",
+"Sample ID":"D4_TS_C_Lip_Pos",
+"Factors":{"Age":"77","PMI":"872","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TS_C_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D4_Decomposed",
+"Sample ID":"D4_TS_D_Lip_Pos",
+"Factors":{"Age":"77","PMI":"872","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TS_D_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D4_Decomposed",
+"Sample ID":"D4_TS_E_Lip_Pos",
+"Factors":{"Age":"77","PMI":"872","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TS_E_Lip_Pos.mzML"}
+},
+{
+"Subject ID":"D1_Fresh",
+"Sample ID":"D1_TF_A_Lip_Neg",
+"Factors":{"Age":"91","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TF_A_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D1_Fresh",
+"Sample ID":"D1_TF_B_Lip_Neg",
+"Factors":{"Age":"91","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TF_B_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D1_Fresh",
+"Sample ID":"D1_TF_C_Lip_Neg",
+"Factors":{"Age":"91","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TF_C_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D1_Fresh",
+"Sample ID":"D1_TF_D_Lip_Neg",
+"Factors":{"Age":"91","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TF_D_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D1_Fresh",
+"Sample ID":"D1_TF_E_Lip_Neg",
+"Factors":{"Age":"91","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TF_E_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D1_Decomposed",
+"Sample ID":"D1_TS_A_Lip_Neg",
+"Factors":{"Age":"91","PMI":"219","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TS_A_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D1_Decomposed",
+"Sample ID":"D1_TS_B_Lip_Neg",
+"Factors":{"Age":"91","PMI":"219","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TS_B_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D1_Decomposed",
+"Sample ID":"D1_TS_C_Lip_Neg",
+"Factors":{"Age":"91","PMI":"219","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TS_C_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D1_Decomposed",
+"Sample ID":"D1_TS_D_Lip_Neg",
+"Factors":{"Age":"91","PMI":"219","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TS_D_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D1_Decomposed",
+"Sample ID":"D1_TS_E_Lip_Neg",
+"Factors":{"Age":"91","PMI":"219","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D1_TS_E_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D2_Fresh",
+"Sample ID":"D2_TF_A_Lip_Neg",
+"Factors":{"Age":"67","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TF_A_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D2_Fresh",
+"Sample ID":"D2_TF_B_Lip_Neg",
+"Factors":{"Age":"67","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TF_B_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D2_Fresh",
+"Sample ID":"D2_TF_C_Lip_Neg",
+"Factors":{"Age":"67","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TF_C_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D2_Fresh",
+"Sample ID":"D2_TF_D_Lip_Neg",
+"Factors":{"Age":"67","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TF_D_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D2_Fresh",
+"Sample ID":"D2_TF_E_Lip_Neg",
+"Factors":{"Age":"67","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TF_E_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D2_Decomposed",
+"Sample ID":"D2_TS_A_Lip_Neg",
+"Factors":{"Age":"67","PMI":"790","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TS_A_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D2_Decomposed",
+"Sample ID":"D2_TS_B_Lip_Neg",
+"Factors":{"Age":"67","PMI":"790","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TS_B_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D2_Decomposed",
+"Sample ID":"D2_TS_C_Lip_Neg",
+"Factors":{"Age":"67","PMI":"790","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TS_C_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D2_Decomposed",
+"Sample ID":"D2_TS_D_Lip_Neg",
+"Factors":{"Age":"67","PMI":"790","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TS_D_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D2_Decomposed",
+"Sample ID":"D2_TS_E_Lip_Neg",
+"Factors":{"Age":"67","PMI":"790","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D2_TS_E_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D3_Fresh",
+"Sample ID":"D3_TF_A_Lip_Neg",
+"Factors":{"Age":"61","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TF_A_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D3_Fresh",
+"Sample ID":"D3_TF_B_Lip_Neg",
+"Factors":{"Age":"61","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TF_B_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D3_Fresh",
+"Sample ID":"D3_TF_C_Lip_Neg",
+"Factors":{"Age":"61","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TF_C_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D3_Fresh",
+"Sample ID":"D3_TF_D_Lip_Neg",
+"Factors":{"Age":"61","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TF_D_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D3_Fresh",
+"Sample ID":"D3_TF_E_Lip_Neg",
+"Factors":{"Age":"61","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TF_E_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D3_Decomposed",
+"Sample ID":"D3_TS_A_Lip_Neg",
+"Factors":{"Age":"61","PMI":"834","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TS_A_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D3_Decomposed",
+"Sample ID":"D3_TS_B_Lip_Neg",
+"Factors":{"Age":"61","PMI":"834","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TS_B_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D3_Decomposed",
+"Sample ID":"D3_TS_C_Lip_Neg",
+"Factors":{"Age":"61","PMI":"834","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TS_C_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D3_Decomposed",
+"Sample ID":"D3_TS_D_Lip_Neg",
+"Factors":{"Age":"61","PMI":"834","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TS_D_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D3_Decomposed",
+"Sample ID":"D3_TS_E_Lip_Neg",
+"Factors":{"Age":"61","PMI":"834","Deposition":"Burial","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D3_TS_E_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D4_Fresh",
+"Sample ID":"D4_TF_A_Lip_Neg",
+"Factors":{"Age":"77","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TF_A_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D4_Fresh",
+"Sample ID":"D4_TF_B_Lip_Neg",
+"Factors":{"Age":"77","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TF_B_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D4_Fresh",
+"Sample ID":"D4_TF_C_Lip_Neg",
+"Factors":{"Age":"77","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TF_C_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D4_Fresh",
+"Sample ID":"D4_TF_D_Lip_Neg",
+"Factors":{"Age":"77","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TF_D_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D4_Fresh",
+"Sample ID":"D4_TF_E_Lip_Neg",
+"Factors":{"Age":"77","PMI":"2-10","Deposition":"Pre deposition","State":"Fresh"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TF_E_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D4_Decomposed",
+"Sample ID":"D4_TS_A_Lip_Neg",
+"Factors":{"Age":"77","PMI":"872","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TS_A_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D4_Decomposed",
+"Sample ID":"D4_TS_B_Lip_Neg",
+"Factors":{"Age":"77","PMI":"872","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TS_B_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D4_Decomposed",
+"Sample ID":"D4_TS_C_Lip_Neg",
+"Factors":{"Age":"77","PMI":"872","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TS_C_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D4_Decomposed",
+"Sample ID":"D4_TS_D_Lip_Neg",
+"Factors":{"Age":"77","PMI":"872","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TS_D_Lip_Neg.mzML"}
+},
+{
+"Subject ID":"D4_Decomposed",
+"Sample ID":"D4_TS_E_Lip_Neg",
+"Factors":{"Age":"77","PMI":"872","Deposition":"Open pit","State":"Skeletonised"},
+"Additional sample data":{"RAW_FILE_NAME":"D4_TS_E_Lip_Neg.mzML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Bone samples (ca. 1 cm3) of the anterior midshaft tibia (left) were collected prior to placement of the body outdoors, and again upon retrieval of the completely skeletonized remains (right). Each body was in “fresh” stage of decomposition when pre-placement samples were taken, and in “skeletonization” stage when post-placement samples were collected, based on scoring of the gross morphological changes37. The duration of each placement and the deposition context are reported in Table 1. The soft tissue was incised with a disposable scalpel, and a 12 V Dremel cordless lithium-ion drill with a diamond wheel drill bit was used at max. 5000 revolutions to collect ~1 cm3 of bone. Sampling instruments were cleaned with bleach and deionised water between each individual sample collection. A total of eight samples were collected in Ziploc bags, transferred immediately to a -80 °C freezer, and subsequently shipped overnight on dry ice to the Forensic Science Unit at Northumbria University, U.K. The samples were then transferred to a lockable freezer at -20 °C as per UK Human Tissue Act regulations (licence number 12495). The bone samples were defrosted, and fine powder was obtained with a Dremel drill equipped with diamond-tipped drill bits operated at speed 5000 rpms, to avoid heat damage caused by the friction with the bone. The collected powder was homogenised and stored in 2 mL protein LoBind tubes (Eppendorf UK Limited, Stevenage, UK) at -80 °C until extraction and testing. The powder sample was later divided into 25 mg aliquots. The research and bone sample analyses were reviewed and approved by the Ethics committee at Northumbria University (ref. 11623).","SAMPLE_TYPE":"Bone","STORAGE_CONDITIONS":"-20℃"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Anterior midshaft tibial bone was collected from four female body donors in a fresh stage of decomposition before placement of the bodies to decompose outdoors at the human taphonomy facility managed by the Forensic Anthropological Center at Texas State (FACTS). Bone samples were again collected at selected PMIs (219, 790, 834 and 872 days)"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Chloroform (Chl), AnalaR NORMAPUR® ACS was purchased from VWR Chemicals (Lutterworth, UK). Water Optima™ LC/MS Grade, Methanol (MeOH) Optima™ LC/MS Grade, Pierce™ Acetonitrile (ACN), LC-MS Grade and Isopropanol (IPA), Optima™LC/MS Grade were purchased from Thermo Scientific (Hemel Hempstead, United Kingdom). In total two replicates for each of the six specimens were extracted according to a modified Folch et al. [17] as follow: 25 mg of bone powder was placed in tube A and 750μL of 2:1 (v/v) Chl:MeOH were added, vortexed for 30s and sonicated in ice for additional 20 min. 300μL of LC-MS grade water was added to induce phase separation and sonicate for another 15 mins. The sample were then centrifuged at 10°C for 5 mins at 2000 RPM. The respective upper and lower fractions were collected and transferred to fresh Eppendorf tubes and the samples were re-extracted with a second time using 750μL of 2:1 (v/v) Chl:MeOH. The two respective fractions were combined and concentrated. The organic lipid fraction was preconcentrated using a vacuum concentrator at 55oC for 2.5 hours or until all organic solvents has been removed. The aqueous metabolite fractions were flash frozen in liquid nitrogen and preconcentrated using a lyophilizer cold trap -65oC over night to remove all water content. The respective dry fractions were then stored at -80 until analysis. The metabolite fraction was resuspended in 100μL in 95:5 ACN/water (v/v) and sonicated for 15 mins and centrifuged for 15 min at 15K RPM at 4oC and supernatant was then transferred to 1.5mL autosampler vials with 200μL microinsert and caped. 20μL of each sample were collected and pooled to create the pooled QC. The lipid extracts were resuspended in 100μL of 1:1:2 (v/v) water:ACN:IPA and sonicated for sonicated for 15 min and centrifuged for 15 min at 15K RPM at 10oC and supernatant was then transferred to 1.5mL autosampler vials with 200μL microinsert and caped. 20μL of each sample were collected and pooled to create the pooled QC. The sample set was then submitted for analysis","PROCESSING_STORAGE_CONDITIONS":"On ice","EXTRACTION_METHOD":"Chloroform methanol biphasic extraction","EXTRACT_STORAGE":"-80℃"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"Hilic ESI-","CHROMATOGRAPHY_TYPE":"HILIC","INSTRUMENT_NAME":"Thermo Vanquish","COLUMN_NAME":"Waters Acquity BEH Amide (150 x 2.1mm, 1.7um)","FLOW_GRADIENT":"95% B at T0 hold for 1.5 min, linear decrease to 50% B at 11 min, hold for 4 mins","FLOW_RATE":"200 μL/min","COLUMN_TEMPERATURE":"45°C","METHODS_FILENAME":"AB_Human_Bone_Chromatography.pdf","SOLVENT_A":"LC/MS grade water + 10 mM ammonium formate +0.1% formic","SOLVENT_B":"LC/MS grade ACN + 10 mM ammonium formate + 0.1% formic","INJECTION_TEMPERATURE":"300°C","SAMPLE_INJECTION":"5μL","PRECONDITIONING":"4.5 mins B"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Obitrap ID-X Tribrid","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"Mass spectrometry (MS) data were acquired using the AcquieX acquisition workflow (data dependent analysis). The MS operating parameters were as follows: MS1 mass resolution 60K, for MS2 30K, stepped energy (HCD) 20, 25, 50, scan range 100-1000, RF len (%) 35, AGC gain, intensity threshold 2e4, 25% custom injection mode with an injection time of 54 ms. An extraction blank was used to create a background exclusion list and a pooled QC was used to create the inclusion list."},
+
+"MS_METABOLITE_DATA":{
+"Units":"Area integration",
+
+"Data":[{"Metabolite":"alpha-Lactose","D1_TF_A_Hilic_Neg":"580337.5141","D1_TF_B_Hilic_Neg":"15374.92565","D1_TF_C_Hilic_Neg":"10500.81756","D1_TF_D_Hilic_Neg":"6196.866683","D1_TF_E_Hilic_Neg":"30543.42358","D2_TF_A_Hilic_Neg":"5487.559727","D2_TF_B_Hilic_Neg":"9589.571563","D2_TF_C_Hilic_Neg":"28140.8723","D2_TF_D_Hilic_Neg":"57405.48975","D2_TF_E_Hilic_Neg":"11021.25073","D3_TF_A_Hilic_Neg":"11128.37238","D3_TF_B_Hilic_Neg":"34186.78106","D3_TF_C_Hilic_Neg":"63483.86185","D3_TF_D_Hilic_Neg":"56635.74475","D3_TF_E_Hilic_Neg":"10462.82913","D4_TF_A_Hilic_Neg":"25255.03905","D4_TF_B_Hilic_Neg":"34487.51636","D4_TF_C_Hilic_Neg":"36794.99875","D4_TF_D_Hilic_Neg":"744463.6619","D4_TF_E_Hilic_Neg":"977979.6478","D1_TS_A_Hilic_Neg":"2021759.011","D1_TS_B_Hilic_Neg":"3077947.185","D1_TS_C_Hilic_Neg":"1749224.938","D1_TS_D_Hilic_Neg":"3283671.001","D1_TS_E_Hilic_Neg":"3457027.051","D2_TS_A_Hilic_Neg":"94548.43357","D2_TS_B_Hilic_Neg":"322780.9853","D2_TS_C_Hilic_Neg":"64855.5169","D2_TS_D_Hilic_Neg":"127522.4494","D2_TS_E_Hilic_Neg":"86345.03343","D3_TS_A_Hilic_Neg":"388404.2911","D3_TS_B_Hilic_Neg":"431841.8935","D3_TS_C_Hilic_Neg":"646716.6642","D3_TS_D_Hilic_Neg":"283436.4541","D3_TS_E_Hilic_Neg":"204538.8956","D4_TS_A_Hilic_Neg":"91891.98297","D4_TS_B_Hilic_Neg":"77276.1033","D4_TS_C_Hilic_Neg":"105811.8399","D4_TS_D_Hilic_Neg":"178402.843","D4_TS_E_Hilic_Neg":"414214.2767"},{"Metabolite":"alpha-Eleostearic acid","D1_TF_A_Hilic_Neg":"3320.231654","D1_TF_B_Hilic_Neg":"3060.210193","D1_TF_C_Hilic_Neg":"4125.553024","D1_TF_D_Hilic_Neg":"1800.40939","D1_TF_E_Hilic_Neg":"2556.535887","D2_TF_A_Hilic_Neg":"7231.383307","D2_TF_B_Hilic_Neg":"15703.06854","D2_TF_C_Hilic_Neg":"63623.07625","D2_TF_D_Hilic_Neg":"96004.80286","D2_TF_E_Hilic_Neg":"21083.5092","D3_TF_A_Hilic_Neg":"4881.179903","D3_TF_B_Hilic_Neg":"3866.293795","D3_TF_C_Hilic_Neg":"1618.583079","D3_TF_D_Hilic_Neg":"4364.251068","D3_TF_E_Hilic_Neg":"802.7810775","D4_TF_A_Hilic_Neg":"10647.70732","D4_TF_B_Hilic_Neg":"892.4924221","D4_TF_C_Hilic_Neg":"1877.740038","D4_TF_D_Hilic_Neg":"3348.604295","D4_TF_E_Hilic_Neg":"3252.245549","D1_TS_A_Hilic_Neg":"698.9562979","D1_TS_B_Hilic_Neg":"797.7122415","D1_TS_C_Hilic_Neg":"805.3679833","D1_TS_D_Hilic_Neg":"561.4084298","D1_TS_E_Hilic_Neg":"1059.591141","D2_TS_A_Hilic_Neg":"1024.60728","D2_TS_B_Hilic_Neg":"371.5552743","D2_TS_C_Hilic_Neg":"314.5742755","D2_TS_D_Hilic_Neg":"559.2399104","D2_TS_E_Hilic_Neg":"780.9985712","D3_TS_A_Hilic_Neg":"226.8276782","D3_TS_B_Hilic_Neg":"371.9379466","D3_TS_C_Hilic_Neg":"631.2566489","D3_TS_D_Hilic_Neg":"387.874125","D3_TS_E_Hilic_Neg":"313.7627958","D4_TS_A_Hilic_Neg":"239851.7092","D4_TS_B_Hilic_Neg":"96871.74617","D4_TS_C_Hilic_Neg":"419984.8168","D4_TS_D_Hilic_Neg":"138245.2911","D4_TS_E_Hilic_Neg":"106602.2647"},{"Metabolite":"Xanthine","D1_TF_A_Hilic_Neg":"30408.06364","D1_TF_B_Hilic_Neg":"21652.11673","D1_TF_C_Hilic_Neg":"15705.80667","D1_TF_D_Hilic_Neg":"15750.81545","D1_TF_E_Hilic_Neg":"337.4221087","D2_TF_A_Hilic_Neg":"85346.83838","D2_TF_B_Hilic_Neg":"146545.8054","D2_TF_C_Hilic_Neg":"156150.8725","D2_TF_D_Hilic_Neg":"543259.3584","D2_TF_E_Hilic_Neg":"107689.8124","D3_TF_A_Hilic_Neg":"96602.69292","D3_TF_B_Hilic_Neg":"86633.2858","D3_TF_C_Hilic_Neg":"82831.60639","D3_TF_D_Hilic_Neg":"79315.42075","D3_TF_E_Hilic_Neg":"81324.85621","D4_TF_A_Hilic_Neg":"106842.571","D4_TF_B_Hilic_Neg":"86730.82989","D4_TF_C_Hilic_Neg":"109618.4532","D4_TF_D_Hilic_Neg":"121273.4643","D4_TF_E_Hilic_Neg":"125303.7149","D1_TS_A_Hilic_Neg":"8472.228308","D1_TS_B_Hilic_Neg":"22602.76418","D1_TS_C_Hilic_Neg":"407.4713984","D1_TS_D_Hilic_Neg":"16796.34327","D1_TS_E_Hilic_Neg":"3453.106809","D2_TS_A_Hilic_Neg":"8985.285051","D2_TS_B_Hilic_Neg":"24206.10655","D2_TS_C_Hilic_Neg":"7188.405836","D2_TS_D_Hilic_Neg":"10094.6071","D2_TS_E_Hilic_Neg":"6845.410923","D3_TS_A_Hilic_Neg":"10966.21136","D3_TS_B_Hilic_Neg":"15126.49741","D3_TS_C_Hilic_Neg":"15242.55398","D3_TS_D_Hilic_Neg":"10937.99134","D3_TS_E_Hilic_Neg":"5073.154673","D4_TS_A_Hilic_Neg":"136838.7593","D4_TS_B_Hilic_Neg":"128392.1895","D4_TS_C_Hilic_Neg":"174641.119","D4_TS_D_Hilic_Neg":"257697.2571","D4_TS_E_Hilic_Neg":"95110.38576"},{"Metabolite":"Urocanic acid","D1_TF_A_Hilic_Neg":"140661.9658","D1_TF_B_Hilic_Neg":"88475.04142","D1_TF_C_Hilic_Neg":"81648.94452","D1_TF_D_Hilic_Neg":"80679.08655","D1_TF_E_Hilic_Neg":"107765.1021","D2_TF_A_Hilic_Neg":"54581.03835","D2_TF_B_Hilic_Neg":"86857.07571","D2_TF_C_Hilic_Neg":"88006.09182","D2_TF_D_Hilic_Neg":"135848.9871","D2_TF_E_Hilic_Neg":"90206.8482","D3_TF_A_Hilic_Neg":"365877.118","D3_TF_B_Hilic_Neg":"419440.239","D3_TF_C_Hilic_Neg":"298780.6949","D3_TF_D_Hilic_Neg":"246509.4813","D3_TF_E_Hilic_Neg":"265478.3467","D4_TF_A_Hilic_Neg":"397652.817","D4_TF_B_Hilic_Neg":"164457.6959","D4_TF_C_Hilic_Neg":"386681.658","D4_TF_D_Hilic_Neg":"447792.2562","D4_TF_E_Hilic_Neg":"415174.6502","D1_TS_A_Hilic_Neg":"51074.45765","D1_TS_B_Hilic_Neg":"119296.1738","D1_TS_C_Hilic_Neg":"6382.78706","D1_TS_D_Hilic_Neg":"109559.7927","D1_TS_E_Hilic_Neg":"85875.37463","D2_TS_A_Hilic_Neg":"49648.98735","D2_TS_B_Hilic_Neg":"86447.79252","D2_TS_C_Hilic_Neg":"49605.46685","D2_TS_D_Hilic_Neg":"93868.77627","D2_TS_E_Hilic_Neg":"54474.7298","D3_TS_A_Hilic_Neg":"201433.7989","D3_TS_B_Hilic_Neg":"286843.7578","D3_TS_C_Hilic_Neg":"387348.9988","D3_TS_D_Hilic_Neg":"176714.1004","D3_TS_E_Hilic_Neg":"100477.9864","D4_TS_A_Hilic_Neg":"120042.7382","D4_TS_B_Hilic_Neg":"98446.6854","D4_TS_C_Hilic_Neg":"136942.5752","D4_TS_D_Hilic_Neg":"113945.6983","D4_TS_E_Hilic_Neg":"72843.36191"},{"Metabolite":"Uric acid","D1_TF_A_Hilic_Neg":"2010.184098","D1_TF_B_Hilic_Neg":"5347.881109","D1_TF_C_Hilic_Neg":"3765.355502","D1_TF_D_Hilic_Neg":"1851.367077","D1_TF_E_Hilic_Neg":"127.5501642","D2_TF_A_Hilic_Neg":"2261.807176","D2_TF_B_Hilic_Neg":"3192.999094","D2_TF_C_Hilic_Neg":"10545.84418","D2_TF_D_Hilic_Neg":"141114.8512","D2_TF_E_Hilic_Neg":"4137.981549","D3_TF_A_Hilic_Neg":"4147.407257","D3_TF_B_Hilic_Neg":"4560.957793","D3_TF_C_Hilic_Neg":"7486.096635","D3_TF_D_Hilic_Neg":"6696.110169","D3_TF_E_Hilic_Neg":"2818.28037","D4_TF_A_Hilic_Neg":"3424.958703","D4_TF_B_Hilic_Neg":"2374.800378","D4_TF_C_Hilic_Neg":"4164.889169","D4_TF_D_Hilic_Neg":"3708.085871","D4_TF_E_Hilic_Neg":"4667.907629","D1_TS_A_Hilic_Neg":"141.6943764","D1_TS_B_Hilic_Neg":"138.3181994","D1_TS_C_Hilic_Neg":"1354.339242","D1_TS_D_Hilic_Neg":"136.8494347","D1_TS_E_Hilic_Neg":"2043.41896","D2_TS_A_Hilic_Neg":"136.9402626","D2_TS_B_Hilic_Neg":"2865.043673","D2_TS_C_Hilic_Neg":"126.4947973","D2_TS_D_Hilic_Neg":"744.3482931","D2_TS_E_Hilic_Neg":"130.6022007","D3_TS_A_Hilic_Neg":"138.4360247","D3_TS_B_Hilic_Neg":"136.257155","D3_TS_C_Hilic_Neg":"135.1056399","D3_TS_D_Hilic_Neg":"139.4987937","D3_TS_E_Hilic_Neg":"121.7206813","D4_TS_A_Hilic_Neg":"6567.598588","D4_TS_B_Hilic_Neg":"4398.099449","D4_TS_C_Hilic_Neg":"3160.540229","D4_TS_D_Hilic_Neg":"17606.00471","D4_TS_E_Hilic_Neg":"2921.83257"},{"Metabolite":"Uracil","D1_TF_A_Hilic_Neg":"97995.31898","D1_TF_B_Hilic_Neg":"64420.14751","D1_TF_C_Hilic_Neg":"88168.49848","D1_TF_D_Hilic_Neg":"71207.70973","D1_TF_E_Hilic_Neg":"62106.52516","D2_TF_A_Hilic_Neg":"170716.8575","D2_TF_B_Hilic_Neg":"375444.4531","D2_TF_C_Hilic_Neg":"294583.4974","D2_TF_D_Hilic_Neg":"415119.4697","D2_TF_E_Hilic_Neg":"276005.1437","D3_TF_A_Hilic_Neg":"143178.8096","D3_TF_B_Hilic_Neg":"121283.0417","D3_TF_C_Hilic_Neg":"124296.2053","D3_TF_D_Hilic_Neg":"147145.9026","D3_TF_E_Hilic_Neg":"100352.1981","D4_TF_A_Hilic_Neg":"232175.3097","D4_TF_B_Hilic_Neg":"146978.9496","D4_TF_C_Hilic_Neg":"234833.9407","D4_TF_D_Hilic_Neg":"275212.2727","D4_TF_E_Hilic_Neg":"246207.2529","D1_TS_A_Hilic_Neg":"3464.705045","D1_TS_B_Hilic_Neg":"5776.639118","D1_TS_C_Hilic_Neg":"825.7960085","D1_TS_D_Hilic_Neg":"5538.791263","D1_TS_E_Hilic_Neg":"1017.382185","D2_TS_A_Hilic_Neg":"40678.48226","D2_TS_B_Hilic_Neg":"26761.02305","D2_TS_C_Hilic_Neg":"30368.81224","D2_TS_D_Hilic_Neg":"26353.77878","D2_TS_E_Hilic_Neg":"28873.63544","D3_TS_A_Hilic_Neg":"17632.87002","D3_TS_B_Hilic_Neg":"24076.13279","D3_TS_C_Hilic_Neg":"23418.959","D3_TS_D_Hilic_Neg":"24072.9705","D3_TS_E_Hilic_Neg":"11719.73537","D4_TS_A_Hilic_Neg":"21208.65399","D4_TS_B_Hilic_Neg":"15439.96103","D4_TS_C_Hilic_Neg":"29757.33626","D4_TS_D_Hilic_Neg":"24763.47635","D4_TS_E_Hilic_Neg":"18120.09071"},{"Metabolite":"trans-Petroselinic acid","D1_TF_A_Hilic_Neg":"44304.97087","D1_TF_B_Hilic_Neg":"26475.85157","D1_TF_C_Hilic_Neg":"44284.92647","D1_TF_D_Hilic_Neg":"8488.355334","D1_TF_E_Hilic_Neg":"23910.50903","D2_TF_A_Hilic_Neg":"116227.9988","D2_TF_B_Hilic_Neg":"373991.8457","D2_TF_C_Hilic_Neg":"728491.8746","D2_TF_D_Hilic_Neg":"1128984.078","D2_TF_E_Hilic_Neg":"423801.7982","D3_TF_A_Hilic_Neg":"72287.34857","D3_TF_B_Hilic_Neg":"79747.9486","D3_TF_C_Hilic_Neg":"79392.5713","D3_TF_D_Hilic_Neg":"92740.98926","D3_TF_E_Hilic_Neg":"8028.070017","D4_TF_A_Hilic_Neg":"62129.71077","D4_TF_B_Hilic_Neg":"26635.04093","D4_TF_C_Hilic_Neg":"67528.75802","D4_TF_D_Hilic_Neg":"67154.146","D4_TF_E_Hilic_Neg":"76726.64675","D1_TS_A_Hilic_Neg":"764.4309203","D1_TS_B_Hilic_Neg":"2077.082558","D1_TS_C_Hilic_Neg":"7724.457904","D1_TS_D_Hilic_Neg":"2267.130464","D1_TS_E_Hilic_Neg":"10927.68668","D2_TS_A_Hilic_Neg":"43243.7975","D2_TS_B_Hilic_Neg":"17049.31063","D2_TS_C_Hilic_Neg":"6363.356606","D2_TS_D_Hilic_Neg":"18387.1763","D2_TS_E_Hilic_Neg":"15591.3926","D3_TS_A_Hilic_Neg":"2833.055015","D3_TS_B_Hilic_Neg":"4350.132544","D3_TS_C_Hilic_Neg":"7687.462442","D3_TS_D_Hilic_Neg":"6095.789238","D3_TS_E_Hilic_Neg":"803.3874276","D4_TS_A_Hilic_Neg":"3942803.146","D4_TS_B_Hilic_Neg":"195196.2628","D4_TS_C_Hilic_Neg":"2506866.382","D4_TS_D_Hilic_Neg":"1907609.477","D4_TS_E_Hilic_Neg":"1345109.004"},{"Metabolite":"trans-10-Heptadecenoic acid","D1_TF_A_Hilic_Neg":"4130.232012","D1_TF_B_Hilic_Neg":"3050.196424","D1_TF_C_Hilic_Neg":"3195.762554","D1_TF_D_Hilic_Neg":"2417.502287","D1_TF_E_Hilic_Neg":"2257.530366","D2_TF_A_Hilic_Neg":"3661.509016","D2_TF_B_Hilic_Neg":"11603.91003","D2_TF_C_Hilic_Neg":"10962.35109","D2_TF_D_Hilic_Neg":"45744.51235","D2_TF_E_Hilic_Neg":"7285.913559","D3_TF_A_Hilic_Neg":"2177.357657","D3_TF_B_Hilic_Neg":"7217.629195","D3_TF_C_Hilic_Neg":"5425.546412","D3_TF_D_Hilic_Neg":"11677.61851","D3_TF_E_Hilic_Neg":"767.0243679","D4_TF_A_Hilic_Neg":"12740.84968","D4_TF_B_Hilic_Neg":"6214.633178","D4_TF_C_Hilic_Neg":"8093.240009","D4_TF_D_Hilic_Neg":"14333.01001","D4_TF_E_Hilic_Neg":"8461.098223","D1_TS_A_Hilic_Neg":"609.6956048","D1_TS_B_Hilic_Neg":"1200.814188","D1_TS_C_Hilic_Neg":"906.7257627","D1_TS_D_Hilic_Neg":"1233.543665","D1_TS_E_Hilic_Neg":"1545.367606","D2_TS_A_Hilic_Neg":"3687.07552","D2_TS_B_Hilic_Neg":"1509.692677","D2_TS_C_Hilic_Neg":"806.6089204","D2_TS_D_Hilic_Neg":"2586.418122","D2_TS_E_Hilic_Neg":"1917.649164","D3_TS_A_Hilic_Neg":"712.407261","D3_TS_B_Hilic_Neg":"1675.528688","D3_TS_C_Hilic_Neg":"689.0808399","D3_TS_D_Hilic_Neg":"1084.606644","D3_TS_E_Hilic_Neg":"608.1877259","D4_TS_A_Hilic_Neg":"70014.93428","D4_TS_B_Hilic_Neg":"68586.12608","D4_TS_C_Hilic_Neg":"115798.0187","D4_TS_D_Hilic_Neg":"115359.3822","D4_TS_E_Hilic_Neg":"49709.93875"},{"Metabolite":"Tetranor-12R-HETE","D1_TF_A_Hilic_Neg":"7903.278566","D1_TF_B_Hilic_Neg":"5759.297152","D1_TF_C_Hilic_Neg":"13147.63126","D1_TF_D_Hilic_Neg":"6998.49162","D1_TF_E_Hilic_Neg":"4886.847224","D2_TF_A_Hilic_Neg":"3298.244639","D2_TF_B_Hilic_Neg":"10563.99835","D2_TF_C_Hilic_Neg":"12275.70772","D2_TF_D_Hilic_Neg":"12953.47537","D2_TF_E_Hilic_Neg":"7231.774867","D3_TF_A_Hilic_Neg":"16783.36131","D3_TF_B_Hilic_Neg":"14867.34396","D3_TF_C_Hilic_Neg":"20414.98089","D3_TF_D_Hilic_Neg":"19071.07822","D3_TF_E_Hilic_Neg":"13360.96744","D4_TF_A_Hilic_Neg":"42339.9497","D4_TF_B_Hilic_Neg":"25759.83549","D4_TF_C_Hilic_Neg":"33667.61994","D4_TF_D_Hilic_Neg":"37902.96381","D4_TF_E_Hilic_Neg":"40067.61278","D1_TS_A_Hilic_Neg":"1077.539161","D1_TS_B_Hilic_Neg":"1948.992158","D1_TS_C_Hilic_Neg":"275.2861142","D1_TS_D_Hilic_Neg":"1972.035323","D1_TS_E_Hilic_Neg":"352.5721781","D2_TS_A_Hilic_Neg":"4399.962199","D2_TS_B_Hilic_Neg":"1234.101631","D2_TS_C_Hilic_Neg":"2328.926306","D2_TS_D_Hilic_Neg":"2252.175275","D2_TS_E_Hilic_Neg":"2633.122601","D3_TS_A_Hilic_Neg":"1204.526328","D3_TS_B_Hilic_Neg":"2055.855121","D3_TS_C_Hilic_Neg":"960.4199948","D3_TS_D_Hilic_Neg":"1441.682921","D3_TS_E_Hilic_Neg":"889.5752038","D4_TS_A_Hilic_Neg":"306508.2783","D4_TS_B_Hilic_Neg":"191252.2066","D4_TS_C_Hilic_Neg":"403074.2335","D4_TS_D_Hilic_Neg":"189727.8268","D4_TS_E_Hilic_Neg":"164736.599"},{"Metabolite":"Tetradecanedioic acid","D1_TF_A_Hilic_Neg":"356.8444291","D1_TF_B_Hilic_Neg":"559.0928972","D1_TF_C_Hilic_Neg":"418.4632001","D1_TF_D_Hilic_Neg":"905.2454955","D1_TF_E_Hilic_Neg":"457.7524176","D2_TF_A_Hilic_Neg":"493.8033773","D2_TF_B_Hilic_Neg":"415.885979","D2_TF_C_Hilic_Neg":"689.7185547","D2_TF_D_Hilic_Neg":"1148.21859","D2_TF_E_Hilic_Neg":"329.0694753","D3_TF_A_Hilic_Neg":"2449.580843","D3_TF_B_Hilic_Neg":"2362.70023","D3_TF_C_Hilic_Neg":"2110.171841","D3_TF_D_Hilic_Neg":"2055.20343","D3_TF_E_Hilic_Neg":"701.626244","D4_TF_A_Hilic_Neg":"3518.948951","D4_TF_B_Hilic_Neg":"1956.490426","D4_TF_C_Hilic_Neg":"4310.028842","D4_TF_D_Hilic_Neg":"5287.689879","D4_TF_E_Hilic_Neg":"5466.394333","D1_TS_A_Hilic_Neg":"569.2837632","D1_TS_B_Hilic_Neg":"1325.409068","D1_TS_C_Hilic_Neg":"223.7070361","D1_TS_D_Hilic_Neg":"1691.199317","D1_TS_E_Hilic_Neg":"358.7321437","D2_TS_A_Hilic_Neg":"3532.849016","D2_TS_B_Hilic_Neg":"3908.472387","D2_TS_C_Hilic_Neg":"4556.873805","D2_TS_D_Hilic_Neg":"3150.199621","D2_TS_E_Hilic_Neg":"2877.621658","D3_TS_A_Hilic_Neg":"942.5828298","D3_TS_B_Hilic_Neg":"1551.482505","D3_TS_C_Hilic_Neg":"967.4718096","D3_TS_D_Hilic_Neg":"417.5184617","D3_TS_E_Hilic_Neg":"264.7220184","D4_TS_A_Hilic_Neg":"225954.0429","D4_TS_B_Hilic_Neg":"135002.9961","D4_TS_C_Hilic_Neg":"306244.3901","D4_TS_D_Hilic_Neg":"211260.2792","D4_TS_E_Hilic_Neg":"144228.3673"},{"Metabolite":"Taurine","D1_TF_A_Hilic_Neg":"87189.51697","D1_TF_B_Hilic_Neg":"118678.3652","D1_TF_C_Hilic_Neg":"178606.697","D1_TF_D_Hilic_Neg":"107781.6782","D1_TF_E_Hilic_Neg":"90665.22111","D2_TF_A_Hilic_Neg":"10579.73207","D2_TF_B_Hilic_Neg":"27089.93151","D2_TF_C_Hilic_Neg":"19580.32266","D2_TF_D_Hilic_Neg":"52113.29016","D2_TF_E_Hilic_Neg":"25291.6542","D3_TF_A_Hilic_Neg":"53837.17176","D3_TF_B_Hilic_Neg":"58338.90072","D3_TF_C_Hilic_Neg":"46778.06346","D3_TF_D_Hilic_Neg":"54138.53805","D3_TF_E_Hilic_Neg":"46824.50706","D4_TF_A_Hilic_Neg":"56058.45769","D4_TF_B_Hilic_Neg":"53665.14438","D4_TF_C_Hilic_Neg":"57547.50854","D4_TF_D_Hilic_Neg":"56073.0755","D4_TF_E_Hilic_Neg":"54699.86548","D1_TS_A_Hilic_Neg":"738.6214263","D1_TS_B_Hilic_Neg":"1687.991969","D1_TS_C_Hilic_Neg":"194.7661892","D1_TS_D_Hilic_Neg":"1731.140145","D1_TS_E_Hilic_Neg":"206.1874368","D2_TS_A_Hilic_Neg":"321.1637957","D2_TS_B_Hilic_Neg":"823.6640493","D2_TS_C_Hilic_Neg":"231.576138","D2_TS_D_Hilic_Neg":"346.6888459","D2_TS_E_Hilic_Neg":"317.5262775","D3_TS_A_Hilic_Neg":"965.0152945","D3_TS_B_Hilic_Neg":"1044.380139","D3_TS_C_Hilic_Neg":"1628.183682","D3_TS_D_Hilic_Neg":"876.6490634","D3_TS_E_Hilic_Neg":"631.7953116","D4_TS_A_Hilic_Neg":"27358.94931","D4_TS_B_Hilic_Neg":"23426.86963","D4_TS_C_Hilic_Neg":"38453.4137","D4_TS_D_Hilic_Neg":"48297.82962","D4_TS_E_Hilic_Neg":"19718.1021"},{"Metabolite":"Sucrose","D1_TF_A_Hilic_Neg":"752908.1653","D1_TF_B_Hilic_Neg":"9377.765132","D1_TF_C_Hilic_Neg":"4150.886479","D1_TF_D_Hilic_Neg":"1928.366306","D1_TF_E_Hilic_Neg":"31860.63577","D2_TF_A_Hilic_Neg":"2414.877556","D2_TF_B_Hilic_Neg":"5598.311265","D2_TF_C_Hilic_Neg":"30957.58952","D2_TF_D_Hilic_Neg":"53119.12603","D2_TF_E_Hilic_Neg":"8132.919364","D3_TF_A_Hilic_Neg":"4092.948816","D3_TF_B_Hilic_Neg":"15011.29835","D3_TF_C_Hilic_Neg":"75535.85244","D3_TF_D_Hilic_Neg":"67243.51543","D3_TF_E_Hilic_Neg":"4146.291304","D4_TF_A_Hilic_Neg":"10765.8682","D4_TF_B_Hilic_Neg":"23344.21696","D4_TF_C_Hilic_Neg":"18068.32038","D4_TF_D_Hilic_Neg":"965916.9478","D4_TF_E_Hilic_Neg":"1261652.55","D1_TS_A_Hilic_Neg":"2453136.565","D1_TS_B_Hilic_Neg":"3559022.836","D1_TS_C_Hilic_Neg":"2036527.09","D1_TS_D_Hilic_Neg":"3831645.463","D1_TS_E_Hilic_Neg":"4079305.387","D2_TS_A_Hilic_Neg":"113625.2857","D2_TS_B_Hilic_Neg":"372057.2674","D2_TS_C_Hilic_Neg":"72916.91948","D2_TS_D_Hilic_Neg":"137884.3785","D2_TS_E_Hilic_Neg":"95220.82031","D3_TS_A_Hilic_Neg":"453542.9739","D3_TS_B_Hilic_Neg":"500076.1861","D3_TS_C_Hilic_Neg":"751588.1504","D3_TS_D_Hilic_Neg":"313055.3448","D3_TS_E_Hilic_Neg":"228640.5699","D4_TS_A_Hilic_Neg":"103353.4652","D4_TS_B_Hilic_Neg":"81666.07306","D4_TS_C_Hilic_Neg":"111612.3116","D4_TS_D_Hilic_Neg":"201739.5452","D4_TS_E_Hilic_Neg":"540426.3704"},{"Metabolite":"Stearic acid","D1_TF_A_Hilic_Neg":"113322.4518","D1_TF_B_Hilic_Neg":"43451.07572","D1_TF_C_Hilic_Neg":"46984.15626","D1_TF_D_Hilic_Neg":"31477.25264","D1_TF_E_Hilic_Neg":"39350.54443","D2_TF_A_Hilic_Neg":"48314.41534","D2_TF_B_Hilic_Neg":"48492.13204","D2_TF_C_Hilic_Neg":"172114.1391","D2_TF_D_Hilic_Neg":"338159.1646","D2_TF_E_Hilic_Neg":"28343.5131","D3_TF_A_Hilic_Neg":"60356.06847","D3_TF_B_Hilic_Neg":"219020.2184","D3_TF_C_Hilic_Neg":"147023.7031","D3_TF_D_Hilic_Neg":"127814.302","D3_TF_E_Hilic_Neg":"104302.2294","D4_TF_A_Hilic_Neg":"212478.5718","D4_TF_B_Hilic_Neg":"20122.23255","D4_TF_C_Hilic_Neg":"255304.4064","D4_TF_D_Hilic_Neg":"168499.3431","D4_TF_E_Hilic_Neg":"201195.6008","D1_TS_A_Hilic_Neg":"17488.95138","D1_TS_B_Hilic_Neg":"22450.08764","D1_TS_C_Hilic_Neg":"25984.85929","D1_TS_D_Hilic_Neg":"23089.68029","D1_TS_E_Hilic_Neg":"43286.11073","D2_TS_A_Hilic_Neg":"98440.77452","D2_TS_B_Hilic_Neg":"46370.91899","D2_TS_C_Hilic_Neg":"43207.17231","D2_TS_D_Hilic_Neg":"163292.4428","D2_TS_E_Hilic_Neg":"69683.08357","D3_TS_A_Hilic_Neg":"6843.348559","D3_TS_B_Hilic_Neg":"38952.04819","D3_TS_C_Hilic_Neg":"29266.07931","D3_TS_D_Hilic_Neg":"32332.69741","D3_TS_E_Hilic_Neg":"11032.79902","D4_TS_A_Hilic_Neg":"78893.63905","D4_TS_B_Hilic_Neg":"50552.3055","D4_TS_C_Hilic_Neg":"327929.7926","D4_TS_D_Hilic_Neg":"404509.0863","D4_TS_E_Hilic_Neg":"149888.8533"},{"Metabolite":"Salicylic acid","D1_TF_A_Hilic_Neg":"33702.05138","D1_TF_B_Hilic_Neg":"22123.89028","D1_TF_C_Hilic_Neg":"32085.29596","D1_TF_D_Hilic_Neg":"17719.38965","D1_TF_E_Hilic_Neg":"14793.92951","D2_TF_A_Hilic_Neg":"24135.54206","D2_TF_B_Hilic_Neg":"33723.56444","D2_TF_C_Hilic_Neg":"86166.46267","D2_TF_D_Hilic_Neg":"131714.8789","D2_TF_E_Hilic_Neg":"31670.2361","D3_TF_A_Hilic_Neg":"43592.94557","D3_TF_B_Hilic_Neg":"34662.55024","D3_TF_C_Hilic_Neg":"50894.39577","D3_TF_D_Hilic_Neg":"36084.99356","D3_TF_E_Hilic_Neg":"41832.79983","D4_TF_A_Hilic_Neg":"91840.47636","D4_TF_B_Hilic_Neg":"42207.7897","D4_TF_C_Hilic_Neg":"89779.14326","D4_TF_D_Hilic_Neg":"292479.5599","D4_TF_E_Hilic_Neg":"271420.5912","D1_TS_A_Hilic_Neg":"42199.86815","D1_TS_B_Hilic_Neg":"83224.64105","D1_TS_C_Hilic_Neg":"5252.639657","D1_TS_D_Hilic_Neg":"80114.17383","D1_TS_E_Hilic_Neg":"9161.270208","D2_TS_A_Hilic_Neg":"1463400.932","D2_TS_B_Hilic_Neg":"1229129.191","D2_TS_C_Hilic_Neg":"1324937.507","D2_TS_D_Hilic_Neg":"1229638.565","D2_TS_E_Hilic_Neg":"1041401.699","D3_TS_A_Hilic_Neg":"24151.44273","D3_TS_B_Hilic_Neg":"37634.38463","D3_TS_C_Hilic_Neg":"57114.64135","D3_TS_D_Hilic_Neg":"48789.19075","D3_TS_E_Hilic_Neg":"25157.2293","D4_TS_A_Hilic_Neg":"56612.92295","D4_TS_B_Hilic_Neg":"32760.43462","D4_TS_C_Hilic_Neg":"53995.69544","D4_TS_D_Hilic_Neg":"60481.7542","D4_TS_E_Hilic_Neg":"30345.39565"},{"Metabolite":"Saccharin","D1_TF_A_Hilic_Neg":"67674.77641","D1_TF_B_Hilic_Neg":"87924.73627","D1_TF_C_Hilic_Neg":"64614.245","D1_TF_D_Hilic_Neg":"50233.11578","D1_TF_E_Hilic_Neg":"49897.24804","D2_TF_A_Hilic_Neg":"52233.33909","D2_TF_B_Hilic_Neg":"125088.3662","D2_TF_C_Hilic_Neg":"100052.8377","D2_TF_D_Hilic_Neg":"174625.7876","D2_TF_E_Hilic_Neg":"111082.1308","D3_TF_A_Hilic_Neg":"112328.1577","D3_TF_B_Hilic_Neg":"76018.6399","D3_TF_C_Hilic_Neg":"77902.78543","D3_TF_D_Hilic_Neg":"100657.3746","D3_TF_E_Hilic_Neg":"36081.79436","D4_TF_A_Hilic_Neg":"32976.3254","D4_TF_B_Hilic_Neg":"14201.0481","D4_TF_C_Hilic_Neg":"32668.68491","D4_TF_D_Hilic_Neg":"34806.57757","D4_TF_E_Hilic_Neg":"31515.82758","D1_TS_A_Hilic_Neg":"4374.950736","D1_TS_B_Hilic_Neg":"20032.97363","D1_TS_C_Hilic_Neg":"5616.470071","D1_TS_D_Hilic_Neg":"18518.7389","D1_TS_E_Hilic_Neg":"7180.73826","D2_TS_A_Hilic_Neg":"6676.387346","D2_TS_B_Hilic_Neg":"11164.35029","D2_TS_C_Hilic_Neg":"8578.335299","D2_TS_D_Hilic_Neg":"8337.475498","D2_TS_E_Hilic_Neg":"8617.063834","D3_TS_A_Hilic_Neg":"3135.540712","D3_TS_B_Hilic_Neg":"5783.709527","D3_TS_C_Hilic_Neg":"4525.827676","D3_TS_D_Hilic_Neg":"3442.961035","D3_TS_E_Hilic_Neg":"2102.912008","D4_TS_A_Hilic_Neg":"76552.09291","D4_TS_B_Hilic_Neg":"45783.7652","D4_TS_C_Hilic_Neg":"104953.6404","D4_TS_D_Hilic_Neg":"80492.23709","D4_TS_E_Hilic_Neg":"50512.45998"},{"Metabolite":"Phenylacetic acid","D1_TF_A_Hilic_Neg":"856.5691983","D1_TF_B_Hilic_Neg":"281.108482","D1_TF_C_Hilic_Neg":"739.9009533","D1_TF_D_Hilic_Neg":"425.6353663","D1_TF_E_Hilic_Neg":"372.7315569","D2_TF_A_Hilic_Neg":"11285.84835","D2_TF_B_Hilic_Neg":"37030.47853","D2_TF_C_Hilic_Neg":"24751.10601","D2_TF_D_Hilic_Neg":"44081.552","D2_TF_E_Hilic_Neg":"26582.85409","D3_TF_A_Hilic_Neg":"1439.436069","D3_TF_B_Hilic_Neg":"1558.149863","D3_TF_C_Hilic_Neg":"1003.258316","D3_TF_D_Hilic_Neg":"913.3187182","D3_TF_E_Hilic_Neg":"2249.728845","D4_TF_A_Hilic_Neg":"5044.871081","D4_TF_B_Hilic_Neg":"3661.526918","D4_TF_C_Hilic_Neg":"5344.850933","D4_TF_D_Hilic_Neg":"6902.293754","D4_TF_E_Hilic_Neg":"8296.943263","D1_TS_A_Hilic_Neg":"271.6591866","D1_TS_B_Hilic_Neg":"857.7016156","D1_TS_C_Hilic_Neg":"145.906975","D1_TS_D_Hilic_Neg":"543.7955001","D1_TS_E_Hilic_Neg":"153.9898833","D2_TS_A_Hilic_Neg":"1443.053868","D2_TS_B_Hilic_Neg":"864.4079518","D2_TS_C_Hilic_Neg":"1329.60224","D2_TS_D_Hilic_Neg":"1258.811229","D2_TS_E_Hilic_Neg":"1049.213852","D3_TS_A_Hilic_Neg":"715.4177989","D3_TS_B_Hilic_Neg":"1208.595659","D3_TS_C_Hilic_Neg":"937.1876465","D3_TS_D_Hilic_Neg":"727.9184569","D3_TS_E_Hilic_Neg":"703.1475875","D4_TS_A_Hilic_Neg":"87227.64714","D4_TS_B_Hilic_Neg":"52746.20279","D4_TS_C_Hilic_Neg":"121202.6745","D4_TS_D_Hilic_Neg":"105736.8151","D4_TS_E_Hilic_Neg":"77181.38591"},{"Metabolite":"Perfluorooctanoic acid (PFOA)","D1_TF_A_Hilic_Neg":"1326397.046","D1_TF_B_Hilic_Neg":"801451.6899","D1_TF_C_Hilic_Neg":"964080.9815","D1_TF_D_Hilic_Neg":"563093.5505","D1_TF_E_Hilic_Neg":"235023.9584","D2_TF_A_Hilic_Neg":"456159.5778","D2_TF_B_Hilic_Neg":"1571548.557","D2_TF_C_Hilic_Neg":"1393879.531","D2_TF_D_Hilic_Neg":"1563286.672","D2_TF_E_Hilic_Neg":"742452.3903","D3_TF_A_Hilic_Neg":"1198225.862","D3_TF_B_Hilic_Neg":"732728.3598","D3_TF_C_Hilic_Neg":"956356.8665","D3_TF_D_Hilic_Neg":"980904.474","D3_TF_E_Hilic_Neg":"483962.9644","D4_TF_A_Hilic_Neg":"1080107.739","D4_TF_B_Hilic_Neg":"590663.5182","D4_TF_C_Hilic_Neg":"1089131.544","D4_TF_D_Hilic_Neg":"1032199.396","D4_TF_E_Hilic_Neg":"859108.8754","D1_TS_A_Hilic_Neg":"671608.3396","D1_TS_B_Hilic_Neg":"327551.385","D1_TS_C_Hilic_Neg":"925998.9214","D1_TS_D_Hilic_Neg":"316260.2413","D1_TS_E_Hilic_Neg":"983792.409","D2_TS_A_Hilic_Neg":"627926.5737","D2_TS_B_Hilic_Neg":"840449.1774","D2_TS_C_Hilic_Neg":"1355150.094","D2_TS_D_Hilic_Neg":"1121308.591","D2_TS_E_Hilic_Neg":"590769.0965","D3_TS_A_Hilic_Neg":"861606.3185","D3_TS_B_Hilic_Neg":"1158430.038","D3_TS_C_Hilic_Neg":"662092.7587","D3_TS_D_Hilic_Neg":"1270609.084","D3_TS_E_Hilic_Neg":"719402.0878","D4_TS_A_Hilic_Neg":"1188248.953","D4_TS_B_Hilic_Neg":"789554.9402","D4_TS_C_Hilic_Neg":"980640.4235","D4_TS_D_Hilic_Neg":"842464.5622","D4_TS_E_Hilic_Neg":"1018927.163"},{"Metabolite":"Perfluorononanoic acid (PFNA)","D1_TF_A_Hilic_Neg":"185254.2452","D1_TF_B_Hilic_Neg":"121322.7842","D1_TF_C_Hilic_Neg":"125675.3769","D1_TF_D_Hilic_Neg":"81406.67749","D1_TF_E_Hilic_Neg":"116065.2932","D2_TF_A_Hilic_Neg":"76076.90794","D2_TF_B_Hilic_Neg":"234537.0822","D2_TF_C_Hilic_Neg":"215213.0341","D2_TF_D_Hilic_Neg":"222528.2415","D2_TF_E_Hilic_Neg":"72680.81014","D3_TF_A_Hilic_Neg":"142807.5298","D3_TF_B_Hilic_Neg":"130624.0215","D3_TF_C_Hilic_Neg":"129591.5898","D3_TF_D_Hilic_Neg":"145908.9705","D3_TF_E_Hilic_Neg":"71306.36322","D4_TF_A_Hilic_Neg":"155455.2608","D4_TF_B_Hilic_Neg":"100242.9995","D4_TF_C_Hilic_Neg":"153526.3354","D4_TF_D_Hilic_Neg":"151902.6059","D4_TF_E_Hilic_Neg":"123756.9339","D1_TS_A_Hilic_Neg":"114753.2856","D1_TS_B_Hilic_Neg":"43759.19547","D1_TS_C_Hilic_Neg":"130436.7215","D1_TS_D_Hilic_Neg":"40395.79703","D1_TS_E_Hilic_Neg":"148232.5721","D2_TS_A_Hilic_Neg":"94778.99756","D2_TS_B_Hilic_Neg":"122819.3101","D2_TS_C_Hilic_Neg":"210943.0287","D2_TS_D_Hilic_Neg":"161210.3849","D2_TS_E_Hilic_Neg":"87884.11761","D3_TS_A_Hilic_Neg":"111507.728","D3_TS_B_Hilic_Neg":"174436.1012","D3_TS_C_Hilic_Neg":"103766.722","D3_TS_D_Hilic_Neg":"162790.9311","D3_TS_E_Hilic_Neg":"96332.90364","D4_TS_A_Hilic_Neg":"177385.7769","D4_TS_B_Hilic_Neg":"113212.2772","D4_TS_C_Hilic_Neg":"162832.3953","D4_TS_D_Hilic_Neg":"124750.784","D4_TS_E_Hilic_Neg":"144364.9509"},{"Metabolite":"Perfluorohexanoic acid","D1_TF_A_Hilic_Neg":"452002.3238","D1_TF_B_Hilic_Neg":"253000.5235","D1_TF_C_Hilic_Neg":"250802.8709","D1_TF_D_Hilic_Neg":"186512.5137","D1_TF_E_Hilic_Neg":"221217.8369","D2_TF_A_Hilic_Neg":"91141.9748","D2_TF_B_Hilic_Neg":"413495.9056","D2_TF_C_Hilic_Neg":"285831.1078","D2_TF_D_Hilic_Neg":"349295.8952","D2_TF_E_Hilic_Neg":"252997.3843","D3_TF_A_Hilic_Neg":"372186.6129","D3_TF_B_Hilic_Neg":"173624.344","D3_TF_C_Hilic_Neg":"208635.3673","D3_TF_D_Hilic_Neg":"214145.5817","D3_TF_E_Hilic_Neg":"161334.5855","D4_TF_A_Hilic_Neg":"301167.4125","D4_TF_B_Hilic_Neg":"152570.3145","D4_TF_C_Hilic_Neg":"286209.214","D4_TF_D_Hilic_Neg":"264091.1984","D4_TF_E_Hilic_Neg":"221617.0467","D1_TS_A_Hilic_Neg":"129245.2837","D1_TS_B_Hilic_Neg":"100436.8738","D1_TS_C_Hilic_Neg":"341100.8882","D1_TS_D_Hilic_Neg":"96544.92192","D1_TS_E_Hilic_Neg":"362581.3668","D2_TS_A_Hilic_Neg":"189439.8007","D2_TS_B_Hilic_Neg":"197027.5537","D2_TS_C_Hilic_Neg":"324322.2378","D2_TS_D_Hilic_Neg":"269194.0698","D2_TS_E_Hilic_Neg":"159726.0088","D3_TS_A_Hilic_Neg":"206598.8997","D3_TS_B_Hilic_Neg":"261865.2141","D3_TS_C_Hilic_Neg":"190718.5811","D3_TS_D_Hilic_Neg":"352486.9044","D3_TS_E_Hilic_Neg":"233533.3198","D4_TS_A_Hilic_Neg":"249130.3025","D4_TS_B_Hilic_Neg":"201062.9999","D4_TS_C_Hilic_Neg":"294126.9226","D4_TS_D_Hilic_Neg":"228059.592","D4_TS_E_Hilic_Neg":"231796.9695"},{"Metabolite":"Perfluoroheptanoic acid","D1_TF_A_Hilic_Neg":"1295570.713","D1_TF_B_Hilic_Neg":"784329.0553","D1_TF_C_Hilic_Neg":"850763.9014","D1_TF_D_Hilic_Neg":"505120.3472","D1_TF_E_Hilic_Neg":"729985.4814","D2_TF_A_Hilic_Neg":"336516.2087","D2_TF_B_Hilic_Neg":"1445808.257","D2_TF_C_Hilic_Neg":"1085363.216","D2_TF_D_Hilic_Neg":"191796.7552","D2_TF_E_Hilic_Neg":"803912.1058","D3_TF_A_Hilic_Neg":"1230451.356","D3_TF_B_Hilic_Neg":"638109.9732","D3_TF_C_Hilic_Neg":"754865.8935","D3_TF_D_Hilic_Neg":"959627.9988","D3_TF_E_Hilic_Neg":"611348.8393","D4_TF_A_Hilic_Neg":"954976.1412","D4_TF_B_Hilic_Neg":"433830.2867","D4_TF_C_Hilic_Neg":"948059.1101","D4_TF_D_Hilic_Neg":"878985.6513","D4_TF_E_Hilic_Neg":"727272.82","D1_TS_A_Hilic_Neg":"497598.0747","D1_TS_B_Hilic_Neg":"291164.9669","D1_TS_C_Hilic_Neg":"951817.9277","D1_TS_D_Hilic_Neg":"279488.1794","D1_TS_E_Hilic_Neg":"999395.8899","D2_TS_A_Hilic_Neg":"570755.0274","D2_TS_B_Hilic_Neg":"695524.0827","D2_TS_C_Hilic_Neg":"1005221.529","D2_TS_D_Hilic_Neg":"919922.2899","D2_TS_E_Hilic_Neg":"515615.0807","D3_TS_A_Hilic_Neg":"712885.6458","D3_TS_B_Hilic_Neg":"920197.6436","D3_TS_C_Hilic_Neg":"626467.6549","D3_TS_D_Hilic_Neg":"1120294.571","D3_TS_E_Hilic_Neg":"698852.0627","D4_TS_A_Hilic_Neg":"985875.2261","D4_TS_B_Hilic_Neg":"663148.0304","D4_TS_C_Hilic_Neg":"907459.4888","D4_TS_D_Hilic_Neg":"745282.7034","D4_TS_E_Hilic_Neg":"875509.1157"},{"Metabolite":"Panthenol","D1_TF_A_Hilic_Neg":"27709.25209","D1_TF_B_Hilic_Neg":"19269.02475","D1_TF_C_Hilic_Neg":"27080.54769","D1_TF_D_Hilic_Neg":"29333.84511","D1_TF_E_Hilic_Neg":"100245.9586","D2_TF_A_Hilic_Neg":"7055.210683","D2_TF_B_Hilic_Neg":"22010.98798","D2_TF_C_Hilic_Neg":"14032.29524","D2_TF_D_Hilic_Neg":"23002.69302","D2_TF_E_Hilic_Neg":"15577.54976","D3_TF_A_Hilic_Neg":"50244.34936","D3_TF_B_Hilic_Neg":"134382.083","D3_TF_C_Hilic_Neg":"29619.55653","D3_TF_D_Hilic_Neg":"36377.8993","D3_TF_E_Hilic_Neg":"13577.46727","D4_TF_A_Hilic_Neg":"24984.98153","D4_TF_B_Hilic_Neg":"13974.09421","D4_TF_C_Hilic_Neg":"25801.19589","D4_TF_D_Hilic_Neg":"36028.59042","D4_TF_E_Hilic_Neg":"35076.39688","D1_TS_A_Hilic_Neg":"1148.115011","D1_TS_B_Hilic_Neg":"3360.015523","D1_TS_C_Hilic_Neg":"264.2947748","D1_TS_D_Hilic_Neg":"3170.024024","D1_TS_E_Hilic_Neg":"1050.991991","D2_TS_A_Hilic_Neg":"1079.427668","D2_TS_B_Hilic_Neg":"1961.990297","D2_TS_C_Hilic_Neg":"2739.553258","D2_TS_D_Hilic_Neg":"1849.817503","D2_TS_E_Hilic_Neg":"1763.375897","D3_TS_A_Hilic_Neg":"8562.111278","D3_TS_B_Hilic_Neg":"4880.54148","D3_TS_C_Hilic_Neg":"12017.54387","D3_TS_D_Hilic_Neg":"4703.912896","D3_TS_E_Hilic_Neg":"4260.832267","D4_TS_A_Hilic_Neg":"3101.609321","D4_TS_B_Hilic_Neg":"1712.122186","D4_TS_C_Hilic_Neg":"4382.716581","D4_TS_D_Hilic_Neg":"2449.572068","D4_TS_E_Hilic_Neg":"2260.883516"},{"Metabolite":"Palmitoleic acid","D1_TF_A_Hilic_Neg":"29445.78292","D1_TF_B_Hilic_Neg":"26431.37801","D1_TF_C_Hilic_Neg":"14103.00987","D1_TF_D_Hilic_Neg":"6431.906066","D1_TF_E_Hilic_Neg":"19590.45524","D2_TF_A_Hilic_Neg":"144453.4742","D2_TF_B_Hilic_Neg":"472160.7838","D2_TF_C_Hilic_Neg":"332034.7889","D2_TF_D_Hilic_Neg":"879301.3113","D2_TF_E_Hilic_Neg":"316965.0836","D3_TF_A_Hilic_Neg":"37471.16247","D3_TF_B_Hilic_Neg":"118486.2982","D3_TF_C_Hilic_Neg":"138986.6685","D3_TF_D_Hilic_Neg":"125651.3395","D3_TF_E_Hilic_Neg":"5166.761227","D4_TF_A_Hilic_Neg":"86378.25305","D4_TF_B_Hilic_Neg":"50159.04568","D4_TF_C_Hilic_Neg":"93316.59321","D4_TF_D_Hilic_Neg":"88058.0176","D4_TF_E_Hilic_Neg":"81238.0756","D1_TS_A_Hilic_Neg":"2315.522252","D1_TS_B_Hilic_Neg":"5773.706363","D1_TS_C_Hilic_Neg":"7599.225427","D1_TS_D_Hilic_Neg":"6432.82683","D1_TS_E_Hilic_Neg":"10503.36462","D2_TS_A_Hilic_Neg":"20562.60565","D2_TS_B_Hilic_Neg":"13639.74827","D2_TS_C_Hilic_Neg":"6461.548558","D2_TS_D_Hilic_Neg":"18785.35675","D2_TS_E_Hilic_Neg":"13608.63477","D3_TS_A_Hilic_Neg":"5100.543109","D3_TS_B_Hilic_Neg":"24490.15384","D3_TS_C_Hilic_Neg":"14959.55981","D3_TS_D_Hilic_Neg":"17576.0645","D3_TS_E_Hilic_Neg":"4672.359447","D4_TS_A_Hilic_Neg":"1467179.257","D4_TS_B_Hilic_Neg":"537566.9668","D4_TS_C_Hilic_Neg":"1999405.886","D4_TS_D_Hilic_Neg":"982201.8629","D4_TS_E_Hilic_Neg":"404816.5995"},{"Metabolite":"Palmitic acid","D1_TF_A_Hilic_Neg":"173703.8551","D1_TF_B_Hilic_Neg":"157920.4712","D1_TF_C_Hilic_Neg":"262075.1536","D1_TF_D_Hilic_Neg":"65335.12892","D1_TF_E_Hilic_Neg":"85134.5771","D2_TF_A_Hilic_Neg":"201172.9901","D2_TF_B_Hilic_Neg":"444244.5292","D2_TF_C_Hilic_Neg":"412741.2333","D2_TF_D_Hilic_Neg":"1101527.309","D2_TF_E_Hilic_Neg":"310317.5313","D3_TF_A_Hilic_Neg":"270736.6516","D3_TF_B_Hilic_Neg":"347517.1631","D3_TF_C_Hilic_Neg":"356922.5173","D3_TF_D_Hilic_Neg":"271898.5844","D3_TF_E_Hilic_Neg":"132771.555","D4_TF_A_Hilic_Neg":"364153.8138","D4_TF_B_Hilic_Neg":"206463.4455","D4_TF_C_Hilic_Neg":"323711.4893","D4_TF_D_Hilic_Neg":"295948.0029","D4_TF_E_Hilic_Neg":"276574.1437","D1_TS_A_Hilic_Neg":"35718.20009","D1_TS_B_Hilic_Neg":"26379.45192","D1_TS_C_Hilic_Neg":"48543.56266","D1_TS_D_Hilic_Neg":"27654.38984","D1_TS_E_Hilic_Neg":"77644.58986","D2_TS_A_Hilic_Neg":"336440.4502","D2_TS_B_Hilic_Neg":"134498.8759","D2_TS_C_Hilic_Neg":"112435.2316","D2_TS_D_Hilic_Neg":"322822.4344","D2_TS_E_Hilic_Neg":"215982.7872","D3_TS_A_Hilic_Neg":"111295.8319","D3_TS_B_Hilic_Neg":"201181.6576","D3_TS_C_Hilic_Neg":"187909.6463","D3_TS_D_Hilic_Neg":"368467.3908","D3_TS_E_Hilic_Neg":"65252.56654","D4_TS_A_Hilic_Neg":"2267152.93","D4_TS_B_Hilic_Neg":"991488.1245","D4_TS_C_Hilic_Neg":"2902524.507","D4_TS_D_Hilic_Neg":"3485357.547","D4_TS_E_Hilic_Neg":"1018396.754"},{"Metabolite":"Ostruthin","D1_TF_A_Hilic_Neg":"1574869.059","D1_TF_B_Hilic_Neg":"1172104.045","D1_TF_C_Hilic_Neg":"1922358.391","D1_TF_D_Hilic_Neg":"795704.1748","D1_TF_E_Hilic_Neg":"1241259.908","D2_TF_A_Hilic_Neg":"732471.2331","D2_TF_B_Hilic_Neg":"2392866.193","D2_TF_C_Hilic_Neg":"1965530.109","D2_TF_D_Hilic_Neg":"4860864.119","D2_TF_E_Hilic_Neg":"1275196.705","D3_TF_A_Hilic_Neg":"3639294.18","D3_TF_B_Hilic_Neg":"2999390.885","D3_TF_C_Hilic_Neg":"2931179.607","D3_TF_D_Hilic_Neg":"2906009.16","D3_TF_E_Hilic_Neg":"1462417.639","D4_TF_A_Hilic_Neg":"2686563.947","D4_TF_B_Hilic_Neg":"1326761.075","D4_TF_C_Hilic_Neg":"2796675.305","D4_TF_D_Hilic_Neg":"3694693.793","D4_TF_E_Hilic_Neg":"3280375.676","D1_TS_A_Hilic_Neg":"586575.2743","D1_TS_B_Hilic_Neg":"741806.7883","D1_TS_C_Hilic_Neg":"1914949.16","D1_TS_D_Hilic_Neg":"750906.2766","D1_TS_E_Hilic_Neg":"1979806.903","D2_TS_A_Hilic_Neg":"1049107.621","D2_TS_B_Hilic_Neg":"1296570.403","D2_TS_C_Hilic_Neg":"840904.6192","D2_TS_D_Hilic_Neg":"1759427.417","D2_TS_E_Hilic_Neg":"810858.975","D3_TS_A_Hilic_Neg":"924337.4885","D3_TS_B_Hilic_Neg":"1421112.052","D3_TS_C_Hilic_Neg":"2568949.072","D3_TS_D_Hilic_Neg":"1543674.535","D3_TS_E_Hilic_Neg":"726286.7785","D4_TS_A_Hilic_Neg":"1212623.105","D4_TS_B_Hilic_Neg":"1181402.573","D4_TS_C_Hilic_Neg":"1224839.323","D4_TS_D_Hilic_Neg":"1871901.374","D4_TS_E_Hilic_Neg":"694728.5344"},{"Metabolite":"Oleic acid","D1_TF_A_Hilic_Neg":"500039.2209","D1_TF_B_Hilic_Neg":"499754.1963","D1_TF_C_Hilic_Neg":"365900.4183","D1_TF_D_Hilic_Neg":"151367.7947","D1_TF_E_Hilic_Neg":"224819.4722","D2_TF_A_Hilic_Neg":"1623696.7","D2_TF_B_Hilic_Neg":"7172228.24","D2_TF_C_Hilic_Neg":"11664345.82","D2_TF_D_Hilic_Neg":"15739922.83","D2_TF_E_Hilic_Neg":"4731896.492","D3_TF_A_Hilic_Neg":"828447.7824","D3_TF_B_Hilic_Neg":"1219799.595","D3_TF_C_Hilic_Neg":"1524866.029","D3_TF_D_Hilic_Neg":"1168190.695","D3_TF_E_Hilic_Neg":"161586.572","D4_TF_A_Hilic_Neg":"671661.4993","D4_TF_B_Hilic_Neg":"317903.8714","D4_TF_C_Hilic_Neg":"1073242.693","D4_TF_D_Hilic_Neg":"997267.4584","D4_TF_E_Hilic_Neg":"1161622.355","D1_TS_A_Hilic_Neg":"36303.99504","D1_TS_B_Hilic_Neg":"41504.99256","D1_TS_C_Hilic_Neg":"75600.85117","D1_TS_D_Hilic_Neg":"54774.10588","D1_TS_E_Hilic_Neg":"119392.6509","D2_TS_A_Hilic_Neg":"522146.1524","D2_TS_B_Hilic_Neg":"171583.4423","D2_TS_C_Hilic_Neg":"201412.5127","D2_TS_D_Hilic_Neg":"328937.5149","D2_TS_E_Hilic_Neg":"271125.2617","D3_TS_A_Hilic_Neg":"62889.10946","D3_TS_B_Hilic_Neg":"92734.55415","D3_TS_C_Hilic_Neg":"83282.7124","D3_TS_D_Hilic_Neg":"77014.59932","D3_TS_E_Hilic_Neg":"20782.03891","D4_TS_A_Hilic_Neg":"28776760.32","D4_TS_B_Hilic_Neg":"11242559.57","D4_TS_C_Hilic_Neg":"35800548.63","D4_TS_D_Hilic_Neg":"42196950.05","D4_TS_E_Hilic_Neg":"16599498.9"},{"Metabolite":"N-Isovalerylglycine","D1_TF_A_Hilic_Neg":"3441.136052","D1_TF_B_Hilic_Neg":"1707.199454","D1_TF_C_Hilic_Neg":"2916.477424","D1_TF_D_Hilic_Neg":"1594.504251","D1_TF_E_Hilic_Neg":"1792.371046","D2_TF_A_Hilic_Neg":"711.0929622","D2_TF_B_Hilic_Neg":"2646.244039","D2_TF_C_Hilic_Neg":"1531.895181","D2_TF_D_Hilic_Neg":"2317.221008","D2_TF_E_Hilic_Neg":"1595.608728","D3_TF_A_Hilic_Neg":"6757.500384","D3_TF_B_Hilic_Neg":"5449.61639","D3_TF_C_Hilic_Neg":"7520.673435","D3_TF_D_Hilic_Neg":"7703.90544","D3_TF_E_Hilic_Neg":"3662.075455","D4_TF_A_Hilic_Neg":"4743.853337","D4_TF_B_Hilic_Neg":"4423.952686","D4_TF_C_Hilic_Neg":"4222.979152","D4_TF_D_Hilic_Neg":"7558.847252","D4_TF_E_Hilic_Neg":"7117.231789","D1_TS_A_Hilic_Neg":"368.688654","D1_TS_B_Hilic_Neg":"1126.872621","D1_TS_C_Hilic_Neg":"431.3799983","D1_TS_D_Hilic_Neg":"1100.064207","D1_TS_E_Hilic_Neg":"206.5915825","D2_TS_A_Hilic_Neg":"3040.141277","D2_TS_B_Hilic_Neg":"2075.793022","D2_TS_C_Hilic_Neg":"3228.132134","D2_TS_D_Hilic_Neg":"2864.026714","D2_TS_E_Hilic_Neg":"2221.125027","D3_TS_A_Hilic_Neg":"955.6492572","D3_TS_B_Hilic_Neg":"2078.561425","D3_TS_C_Hilic_Neg":"2942.749651","D3_TS_D_Hilic_Neg":"1891.158269","D3_TS_E_Hilic_Neg":"1139.505633","D4_TS_A_Hilic_Neg":"87504.37541","D4_TS_B_Hilic_Neg":"56467.96488","D4_TS_C_Hilic_Neg":"122505.4235","D4_TS_D_Hilic_Neg":"97965.82132","D4_TS_E_Hilic_Neg":"72647.73314"},{"Metabolite":"Neopterin","D1_TF_A_Hilic_Neg":"385531.0936","D1_TF_B_Hilic_Neg":"280521.9818","D1_TF_C_Hilic_Neg":"325630.4183","D1_TF_D_Hilic_Neg":"194091.5415","D1_TF_E_Hilic_Neg":"275349.5932","D2_TF_A_Hilic_Neg":"49245.83909","D2_TF_B_Hilic_Neg":"159027.7723","D2_TF_C_Hilic_Neg":"97362.24017","D2_TF_D_Hilic_Neg":"129929.9819","D2_TF_E_Hilic_Neg":"90048.73363","D3_TF_A_Hilic_Neg":"425155.871","D3_TF_B_Hilic_Neg":"363900.159","D3_TF_C_Hilic_Neg":"312606.2927","D3_TF_D_Hilic_Neg":"269604.4717","D3_TF_E_Hilic_Neg":"212933.4152","D4_TF_A_Hilic_Neg":"441673.5005","D4_TF_B_Hilic_Neg":"294448.5455","D4_TF_C_Hilic_Neg":"459294.1589","D4_TF_D_Hilic_Neg":"618573.3341","D4_TF_E_Hilic_Neg":"606557.8999","D1_TS_A_Hilic_Neg":"4923.306145","D1_TS_B_Hilic_Neg":"12250.58019","D1_TS_C_Hilic_Neg":"6618.477946","D1_TS_D_Hilic_Neg":"16884.79683","D1_TS_E_Hilic_Neg":"7239.667228","D2_TS_A_Hilic_Neg":"11107.82504","D2_TS_B_Hilic_Neg":"15563.39696","D2_TS_C_Hilic_Neg":"9910.535962","D2_TS_D_Hilic_Neg":"11266.62557","D2_TS_E_Hilic_Neg":"11028.80644","D3_TS_A_Hilic_Neg":"15042.94553","D3_TS_B_Hilic_Neg":"14391.00073","D3_TS_C_Hilic_Neg":"18526.29744","D3_TS_D_Hilic_Neg":"18956.11042","D3_TS_E_Hilic_Neg":"8668.744655","D4_TS_A_Hilic_Neg":"20120.95956","D4_TS_B_Hilic_Neg":"18010.67001","D4_TS_C_Hilic_Neg":"21597.65469","D4_TS_D_Hilic_Neg":"16231.10276","D4_TS_E_Hilic_Neg":"13328.6285"},{"Metabolite":"N-Acetyl-4-aminosalicylic acid","D1_TF_A_Hilic_Neg":"247.9917656","D1_TF_B_Hilic_Neg":"137.608557","D1_TF_C_Hilic_Neg":"239.3295655","D1_TF_D_Hilic_Neg":"235.3357734","D1_TF_E_Hilic_Neg":"227.3355704","D2_TF_A_Hilic_Neg":"131.3797314","D2_TF_B_Hilic_Neg":"202.0904793","D2_TF_C_Hilic_Neg":"275.5911193","D2_TF_D_Hilic_Neg":"287.975307","D2_TF_E_Hilic_Neg":"256.5986006","D3_TF_A_Hilic_Neg":"192.5207045","D3_TF_B_Hilic_Neg":"167.330292","D3_TF_C_Hilic_Neg":"292.7387144","D3_TF_D_Hilic_Neg":"370.3829607","D3_TF_E_Hilic_Neg":"324.132159","D4_TF_A_Hilic_Neg":"412.0820368","D4_TF_B_Hilic_Neg":"214.3406174","D4_TF_C_Hilic_Neg":"481.7157506","D4_TF_D_Hilic_Neg":"570.8120044","D4_TF_E_Hilic_Neg":"341.3833158","D1_TS_A_Hilic_Neg":"142.2000603","D1_TS_B_Hilic_Neg":"139.3912047","D1_TS_C_Hilic_Neg":"129.2668383","D1_TS_D_Hilic_Neg":"137.5011256","D1_TS_E_Hilic_Neg":"136.2054315","D2_TS_A_Hilic_Neg":"718.1601538","D2_TS_B_Hilic_Neg":"426.9881827","D2_TS_C_Hilic_Neg":"662.3724477","D2_TS_D_Hilic_Neg":"581.124885","D2_TS_E_Hilic_Neg":"570.6056926","D3_TS_A_Hilic_Neg":"394.2123853","D3_TS_B_Hilic_Neg":"752.049837","D3_TS_C_Hilic_Neg":"783.9818353","D3_TS_D_Hilic_Neg":"607.2785399","D3_TS_E_Hilic_Neg":"211.3586307","D4_TS_A_Hilic_Neg":"144587.8459","D4_TS_B_Hilic_Neg":"74604.00342","D4_TS_C_Hilic_Neg":"191954.0633","D4_TS_D_Hilic_Neg":"134519.6385","D4_TS_E_Hilic_Neg":"96771.38599"},{"Metabolite":"Myristyl sulfate","D1_TF_A_Hilic_Neg":"256137.8794","D1_TF_B_Hilic_Neg":"344587.3937","D1_TF_C_Hilic_Neg":"265950.2862","D1_TF_D_Hilic_Neg":"232670.889","D1_TF_E_Hilic_Neg":"474091.0179","D2_TF_A_Hilic_Neg":"174050.4121","D2_TF_B_Hilic_Neg":"770282.5381","D2_TF_C_Hilic_Neg":"449365.1369","D2_TF_D_Hilic_Neg":"896395.8943","D2_TF_E_Hilic_Neg":"437957.0391","D3_TF_A_Hilic_Neg":"1848211.685","D3_TF_B_Hilic_Neg":"2614989.135","D3_TF_C_Hilic_Neg":"1428280.327","D3_TF_D_Hilic_Neg":"1572297.253","D3_TF_E_Hilic_Neg":"250756.3698","D4_TF_A_Hilic_Neg":"240160.452","D4_TF_B_Hilic_Neg":"160195.691","D4_TF_C_Hilic_Neg":"263555.5645","D4_TF_D_Hilic_Neg":"324466.1187","D4_TF_E_Hilic_Neg":"298708.9365","D1_TS_A_Hilic_Neg":"51173.07396","D1_TS_B_Hilic_Neg":"42112.55165","D1_TS_C_Hilic_Neg":"77029.59993","D1_TS_D_Hilic_Neg":"41970.4953","D1_TS_E_Hilic_Neg":"87643.77194","D2_TS_A_Hilic_Neg":"28127.54848","D2_TS_B_Hilic_Neg":"91918.97022","D2_TS_C_Hilic_Neg":"59271.9514","D2_TS_D_Hilic_Neg":"81034.35312","D2_TS_E_Hilic_Neg":"47246.02996","D3_TS_A_Hilic_Neg":"77155.45882","D3_TS_B_Hilic_Neg":"136663.5408","D3_TS_C_Hilic_Neg":"124936.1602","D3_TS_D_Hilic_Neg":"101096.2454","D3_TS_E_Hilic_Neg":"58662.05281","D4_TS_A_Hilic_Neg":"261360.5643","D4_TS_B_Hilic_Neg":"256010.1956","D4_TS_C_Hilic_Neg":"321792.5657","D4_TS_D_Hilic_Neg":"439279.3781","D4_TS_E_Hilic_Neg":"271130.7956"},{"Metabolite":"Myristic acid","D1_TF_A_Hilic_Neg":"5142.616494","D1_TF_B_Hilic_Neg":"4878.103833","D1_TF_C_Hilic_Neg":"7953.618874","D1_TF_D_Hilic_Neg":"3174.462249","D1_TF_E_Hilic_Neg":"5913.6818","D2_TF_A_Hilic_Neg":"8750.576922","D2_TF_B_Hilic_Neg":"50661.38672","D2_TF_C_Hilic_Neg":"34590.18705","D2_TF_D_Hilic_Neg":"58677.57141","D2_TF_E_Hilic_Neg":"29714.77255","D3_TF_A_Hilic_Neg":"13481.71483","D3_TF_B_Hilic_Neg":"7946.81747","D3_TF_C_Hilic_Neg":"14251.40134","D3_TF_D_Hilic_Neg":"9809.537339","D3_TF_E_Hilic_Neg":"3984.132502","D4_TF_A_Hilic_Neg":"10993.41129","D4_TF_B_Hilic_Neg":"7108.210493","D4_TF_C_Hilic_Neg":"9137.039232","D4_TF_D_Hilic_Neg":"10122.05032","D4_TF_E_Hilic_Neg":"8680.582964","D1_TS_A_Hilic_Neg":"1017.13997","D1_TS_B_Hilic_Neg":"1375.455413","D1_TS_C_Hilic_Neg":"3177.318771","D1_TS_D_Hilic_Neg":"1660.303929","D1_TS_E_Hilic_Neg":"534.6418727","D2_TS_A_Hilic_Neg":"11271.58085","D2_TS_B_Hilic_Neg":"8048.251189","D2_TS_C_Hilic_Neg":"12304.78354","D2_TS_D_Hilic_Neg":"8077.979491","D2_TS_E_Hilic_Neg":"5950.353591","D3_TS_A_Hilic_Neg":"8885.527717","D3_TS_B_Hilic_Neg":"10554.95637","D3_TS_C_Hilic_Neg":"2851.211944","D3_TS_D_Hilic_Neg":"8307.324829","D3_TS_E_Hilic_Neg":"549.7684546","D4_TS_A_Hilic_Neg":"441636.865","D4_TS_B_Hilic_Neg":"145383.8058","D4_TS_C_Hilic_Neg":"191899.7938","D4_TS_D_Hilic_Neg":"288405.9267","D4_TS_E_Hilic_Neg":"151689.562"},{"Metabolite":"Monobutyl phthalate","D1_TF_A_Hilic_Neg":"8636.232708","D1_TF_B_Hilic_Neg":"5918.508524","D1_TF_C_Hilic_Neg":"7072.490558","D1_TF_D_Hilic_Neg":"5239.935764","D1_TF_E_Hilic_Neg":"5761.89175","D2_TF_A_Hilic_Neg":"3107.841032","D2_TF_B_Hilic_Neg":"7164.456181","D2_TF_C_Hilic_Neg":"7716.314838","D2_TF_D_Hilic_Neg":"9787.408042","D2_TF_E_Hilic_Neg":"5933.849936","D3_TF_A_Hilic_Neg":"11183.5948","D3_TF_B_Hilic_Neg":"18458.95688","D3_TF_C_Hilic_Neg":"9581.946778","D3_TF_D_Hilic_Neg":"9807.848075","D3_TF_E_Hilic_Neg":"6744.090029","D4_TF_A_Hilic_Neg":"11760.20692","D4_TF_B_Hilic_Neg":"9323.135563","D4_TF_C_Hilic_Neg":"11793.3376","D4_TF_D_Hilic_Neg":"15872.60382","D4_TF_E_Hilic_Neg":"14019.78431","D1_TS_A_Hilic_Neg":"9581.28539","D1_TS_B_Hilic_Neg":"17856.98975","D1_TS_C_Hilic_Neg":"467.4313844","D1_TS_D_Hilic_Neg":"16222.06021","D1_TS_E_Hilic_Neg":"649.2961156","D2_TS_A_Hilic_Neg":"289795.1148","D2_TS_B_Hilic_Neg":"301754.0087","D2_TS_C_Hilic_Neg":"289730.2496","D2_TS_D_Hilic_Neg":"232194.7044","D2_TS_E_Hilic_Neg":"216292.7007","D3_TS_A_Hilic_Neg":"2979.539801","D3_TS_B_Hilic_Neg":"6992.813879","D3_TS_C_Hilic_Neg":"4803.136033","D3_TS_D_Hilic_Neg":"4219.908193","D3_TS_E_Hilic_Neg":"3923.368671","D4_TS_A_Hilic_Neg":"8752.943004","D4_TS_B_Hilic_Neg":"4680.50932","D4_TS_C_Hilic_Neg":"8814.288663","D4_TS_D_Hilic_Neg":"5735.762645","D4_TS_E_Hilic_Neg":"4189.42235"},{"Metabolite":"Mono(2-ethylhexyl) phthalate (MEHP)","D1_TF_A_Hilic_Neg":"38390.76403","D1_TF_B_Hilic_Neg":"31853.54892","D1_TF_C_Hilic_Neg":"46534.92408","D1_TF_D_Hilic_Neg":"27520.18681","D1_TF_E_Hilic_Neg":"29972.7058","D2_TF_A_Hilic_Neg":"50002.84269","D2_TF_B_Hilic_Neg":"319105.2306","D2_TF_C_Hilic_Neg":"185053.365","D2_TF_D_Hilic_Neg":"11448.16738","D2_TF_E_Hilic_Neg":"180032.2817","D3_TF_A_Hilic_Neg":"3997300.719","D3_TF_B_Hilic_Neg":"3089019.596","D3_TF_C_Hilic_Neg":"2860848.107","D3_TF_D_Hilic_Neg":"2772387.639","D3_TF_E_Hilic_Neg":"420830.1913","D4_TF_A_Hilic_Neg":"204537.0376","D4_TF_B_Hilic_Neg":"116511.1032","D4_TF_C_Hilic_Neg":"201176.5774","D4_TF_D_Hilic_Neg":"217522.255","D4_TF_E_Hilic_Neg":"201188.8169","D1_TS_A_Hilic_Neg":"2620.461938","D1_TS_B_Hilic_Neg":"6416.6498","D1_TS_C_Hilic_Neg":"120.5352664","D1_TS_D_Hilic_Neg":"5942.543735","D1_TS_E_Hilic_Neg":"134.8934274","D2_TS_A_Hilic_Neg":"7340.555915","D2_TS_B_Hilic_Neg":"1397.829785","D2_TS_C_Hilic_Neg":"8273.255252","D2_TS_D_Hilic_Neg":"7444.378646","D2_TS_E_Hilic_Neg":"6066.557942","D3_TS_A_Hilic_Neg":"5589.490156","D3_TS_B_Hilic_Neg":"5790.410159","D3_TS_C_Hilic_Neg":"5643.338169","D3_TS_D_Hilic_Neg":"4366.738519","D3_TS_E_Hilic_Neg":"2049.623006","D4_TS_A_Hilic_Neg":"3072.584034","D4_TS_B_Hilic_Neg":"1317.635409","D4_TS_C_Hilic_Neg":"1661.610523","D4_TS_D_Hilic_Neg":"1871.591119","D4_TS_E_Hilic_Neg":"1789.388511"},{"Metabolite":"Methylmalonic acid","D1_TF_A_Hilic_Neg":"24926.51343","D1_TF_B_Hilic_Neg":"16353.72093","D1_TF_C_Hilic_Neg":"23196.85717","D1_TF_D_Hilic_Neg":"10385.98679","D1_TF_E_Hilic_Neg":"11240.89842","D2_TF_A_Hilic_Neg":"10656.13478","D2_TF_B_Hilic_Neg":"25268.15168","D2_TF_C_Hilic_Neg":"24967.50206","D2_TF_D_Hilic_Neg":"84003.08836","D2_TF_E_Hilic_Neg":"24463.68976","D3_TF_A_Hilic_Neg":"24754.45013","D3_TF_B_Hilic_Neg":"24998.71453","D3_TF_C_Hilic_Neg":"26113.83184","D3_TF_D_Hilic_Neg":"25608.55329","D3_TF_E_Hilic_Neg":"15745.29409","D4_TF_A_Hilic_Neg":"21924.41322","D4_TF_B_Hilic_Neg":"11260.36476","D4_TF_C_Hilic_Neg":"23087.44355","D4_TF_D_Hilic_Neg":"26806.95052","D4_TF_E_Hilic_Neg":"28854.42259","D1_TS_A_Hilic_Neg":"25933.21544","D1_TS_B_Hilic_Neg":"25582.223","D1_TS_C_Hilic_Neg":"10616.23027","D1_TS_D_Hilic_Neg":"23611.74971","D1_TS_E_Hilic_Neg":"23631.08533","D2_TS_A_Hilic_Neg":"27264.2365","D2_TS_B_Hilic_Neg":"47101.87771","D2_TS_C_Hilic_Neg":"15278.57357","D2_TS_D_Hilic_Neg":"28198.99758","D2_TS_E_Hilic_Neg":"16775.77316","D3_TS_A_Hilic_Neg":"24340.96707","D3_TS_B_Hilic_Neg":"24015.94473","D3_TS_C_Hilic_Neg":"21370.67077","D3_TS_D_Hilic_Neg":"23426.39617","D3_TS_E_Hilic_Neg":"11323.96424","D4_TS_A_Hilic_Neg":"63909.9321","D4_TS_B_Hilic_Neg":"57663.50301","D4_TS_C_Hilic_Neg":"80552.62869","D4_TS_D_Hilic_Neg":"116637.0402","D4_TS_E_Hilic_Neg":"22372.55435"},{"Metabolite":"Linoleic acid","D1_TF_A_Hilic_Neg":"182458.9201","D1_TF_B_Hilic_Neg":"34200.14369","D1_TF_C_Hilic_Neg":"55302.18863","D1_TF_D_Hilic_Neg":"17296.18237","D1_TF_E_Hilic_Neg":"112530.1476","D2_TF_A_Hilic_Neg":"258629.699","D2_TF_B_Hilic_Neg":"1221981.461","D2_TF_C_Hilic_Neg":"741799.8461","D2_TF_D_Hilic_Neg":"2872730.323","D2_TF_E_Hilic_Neg":"590454.705","D3_TF_A_Hilic_Neg":"307378.2208","D3_TF_B_Hilic_Neg":"191144.932","D3_TF_C_Hilic_Neg":"86770.66009","D3_TF_D_Hilic_Neg":"209920.8988","D3_TF_E_Hilic_Neg":"52830.52013","D4_TF_A_Hilic_Neg":"19430.9741","D4_TF_B_Hilic_Neg":"6698.158864","D4_TF_C_Hilic_Neg":"70536.99724","D4_TF_D_Hilic_Neg":"221866.5159","D4_TF_E_Hilic_Neg":"125189.3122","D1_TS_A_Hilic_Neg":"2225.262974","D1_TS_B_Hilic_Neg":"2771.921941","D1_TS_C_Hilic_Neg":"10790.49834","D1_TS_D_Hilic_Neg":"5802.570234","D1_TS_E_Hilic_Neg":"14892.73319","D2_TS_A_Hilic_Neg":"52054.75898","D2_TS_B_Hilic_Neg":"13386.95112","D2_TS_C_Hilic_Neg":"12569.35555","D2_TS_D_Hilic_Neg":"19851.61585","D2_TS_E_Hilic_Neg":"22740.28046","D3_TS_A_Hilic_Neg":"1587.615124","D3_TS_B_Hilic_Neg":"5910.437286","D3_TS_C_Hilic_Neg":"8113.74393","D3_TS_D_Hilic_Neg":"7403.857178","D3_TS_E_Hilic_Neg":"2162.49225","D4_TS_A_Hilic_Neg":"1447060.896","D4_TS_B_Hilic_Neg":"4483429.58","D4_TS_C_Hilic_Neg":"7802567.393","D4_TS_D_Hilic_Neg":"5869140.163","D4_TS_E_Hilic_Neg":"4336631.777"},{"Metabolite":"Labdanolic acid","D1_TF_A_Hilic_Neg":"10227.60027","D1_TF_B_Hilic_Neg":"8755.938436","D1_TF_C_Hilic_Neg":"13477.21163","D1_TF_D_Hilic_Neg":"7328.383168","D1_TF_E_Hilic_Neg":"7040.094803","D2_TF_A_Hilic_Neg":"12185.22608","D2_TF_B_Hilic_Neg":"51921.64357","D2_TF_C_Hilic_Neg":"40921.76644","D2_TF_D_Hilic_Neg":"4059.575644","D2_TF_E_Hilic_Neg":"33454.33997","D3_TF_A_Hilic_Neg":"25857.79696","D3_TF_B_Hilic_Neg":"20611.52942","D3_TF_C_Hilic_Neg":"23643.3864","D3_TF_D_Hilic_Neg":"17880.9742","D3_TF_E_Hilic_Neg":"5876.819858","D4_TF_A_Hilic_Neg":"27951.89398","D4_TF_B_Hilic_Neg":"11640.72475","D4_TF_C_Hilic_Neg":"27651.19066","D4_TF_D_Hilic_Neg":"29675.40604","D4_TF_E_Hilic_Neg":"26622.19709","D1_TS_A_Hilic_Neg":"350.8089366","D1_TS_B_Hilic_Neg":"855.6310874","D1_TS_C_Hilic_Neg":"187.493426","D1_TS_D_Hilic_Neg":"836.1179744","D1_TS_E_Hilic_Neg":"212.6709802","D2_TS_A_Hilic_Neg":"18151.60762","D2_TS_B_Hilic_Neg":"556.3513478","D2_TS_C_Hilic_Neg":"11018.23258","D2_TS_D_Hilic_Neg":"9221.599071","D2_TS_E_Hilic_Neg":"6876.815029","D3_TS_A_Hilic_Neg":"1245.399726","D3_TS_B_Hilic_Neg":"1635.997575","D3_TS_C_Hilic_Neg":"962.2124318","D3_TS_D_Hilic_Neg":"1093.123097","D3_TS_E_Hilic_Neg":"243.8545285","D4_TS_A_Hilic_Neg":"480207.3578","D4_TS_B_Hilic_Neg":"285832.2325","D4_TS_C_Hilic_Neg":"468839.5353","D4_TS_D_Hilic_Neg":"332540.2016","D4_TS_E_Hilic_Neg":"107445.5967"},{"Metabolite":"L-(-)-Arabitol","D1_TF_A_Hilic_Neg":"6870.421054","D1_TF_B_Hilic_Neg":"2373.104487","D1_TF_C_Hilic_Neg":"3045.145948","D1_TF_D_Hilic_Neg":"1152.479595","D1_TF_E_Hilic_Neg":"2030.597246","D2_TF_A_Hilic_Neg":"1079.975899","D2_TF_B_Hilic_Neg":"941.8975043","D2_TF_C_Hilic_Neg":"964.4869596","D2_TF_D_Hilic_Neg":"5856.221815","D2_TF_E_Hilic_Neg":"2087.370321","D3_TF_A_Hilic_Neg":"2093.005673","D3_TF_B_Hilic_Neg":"9375.486978","D3_TF_C_Hilic_Neg":"1314.851391","D3_TF_D_Hilic_Neg":"3548.982937","D3_TF_E_Hilic_Neg":"826.2009612","D4_TF_A_Hilic_Neg":"1546.541207","D4_TF_B_Hilic_Neg":"771.9546141","D4_TF_C_Hilic_Neg":"3429.139284","D4_TF_D_Hilic_Neg":"1027.939284","D4_TF_E_Hilic_Neg":"3290.149352","D1_TS_A_Hilic_Neg":"868.5939784","D1_TS_B_Hilic_Neg":"1109.114383","D1_TS_C_Hilic_Neg":"785.911821","D1_TS_D_Hilic_Neg":"1034.341794","D1_TS_E_Hilic_Neg":"853.6837556","D2_TS_A_Hilic_Neg":"3396.652177","D2_TS_B_Hilic_Neg":"2281.006574","D2_TS_C_Hilic_Neg":"4730.210931","D2_TS_D_Hilic_Neg":"7587.920692","D2_TS_E_Hilic_Neg":"2181.887525","D3_TS_A_Hilic_Neg":"162333.0705","D3_TS_B_Hilic_Neg":"177137.5647","D3_TS_C_Hilic_Neg":"169003.0919","D3_TS_D_Hilic_Neg":"171074.9783","D3_TS_E_Hilic_Neg":"68312.38588","D4_TS_A_Hilic_Neg":"386640.818","D4_TS_B_Hilic_Neg":"397140.3773","D4_TS_C_Hilic_Neg":"720048.1483","D4_TS_D_Hilic_Neg":"814913.8582","D4_TS_E_Hilic_Neg":"409644.4958"},{"Metabolite":"Kynurenic acid","D1_TF_A_Hilic_Neg":"1492.475399","D1_TF_B_Hilic_Neg":"720.1590979","D1_TF_C_Hilic_Neg":"1753.202634","D1_TF_D_Hilic_Neg":"828.8258962","D1_TF_E_Hilic_Neg":"962.41936","D2_TF_A_Hilic_Neg":"196.3533797","D2_TF_B_Hilic_Neg":"1037.564447","D2_TF_C_Hilic_Neg":"645.69693","D2_TF_D_Hilic_Neg":"11960.90303","D2_TF_E_Hilic_Neg":"862.3388127","D3_TF_A_Hilic_Neg":"1114.413196","D3_TF_B_Hilic_Neg":"1585.62173","D3_TF_C_Hilic_Neg":"640.637093","D3_TF_D_Hilic_Neg":"674.3981225","D3_TF_E_Hilic_Neg":"3018.303555","D4_TF_A_Hilic_Neg":"7463.639504","D4_TF_B_Hilic_Neg":"5274.120763","D4_TF_C_Hilic_Neg":"6617.842043","D4_TF_D_Hilic_Neg":"9235.611641","D4_TF_E_Hilic_Neg":"8577.207919","D1_TS_A_Hilic_Neg":"6701.818737","D1_TS_B_Hilic_Neg":"5984.762615","D1_TS_C_Hilic_Neg":"226.7257474","D1_TS_D_Hilic_Neg":"5163.737359","D1_TS_E_Hilic_Neg":"944.979384","D2_TS_A_Hilic_Neg":"3107.311527","D2_TS_B_Hilic_Neg":"4047.203383","D2_TS_C_Hilic_Neg":"2859.947163","D2_TS_D_Hilic_Neg":"3464.001168","D2_TS_E_Hilic_Neg":"3480.347989","D3_TS_A_Hilic_Neg":"246.4857515","D3_TS_B_Hilic_Neg":"881.9345339","D3_TS_C_Hilic_Neg":"2101.491449","D3_TS_D_Hilic_Neg":"768.2905741","D3_TS_E_Hilic_Neg":"331.682731","D4_TS_A_Hilic_Neg":"91479.6695","D4_TS_B_Hilic_Neg":"60123.93025","D4_TS_C_Hilic_Neg":"126161.7871","D4_TS_D_Hilic_Neg":"107333.9997","D4_TS_E_Hilic_Neg":"75958.99095"},{"Metabolite":"Hypoxanthine","D1_TF_A_Hilic_Neg":"785434.0278","D1_TF_B_Hilic_Neg":"598644.5841","D1_TF_C_Hilic_Neg":"853389.6699","D1_TF_D_Hilic_Neg":"710745.5254","D1_TF_E_Hilic_Neg":"35804.11194","D2_TF_A_Hilic_Neg":"364909.8053","D2_TF_B_Hilic_Neg":"592485.7425","D2_TF_C_Hilic_Neg":"547486.5118","D2_TF_D_Hilic_Neg":"1040738.527","D2_TF_E_Hilic_Neg":"514457.4666","D3_TF_A_Hilic_Neg":"542732.7465","D3_TF_B_Hilic_Neg":"515995.1888","D3_TF_C_Hilic_Neg":"455678.6699","D3_TF_D_Hilic_Neg":"518387.1","D3_TF_E_Hilic_Neg":"311946.5508","D4_TF_A_Hilic_Neg":"522871.4014","D4_TF_B_Hilic_Neg":"373594.4642","D4_TF_C_Hilic_Neg":"519743.4096","D4_TF_D_Hilic_Neg":"515568.1621","D4_TF_E_Hilic_Neg":"493070.8542","D1_TS_A_Hilic_Neg":"7896.094706","D1_TS_B_Hilic_Neg":"11374.76737","D1_TS_C_Hilic_Neg":"743.4373179","D1_TS_D_Hilic_Neg":"11218.80859","D1_TS_E_Hilic_Neg":"3212.956203","D2_TS_A_Hilic_Neg":"31743.66217","D2_TS_B_Hilic_Neg":"32527.59852","D2_TS_C_Hilic_Neg":"24410.13294","D2_TS_D_Hilic_Neg":"23794.53398","D2_TS_E_Hilic_Neg":"21120.27806","D3_TS_A_Hilic_Neg":"13489.31212","D3_TS_B_Hilic_Neg":"19272.31865","D3_TS_C_Hilic_Neg":"17517.74132","D3_TS_D_Hilic_Neg":"16068.28879","D3_TS_E_Hilic_Neg":"9572.59813","D4_TS_A_Hilic_Neg":"19471.18591","D4_TS_B_Hilic_Neg":"13666.11367","D4_TS_C_Hilic_Neg":"26787.2787","D4_TS_D_Hilic_Neg":"23357.3487","D4_TS_E_Hilic_Neg":"17714.13642"},{"Metabolite":"Hydrocinnamic acid","D1_TF_A_Hilic_Neg":"232.4702887","D1_TF_B_Hilic_Neg":"149.4441394","D1_TF_C_Hilic_Neg":"268.7351248","D1_TF_D_Hilic_Neg":"293.4897491","D1_TF_E_Hilic_Neg":"472.3209571","D2_TF_A_Hilic_Neg":"554.1687594","D2_TF_B_Hilic_Neg":"922.1384672","D2_TF_C_Hilic_Neg":"364.9306237","D2_TF_D_Hilic_Neg":"783.6454585","D2_TF_E_Hilic_Neg":"349.5908354","D3_TF_A_Hilic_Neg":"1322.355395","D3_TF_B_Hilic_Neg":"1272.318683","D3_TF_C_Hilic_Neg":"1211.293821","D3_TF_D_Hilic_Neg":"1338.22396","D3_TF_E_Hilic_Neg":"451.8207769","D4_TF_A_Hilic_Neg":"372.0196947","D4_TF_B_Hilic_Neg":"303.1012963","D4_TF_C_Hilic_Neg":"380.7943642","D4_TF_D_Hilic_Neg":"772.7258971","D4_TF_E_Hilic_Neg":"417.1927916","D1_TS_A_Hilic_Neg":"161.3048374","D1_TS_B_Hilic_Neg":"274.3156077","D1_TS_C_Hilic_Neg":"311.8360939","D1_TS_D_Hilic_Neg":"151.3483912","D1_TS_E_Hilic_Neg":"158.744653","D2_TS_A_Hilic_Neg":"5048.698518","D2_TS_B_Hilic_Neg":"2862.86565","D2_TS_C_Hilic_Neg":"4631.516342","D2_TS_D_Hilic_Neg":"4063.523665","D2_TS_E_Hilic_Neg":"3555.852168","D3_TS_A_Hilic_Neg":"369.7802268","D3_TS_B_Hilic_Neg":"765.491863","D3_TS_C_Hilic_Neg":"638.7772333","D3_TS_D_Hilic_Neg":"436.7832798","D3_TS_E_Hilic_Neg":"530.0583619","D4_TS_A_Hilic_Neg":"138878.3482","D4_TS_B_Hilic_Neg":"88200.21226","D4_TS_C_Hilic_Neg":"197685.1258","D4_TS_D_Hilic_Neg":"171241.6286","D4_TS_E_Hilic_Neg":"116127.8059"},{"Metabolite":"Hexadecanedioic acid","D1_TF_A_Hilic_Neg":"4595.210161","D1_TF_B_Hilic_Neg":"3699.963294","D1_TF_C_Hilic_Neg":"4197.975343","D1_TF_D_Hilic_Neg":"3778.988008","D1_TF_E_Hilic_Neg":"3116.329689","D2_TF_A_Hilic_Neg":"3411.009169","D2_TF_B_Hilic_Neg":"18199.14158","D2_TF_C_Hilic_Neg":"14222.76681","D2_TF_D_Hilic_Neg":"18571.17696","D2_TF_E_Hilic_Neg":"12917.46259","D3_TF_A_Hilic_Neg":"46773.1499","D3_TF_B_Hilic_Neg":"41104.76261","D3_TF_C_Hilic_Neg":"35678.87156","D3_TF_D_Hilic_Neg":"35248.85367","D3_TF_E_Hilic_Neg":"21776.53836","D4_TF_A_Hilic_Neg":"66816.62743","D4_TF_B_Hilic_Neg":"34120.77996","D4_TF_C_Hilic_Neg":"59456.75663","D4_TF_D_Hilic_Neg":"63037.71026","D4_TF_E_Hilic_Neg":"52221.62183","D1_TS_A_Hilic_Neg":"1163.423119","D1_TS_B_Hilic_Neg":"3398.880877","D1_TS_C_Hilic_Neg":"253.9496345","D1_TS_D_Hilic_Neg":"3966.198194","D1_TS_E_Hilic_Neg":"270.4538227","D2_TS_A_Hilic_Neg":"7058.746176","D2_TS_B_Hilic_Neg":"4968.899825","D2_TS_C_Hilic_Neg":"4025.240249","D2_TS_D_Hilic_Neg":"5444.789632","D2_TS_E_Hilic_Neg":"4534.631725","D3_TS_A_Hilic_Neg":"6119.901231","D3_TS_B_Hilic_Neg":"6039.524254","D3_TS_C_Hilic_Neg":"5586.905309","D3_TS_D_Hilic_Neg":"4924.643172","D3_TS_E_Hilic_Neg":"1462.61021","D4_TS_A_Hilic_Neg":"447045.7766","D4_TS_B_Hilic_Neg":"193045.217","D4_TS_C_Hilic_Neg":"418365.212","D4_TS_D_Hilic_Neg":"274225.4357","D4_TS_E_Hilic_Neg":"220701.1427"},{"Metabolite":"Dodecyl sulfate","D1_TF_A_Hilic_Neg":"1615899.065","D1_TF_B_Hilic_Neg":"951378.2654","D1_TF_C_Hilic_Neg":"1191131.675","D1_TF_D_Hilic_Neg":"712448.4175","D1_TF_E_Hilic_Neg":"3627544.882","D2_TF_A_Hilic_Neg":"459318.8598","D2_TF_B_Hilic_Neg":"2097220.224","D2_TF_C_Hilic_Neg":"1258813.006","D2_TF_D_Hilic_Neg":"2089286.464","D2_TF_E_Hilic_Neg":"1260377.345","D3_TF_A_Hilic_Neg":"6897250.228","D3_TF_B_Hilic_Neg":"18192898.23","D3_TF_C_Hilic_Neg":"5200016.891","D3_TF_D_Hilic_Neg":"5492909.721","D3_TF_E_Hilic_Neg":"1085404.088","D4_TF_A_Hilic_Neg":"1081074.826","D4_TF_B_Hilic_Neg":"597242.9232","D4_TF_C_Hilic_Neg":"1123752.728","D4_TF_D_Hilic_Neg":"988743.863","D4_TF_E_Hilic_Neg":"913385.4188","D1_TS_A_Hilic_Neg":"137712.885","D1_TS_B_Hilic_Neg":"154278.2319","D1_TS_C_Hilic_Neg":"290597.2192","D1_TS_D_Hilic_Neg":"157092.3995","D1_TS_E_Hilic_Neg":"306655.3062","D2_TS_A_Hilic_Neg":"153557.1307","D2_TS_B_Hilic_Neg":"310544.4155","D2_TS_C_Hilic_Neg":"249926.763","D2_TS_D_Hilic_Neg":"293548.4249","D2_TS_E_Hilic_Neg":"201978.7147","D3_TS_A_Hilic_Neg":"432661.1978","D3_TS_B_Hilic_Neg":"523784.9953","D3_TS_C_Hilic_Neg":"486197.8293","D3_TS_D_Hilic_Neg":"446547.3403","D3_TS_E_Hilic_Neg":"66301.56528","D4_TS_A_Hilic_Neg":"410651.5075","D4_TS_B_Hilic_Neg":"428885.5091","D4_TS_C_Hilic_Neg":"691696.6194","D4_TS_D_Hilic_Neg":"572286.2657","D4_TS_E_Hilic_Neg":"494124.9466"},{"Metabolite":"Dodecanedioic acid","D1_TF_A_Hilic_Neg":"6073.259657","D1_TF_B_Hilic_Neg":"3582.716151","D1_TF_C_Hilic_Neg":"5610.43339","D1_TF_D_Hilic_Neg":"3344.103049","D1_TF_E_Hilic_Neg":"2809.749238","D2_TF_A_Hilic_Neg":"596.7344673","D2_TF_B_Hilic_Neg":"3701.080526","D2_TF_C_Hilic_Neg":"2134.667691","D2_TF_D_Hilic_Neg":"2946.844075","D2_TF_E_Hilic_Neg":"2291.767878","D3_TF_A_Hilic_Neg":"11455.02689","D3_TF_B_Hilic_Neg":"7716.253385","D3_TF_C_Hilic_Neg":"9184.176064","D3_TF_D_Hilic_Neg":"8674.989132","D3_TF_E_Hilic_Neg":"9802.689904","D4_TF_A_Hilic_Neg":"35406.30059","D4_TF_B_Hilic_Neg":"16878.3489","D4_TF_C_Hilic_Neg":"36129.66362","D4_TF_D_Hilic_Neg":"32067.89437","D4_TF_E_Hilic_Neg":"30621.1357","D1_TS_A_Hilic_Neg":"674.281533","D1_TS_B_Hilic_Neg":"1192.204589","D1_TS_C_Hilic_Neg":"287.5974738","D1_TS_D_Hilic_Neg":"887.9252075","D1_TS_E_Hilic_Neg":"232.8103798","D2_TS_A_Hilic_Neg":"1138.741207","D2_TS_B_Hilic_Neg":"1394.112592","D2_TS_C_Hilic_Neg":"1534.410742","D2_TS_D_Hilic_Neg":"886.5557149","D2_TS_E_Hilic_Neg":"768.7687402","D3_TS_A_Hilic_Neg":"928.5548591","D3_TS_B_Hilic_Neg":"387.1726359","D3_TS_C_Hilic_Neg":"844.8153456","D3_TS_D_Hilic_Neg":"691.4038406","D3_TS_E_Hilic_Neg":"582.2033326","D4_TS_A_Hilic_Neg":"220105.4238","D4_TS_B_Hilic_Neg":"87312.90311","D4_TS_C_Hilic_Neg":"322060.1087","D4_TS_D_Hilic_Neg":"144065.9448","D4_TS_E_Hilic_Neg":"140836.4626"},{"Metabolite":"Docosahexaenoic acid","D1_TF_A_Hilic_Neg":"11247.32002","D1_TF_B_Hilic_Neg":"6599.083988","D1_TF_C_Hilic_Neg":"17321.46985","D1_TF_D_Hilic_Neg":"4351.92072","D1_TF_E_Hilic_Neg":"5851.29975","D2_TF_A_Hilic_Neg":"49910.99577","D2_TF_B_Hilic_Neg":"77826.40202","D2_TF_C_Hilic_Neg":"182435.1612","D2_TF_D_Hilic_Neg":"206362.9739","D2_TF_E_Hilic_Neg":"164033.9002","D3_TF_A_Hilic_Neg":"15279.00363","D3_TF_B_Hilic_Neg":"9660.990677","D3_TF_C_Hilic_Neg":"15929.36196","D3_TF_D_Hilic_Neg":"11917.9382","D3_TF_E_Hilic_Neg":"1573.130015","D4_TF_A_Hilic_Neg":"4544.32596","D4_TF_B_Hilic_Neg":"1383.933506","D4_TF_C_Hilic_Neg":"3968.659853","D4_TF_D_Hilic_Neg":"4959.3622","D4_TF_E_Hilic_Neg":"4690.280684","D1_TS_A_Hilic_Neg":"304.1841562","D1_TS_B_Hilic_Neg":"242.4550606","D1_TS_C_Hilic_Neg":"235.8170916","D1_TS_D_Hilic_Neg":"296.2554352","D1_TS_E_Hilic_Neg":"490.6784105","D2_TS_A_Hilic_Neg":"316.1009102","D2_TS_B_Hilic_Neg":"290.1451486","D2_TS_C_Hilic_Neg":"335.8834058","D2_TS_D_Hilic_Neg":"294.6608793","D2_TS_E_Hilic_Neg":"272.5143055","D3_TS_A_Hilic_Neg":"207.6269323","D3_TS_B_Hilic_Neg":"272.2195871","D3_TS_C_Hilic_Neg":"216.7419593","D3_TS_D_Hilic_Neg":"229.9581212","D3_TS_E_Hilic_Neg":"196.8576807","D4_TS_A_Hilic_Neg":"323311.5296","D4_TS_B_Hilic_Neg":"144312.7591","D4_TS_C_Hilic_Neg":"317739.9029","D4_TS_D_Hilic_Neg":"219926.1891","D4_TS_E_Hilic_Neg":"173724.5344"},{"Metabolite":"DL-beta-Leucine","D1_TF_A_Hilic_Neg":"6226.637234","D1_TF_B_Hilic_Neg":"4276.984102","D1_TF_C_Hilic_Neg":"16286.315","D1_TF_D_Hilic_Neg":"10464.11772","D1_TF_E_Hilic_Neg":"4293.532377","D2_TF_A_Hilic_Neg":"9014.227723","D2_TF_B_Hilic_Neg":"19359.88907","D2_TF_C_Hilic_Neg":"14694.99221","D2_TF_D_Hilic_Neg":"11710.73374","D2_TF_E_Hilic_Neg":"18318.84031","D3_TF_A_Hilic_Neg":"83467.19044","D3_TF_B_Hilic_Neg":"85554.86868","D3_TF_C_Hilic_Neg":"49070.78721","D3_TF_D_Hilic_Neg":"98473.72911","D3_TF_E_Hilic_Neg":"10645.77391","D4_TF_A_Hilic_Neg":"30229.49056","D4_TF_B_Hilic_Neg":"30539.54896","D4_TF_C_Hilic_Neg":"32420.16637","D4_TF_D_Hilic_Neg":"25402.95772","D4_TF_E_Hilic_Neg":"30759.34461","D1_TS_A_Hilic_Neg":"365.2166702","D1_TS_B_Hilic_Neg":"342.5618234","D1_TS_C_Hilic_Neg":"190.0458016","D1_TS_D_Hilic_Neg":"327.5843738","D1_TS_E_Hilic_Neg":"309.2759367","D2_TS_A_Hilic_Neg":"5714.598861","D2_TS_B_Hilic_Neg":"3569.337891","D2_TS_C_Hilic_Neg":"5394.460465","D2_TS_D_Hilic_Neg":"4207.606438","D2_TS_E_Hilic_Neg":"2966.181565","D3_TS_A_Hilic_Neg":"633.0129601","D3_TS_B_Hilic_Neg":"813.4965929","D3_TS_C_Hilic_Neg":"1085.030897","D3_TS_D_Hilic_Neg":"615.7389669","D3_TS_E_Hilic_Neg":"185.7124414","D4_TS_A_Hilic_Neg":"11391.17212","D4_TS_B_Hilic_Neg":"3002.850759","D4_TS_C_Hilic_Neg":"9878.049134","D4_TS_D_Hilic_Neg":"8142.713977","D4_TS_E_Hilic_Neg":"9294.283056"},{"Metabolite":"DL-Mandelic acid","D1_TF_A_Hilic_Neg":"985.3272274","D1_TF_B_Hilic_Neg":"495.1407528","D1_TF_C_Hilic_Neg":"883.3095945","D1_TF_D_Hilic_Neg":"524.4723459","D1_TF_E_Hilic_Neg":"556.0869852","D2_TF_A_Hilic_Neg":"4128.556147","D2_TF_B_Hilic_Neg":"13840.51581","D2_TF_C_Hilic_Neg":"9902.334373","D2_TF_D_Hilic_Neg":"16747.49994","D2_TF_E_Hilic_Neg":"11320.84713","D3_TF_A_Hilic_Neg":"788.1465302","D3_TF_B_Hilic_Neg":"815.5333679","D3_TF_C_Hilic_Neg":"476.8442426","D3_TF_D_Hilic_Neg":"625.2245259","D3_TF_E_Hilic_Neg":"6971.172652","D4_TF_A_Hilic_Neg":"22166.29296","D4_TF_B_Hilic_Neg":"15607.60881","D4_TF_C_Hilic_Neg":"22730.84162","D4_TF_D_Hilic_Neg":"27098.72702","D4_TF_E_Hilic_Neg":"25088.86049","D1_TS_A_Hilic_Neg":"65337.01993","D1_TS_B_Hilic_Neg":"153436.8108","D1_TS_C_Hilic_Neg":"3571.610021","D1_TS_D_Hilic_Neg":"144423.7906","D1_TS_E_Hilic_Neg":"5465.816156","D2_TS_A_Hilic_Neg":"4580.826135","D2_TS_B_Hilic_Neg":"2252.92612","D2_TS_C_Hilic_Neg":"4142.952197","D2_TS_D_Hilic_Neg":"3219.527431","D2_TS_E_Hilic_Neg":"3408.845896","D3_TS_A_Hilic_Neg":"510.9066822","D3_TS_B_Hilic_Neg":"887.174693","D3_TS_C_Hilic_Neg":"839.1826968","D3_TS_D_Hilic_Neg":"833.2900486","D3_TS_E_Hilic_Neg":"503.9049955","D4_TS_A_Hilic_Neg":"10461.95084","D4_TS_B_Hilic_Neg":"5941.345569","D4_TS_C_Hilic_Neg":"13074.56255","D4_TS_D_Hilic_Neg":"11903.49763","D4_TS_E_Hilic_Neg":"7490.779167"},{"Metabolite":"Dibutyl phthalate","D1_TF_A_Hilic_Neg":"3551.561259","D1_TF_B_Hilic_Neg":"2628.735603","D1_TF_C_Hilic_Neg":"3280.679647","D1_TF_D_Hilic_Neg":"1894.115173","D1_TF_E_Hilic_Neg":"1847.944494","D2_TF_A_Hilic_Neg":"3584.388755","D2_TF_B_Hilic_Neg":"26626.16572","D2_TF_C_Hilic_Neg":"15559.58855","D2_TF_D_Hilic_Neg":"429897.4125","D2_TF_E_Hilic_Neg":"16638.13682","D3_TF_A_Hilic_Neg":"305235.8931","D3_TF_B_Hilic_Neg":"272154.1004","D3_TF_C_Hilic_Neg":"238488.3832","D3_TF_D_Hilic_Neg":"265479.0508","D3_TF_E_Hilic_Neg":"30538.40634","D4_TF_A_Hilic_Neg":"16110.06469","D4_TF_B_Hilic_Neg":"7234.720916","D4_TF_C_Hilic_Neg":"17215.18619","D4_TF_D_Hilic_Neg":"18899.32074","D4_TF_E_Hilic_Neg":"20512.35878","D1_TS_A_Hilic_Neg":"337.2601573","D1_TS_B_Hilic_Neg":"503.2054699","D1_TS_C_Hilic_Neg":"3609.719829","D1_TS_D_Hilic_Neg":"535.9355822","D1_TS_E_Hilic_Neg":"7698.618527","D2_TS_A_Hilic_Neg":"1429.24139","D2_TS_B_Hilic_Neg":"7988.553319","D2_TS_C_Hilic_Neg":"589.3879836","D2_TS_D_Hilic_Neg":"1387.38479","D2_TS_E_Hilic_Neg":"553.1441292","D3_TS_A_Hilic_Neg":"370.3991669","D3_TS_B_Hilic_Neg":"1299.974597","D3_TS_C_Hilic_Neg":"1244.759178","D3_TS_D_Hilic_Neg":"549.487669","D3_TS_E_Hilic_Neg":"217.7663308","D4_TS_A_Hilic_Neg":"1535.587928","D4_TS_B_Hilic_Neg":"1175.359218","D4_TS_C_Hilic_Neg":"1575.170022","D4_TS_D_Hilic_Neg":"3761.003679","D4_TS_E_Hilic_Neg":"1373.684205"},{"Metabolite":"D-(+)-Galactose","D1_TF_A_Hilic_Neg":"24790.70325","D1_TF_B_Hilic_Neg":"35160.63685","D1_TF_C_Hilic_Neg":"57690.98287","D1_TF_D_Hilic_Neg":"32342.89548","D1_TF_E_Hilic_Neg":"32707.74946","D2_TF_A_Hilic_Neg":"3342.667851","D2_TF_B_Hilic_Neg":"6365.188788","D2_TF_C_Hilic_Neg":"4196.966924","D2_TF_D_Hilic_Neg":"23714.6039","D2_TF_E_Hilic_Neg":"7027.426931","D3_TF_A_Hilic_Neg":"85041.15598","D3_TF_B_Hilic_Neg":"98165.90325","D3_TF_C_Hilic_Neg":"101709.0188","D3_TF_D_Hilic_Neg":"89185.61753","D3_TF_E_Hilic_Neg":"42153.35676","D4_TF_A_Hilic_Neg":"23998.81502","D4_TF_B_Hilic_Neg":"19776.3471","D4_TF_C_Hilic_Neg":"28072.98882","D4_TF_D_Hilic_Neg":"28702.69962","D4_TF_E_Hilic_Neg":"33935.21581","D1_TS_A_Hilic_Neg":"7957.938676","D1_TS_B_Hilic_Neg":"16232.55566","D1_TS_C_Hilic_Neg":"6435.952514","D1_TS_D_Hilic_Neg":"18576.6188","D1_TS_E_Hilic_Neg":"10234.75106","D2_TS_A_Hilic_Neg":"4820.433531","D2_TS_B_Hilic_Neg":"9150.092965","D2_TS_C_Hilic_Neg":"3171.487052","D2_TS_D_Hilic_Neg":"8283.671055","D2_TS_E_Hilic_Neg":"5419.623718","D3_TS_A_Hilic_Neg":"4674.041861","D3_TS_B_Hilic_Neg":"6848.611599","D3_TS_C_Hilic_Neg":"7612.327083","D3_TS_D_Hilic_Neg":"4932.834009","D3_TS_E_Hilic_Neg":"2503.45994","D4_TS_A_Hilic_Neg":"4776.251725","D4_TS_B_Hilic_Neg":"3747.819669","D4_TS_C_Hilic_Neg":"7100.932496","D4_TS_D_Hilic_Neg":"11256.94541","D4_TS_E_Hilic_Neg":"3496.365158"},{"Metabolite":"D-(-)-Mannitol","D1_TF_A_Hilic_Neg":"5558.895188","D1_TF_B_Hilic_Neg":"1793.036754","D1_TF_C_Hilic_Neg":"3878.61255","D1_TF_D_Hilic_Neg":"655.6734265","D1_TF_E_Hilic_Neg":"1116.780678","D2_TF_A_Hilic_Neg":"842.5489561","D2_TF_B_Hilic_Neg":"1102.638671","D2_TF_C_Hilic_Neg":"669.3473238","D2_TF_D_Hilic_Neg":"13379.87749","D2_TF_E_Hilic_Neg":"2478.650104","D3_TF_A_Hilic_Neg":"8177.430443","D3_TF_B_Hilic_Neg":"15744.73827","D3_TF_C_Hilic_Neg":"3603.470313","D3_TF_D_Hilic_Neg":"4372.214643","D3_TF_E_Hilic_Neg":"3207.285841","D4_TF_A_Hilic_Neg":"9170.693387","D4_TF_B_Hilic_Neg":"2015.452079","D4_TF_C_Hilic_Neg":"4124.919764","D4_TF_D_Hilic_Neg":"6574.745305","D4_TF_E_Hilic_Neg":"4471.682926","D1_TS_A_Hilic_Neg":"1902.37188","D1_TS_B_Hilic_Neg":"2452.449239","D1_TS_C_Hilic_Neg":"2379.678832","D1_TS_D_Hilic_Neg":"2576.205354","D1_TS_E_Hilic_Neg":"3630.266862","D2_TS_A_Hilic_Neg":"1204311.701","D2_TS_B_Hilic_Neg":"1822374.45","D2_TS_C_Hilic_Neg":"415567.202","D2_TS_D_Hilic_Neg":"1158223.662","D2_TS_E_Hilic_Neg":"869279.1876","D3_TS_A_Hilic_Neg":"12301.18115","D3_TS_B_Hilic_Neg":"1159.430957","D3_TS_C_Hilic_Neg":"24664.6354","D3_TS_D_Hilic_Neg":"8815.865222","D3_TS_E_Hilic_Neg":"896.7664575","D4_TS_A_Hilic_Neg":"138930.8233","D4_TS_B_Hilic_Neg":"5749.58471","D4_TS_C_Hilic_Neg":"272569.1389","D4_TS_D_Hilic_Neg":"410120.6086","D4_TS_E_Hilic_Neg":"46949.01755"},{"Metabolite":"CP 47,497-C8-Homolog C-8-hydroxy metabolite","D1_TF_A_Hilic_Neg":"17073.99106","D1_TF_B_Hilic_Neg":"12890.95482","D1_TF_C_Hilic_Neg":"6063.546217","D1_TF_D_Hilic_Neg":"11953.15722","D1_TF_E_Hilic_Neg":"11681.61453","D2_TF_A_Hilic_Neg":"26663.75036","D2_TF_B_Hilic_Neg":"37014.98935","D2_TF_C_Hilic_Neg":"94659.19053","D2_TF_D_Hilic_Neg":"8721.932325","D2_TF_E_Hilic_Neg":"79969.10394","D3_TF_A_Hilic_Neg":"3430.503483","D3_TF_B_Hilic_Neg":"10941.45133","D3_TF_C_Hilic_Neg":"14917.23398","D3_TF_D_Hilic_Neg":"9508.144901","D3_TF_E_Hilic_Neg":"3022.286205","D4_TF_A_Hilic_Neg":"12156.86192","D4_TF_B_Hilic_Neg":"5298.18432","D4_TF_C_Hilic_Neg":"11113.87387","D4_TF_D_Hilic_Neg":"11735.29202","D4_TF_E_Hilic_Neg":"9737.998293","D1_TS_A_Hilic_Neg":"138.1716333","D1_TS_B_Hilic_Neg":"142.0015295","D1_TS_C_Hilic_Neg":"125.8913697","D1_TS_D_Hilic_Neg":"270.9286571","D1_TS_E_Hilic_Neg":"139.9073173","D2_TS_A_Hilic_Neg":"12070.83765","D2_TS_B_Hilic_Neg":"281.3163032","D2_TS_C_Hilic_Neg":"7956.283985","D2_TS_D_Hilic_Neg":"7784.891202","D2_TS_E_Hilic_Neg":"4683.599851","D3_TS_A_Hilic_Neg":"271.7291206","D3_TS_B_Hilic_Neg":"186.9120383","D3_TS_C_Hilic_Neg":"193.9605209","D3_TS_D_Hilic_Neg":"129.0419976","D3_TS_E_Hilic_Neg":"130.5639415","D4_TS_A_Hilic_Neg":"290881.5903","D4_TS_B_Hilic_Neg":"93146.65936","D4_TS_C_Hilic_Neg":"11610.29793","D4_TS_D_Hilic_Neg":"61916.33988","D4_TS_E_Hilic_Neg":"97867.0137"},{"Metabolite":"Corchorifatty acid F","D1_TF_A_Hilic_Neg":"97089.65393","D1_TF_B_Hilic_Neg":"72294.96017","D1_TF_C_Hilic_Neg":"120176.2457","D1_TF_D_Hilic_Neg":"96798.6606","D1_TF_E_Hilic_Neg":"52619.76567","D2_TF_A_Hilic_Neg":"39750.40319","D2_TF_B_Hilic_Neg":"174606.8799","D2_TF_C_Hilic_Neg":"125531.7567","D2_TF_D_Hilic_Neg":"167657.4538","D2_TF_E_Hilic_Neg":"108337.0697","D3_TF_A_Hilic_Neg":"191491.7832","D3_TF_B_Hilic_Neg":"187736.0642","D3_TF_C_Hilic_Neg":"220184.4134","D3_TF_D_Hilic_Neg":"156233.9727","D3_TF_E_Hilic_Neg":"101495.736","D4_TF_A_Hilic_Neg":"363644.7603","D4_TF_B_Hilic_Neg":"164075.0268","D4_TF_C_Hilic_Neg":"300994.358","D4_TF_D_Hilic_Neg":"432859.8441","D4_TF_E_Hilic_Neg":"432387.699","D1_TS_A_Hilic_Neg":"7530.789548","D1_TS_B_Hilic_Neg":"10519.43573","D1_TS_C_Hilic_Neg":"1023.767556","D1_TS_D_Hilic_Neg":"12091.99279","D1_TS_E_Hilic_Neg":"1114.365246","D2_TS_A_Hilic_Neg":"35340.40613","D2_TS_B_Hilic_Neg":"18072.68064","D2_TS_C_Hilic_Neg":"19615.24611","D2_TS_D_Hilic_Neg":"15886.16028","D2_TS_E_Hilic_Neg":"13062.05092","D3_TS_A_Hilic_Neg":"6086.058345","D3_TS_B_Hilic_Neg":"8344.313167","D3_TS_C_Hilic_Neg":"10301.36073","D3_TS_D_Hilic_Neg":"7551.708146","D3_TS_E_Hilic_Neg":"3102.163005","D4_TS_A_Hilic_Neg":"3336960.349","D4_TS_B_Hilic_Neg":"1710403.37","D4_TS_C_Hilic_Neg":"3080591.723","D4_TS_D_Hilic_Neg":"1838661.147","D4_TS_E_Hilic_Neg":"1374776.499"},{"Metabolite":"CAPSO","D1_TF_A_Hilic_Neg":"170511.4179","D1_TF_B_Hilic_Neg":"144566.3874","D1_TF_C_Hilic_Neg":"169213.6075","D1_TF_D_Hilic_Neg":"110777.9891","D1_TF_E_Hilic_Neg":"120840.7076","D2_TF_A_Hilic_Neg":"7597.506133","D2_TF_B_Hilic_Neg":"44832.39537","D2_TF_C_Hilic_Neg":"26652.37867","D2_TF_D_Hilic_Neg":"38507.53325","D2_TF_E_Hilic_Neg":"27129.24003","D3_TF_A_Hilic_Neg":"599211.6086","D3_TF_B_Hilic_Neg":"560095.3853","D3_TF_C_Hilic_Neg":"360095.5496","D3_TF_D_Hilic_Neg":"369671.3076","D3_TF_E_Hilic_Neg":"276522.8187","D4_TF_A_Hilic_Neg":"430980.9108","D4_TF_B_Hilic_Neg":"332991.0915","D4_TF_C_Hilic_Neg":"441134.4754","D4_TF_D_Hilic_Neg":"765793.7814","D4_TF_E_Hilic_Neg":"633183.7185","D1_TS_A_Hilic_Neg":"2422.529593","D1_TS_B_Hilic_Neg":"6929.238903","D1_TS_C_Hilic_Neg":"3437.670842","D1_TS_D_Hilic_Neg":"6528.34035","D1_TS_E_Hilic_Neg":"5176.708783","D2_TS_A_Hilic_Neg":"7147.499081","D2_TS_B_Hilic_Neg":"7536.44876","D2_TS_C_Hilic_Neg":"5878.009838","D2_TS_D_Hilic_Neg":"8415.945571","D2_TS_E_Hilic_Neg":"8564.686937","D3_TS_A_Hilic_Neg":"6040.673241","D3_TS_B_Hilic_Neg":"8752.178353","D3_TS_C_Hilic_Neg":"8061.800312","D3_TS_D_Hilic_Neg":"6139.909746","D3_TS_E_Hilic_Neg":"4304.898055","D4_TS_A_Hilic_Neg":"14982.01216","D4_TS_B_Hilic_Neg":"7578.955015","D4_TS_C_Hilic_Neg":"15932.1971","D4_TS_D_Hilic_Neg":"12421.36869","D4_TS_E_Hilic_Neg":"6986.775447"},{"Metabolite":"Azelaic acid","D1_TF_A_Hilic_Neg":"22412.00291","D1_TF_B_Hilic_Neg":"10258.93174","D1_TF_C_Hilic_Neg":"12970.58687","D1_TF_D_Hilic_Neg":"7007.734692","D1_TF_E_Hilic_Neg":"6527.567233","D2_TF_A_Hilic_Neg":"8533.226393","D2_TF_B_Hilic_Neg":"17073.42907","D2_TF_C_Hilic_Neg":"13504.72056","D2_TF_D_Hilic_Neg":"113138.0294","D2_TF_E_Hilic_Neg":"16585.7028","D3_TF_A_Hilic_Neg":"13283.57261","D3_TF_B_Hilic_Neg":"15617.23869","D3_TF_C_Hilic_Neg":"12985.4852","D3_TF_D_Hilic_Neg":"14365.23449","D3_TF_E_Hilic_Neg":"13915.38788","D4_TF_A_Hilic_Neg":"18215.22331","D4_TF_B_Hilic_Neg":"12914.86184","D4_TF_C_Hilic_Neg":"17542.46683","D4_TF_D_Hilic_Neg":"16168.859","D4_TF_E_Hilic_Neg":"16847.23905","D1_TS_A_Hilic_Neg":"16324.85331","D1_TS_B_Hilic_Neg":"16629.08552","D1_TS_C_Hilic_Neg":"16487.57389","D1_TS_D_Hilic_Neg":"18416.38556","D1_TS_E_Hilic_Neg":"26509.8724","D2_TS_A_Hilic_Neg":"15391.01441","D2_TS_B_Hilic_Neg":"53598.14594","D2_TS_C_Hilic_Neg":"9021.366087","D2_TS_D_Hilic_Neg":"15163.84326","D2_TS_E_Hilic_Neg":"12107.55573","D3_TS_A_Hilic_Neg":"12880.76899","D3_TS_B_Hilic_Neg":"13544.28229","D3_TS_C_Hilic_Neg":"13360.66302","D3_TS_D_Hilic_Neg":"13522.32934","D3_TS_E_Hilic_Neg":"7502.71312","D4_TS_A_Hilic_Neg":"63287.35071","D4_TS_B_Hilic_Neg":"99823.00369","D4_TS_C_Hilic_Neg":"151594.0515","D4_TS_D_Hilic_Neg":"258147.8946","D4_TS_E_Hilic_Neg":"50499.11899"},{"Metabolite":"Arachidonic acid","D1_TF_A_Hilic_Neg":"222469.3427","D1_TF_B_Hilic_Neg":"112632.9216","D1_TF_C_Hilic_Neg":"285886.8281","D1_TF_D_Hilic_Neg":"97354.43918","D1_TF_E_Hilic_Neg":"103956.9146","D2_TF_A_Hilic_Neg":"402510.9022","D2_TF_B_Hilic_Neg":"2002002.726","D2_TF_C_Hilic_Neg":"1727028.413","D2_TF_D_Hilic_Neg":"1151414.042","D2_TF_E_Hilic_Neg":"876595.5716","D3_TF_A_Hilic_Neg":"257322.2041","D3_TF_B_Hilic_Neg":"194234.5355","D3_TF_C_Hilic_Neg":"303071.5983","D3_TF_D_Hilic_Neg":"334701.5118","D3_TF_E_Hilic_Neg":"46706.25398","D4_TF_A_Hilic_Neg":"139625.9314","D4_TF_B_Hilic_Neg":"59715.34294","D4_TF_C_Hilic_Neg":"110867.3978","D4_TF_D_Hilic_Neg":"180760.9742","D4_TF_E_Hilic_Neg":"90762.84377","D1_TS_A_Hilic_Neg":"757.0983984","D1_TS_B_Hilic_Neg":"2530.327298","D1_TS_C_Hilic_Neg":"2006.499219","D1_TS_D_Hilic_Neg":"4254.262875","D1_TS_E_Hilic_Neg":"3432.321444","D2_TS_A_Hilic_Neg":"14183.75765","D2_TS_B_Hilic_Neg":"4888.874649","D2_TS_C_Hilic_Neg":"7287.340601","D2_TS_D_Hilic_Neg":"6813.558204","D2_TS_E_Hilic_Neg":"6268.722948","D3_TS_A_Hilic_Neg":"1746.575083","D3_TS_B_Hilic_Neg":"1630.884262","D3_TS_C_Hilic_Neg":"1485.375837","D3_TS_D_Hilic_Neg":"1290.754843","D3_TS_E_Hilic_Neg":"557.5045577","D4_TS_A_Hilic_Neg":"1905437.069","D4_TS_B_Hilic_Neg":"1127895.463","D4_TS_C_Hilic_Neg":"1724057.628","D4_TS_D_Hilic_Neg":"939963.9385","D4_TS_E_Hilic_Neg":"755788.6378"},{"Metabolite":"Adrenic acid","D1_TF_A_Hilic_Neg":"7352.575891","D1_TF_B_Hilic_Neg":"5391.494132","D1_TF_C_Hilic_Neg":"9006.606633","D1_TF_D_Hilic_Neg":"2708.577974","D1_TF_E_Hilic_Neg":"4002.236354","D2_TF_A_Hilic_Neg":"33515.19089","D2_TF_B_Hilic_Neg":"110985.3718","D2_TF_C_Hilic_Neg":"93110.79105","D2_TF_D_Hilic_Neg":"125624.4587","D2_TF_E_Hilic_Neg":"88449.86931","D3_TF_A_Hilic_Neg":"6282.496426","D3_TF_B_Hilic_Neg":"4953.276748","D3_TF_C_Hilic_Neg":"7536.349494","D3_TF_D_Hilic_Neg":"5518.212931","D3_TF_E_Hilic_Neg":"1035.103329","D4_TF_A_Hilic_Neg":"3753.930035","D4_TF_B_Hilic_Neg":"1508.519481","D4_TF_C_Hilic_Neg":"3528.368823","D4_TF_D_Hilic_Neg":"4216.470343","D4_TF_E_Hilic_Neg":"3242.505916","D1_TS_A_Hilic_Neg":"288.4514489","D1_TS_B_Hilic_Neg":"229.9150435","D1_TS_C_Hilic_Neg":"205.262306","D1_TS_D_Hilic_Neg":"280.9328092","D1_TS_E_Hilic_Neg":"465.3000347","D2_TS_A_Hilic_Neg":"5456.186203","D2_TS_B_Hilic_Neg":"2172.709837","D2_TS_C_Hilic_Neg":"2623.850603","D2_TS_D_Hilic_Neg":"3813.551601","D2_TS_E_Hilic_Neg":"3457.353645","D3_TS_A_Hilic_Neg":"317.4387291","D3_TS_B_Hilic_Neg":"372.1298411","D3_TS_C_Hilic_Neg":"250.5659445","D3_TS_D_Hilic_Neg":"399.9833458","D3_TS_E_Hilic_Neg":"186.6760056","D4_TS_A_Hilic_Neg":"251713.5342","D4_TS_B_Hilic_Neg":"91656.57951","D4_TS_C_Hilic_Neg":"205415.7247","D4_TS_D_Hilic_Neg":"217205.9234","D4_TS_E_Hilic_Neg":"106876.7039"},{"Metabolite":"Adenine","D1_TF_A_Hilic_Neg":"13767.24294","D1_TF_B_Hilic_Neg":"8795.549091","D1_TF_C_Hilic_Neg":"13692.2335","D1_TF_D_Hilic_Neg":"9072.009674","D1_TF_E_Hilic_Neg":"3157.973335","D2_TF_A_Hilic_Neg":"41343.53724","D2_TF_B_Hilic_Neg":"130655.8559","D2_TF_C_Hilic_Neg":"92534.21923","D2_TF_D_Hilic_Neg":"2096455.346","D2_TF_E_Hilic_Neg":"89530.86568","D3_TF_A_Hilic_Neg":"73356.91101","D3_TF_B_Hilic_Neg":"69855.34251","D3_TF_C_Hilic_Neg":"85789.63054","D3_TF_D_Hilic_Neg":"94795.12928","D3_TF_E_Hilic_Neg":"32599.13191","D4_TF_A_Hilic_Neg":"31878.71086","D4_TF_B_Hilic_Neg":"23934.37089","D4_TF_C_Hilic_Neg":"32156.8686","D4_TF_D_Hilic_Neg":"54083.86983","D4_TF_E_Hilic_Neg":"51442.9113","D1_TS_A_Hilic_Neg":"8770.855267","D1_TS_B_Hilic_Neg":"20247.02783","D1_TS_C_Hilic_Neg":"1484.276853","D1_TS_D_Hilic_Neg":"20756.26641","D1_TS_E_Hilic_Neg":"5096.112879","D2_TS_A_Hilic_Neg":"16171.52128","D2_TS_B_Hilic_Neg":"15993.77396","D2_TS_C_Hilic_Neg":"24225.95256","D2_TS_D_Hilic_Neg":"11717.91341","D2_TS_E_Hilic_Neg":"11011.86616","D3_TS_A_Hilic_Neg":"27688.76509","D3_TS_B_Hilic_Neg":"39100.95093","D3_TS_C_Hilic_Neg":"34369.45108","D3_TS_D_Hilic_Neg":"33664.16133","D3_TS_E_Hilic_Neg":"16396.34177","D4_TS_A_Hilic_Neg":"4119.337463","D4_TS_B_Hilic_Neg":"1932.189784","D4_TS_C_Hilic_Neg":"5130.942396","D4_TS_D_Hilic_Neg":"3930.159358","D4_TS_E_Hilic_Neg":"3083.266092"},{"Metabolite":"Acamprosate","D1_TF_A_Hilic_Neg":"102216.105","D1_TF_B_Hilic_Neg":"87138.16558","D1_TF_C_Hilic_Neg":"106382.0902","D1_TF_D_Hilic_Neg":"83639.72972","D1_TF_E_Hilic_Neg":"74574.95735","D2_TF_A_Hilic_Neg":"6159.268727","D2_TF_B_Hilic_Neg":"29346.33755","D2_TF_C_Hilic_Neg":"22865.01659","D2_TF_D_Hilic_Neg":"27201.50795","D2_TF_E_Hilic_Neg":"19464.16029","D3_TF_A_Hilic_Neg":"510292.6921","D3_TF_B_Hilic_Neg":"403481.1464","D3_TF_C_Hilic_Neg":"309700.3097","D3_TF_D_Hilic_Neg":"294941.058","D3_TF_E_Hilic_Neg":"253835.0994","D4_TF_A_Hilic_Neg":"389361.916","D4_TF_B_Hilic_Neg":"249542.6638","D4_TF_C_Hilic_Neg":"362479.979","D4_TF_D_Hilic_Neg":"636530.6268","D4_TF_E_Hilic_Neg":"537907.8409","D1_TS_A_Hilic_Neg":"3963.204704","D1_TS_B_Hilic_Neg":"9562.752112","D1_TS_C_Hilic_Neg":"235.4942652","D1_TS_D_Hilic_Neg":"8518.298165","D1_TS_E_Hilic_Neg":"321.543983","D2_TS_A_Hilic_Neg":"6869.191319","D2_TS_B_Hilic_Neg":"5845.976298","D2_TS_C_Hilic_Neg":"9182.112923","D2_TS_D_Hilic_Neg":"9491.691197","D2_TS_E_Hilic_Neg":"9699.199058","D3_TS_A_Hilic_Neg":"6751.163743","D3_TS_B_Hilic_Neg":"7446.882527","D3_TS_C_Hilic_Neg":"7663.686578","D3_TS_D_Hilic_Neg":"4912.317108","D3_TS_E_Hilic_Neg":"3411.632311","D4_TS_A_Hilic_Neg":"13002.43097","D4_TS_B_Hilic_Neg":"2979.565418","D4_TS_C_Hilic_Neg":"20993.79105","D4_TS_D_Hilic_Neg":"9709.874161","D4_TS_E_Hilic_Neg":"6760.049777"},{"Metabolite":"8-Iso-15-keto-prostaglandin-F2beta","D1_TF_A_Hilic_Neg":"1310.260628","D1_TF_B_Hilic_Neg":"563.1658887","D1_TF_C_Hilic_Neg":"795.7618151","D1_TF_D_Hilic_Neg":"118.3875068","D1_TF_E_Hilic_Neg":"210.8071676","D2_TF_A_Hilic_Neg":"193.6295707","D2_TF_B_Hilic_Neg":"764.6563152","D2_TF_C_Hilic_Neg":"423.4336122","D2_TF_D_Hilic_Neg":"5379.887696","D2_TF_E_Hilic_Neg":"307.2532677","D3_TF_A_Hilic_Neg":"895.3739231","D3_TF_B_Hilic_Neg":"518.8680202","D3_TF_C_Hilic_Neg":"999.5279389","D3_TF_D_Hilic_Neg":"588.3082337","D3_TF_E_Hilic_Neg":"285.7475343","D4_TF_A_Hilic_Neg":"513.784186","D4_TF_B_Hilic_Neg":"269.8626507","D4_TF_C_Hilic_Neg":"1099.454502","D4_TF_D_Hilic_Neg":"939.7737035","D4_TF_E_Hilic_Neg":"616.6614741","D1_TS_A_Hilic_Neg":"6539.345685","D1_TS_B_Hilic_Neg":"4464.218002","D1_TS_C_Hilic_Neg":"56087.218","D1_TS_D_Hilic_Neg":"3931.80676","D1_TS_E_Hilic_Neg":"95178.79032","D2_TS_A_Hilic_Neg":"131.7135411","D2_TS_B_Hilic_Neg":"399.1299614","D2_TS_C_Hilic_Neg":"222.5561374","D2_TS_D_Hilic_Neg":"264.0553008","D2_TS_E_Hilic_Neg":"287.7492529","D3_TS_A_Hilic_Neg":"324.091131","D3_TS_B_Hilic_Neg":"124.4059749","D3_TS_C_Hilic_Neg":"4393.020631","D3_TS_D_Hilic_Neg":"144.8975036","D3_TS_E_Hilic_Neg":"169.0634188","D4_TS_A_Hilic_Neg":"929.4716149","D4_TS_B_Hilic_Neg":"534.5535948","D4_TS_C_Hilic_Neg":"1074.686912","D4_TS_D_Hilic_Neg":"1280.58482","D4_TS_E_Hilic_Neg":"346.01458"},{"Metabolite":"8-iso-13,14-dihydro-15-keto Prostaglandin F2alpha","D1_TF_A_Hilic_Neg":"204544.2778","D1_TF_B_Hilic_Neg":"101297.9282","D1_TF_C_Hilic_Neg":"183437.8698","D1_TF_D_Hilic_Neg":"126340.332","D1_TF_E_Hilic_Neg":"93586.01303","D2_TF_A_Hilic_Neg":"43795.92667","D2_TF_B_Hilic_Neg":"173924.4334","D2_TF_C_Hilic_Neg":"120211.5237","D2_TF_D_Hilic_Neg":"197334.7057","D2_TF_E_Hilic_Neg":"147833.7602","D3_TF_A_Hilic_Neg":"217050.1048","D3_TF_B_Hilic_Neg":"151762.5116","D3_TF_C_Hilic_Neg":"179040.787","D3_TF_D_Hilic_Neg":"148093.4969","D3_TF_E_Hilic_Neg":"78330.59404","D4_TF_A_Hilic_Neg":"219513.9549","D4_TF_B_Hilic_Neg":"96271.75853","D4_TF_C_Hilic_Neg":"225665.5339","D4_TF_D_Hilic_Neg":"219354.4293","D4_TF_E_Hilic_Neg":"180644.9751","D1_TS_A_Hilic_Neg":"1451.655988","D1_TS_B_Hilic_Neg":"3634.91126","D1_TS_C_Hilic_Neg":"329.3614138","D1_TS_D_Hilic_Neg":"3333.49083","D1_TS_E_Hilic_Neg":"286.070438","D2_TS_A_Hilic_Neg":"3933.209269","D2_TS_B_Hilic_Neg":"1784.206997","D2_TS_C_Hilic_Neg":"3307.895636","D2_TS_D_Hilic_Neg":"2787.190634","D2_TS_E_Hilic_Neg":"3087.816772","D3_TS_A_Hilic_Neg":"592.0728433","D3_TS_B_Hilic_Neg":"1414.130316","D3_TS_C_Hilic_Neg":"1972.323507","D3_TS_D_Hilic_Neg":"1412.344197","D3_TS_E_Hilic_Neg":"293.9120682","D4_TS_A_Hilic_Neg":"333786.574","D4_TS_B_Hilic_Neg":"61402.39084","D4_TS_C_Hilic_Neg":"305948.9162","D4_TS_D_Hilic_Neg":"150884.1083","D4_TS_E_Hilic_Neg":"106400.4902"},{"Metabolite":"8(S)-Hydroxy-(5Z,9E,11Z,14Z)-eicosatetraenoic acid","D1_TF_A_Hilic_Neg":"315641.9261","D1_TF_B_Hilic_Neg":"230786.9513","D1_TF_C_Hilic_Neg":"395072.0023","D1_TF_D_Hilic_Neg":"221871.3141","D1_TF_E_Hilic_Neg":"188877.8715","D2_TF_A_Hilic_Neg":"134485.6537","D2_TF_B_Hilic_Neg":"842411.9024","D2_TF_C_Hilic_Neg":"654140.1953","D2_TF_D_Hilic_Neg":"442690.9548","D2_TF_E_Hilic_Neg":"570852.8771","D3_TF_A_Hilic_Neg":"297313.2558","D3_TF_B_Hilic_Neg":"258219.0067","D3_TF_C_Hilic_Neg":"304146.7427","D3_TF_D_Hilic_Neg":"234568.8862","D3_TF_E_Hilic_Neg":"68707.10241","D4_TF_A_Hilic_Neg":"214752.9886","D4_TF_B_Hilic_Neg":"117640.8399","D4_TF_C_Hilic_Neg":"196264.8404","D4_TF_D_Hilic_Neg":"250349.1495","D4_TF_E_Hilic_Neg":"220212.3559","D1_TS_A_Hilic_Neg":"820.181262","D1_TS_B_Hilic_Neg":"3660.704907","D1_TS_C_Hilic_Neg":"183.8484378","D1_TS_D_Hilic_Neg":"3035.556778","D1_TS_E_Hilic_Neg":"190.7496751","D2_TS_A_Hilic_Neg":"19606.2614","D2_TS_B_Hilic_Neg":"3242.236506","D2_TS_C_Hilic_Neg":"14758.685","D2_TS_D_Hilic_Neg":"11611.51635","D2_TS_E_Hilic_Neg":"8809.451798","D3_TS_A_Hilic_Neg":"804.4368107","D3_TS_B_Hilic_Neg":"1539.163567","D3_TS_C_Hilic_Neg":"1592.61287","D3_TS_D_Hilic_Neg":"1439.352966","D3_TS_E_Hilic_Neg":"543.314596","D4_TS_A_Hilic_Neg":"799945.4918","D4_TS_B_Hilic_Neg":"603927.1726","D4_TS_C_Hilic_Neg":"900435.339","D4_TS_D_Hilic_Neg":"378697.6988","D4_TS_E_Hilic_Neg":"577678.4141"},{"Metabolite":"7-Methylxanthine","D1_TF_A_Hilic_Neg":"8343.612566","D1_TF_B_Hilic_Neg":"6601.49546","D1_TF_C_Hilic_Neg":"34685.8909","D1_TF_D_Hilic_Neg":"35438.65738","D1_TF_E_Hilic_Neg":"28472.61443","D2_TF_A_Hilic_Neg":"19550.32013","D2_TF_B_Hilic_Neg":"50909.61081","D2_TF_C_Hilic_Neg":"12644.33599","D2_TF_D_Hilic_Neg":"8795.564264","D2_TF_E_Hilic_Neg":"12642.54248","D3_TF_A_Hilic_Neg":"23584.06779","D3_TF_B_Hilic_Neg":"9349.831909","D3_TF_C_Hilic_Neg":"14951.14397","D3_TF_D_Hilic_Neg":"13415.47994","D3_TF_E_Hilic_Neg":"26948.08015","D4_TF_A_Hilic_Neg":"30355.14181","D4_TF_B_Hilic_Neg":"16741.31612","D4_TF_C_Hilic_Neg":"33088.94365","D4_TF_D_Hilic_Neg":"11919.13135","D4_TF_E_Hilic_Neg":"13870.22342","D1_TS_A_Hilic_Neg":"14599.27856","D1_TS_B_Hilic_Neg":"50225.91688","D1_TS_C_Hilic_Neg":"28035.10534","D1_TS_D_Hilic_Neg":"58980.94395","D1_TS_E_Hilic_Neg":"36956.62792","D2_TS_A_Hilic_Neg":"7275.290624","D2_TS_B_Hilic_Neg":"15393.56371","D2_TS_C_Hilic_Neg":"20834.05998","D2_TS_D_Hilic_Neg":"20865.38845","D2_TS_E_Hilic_Neg":"9209.297066","D3_TS_A_Hilic_Neg":"9111.095114","D3_TS_B_Hilic_Neg":"9661.991352","D3_TS_C_Hilic_Neg":"16620.71556","D3_TS_D_Hilic_Neg":"8973.440167","D3_TS_E_Hilic_Neg":"23091.37892","D4_TS_A_Hilic_Neg":"11670.24381","D4_TS_B_Hilic_Neg":"18049.24528","D4_TS_C_Hilic_Neg":"48224.25788","D4_TS_D_Hilic_Neg":"16757.90716","D4_TS_E_Hilic_Neg":"11134.65964"},{"Metabolite":"5-Nitroindoline","D1_TF_A_Hilic_Neg":"7285.667322","D1_TF_B_Hilic_Neg":"4581.437848","D1_TF_C_Hilic_Neg":"5827.284115","D1_TF_D_Hilic_Neg":"3831.789234","D1_TF_E_Hilic_Neg":"6930.998078","D2_TF_A_Hilic_Neg":"8554.595636","D2_TF_B_Hilic_Neg":"44628.27886","D2_TF_C_Hilic_Neg":"26943.66139","D2_TF_D_Hilic_Neg":"54436.98489","D2_TF_E_Hilic_Neg":"25757.37379","D3_TF_A_Hilic_Neg":"114090.5096","D3_TF_B_Hilic_Neg":"113093.3613","D3_TF_C_Hilic_Neg":"101861.5711","D3_TF_D_Hilic_Neg":"99119.31261","D3_TF_E_Hilic_Neg":"28849.74267","D4_TF_A_Hilic_Neg":"21251.25049","D4_TF_B_Hilic_Neg":"10849.45301","D4_TF_C_Hilic_Neg":"20185.48355","D4_TF_D_Hilic_Neg":"30941.42035","D4_TF_E_Hilic_Neg":"26048.51954","D1_TS_A_Hilic_Neg":"42059.03014","D1_TS_B_Hilic_Neg":"91953.67893","D1_TS_C_Hilic_Neg":"9822.103618","D1_TS_D_Hilic_Neg":"78666.01581","D1_TS_E_Hilic_Neg":"17282.35144","D2_TS_A_Hilic_Neg":"4493.349565","D2_TS_B_Hilic_Neg":"1407.957806","D2_TS_C_Hilic_Neg":"2969.264132","D2_TS_D_Hilic_Neg":"2642.048226","D2_TS_E_Hilic_Neg":"2884.174775","D3_TS_A_Hilic_Neg":"4827.682818","D3_TS_B_Hilic_Neg":"6860.853592","D3_TS_C_Hilic_Neg":"5913.011066","D3_TS_D_Hilic_Neg":"4628.056931","D3_TS_E_Hilic_Neg":"2817.731875","D4_TS_A_Hilic_Neg":"19369.93515","D4_TS_B_Hilic_Neg":"2110.754159","D4_TS_C_Hilic_Neg":"25688.99776","D4_TS_D_Hilic_Neg":"9464.42199","D4_TS_E_Hilic_Neg":"6874.688044"},{"Metabolite":"5-[(3Z)-5-Hydroxy-3-methyl-3-penten-1-yl]-1,4a-dimethyl-6-methylenedecahydro-1-naphthalenecarboxylic acid","D1_TF_A_Hilic_Neg":"113903.3451","D1_TF_B_Hilic_Neg":"87612.29897","D1_TF_C_Hilic_Neg":"96295.65413","D1_TF_D_Hilic_Neg":"73875.76265","D1_TF_E_Hilic_Neg":"1193043.828","D2_TF_A_Hilic_Neg":"93981.23498","D2_TF_B_Hilic_Neg":"243589.8314","D2_TF_C_Hilic_Neg":"198248.325","D2_TF_D_Hilic_Neg":"377106.1368","D2_TF_E_Hilic_Neg":"159711.7957","D3_TF_A_Hilic_Neg":"252873.6496","D3_TF_B_Hilic_Neg":"429926.032","D3_TF_C_Hilic_Neg":"178064.7781","D3_TF_D_Hilic_Neg":"151628.0564","D3_TF_E_Hilic_Neg":"43597.59319","D4_TF_A_Hilic_Neg":"112982.9367","D4_TF_B_Hilic_Neg":"56426.43957","D4_TF_C_Hilic_Neg":"116957.9716","D4_TF_D_Hilic_Neg":"114283.9389","D4_TF_E_Hilic_Neg":"103182.1284","D1_TS_A_Hilic_Neg":"82315.02573","D1_TS_B_Hilic_Neg":"66431.65131","D1_TS_C_Hilic_Neg":"72845.97114","D1_TS_D_Hilic_Neg":"59019.27342","D1_TS_E_Hilic_Neg":"77988.35314","D2_TS_A_Hilic_Neg":"49653.78543","D2_TS_B_Hilic_Neg":"122479.2339","D2_TS_C_Hilic_Neg":"37677.11818","D2_TS_D_Hilic_Neg":"81013.90825","D2_TS_E_Hilic_Neg":"37362.3708","D3_TS_A_Hilic_Neg":"29969.33553","D3_TS_B_Hilic_Neg":"56403.53452","D3_TS_C_Hilic_Neg":"79600.51568","D3_TS_D_Hilic_Neg":"53493.5403","D3_TS_E_Hilic_Neg":"26106.57723","D4_TS_A_Hilic_Neg":"509973.8583","D4_TS_B_Hilic_Neg":"340489.9252","D4_TS_C_Hilic_Neg":"581078.589","D4_TS_D_Hilic_Neg":"716470.8471","D4_TS_E_Hilic_Neg":"412182.9115"},{"Metabolite":"4-Phenolsulfonic acid","D1_TF_A_Hilic_Neg":"737604.5296","D1_TF_B_Hilic_Neg":"533399.5593","D1_TF_C_Hilic_Neg":"530304.992","D1_TF_D_Hilic_Neg":"321229.3517","D1_TF_E_Hilic_Neg":"373308.0111","D2_TF_A_Hilic_Neg":"7739.875071","D2_TF_B_Hilic_Neg":"34843.90021","D2_TF_C_Hilic_Neg":"21273.30742","D2_TF_D_Hilic_Neg":"27224.92635","D2_TF_E_Hilic_Neg":"22516.75069","D3_TF_A_Hilic_Neg":"7465.906322","D3_TF_B_Hilic_Neg":"5414.702799","D3_TF_C_Hilic_Neg":"7919.951529","D3_TF_D_Hilic_Neg":"7505.729066","D3_TF_E_Hilic_Neg":"50384.89121","D4_TF_A_Hilic_Neg":"118233.7356","D4_TF_B_Hilic_Neg":"86733.29659","D4_TF_C_Hilic_Neg":"123592.3099","D4_TF_D_Hilic_Neg":"175460.2715","D4_TF_E_Hilic_Neg":"148485.7781","D1_TS_A_Hilic_Neg":"397.1029717","D1_TS_B_Hilic_Neg":"305.8728885","D1_TS_C_Hilic_Neg":"558.9227772","D1_TS_D_Hilic_Neg":"313.1615319","D1_TS_E_Hilic_Neg":"381.1863183","D2_TS_A_Hilic_Neg":"1015.477537","D2_TS_B_Hilic_Neg":"953.2705464","D2_TS_C_Hilic_Neg":"554.0104954","D2_TS_D_Hilic_Neg":"609.1179444","D2_TS_E_Hilic_Neg":"581.4057","D3_TS_A_Hilic_Neg":"707.1675308","D3_TS_B_Hilic_Neg":"923.8243996","D3_TS_C_Hilic_Neg":"720.6708315","D3_TS_D_Hilic_Neg":"3820.617618","D3_TS_E_Hilic_Neg":"385.6801434","D4_TS_A_Hilic_Neg":"84550.04698","D4_TS_B_Hilic_Neg":"74139.88076","D4_TS_C_Hilic_Neg":"99234.76309","D4_TS_D_Hilic_Neg":"79834.8337","D4_TS_E_Hilic_Neg":"80589.94343"},{"Metabolite":"4-Oxoproline","D1_TF_A_Hilic_Neg":"45178.42981","D1_TF_B_Hilic_Neg":"25840.31771","D1_TF_C_Hilic_Neg":"50647.38615","D1_TF_D_Hilic_Neg":"20080.79118","D1_TF_E_Hilic_Neg":"22311.33002","D2_TF_A_Hilic_Neg":"4076.129763","D2_TF_B_Hilic_Neg":"9570.629538","D2_TF_C_Hilic_Neg":"8755.274002","D2_TF_D_Hilic_Neg":"320474.8807","D2_TF_E_Hilic_Neg":"11959.54485","D3_TF_A_Hilic_Neg":"59388.8702","D3_TF_B_Hilic_Neg":"81916.21625","D3_TF_C_Hilic_Neg":"38729.16458","D3_TF_D_Hilic_Neg":"50230.36856","D3_TF_E_Hilic_Neg":"23450.89208","D4_TF_A_Hilic_Neg":"27596.76907","D4_TF_B_Hilic_Neg":"14517.25925","D4_TF_C_Hilic_Neg":"26201.89801","D4_TF_D_Hilic_Neg":"27502.49024","D4_TF_E_Hilic_Neg":"34318.93392","D1_TS_A_Hilic_Neg":"2497.338469","D1_TS_B_Hilic_Neg":"6669.220202","D1_TS_C_Hilic_Neg":"1548.829897","D1_TS_D_Hilic_Neg":"8723.075681","D1_TS_E_Hilic_Neg":"2968.001351","D2_TS_A_Hilic_Neg":"19107.42376","D2_TS_B_Hilic_Neg":"59141.15913","D2_TS_C_Hilic_Neg":"12706.55017","D2_TS_D_Hilic_Neg":"27788.17873","D2_TS_E_Hilic_Neg":"16977.86877","D3_TS_A_Hilic_Neg":"6578.308804","D3_TS_B_Hilic_Neg":"10225.46585","D3_TS_C_Hilic_Neg":"22734.29162","D3_TS_D_Hilic_Neg":"7427.342574","D3_TS_E_Hilic_Neg":"3909.319048","D4_TS_A_Hilic_Neg":"19779.46023","D4_TS_B_Hilic_Neg":"18196.31266","D4_TS_C_Hilic_Neg":"25372.08973","D4_TS_D_Hilic_Neg":"28148.03593","D4_TS_E_Hilic_Neg":"11657.58124"},{"Metabolite":"4-Hydroxybenzaldehyde","D1_TF_A_Hilic_Neg":"36131.83204","D1_TF_B_Hilic_Neg":"25061.85826","D1_TF_C_Hilic_Neg":"29939.8275","D1_TF_D_Hilic_Neg":"24613.95666","D1_TF_E_Hilic_Neg":"28874.58007","D2_TF_A_Hilic_Neg":"17361.92565","D2_TF_B_Hilic_Neg":"42116.16093","D2_TF_C_Hilic_Neg":"34945.62849","D2_TF_D_Hilic_Neg":"55186.62359","D2_TF_E_Hilic_Neg":"36727.92025","D3_TF_A_Hilic_Neg":"43424.90545","D3_TF_B_Hilic_Neg":"52448.74057","D3_TF_C_Hilic_Neg":"34534.74503","D3_TF_D_Hilic_Neg":"37655.98652","D3_TF_E_Hilic_Neg":"21970.39509","D4_TF_A_Hilic_Neg":"30863.57881","D4_TF_B_Hilic_Neg":"23356.69959","D4_TF_C_Hilic_Neg":"26541.24584","D4_TF_D_Hilic_Neg":"33305.70966","D4_TF_E_Hilic_Neg":"40490.51017","D1_TS_A_Hilic_Neg":"10244.66801","D1_TS_B_Hilic_Neg":"22810.08014","D1_TS_C_Hilic_Neg":"6065.763715","D1_TS_D_Hilic_Neg":"25167.1815","D1_TS_E_Hilic_Neg":"5275.76228","D2_TS_A_Hilic_Neg":"73419.45035","D2_TS_B_Hilic_Neg":"69223.39946","D2_TS_C_Hilic_Neg":"70943.51349","D2_TS_D_Hilic_Neg":"71003.27244","D2_TS_E_Hilic_Neg":"79235.40267","D3_TS_A_Hilic_Neg":"18047.24301","D3_TS_B_Hilic_Neg":"28111.30879","D3_TS_C_Hilic_Neg":"30830.16412","D3_TS_D_Hilic_Neg":"21979.25445","D3_TS_E_Hilic_Neg":"12844.6339","D4_TS_A_Hilic_Neg":"123627.7871","D4_TS_B_Hilic_Neg":"61168.36078","D4_TS_C_Hilic_Neg":"147262.3458","D4_TS_D_Hilic_Neg":"150067.0799","D4_TS_E_Hilic_Neg":"88338.62208"},{"Metabolite":"4-Dodecylbenzenesulfonic acid","D1_TF_A_Hilic_Neg":"2784583.178","D1_TF_B_Hilic_Neg":"1998767.888","D1_TF_C_Hilic_Neg":"3958203.859","D1_TF_D_Hilic_Neg":"1640795.386","D1_TF_E_Hilic_Neg":"2335016.29","D2_TF_A_Hilic_Neg":"1433375.747","D2_TF_B_Hilic_Neg":"4619612.236","D2_TF_C_Hilic_Neg":"4212302.563","D2_TF_D_Hilic_Neg":"8091703.022","D2_TF_E_Hilic_Neg":"2550378.279","D3_TF_A_Hilic_Neg":"9057086.282","D3_TF_B_Hilic_Neg":"6565818.45","D3_TF_C_Hilic_Neg":"6382391.342","D3_TF_D_Hilic_Neg":"6711258.853","D3_TF_E_Hilic_Neg":"2005585.922","D4_TF_A_Hilic_Neg":"5354193.294","D4_TF_B_Hilic_Neg":"2121377.085","D4_TF_C_Hilic_Neg":"6064978.014","D4_TF_D_Hilic_Neg":"6965861.163","D4_TF_E_Hilic_Neg":"5625072.283","D1_TS_A_Hilic_Neg":"1673864.219","D1_TS_B_Hilic_Neg":"1770687.489","D1_TS_C_Hilic_Neg":"3560844.951","D1_TS_D_Hilic_Neg":"1695210.157","D1_TS_E_Hilic_Neg":"3724527.674","D2_TS_A_Hilic_Neg":"472185.1534","D2_TS_B_Hilic_Neg":"2531991.612","D2_TS_C_Hilic_Neg":"1541297.681","D2_TS_D_Hilic_Neg":"4474993.718","D2_TS_E_Hilic_Neg":"1454979.504","D3_TS_A_Hilic_Neg":"1586191.483","D3_TS_B_Hilic_Neg":"2537238.296","D3_TS_C_Hilic_Neg":"5130554.105","D3_TS_D_Hilic_Neg":"2684455.975","D3_TS_E_Hilic_Neg":"1283998.67","D4_TS_A_Hilic_Neg":"2650817.726","D4_TS_B_Hilic_Neg":"2663468.533","D4_TS_C_Hilic_Neg":"2644533.282","D4_TS_D_Hilic_Neg":"3644761.744","D4_TS_E_Hilic_Neg":"1409167.96"},{"Metabolite":"3-Indoxyl sulphate","D1_TF_A_Hilic_Neg":"107174.8607","D1_TF_B_Hilic_Neg":"66001.85476","D1_TF_C_Hilic_Neg":"89886.29975","D1_TF_D_Hilic_Neg":"55404.60433","D1_TF_E_Hilic_Neg":"64606.21428","D2_TF_A_Hilic_Neg":"42715.10836","D2_TF_B_Hilic_Neg":"186678.7608","D2_TF_C_Hilic_Neg":"118113.6871","D2_TF_D_Hilic_Neg":"219698.4787","D2_TF_E_Hilic_Neg":"134418.4478","D3_TF_A_Hilic_Neg":"3681.490564","D3_TF_B_Hilic_Neg":"3893.478336","D3_TF_C_Hilic_Neg":"4982.541569","D3_TF_D_Hilic_Neg":"4776.213638","D3_TF_E_Hilic_Neg":"10854.99136","D4_TF_A_Hilic_Neg":"33341.51596","D4_TF_B_Hilic_Neg":"23810.31188","D4_TF_C_Hilic_Neg":"33616.97226","D4_TF_D_Hilic_Neg":"45562.49803","D4_TF_E_Hilic_Neg":"41806.78097","D1_TS_A_Hilic_Neg":"283.9891077","D1_TS_B_Hilic_Neg":"507.0397885","D1_TS_C_Hilic_Neg":"532.0177963","D1_TS_D_Hilic_Neg":"303.2712005","D1_TS_E_Hilic_Neg":"623.5760285","D2_TS_A_Hilic_Neg":"2307.769837","D2_TS_B_Hilic_Neg":"2077.623116","D2_TS_C_Hilic_Neg":"2135.104916","D2_TS_D_Hilic_Neg":"1838.15527","D2_TS_E_Hilic_Neg":"2221.449009","D3_TS_A_Hilic_Neg":"1678.579391","D3_TS_B_Hilic_Neg":"188.4743106","D3_TS_C_Hilic_Neg":"150.4578262","D3_TS_D_Hilic_Neg":"991.0061544","D3_TS_E_Hilic_Neg":"299.7833906","D4_TS_A_Hilic_Neg":"62668.59882","D4_TS_B_Hilic_Neg":"27759.39592","D4_TS_C_Hilic_Neg":"82841.24215","D4_TS_D_Hilic_Neg":"122579.6899","D4_TS_E_Hilic_Neg":"34660.12917"},{"Metabolite":"3-Hydroxydecanoic acid","D1_TF_A_Hilic_Neg":"7115.374204","D1_TF_B_Hilic_Neg":"4259.054233","D1_TF_C_Hilic_Neg":"7065.598115","D1_TF_D_Hilic_Neg":"3201.692293","D1_TF_E_Hilic_Neg":"4619.542352","D2_TF_A_Hilic_Neg":"1112.453566","D2_TF_B_Hilic_Neg":"3660.014577","D2_TF_C_Hilic_Neg":"3105.56581","D2_TF_D_Hilic_Neg":"2451.421323","D2_TF_E_Hilic_Neg":"2209.306081","D3_TF_A_Hilic_Neg":"7497.928011","D3_TF_B_Hilic_Neg":"7038.20363","D3_TF_C_Hilic_Neg":"8852.999192","D3_TF_D_Hilic_Neg":"8801.480238","D3_TF_E_Hilic_Neg":"7636.507643","D4_TF_A_Hilic_Neg":"22331.05605","D4_TF_B_Hilic_Neg":"15115.52291","D4_TF_C_Hilic_Neg":"19981.26826","D4_TF_D_Hilic_Neg":"23727.68973","D4_TF_E_Hilic_Neg":"18962.00461","D1_TS_A_Hilic_Neg":"9758.585905","D1_TS_B_Hilic_Neg":"314.7140761","D1_TS_C_Hilic_Neg":"1507.206837","D1_TS_D_Hilic_Neg":"910.6670265","D1_TS_E_Hilic_Neg":"2298.532932","D2_TS_A_Hilic_Neg":"202172.7997","D2_TS_B_Hilic_Neg":"67667.22015","D2_TS_C_Hilic_Neg":"127049.0704","D2_TS_D_Hilic_Neg":"101584.4543","D2_TS_E_Hilic_Neg":"93925.86797","D3_TS_A_Hilic_Neg":"531.7015312","D3_TS_B_Hilic_Neg":"260.0394922","D3_TS_C_Hilic_Neg":"141.8457352","D3_TS_D_Hilic_Neg":"203.3661011","D3_TS_E_Hilic_Neg":"340.746171","D4_TS_A_Hilic_Neg":"55632.36785","D4_TS_B_Hilic_Neg":"46062.88774","D4_TS_C_Hilic_Neg":"86204.97379","D4_TS_D_Hilic_Neg":"71413.04603","D4_TS_E_Hilic_Neg":"30065.3724"},{"Metabolite":"3-Hydroxybutyric acid","D1_TF_A_Hilic_Neg":"132324.6236","D1_TF_B_Hilic_Neg":"74441.63294","D1_TF_C_Hilic_Neg":"89773.16309","D1_TF_D_Hilic_Neg":"89995.51377","D1_TF_E_Hilic_Neg":"82683.32899","D2_TF_A_Hilic_Neg":"26109.06033","D2_TF_B_Hilic_Neg":"62255.08513","D2_TF_C_Hilic_Neg":"44259.5473","D2_TF_D_Hilic_Neg":"101542.6895","D2_TF_E_Hilic_Neg":"57476.32533","D3_TF_A_Hilic_Neg":"3171.38972","D3_TF_B_Hilic_Neg":"3514.363548","D3_TF_C_Hilic_Neg":"2454.754717","D3_TF_D_Hilic_Neg":"3053.714568","D3_TF_E_Hilic_Neg":"4417.687614","D4_TF_A_Hilic_Neg":"10648.62137","D4_TF_B_Hilic_Neg":"6169.801504","D4_TF_C_Hilic_Neg":"10498.53138","D4_TF_D_Hilic_Neg":"8939.357136","D4_TF_E_Hilic_Neg":"9674.395205","D1_TS_A_Hilic_Neg":"608.0778949","D1_TS_B_Hilic_Neg":"642.9487953","D1_TS_C_Hilic_Neg":"1246.513498","D1_TS_D_Hilic_Neg":"649.6557296","D1_TS_E_Hilic_Neg":"1028.954331","D2_TS_A_Hilic_Neg":"1607.962157","D2_TS_B_Hilic_Neg":"2659.850194","D2_TS_C_Hilic_Neg":"1678.135933","D2_TS_D_Hilic_Neg":"1444.560023","D2_TS_E_Hilic_Neg":"1418.979345","D3_TS_A_Hilic_Neg":"745.5560932","D3_TS_B_Hilic_Neg":"1593.084111","D3_TS_C_Hilic_Neg":"1613.306775","D3_TS_D_Hilic_Neg":"1067.825345","D3_TS_E_Hilic_Neg":"635.463734","D4_TS_A_Hilic_Neg":"9345.439377","D4_TS_B_Hilic_Neg":"8994.849174","D4_TS_C_Hilic_Neg":"15658.95745","D4_TS_D_Hilic_Neg":"18888.49602","D4_TS_E_Hilic_Neg":"10790.95869"},{"Metabolite":"3-[(2-Chloro-6-fluoroanilino)methylidene]pentane-2,4-dione","D1_TF_A_Hilic_Neg":"124.7177655","D1_TF_B_Hilic_Neg":"123.0980041","D1_TF_C_Hilic_Neg":"128.4932756","D1_TF_D_Hilic_Neg":"123.6574443","D1_TF_E_Hilic_Neg":"123.1958282","D2_TF_A_Hilic_Neg":"124.8391597","D2_TF_B_Hilic_Neg":"128.382445","D2_TF_C_Hilic_Neg":"120.6779175","D2_TF_D_Hilic_Neg":"346.9957736","D2_TF_E_Hilic_Neg":"122.30012","D3_TF_A_Hilic_Neg":"124.3312195","D3_TF_B_Hilic_Neg":"116.5548068","D3_TF_C_Hilic_Neg":"121.2487215","D3_TF_D_Hilic_Neg":"122.8962862","D3_TF_E_Hilic_Neg":"121.8086536","D4_TF_A_Hilic_Neg":"120.0252314","D4_TF_B_Hilic_Neg":"113.3091436","D4_TF_C_Hilic_Neg":"121.1705973","D4_TF_D_Hilic_Neg":"124.2094992","D4_TF_E_Hilic_Neg":"118.4717879","D1_TS_A_Hilic_Neg":"127487.5709","D1_TS_B_Hilic_Neg":"91783.01532","D1_TS_C_Hilic_Neg":"149851.8338","D1_TS_D_Hilic_Neg":"84792.85237","D1_TS_E_Hilic_Neg":"186340.2635","D2_TS_A_Hilic_Neg":"112.2547427","D2_TS_B_Hilic_Neg":"122.2865068","D2_TS_C_Hilic_Neg":"121.2898101","D2_TS_D_Hilic_Neg":"122.4393969","D2_TS_E_Hilic_Neg":"117.9480274","D3_TS_A_Hilic_Neg":"1374.46522","D3_TS_B_Hilic_Neg":"765.6536178","D3_TS_C_Hilic_Neg":"1179.594404","D3_TS_D_Hilic_Neg":"323.87753","D3_TS_E_Hilic_Neg":"815.0004662","D4_TS_A_Hilic_Neg":"122.8187616","D4_TS_B_Hilic_Neg":"122.5056682","D4_TS_C_Hilic_Neg":"120.7386552","D4_TS_D_Hilic_Neg":"122.3721232","D4_TS_E_Hilic_Neg":"122.4420741"},{"Metabolite":"2-Naphthalenesulfonic acid","D1_TF_A_Hilic_Neg":"52675.67829","D1_TF_B_Hilic_Neg":"36742.08515","D1_TF_C_Hilic_Neg":"55558.22461","D1_TF_D_Hilic_Neg":"24993.06633","D1_TF_E_Hilic_Neg":"30864.57902","D2_TF_A_Hilic_Neg":"27038.82852","D2_TF_B_Hilic_Neg":"149740.253","D2_TF_C_Hilic_Neg":"103534.5712","D2_TF_D_Hilic_Neg":"406240.2878","D2_TF_E_Hilic_Neg":"89192.1296","D3_TF_A_Hilic_Neg":"291278.8176","D3_TF_B_Hilic_Neg":"357559.2723","D3_TF_C_Hilic_Neg":"278497.116","D3_TF_D_Hilic_Neg":"267009.775","D3_TF_E_Hilic_Neg":"87354.62293","D4_TF_A_Hilic_Neg":"151412.915","D4_TF_B_Hilic_Neg":"53907.85475","D4_TF_C_Hilic_Neg":"140722.5696","D4_TF_D_Hilic_Neg":"206683.2999","D4_TF_E_Hilic_Neg":"186796.058","D1_TS_A_Hilic_Neg":"23689.1966","D1_TS_B_Hilic_Neg":"55930.4164","D1_TS_C_Hilic_Neg":"28850.32477","D1_TS_D_Hilic_Neg":"52314.39413","D1_TS_E_Hilic_Neg":"43625.40624","D2_TS_A_Hilic_Neg":"32131.84745","D2_TS_B_Hilic_Neg":"22923.45181","D2_TS_C_Hilic_Neg":"24122.01537","D2_TS_D_Hilic_Neg":"35553.80695","D2_TS_E_Hilic_Neg":"28221.08746","D3_TS_A_Hilic_Neg":"31422.15854","D3_TS_B_Hilic_Neg":"56299.80243","D3_TS_C_Hilic_Neg":"22166.89443","D3_TS_D_Hilic_Neg":"37305.92241","D3_TS_E_Hilic_Neg":"26051.91857","D4_TS_A_Hilic_Neg":"78662.06551","D4_TS_B_Hilic_Neg":"29736.14467","D4_TS_C_Hilic_Neg":"62823.12797","D4_TS_D_Hilic_Neg":"85707.87996","D4_TS_E_Hilic_Neg":"17707.23352"},{"Metabolite":"2,3-Dinor prostaglandin E1","D1_TF_A_Hilic_Neg":"18371.32387","D1_TF_B_Hilic_Neg":"13811.71036","D1_TF_C_Hilic_Neg":"26780.38038","D1_TF_D_Hilic_Neg":"12914.5762","D1_TF_E_Hilic_Neg":"10263.1326","D2_TF_A_Hilic_Neg":"4574.388833","D2_TF_B_Hilic_Neg":"15992.20331","D2_TF_C_Hilic_Neg":"15514.17571","D2_TF_D_Hilic_Neg":"16297.19183","D2_TF_E_Hilic_Neg":"12641.92011","D3_TF_A_Hilic_Neg":"31511.20304","D3_TF_B_Hilic_Neg":"25921.10255","D3_TF_C_Hilic_Neg":"24851.74176","D3_TF_D_Hilic_Neg":"30557.30806","D3_TF_E_Hilic_Neg":"17538.52995","D4_TF_A_Hilic_Neg":"57475.94258","D4_TF_B_Hilic_Neg":"33769.6583","D4_TF_C_Hilic_Neg":"52370.54587","D4_TF_D_Hilic_Neg":"51097.60743","D4_TF_E_Hilic_Neg":"68273.21109","D1_TS_A_Hilic_Neg":"1192.209168","D1_TS_B_Hilic_Neg":"2063.174321","D1_TS_C_Hilic_Neg":"412.5212166","D1_TS_D_Hilic_Neg":"2312.949367","D1_TS_E_Hilic_Neg":"445.520508","D2_TS_A_Hilic_Neg":"3662.447999","D2_TS_B_Hilic_Neg":"1374.876915","D2_TS_C_Hilic_Neg":"6133.025141","D2_TS_D_Hilic_Neg":"2420.184387","D2_TS_E_Hilic_Neg":"2574.753384","D3_TS_A_Hilic_Neg":"1464.094937","D3_TS_B_Hilic_Neg":"1541.842188","D3_TS_C_Hilic_Neg":"1372.177913","D3_TS_D_Hilic_Neg":"1581.669207","D3_TS_E_Hilic_Neg":"1071.993141","D4_TS_A_Hilic_Neg":"735197.829","D4_TS_B_Hilic_Neg":"321389.6523","D4_TS_C_Hilic_Neg":"721785.3444","D4_TS_D_Hilic_Neg":"357695.9043","D4_TS_E_Hilic_Neg":"313739.0863"},{"Metabolite":"1-Methyl-3,6-(1H,2H)-pyridazinedione","D1_TF_A_Hilic_Neg":"4356.693269","D1_TF_B_Hilic_Neg":"2761.043142","D1_TF_C_Hilic_Neg":"3575.981276","D1_TF_D_Hilic_Neg":"3035.402176","D1_TF_E_Hilic_Neg":"2414.940763","D2_TF_A_Hilic_Neg":"118360.4582","D2_TF_B_Hilic_Neg":"249327.8981","D2_TF_C_Hilic_Neg":"175013.7467","D2_TF_D_Hilic_Neg":"274282.5674","D2_TF_E_Hilic_Neg":"171028.6876","D3_TF_A_Hilic_Neg":"55222.71807","D3_TF_B_Hilic_Neg":"47859.56747","D3_TF_C_Hilic_Neg":"45556.30765","D3_TF_D_Hilic_Neg":"57031.05553","D3_TF_E_Hilic_Neg":"57003.87752","D4_TF_A_Hilic_Neg":"167690.5121","D4_TF_B_Hilic_Neg":"108872.9575","D4_TF_C_Hilic_Neg":"151314.7798","D4_TF_D_Hilic_Neg":"202990.0176","D4_TF_E_Hilic_Neg":"207781.8991","D1_TS_A_Hilic_Neg":"877.61626","D1_TS_B_Hilic_Neg":"1147.173584","D1_TS_C_Hilic_Neg":"460.8528088","D1_TS_D_Hilic_Neg":"1375.616674","D1_TS_E_Hilic_Neg":"376.1341879","D2_TS_A_Hilic_Neg":"3786.035138","D2_TS_B_Hilic_Neg":"2470.248838","D2_TS_C_Hilic_Neg":"2790.29379","D2_TS_D_Hilic_Neg":"2198.463718","D2_TS_E_Hilic_Neg":"2610.533571","D3_TS_A_Hilic_Neg":"4632.08276","D3_TS_B_Hilic_Neg":"7378.904985","D3_TS_C_Hilic_Neg":"7311.032911","D3_TS_D_Hilic_Neg":"7162.768091","D3_TS_E_Hilic_Neg":"3820.935613","D4_TS_A_Hilic_Neg":"21192.62888","D4_TS_B_Hilic_Neg":"17482.53789","D4_TS_C_Hilic_Neg":"33165.21039","D4_TS_D_Hilic_Neg":"27149.53691","D4_TS_E_Hilic_Neg":"19073.36838"},{"Metabolite":"16-Hydroxyhexadecanoic acid","D1_TF_A_Hilic_Neg":"90222.37548","D1_TF_B_Hilic_Neg":"72318.7283","D1_TF_C_Hilic_Neg":"103722.267","D1_TF_D_Hilic_Neg":"60900.48308","D1_TF_E_Hilic_Neg":"60400.30903","D2_TF_A_Hilic_Neg":"178021.0076","D2_TF_B_Hilic_Neg":"664342.762","D2_TF_C_Hilic_Neg":"488784.3178","D2_TF_D_Hilic_Neg":"920982.2635","D2_TF_E_Hilic_Neg":"488464.313","D3_TF_A_Hilic_Neg":"264373.365","D3_TF_B_Hilic_Neg":"258131.769","D3_TF_C_Hilic_Neg":"289673.7754","D3_TF_D_Hilic_Neg":"263310.5064","D3_TF_E_Hilic_Neg":"158199.5838","D4_TF_A_Hilic_Neg":"609238.7393","D4_TF_B_Hilic_Neg":"276927.1106","D4_TF_C_Hilic_Neg":"583390.0974","D4_TF_D_Hilic_Neg":"578567.7432","D4_TF_E_Hilic_Neg":"554898.1963","D1_TS_A_Hilic_Neg":"22828.80306","D1_TS_B_Hilic_Neg":"29562.27638","D1_TS_C_Hilic_Neg":"4370.377107","D1_TS_D_Hilic_Neg":"28383.37926","D1_TS_E_Hilic_Neg":"3819.922861","D2_TS_A_Hilic_Neg":"396119.8329","D2_TS_B_Hilic_Neg":"227951.3779","D2_TS_C_Hilic_Neg":"234759.1989","D2_TS_D_Hilic_Neg":"248172.2683","D2_TS_E_Hilic_Neg":"175905.9993","D3_TS_A_Hilic_Neg":"62582.86167","D3_TS_B_Hilic_Neg":"129033.8094","D3_TS_C_Hilic_Neg":"114359.6724","D3_TS_D_Hilic_Neg":"112966.5851","D3_TS_E_Hilic_Neg":"47601.85439","D4_TS_A_Hilic_Neg":"3242028.414","D4_TS_B_Hilic_Neg":"1912889.196","D4_TS_C_Hilic_Neg":"3845202.474","D4_TS_D_Hilic_Neg":"2909028.554","D4_TS_E_Hilic_Neg":"1702900.592"},{"Metabolite":"15-OxoEDE","D1_TF_A_Hilic_Neg":"21809.70594","D1_TF_B_Hilic_Neg":"16317.50103","D1_TF_C_Hilic_Neg":"24667.78817","D1_TF_D_Hilic_Neg":"15176.144","D1_TF_E_Hilic_Neg":"12786.2362","D2_TF_A_Hilic_Neg":"32341.97622","D2_TF_B_Hilic_Neg":"127493.8778","D2_TF_C_Hilic_Neg":"97215.20384","D2_TF_D_Hilic_Neg":"21661.78277","D2_TF_E_Hilic_Neg":"82418.23121","D3_TF_A_Hilic_Neg":"51038.19858","D3_TF_B_Hilic_Neg":"40565.61729","D3_TF_C_Hilic_Neg":"47545.15908","D3_TF_D_Hilic_Neg":"36938.4345","D3_TF_E_Hilic_Neg":"8667.994242","D4_TF_A_Hilic_Neg":"30556.74663","D4_TF_B_Hilic_Neg":"13431.01838","D4_TF_C_Hilic_Neg":"30563.90859","D4_TF_D_Hilic_Neg":"30610.42612","D4_TF_E_Hilic_Neg":"26832.27814","D1_TS_A_Hilic_Neg":"305.4904709","D1_TS_B_Hilic_Neg":"388.1905167","D1_TS_C_Hilic_Neg":"143.2844985","D1_TS_D_Hilic_Neg":"646.624756","D1_TS_E_Hilic_Neg":"150.0087242","D2_TS_A_Hilic_Neg":"14280.53198","D2_TS_B_Hilic_Neg":"535.7593735","D2_TS_C_Hilic_Neg":"9895.684873","D2_TS_D_Hilic_Neg":"8940.099494","D2_TS_E_Hilic_Neg":"6532.623958","D3_TS_A_Hilic_Neg":"531.0133072","D3_TS_B_Hilic_Neg":"833.4613954","D3_TS_C_Hilic_Neg":"744.1418531","D3_TS_D_Hilic_Neg":"757.1782016","D3_TS_E_Hilic_Neg":"408.6565599","D4_TS_A_Hilic_Neg":"347410.3242","D4_TS_B_Hilic_Neg":"69721.58644","D4_TS_C_Hilic_Neg":"352114.9762","D4_TS_D_Hilic_Neg":"105363.861","D4_TS_E_Hilic_Neg":"229638.1506"},{"Metabolite":"13,14-dihydro-15-keto-tetranor Prostaglandin D2","D1_TF_A_Hilic_Neg":"534406.1137","D1_TF_B_Hilic_Neg":"113126.2204","D1_TF_C_Hilic_Neg":"333287.6476","D1_TF_D_Hilic_Neg":"136269.8367","D1_TF_E_Hilic_Neg":"1940768.068","D2_TF_A_Hilic_Neg":"15853.12499","D2_TF_B_Hilic_Neg":"72482.99206","D2_TF_C_Hilic_Neg":"55349.12588","D2_TF_D_Hilic_Neg":"88879.59739","D2_TF_E_Hilic_Neg":"33539.66696","D3_TF_A_Hilic_Neg":"716606.6113","D3_TF_B_Hilic_Neg":"8307264.16","D3_TF_C_Hilic_Neg":"488426.5251","D3_TF_D_Hilic_Neg":"657387.9822","D3_TF_E_Hilic_Neg":"78269.88069","D4_TF_A_Hilic_Neg":"253857.6328","D4_TF_B_Hilic_Neg":"53456.77102","D4_TF_C_Hilic_Neg":"271051.2678","D4_TF_D_Hilic_Neg":"143886.9096","D4_TF_E_Hilic_Neg":"122998.3155","D1_TS_A_Hilic_Neg":"28104.07355","D1_TS_B_Hilic_Neg":"23004.79159","D1_TS_C_Hilic_Neg":"50164.10371","D1_TS_D_Hilic_Neg":"23057.30155","D1_TS_E_Hilic_Neg":"52994.47006","D2_TS_A_Hilic_Neg":"20959.16711","D2_TS_B_Hilic_Neg":"53503.07882","D2_TS_C_Hilic_Neg":"26870.59859","D2_TS_D_Hilic_Neg":"34851.70097","D2_TS_E_Hilic_Neg":"30138.48082","D3_TS_A_Hilic_Neg":"97810.05885","D3_TS_B_Hilic_Neg":"116887.1722","D3_TS_C_Hilic_Neg":"106159.3771","D3_TS_D_Hilic_Neg":"81266.6862","D3_TS_E_Hilic_Neg":"47679.38906","D4_TS_A_Hilic_Neg":"40867.30896","D4_TS_B_Hilic_Neg":"28734.70111","D4_TS_C_Hilic_Neg":"37568.68458","D4_TS_D_Hilic_Neg":"52247.67893","D4_TS_E_Hilic_Neg":"41452.50073"},{"Metabolite":"13,14-dihydro Prostaglandin F1alpha","D1_TF_A_Hilic_Neg":"9048.488411","D1_TF_B_Hilic_Neg":"3146.586143","D1_TF_C_Hilic_Neg":"5561.885278","D1_TF_D_Hilic_Neg":"5898.77406","D1_TF_E_Hilic_Neg":"4165.079021","D2_TF_A_Hilic_Neg":"1936.730335","D2_TF_B_Hilic_Neg":"11191.82176","D2_TF_C_Hilic_Neg":"5468.560512","D2_TF_D_Hilic_Neg":"13521.29126","D2_TF_E_Hilic_Neg":"7926.140421","D3_TF_A_Hilic_Neg":"17807.12138","D3_TF_B_Hilic_Neg":"9043.236499","D3_TF_C_Hilic_Neg":"14125.00161","D3_TF_D_Hilic_Neg":"13685.38459","D3_TF_E_Hilic_Neg":"6989.246278","D4_TF_A_Hilic_Neg":"21940.90774","D4_TF_B_Hilic_Neg":"9289.988425","D4_TF_C_Hilic_Neg":"52911.50409","D4_TF_D_Hilic_Neg":"17737.98023","D4_TF_E_Hilic_Neg":"34811.54313","D1_TS_A_Hilic_Neg":"202.2340896","D1_TS_B_Hilic_Neg":"334.8653049","D1_TS_C_Hilic_Neg":"190.0517212","D1_TS_D_Hilic_Neg":"634.5397138","D1_TS_E_Hilic_Neg":"198.1332093","D2_TS_A_Hilic_Neg":"1312.917702","D2_TS_B_Hilic_Neg":"1546.247414","D2_TS_C_Hilic_Neg":"2824.934728","D2_TS_D_Hilic_Neg":"1095.983826","D2_TS_E_Hilic_Neg":"857.7484005","D3_TS_A_Hilic_Neg":"351.2085411","D3_TS_B_Hilic_Neg":"393.5963862","D3_TS_C_Hilic_Neg":"343.4137413","D3_TS_D_Hilic_Neg":"339.4895506","D3_TS_E_Hilic_Neg":"224.8962577","D4_TS_A_Hilic_Neg":"343031.3805","D4_TS_B_Hilic_Neg":"113451.2766","D4_TS_C_Hilic_Neg":"283705.6017","D4_TS_D_Hilic_Neg":"340470.4986","D4_TS_E_Hilic_Neg":"249332.8478"},{"Metabolite":"13(S)-HpOTrE","D1_TF_A_Hilic_Neg":"1911.804444","D1_TF_B_Hilic_Neg":"2911.765181","D1_TF_C_Hilic_Neg":"4588.007754","D1_TF_D_Hilic_Neg":"3540.559065","D1_TF_E_Hilic_Neg":"2034.982287","D2_TF_A_Hilic_Neg":"2848.651446","D2_TF_B_Hilic_Neg":"8997.432876","D2_TF_C_Hilic_Neg":"7020.856345","D2_TF_D_Hilic_Neg":"3651.778384","D2_TF_E_Hilic_Neg":"3464.657363","D3_TF_A_Hilic_Neg":"3949.339672","D3_TF_B_Hilic_Neg":"5844.437941","D3_TF_C_Hilic_Neg":"6165.569655","D3_TF_D_Hilic_Neg":"4781.617493","D3_TF_E_Hilic_Neg":"1689.961643","D4_TF_A_Hilic_Neg":"5689.538225","D4_TF_B_Hilic_Neg":"3002.588602","D4_TF_C_Hilic_Neg":"3649.427652","D4_TF_D_Hilic_Neg":"8917.536965","D4_TF_E_Hilic_Neg":"2293.13632","D1_TS_A_Hilic_Neg":"198.8125088","D1_TS_B_Hilic_Neg":"357.0318465","D1_TS_C_Hilic_Neg":"125.5121841","D1_TS_D_Hilic_Neg":"566.4205569","D1_TS_E_Hilic_Neg":"129.7074504","D2_TS_A_Hilic_Neg":"1835.734938","D2_TS_B_Hilic_Neg":"619.2215612","D2_TS_C_Hilic_Neg":"472.6663776","D2_TS_D_Hilic_Neg":"978.1537205","D2_TS_E_Hilic_Neg":"762.3242795","D3_TS_A_Hilic_Neg":"209.5697719","D3_TS_B_Hilic_Neg":"730.0828856","D3_TS_C_Hilic_Neg":"651.8421062","D3_TS_D_Hilic_Neg":"524.156807","D3_TS_E_Hilic_Neg":"301.7146495","D4_TS_A_Hilic_Neg":"253134.9474","D4_TS_B_Hilic_Neg":"109078.7339","D4_TS_C_Hilic_Neg":"270653.3891","D4_TS_D_Hilic_Neg":"193887.9196","D4_TS_E_Hilic_Neg":"112157.0168"},{"Metabolite":"12-Oxo leukotriene B4","D1_TF_A_Hilic_Neg":"43641.40828","D1_TF_B_Hilic_Neg":"23824.08883","D1_TF_C_Hilic_Neg":"37719.89868","D1_TF_D_Hilic_Neg":"20847.40315","D1_TF_E_Hilic_Neg":"20325.9445","D2_TF_A_Hilic_Neg":"8257.852851","D2_TF_B_Hilic_Neg":"31826.06056","D2_TF_C_Hilic_Neg":"22334.5328","D2_TF_D_Hilic_Neg":"39820.89764","D2_TF_E_Hilic_Neg":"19481.9052","D3_TF_A_Hilic_Neg":"44204.13355","D3_TF_B_Hilic_Neg":"46981.92111","D3_TF_C_Hilic_Neg":"48135.77277","D3_TF_D_Hilic_Neg":"39842.98827","D3_TF_E_Hilic_Neg":"17075.2361","D4_TF_A_Hilic_Neg":"50693.52469","D4_TF_B_Hilic_Neg":"25440.71874","D4_TF_C_Hilic_Neg":"44330.77636","D4_TF_D_Hilic_Neg":"47002.67726","D4_TF_E_Hilic_Neg":"44602.9626","D1_TS_A_Hilic_Neg":"479.8967005","D1_TS_B_Hilic_Neg":"1612.308168","D1_TS_C_Hilic_Neg":"151.4031833","D1_TS_D_Hilic_Neg":"1291.034237","D1_TS_E_Hilic_Neg":"155.3213684","D2_TS_A_Hilic_Neg":"4768.922068","D2_TS_B_Hilic_Neg":"2245.333158","D2_TS_C_Hilic_Neg":"3806.07735","D2_TS_D_Hilic_Neg":"3466.375734","D2_TS_E_Hilic_Neg":"2482.284367","D3_TS_A_Hilic_Neg":"377.3647431","D3_TS_B_Hilic_Neg":"555.3659595","D3_TS_C_Hilic_Neg":"331.0142459","D3_TS_D_Hilic_Neg":"577.1218785","D3_TS_E_Hilic_Neg":"366.2659287","D4_TS_A_Hilic_Neg":"168775.8633","D4_TS_B_Hilic_Neg":"95628.06987","D4_TS_C_Hilic_Neg":"230881.6161","D4_TS_D_Hilic_Neg":"111876.7929","D4_TS_E_Hilic_Neg":"91395.46327"},{"Metabolite":"12-Hydroxydodecanoic acid","D1_TF_A_Hilic_Neg":"10429.60475","D1_TF_B_Hilic_Neg":"5062.508722","D1_TF_C_Hilic_Neg":"9308.313157","D1_TF_D_Hilic_Neg":"5266.283584","D1_TF_E_Hilic_Neg":"8064.867598","D2_TF_A_Hilic_Neg":"3456.214648","D2_TF_B_Hilic_Neg":"13195.56615","D2_TF_C_Hilic_Neg":"7747.773171","D2_TF_D_Hilic_Neg":"11467.13399","D2_TF_E_Hilic_Neg":"7694.235525","D3_TF_A_Hilic_Neg":"22162.48659","D3_TF_B_Hilic_Neg":"12923.02752","D3_TF_C_Hilic_Neg":"21820.13528","D3_TF_D_Hilic_Neg":"17954.0697","D3_TF_E_Hilic_Neg":"11199.52101","D4_TF_A_Hilic_Neg":"9628.302865","D4_TF_B_Hilic_Neg":"35626.60828","D4_TF_C_Hilic_Neg":"20344.785","D4_TF_D_Hilic_Neg":"16919.29173","D4_TF_E_Hilic_Neg":"26325.99775","D1_TS_A_Hilic_Neg":"10694.81816","D1_TS_B_Hilic_Neg":"15699.46206","D1_TS_C_Hilic_Neg":"1311.46054","D1_TS_D_Hilic_Neg":"4145.217385","D1_TS_E_Hilic_Neg":"1152.053254","D2_TS_A_Hilic_Neg":"134240.9855","D2_TS_B_Hilic_Neg":"22241.94652","D2_TS_C_Hilic_Neg":"102134.0943","D2_TS_D_Hilic_Neg":"81105.9282","D2_TS_E_Hilic_Neg":"75277.20934","D3_TS_A_Hilic_Neg":"4665.032664","D3_TS_B_Hilic_Neg":"5973.766293","D3_TS_C_Hilic_Neg":"15405.52418","D3_TS_D_Hilic_Neg":"10258.78431","D3_TS_E_Hilic_Neg":"6241.266373","D4_TS_A_Hilic_Neg":"2254433.078","D4_TS_B_Hilic_Neg":"1253483.115","D4_TS_C_Hilic_Neg":"3196003.782","D4_TS_D_Hilic_Neg":"2415339.782","D4_TS_E_Hilic_Neg":"1484476.655"},{"Metabolite":"11-Dehydro thromboxane B2","D1_TF_A_Hilic_Neg":"10036.84635","D1_TF_B_Hilic_Neg":"2511.913881","D1_TF_C_Hilic_Neg":"9377.567598","D1_TF_D_Hilic_Neg":"3746.073028","D1_TF_E_Hilic_Neg":"53590.12577","D2_TF_A_Hilic_Neg":"471.6460765","D2_TF_B_Hilic_Neg":"1324.867162","D2_TF_C_Hilic_Neg":"698.6187817","D2_TF_D_Hilic_Neg":"1338.440806","D2_TF_E_Hilic_Neg":"784.455097","D3_TF_A_Hilic_Neg":"25409.77328","D3_TF_B_Hilic_Neg":"248075.1359","D3_TF_C_Hilic_Neg":"16551.43245","D3_TF_D_Hilic_Neg":"21449.12692","D3_TF_E_Hilic_Neg":"2214.454247","D4_TF_A_Hilic_Neg":"6239.086251","D4_TF_B_Hilic_Neg":"1039.789197","D4_TF_C_Hilic_Neg":"5188.291168","D4_TF_D_Hilic_Neg":"3196.012552","D4_TF_E_Hilic_Neg":"2402.60146","D1_TS_A_Hilic_Neg":"466.9427408","D1_TS_B_Hilic_Neg":"546.3479849","D1_TS_C_Hilic_Neg":"1229.813112","D1_TS_D_Hilic_Neg":"549.0327776","D1_TS_E_Hilic_Neg":"990.9700813","D2_TS_A_Hilic_Neg":"470.7283625","D2_TS_B_Hilic_Neg":"598.6032907","D2_TS_C_Hilic_Neg":"563.7622684","D2_TS_D_Hilic_Neg":"1084.906998","D2_TS_E_Hilic_Neg":"438.0885219","D3_TS_A_Hilic_Neg":"2166.913425","D3_TS_B_Hilic_Neg":"2421.582622","D3_TS_C_Hilic_Neg":"2444.32772","D3_TS_D_Hilic_Neg":"1591.482482","D3_TS_E_Hilic_Neg":"1158.964199","D4_TS_A_Hilic_Neg":"1039.184302","D4_TS_B_Hilic_Neg":"708.4364597","D4_TS_C_Hilic_Neg":"791.9006986","D4_TS_D_Hilic_Neg":"907.6992753","D4_TS_E_Hilic_Neg":"764.7484812"},{"Metabolite":"11,12-Epoxy-(5Z,8Z,11Z)-icosatrienoic acid","D1_TF_A_Hilic_Neg":"17212.80415","D1_TF_B_Hilic_Neg":"16668.14901","D1_TF_C_Hilic_Neg":"13037.62388","D1_TF_D_Hilic_Neg":"5813.885555","D1_TF_E_Hilic_Neg":"7394.62958","D2_TF_A_Hilic_Neg":"7809.659125","D2_TF_B_Hilic_Neg":"36211.05657","D2_TF_C_Hilic_Neg":"46617.0984","D2_TF_D_Hilic_Neg":"562770.7164","D2_TF_E_Hilic_Neg":"29161.40185","D3_TF_A_Hilic_Neg":"11958.2791","D3_TF_B_Hilic_Neg":"10727.55023","D3_TF_C_Hilic_Neg":"14205.87287","D3_TF_D_Hilic_Neg":"14033.09564","D3_TF_E_Hilic_Neg":"2640.527936","D4_TF_A_Hilic_Neg":"10874.18915","D4_TF_B_Hilic_Neg":"5094.222539","D4_TF_C_Hilic_Neg":"12611.31115","D4_TF_D_Hilic_Neg":"11010.10837","D4_TF_E_Hilic_Neg":"11140.98347","D1_TS_A_Hilic_Neg":"195.2559854","D1_TS_B_Hilic_Neg":"190.5299979","D1_TS_C_Hilic_Neg":"2229.126124","D1_TS_D_Hilic_Neg":"228.8685497","D1_TS_E_Hilic_Neg":"4895.677392","D2_TS_A_Hilic_Neg":"717.2706783","D2_TS_B_Hilic_Neg":"2015.317303","D2_TS_C_Hilic_Neg":"326.9383583","D2_TS_D_Hilic_Neg":"205.9387852","D2_TS_E_Hilic_Neg":"497.3992365","D3_TS_A_Hilic_Neg":"96.58718752","D3_TS_B_Hilic_Neg":"443.5532877","D3_TS_C_Hilic_Neg":"1432.770766","D3_TS_D_Hilic_Neg":"178.1750419","D3_TS_E_Hilic_Neg":"333.2616119","D4_TS_A_Hilic_Neg":"95566.59464","D4_TS_B_Hilic_Neg":"39279.14585","D4_TS_C_Hilic_Neg":"193642.3348","D4_TS_D_Hilic_Neg":"52954.73001","D4_TS_E_Hilic_Neg":"33663.96024"},{"Metabolite":"11(Z)-Eicosenoic acid","D1_TF_A_Hilic_Neg":"2772.944827","D1_TF_B_Hilic_Neg":"2350.46341","D1_TF_C_Hilic_Neg":"3167.19076","D1_TF_D_Hilic_Neg":"1095.132888","D1_TF_E_Hilic_Neg":"1670.421543","D2_TF_A_Hilic_Neg":"17795.34138","D2_TF_B_Hilic_Neg":"47330.46173","D2_TF_C_Hilic_Neg":"42856.28955","D2_TF_D_Hilic_Neg":"82989.76793","D2_TF_E_Hilic_Neg":"40891.42696","D3_TF_A_Hilic_Neg":"3696.259704","D3_TF_B_Hilic_Neg":"4215.595732","D3_TF_C_Hilic_Neg":"4718.876594","D3_TF_D_Hilic_Neg":"3592.978741","D3_TF_E_Hilic_Neg":"1265.774796","D4_TF_A_Hilic_Neg":"4870.272307","D4_TF_B_Hilic_Neg":"2208.797867","D4_TF_C_Hilic_Neg":"4703.669232","D4_TF_D_Hilic_Neg":"5709.814654","D4_TF_E_Hilic_Neg":"4664.191626","D1_TS_A_Hilic_Neg":"357.5131996","D1_TS_B_Hilic_Neg":"552.7844491","D1_TS_C_Hilic_Neg":"717.4108918","D1_TS_D_Hilic_Neg":"343.624298","D1_TS_E_Hilic_Neg":"940.1247739","D2_TS_A_Hilic_Neg":"7271.44806","D2_TS_B_Hilic_Neg":"3032.973469","D2_TS_C_Hilic_Neg":"3224.097817","D2_TS_D_Hilic_Neg":"5765.558371","D2_TS_E_Hilic_Neg":"5089.617173","D3_TS_A_Hilic_Neg":"932.3782474","D3_TS_B_Hilic_Neg":"1000.889225","D3_TS_C_Hilic_Neg":"853.345484","D3_TS_D_Hilic_Neg":"1229.256138","D3_TS_E_Hilic_Neg":"198.7568165","D4_TS_A_Hilic_Neg":"229122.7819","D4_TS_B_Hilic_Neg":"86090.63027","D4_TS_C_Hilic_Neg":"186742.4227","D4_TS_D_Hilic_Neg":"327796.6265","D4_TS_E_Hilic_Neg":"82067.54255"},{"Metabolite":"11(Z),14(Z)-Eicosadienoic acid","D1_TF_A_Hilic_Neg":"2438.899054","D1_TF_B_Hilic_Neg":"1943.533537","D1_TF_C_Hilic_Neg":"2957.63309","D1_TF_D_Hilic_Neg":"978.6751273","D1_TF_E_Hilic_Neg":"1640.216864","D2_TF_A_Hilic_Neg":"12160.34634","D2_TF_B_Hilic_Neg":"44273.42166","D2_TF_C_Hilic_Neg":"33532.04757","D2_TF_D_Hilic_Neg":"54982.73498","D2_TF_E_Hilic_Neg":"32968.15277","D3_TF_A_Hilic_Neg":"3454.6031","D3_TF_B_Hilic_Neg":"2817.581573","D3_TF_C_Hilic_Neg":"4736.07646","D3_TF_D_Hilic_Neg":"2945.444518","D3_TF_E_Hilic_Neg":"597.0941537","D4_TF_A_Hilic_Neg":"3485.85492","D4_TF_B_Hilic_Neg":"1300.232341","D4_TF_C_Hilic_Neg":"3193.470748","D4_TF_D_Hilic_Neg":"2808.856584","D4_TF_E_Hilic_Neg":"2696.198602","D1_TS_A_Hilic_Neg":"353.2779728","D1_TS_B_Hilic_Neg":"257.2191801","D1_TS_C_Hilic_Neg":"251.3929176","D1_TS_D_Hilic_Neg":"533.2200992","D1_TS_E_Hilic_Neg":"569.8714762","D2_TS_A_Hilic_Neg":"6387.701449","D2_TS_B_Hilic_Neg":"2280.42159","D2_TS_C_Hilic_Neg":"2984.951834","D2_TS_D_Hilic_Neg":"4540.393917","D2_TS_E_Hilic_Neg":"4134.444803","D3_TS_A_Hilic_Neg":"241.136891","D3_TS_B_Hilic_Neg":"528.1681322","D3_TS_C_Hilic_Neg":"448.0619027","D3_TS_D_Hilic_Neg":"413.2279326","D3_TS_E_Hilic_Neg":"553.1920954","D4_TS_A_Hilic_Neg":"222842.9405","D4_TS_B_Hilic_Neg":"61880.43489","D4_TS_C_Hilic_Neg":"137696.778","D4_TS_D_Hilic_Neg":"151640.2977","D4_TS_E_Hilic_Neg":"64376.83022"},{"Metabolite":"10-Nitrolinoleate","D1_TF_A_Hilic_Neg":"780.0944951","D1_TF_B_Hilic_Neg":"398.7954785","D1_TF_C_Hilic_Neg":"735.0289043","D1_TF_D_Hilic_Neg":"954.4590874","D1_TF_E_Hilic_Neg":"619.2831505","D2_TF_A_Hilic_Neg":"2396.084333","D2_TF_B_Hilic_Neg":"7654.306157","D2_TF_C_Hilic_Neg":"4247.084041","D2_TF_D_Hilic_Neg":"7494.137168","D2_TF_E_Hilic_Neg":"4923.284958","D3_TF_A_Hilic_Neg":"1298.597053","D3_TF_B_Hilic_Neg":"2013.13137","D3_TF_C_Hilic_Neg":"1564.582648","D3_TF_D_Hilic_Neg":"1025.100943","D3_TF_E_Hilic_Neg":"1635.925078","D4_TF_A_Hilic_Neg":"8440.13382","D4_TF_B_Hilic_Neg":"4380.229559","D4_TF_C_Hilic_Neg":"9879.22273","D4_TF_D_Hilic_Neg":"10774.08474","D4_TF_E_Hilic_Neg":"10397.48408","D1_TS_A_Hilic_Neg":"422.4117186","D1_TS_B_Hilic_Neg":"631.3549579","D1_TS_C_Hilic_Neg":"205.4206746","D1_TS_D_Hilic_Neg":"484.941117","D1_TS_E_Hilic_Neg":"233.3029886","D2_TS_A_Hilic_Neg":"1579.998503","D2_TS_B_Hilic_Neg":"496.5797234","D2_TS_C_Hilic_Neg":"1109.763038","D2_TS_D_Hilic_Neg":"1089.70999","D2_TS_E_Hilic_Neg":"1226.650632","D3_TS_A_Hilic_Neg":"519.2655025","D3_TS_B_Hilic_Neg":"622.3227998","D3_TS_C_Hilic_Neg":"976.6738455","D3_TS_D_Hilic_Neg":"1124.811085","D3_TS_E_Hilic_Neg":"527.1565529","D4_TS_A_Hilic_Neg":"1214934.86","D4_TS_B_Hilic_Neg":"570206.3649","D4_TS_C_Hilic_Neg":"1464385.165","D4_TS_D_Hilic_Neg":"848761.7312","D4_TS_E_Hilic_Neg":"565976.8232"},{"Metabolite":"10-Hydroxydecanoic acid","D1_TF_A_Hilic_Neg":"7029.364815","D1_TF_B_Hilic_Neg":"2307.911147","D1_TF_C_Hilic_Neg":"5000.416479","D1_TF_D_Hilic_Neg":"2488.062052","D1_TF_E_Hilic_Neg":"3966.077667","D2_TF_A_Hilic_Neg":"2258.358261","D2_TF_B_Hilic_Neg":"11584.03989","D2_TF_C_Hilic_Neg":"6461.648178","D2_TF_D_Hilic_Neg":"13313.93614","D2_TF_E_Hilic_Neg":"6842.347283","D3_TF_A_Hilic_Neg":"9848.360584","D3_TF_B_Hilic_Neg":"9327.591158","D3_TF_C_Hilic_Neg":"7200.790538","D3_TF_D_Hilic_Neg":"5843.10117","D3_TF_E_Hilic_Neg":"5573.493575","D4_TF_A_Hilic_Neg":"36084.01303","D4_TF_B_Hilic_Neg":"43987.93609","D4_TF_C_Hilic_Neg":"42789.7392","D4_TF_D_Hilic_Neg":"45640.40474","D4_TF_E_Hilic_Neg":"39845.93567","D1_TS_A_Hilic_Neg":"5200.947077","D1_TS_B_Hilic_Neg":"5686.003456","D1_TS_C_Hilic_Neg":"287.894344","D1_TS_D_Hilic_Neg":"5772.563808","D1_TS_E_Hilic_Neg":"1391.764429","D2_TS_A_Hilic_Neg":"19026.14385","D2_TS_B_Hilic_Neg":"16015.95087","D2_TS_C_Hilic_Neg":"21012.30958","D2_TS_D_Hilic_Neg":"20398.45966","D2_TS_E_Hilic_Neg":"17129.12435","D3_TS_A_Hilic_Neg":"5125.427341","D3_TS_B_Hilic_Neg":"7319.937428","D3_TS_C_Hilic_Neg":"7165.015205","D3_TS_D_Hilic_Neg":"6689.751547","D3_TS_E_Hilic_Neg":"3000.760886","D4_TS_A_Hilic_Neg":"393131.0188","D4_TS_B_Hilic_Neg":"212030.6026","D4_TS_C_Hilic_Neg":"469964.158","D4_TS_D_Hilic_Neg":"330603.6089","D4_TS_E_Hilic_Neg":"241283.1199"},{"Metabolite":"10-HDA","D1_TF_A_Hilic_Neg":"6637.879389","D1_TF_B_Hilic_Neg":"5162.277484","D1_TF_C_Hilic_Neg":"7552.605856","D1_TF_D_Hilic_Neg":"5578.921058","D1_TF_E_Hilic_Neg":"6146.737025","D2_TF_A_Hilic_Neg":"991.1220356","D2_TF_B_Hilic_Neg":"1899.080626","D2_TF_C_Hilic_Neg":"1212.573491","D2_TF_D_Hilic_Neg":"2019.617582","D2_TF_E_Hilic_Neg":"1481.502696","D3_TF_A_Hilic_Neg":"20924.06411","D3_TF_B_Hilic_Neg":"20526.89952","D3_TF_C_Hilic_Neg":"21738.76179","D3_TF_D_Hilic_Neg":"19528.63264","D3_TF_E_Hilic_Neg":"27460.19948","D4_TF_A_Hilic_Neg":"86357.39612","D4_TF_B_Hilic_Neg":"54636.11009","D4_TF_C_Hilic_Neg":"82775.38952","D4_TF_D_Hilic_Neg":"92309.56401","D4_TF_E_Hilic_Neg":"93083.46432","D1_TS_A_Hilic_Neg":"281.4028911","D1_TS_B_Hilic_Neg":"632.3314195","D1_TS_C_Hilic_Neg":"90.75645045","D1_TS_D_Hilic_Neg":"704.0442297","D1_TS_E_Hilic_Neg":"249.1933262","D2_TS_A_Hilic_Neg":"1011.775467","D2_TS_B_Hilic_Neg":"519.3516222","D2_TS_C_Hilic_Neg":"778.5578629","D2_TS_D_Hilic_Neg":"569.4109666","D2_TS_E_Hilic_Neg":"880.250397","D3_TS_A_Hilic_Neg":"279.6646036","D3_TS_B_Hilic_Neg":"507.563508","D3_TS_C_Hilic_Neg":"843.8124587","D3_TS_D_Hilic_Neg":"427.7044008","D3_TS_E_Hilic_Neg":"271.4392842","D4_TS_A_Hilic_Neg":"30669.40831","D4_TS_B_Hilic_Neg":"19735.91191","D4_TS_C_Hilic_Neg":"21067.29491","D4_TS_D_Hilic_Neg":"11418.52118","D4_TS_E_Hilic_Neg":"13134.61034"},{"Metabolite":"1-(Carboxymethyl)cyclohexanecarboxylic acid","D1_TF_A_Hilic_Neg":"39967.29483","D1_TF_B_Hilic_Neg":"31922.29973","D1_TF_C_Hilic_Neg":"48906.20899","D1_TF_D_Hilic_Neg":"31620.21281","D1_TF_E_Hilic_Neg":"33640.1318","D2_TF_A_Hilic_Neg":"942.3130685","D2_TF_B_Hilic_Neg":"1971.196466","D2_TF_C_Hilic_Neg":"1152.858887","D2_TF_D_Hilic_Neg":"1719.733388","D2_TF_E_Hilic_Neg":"1408.544358","D3_TF_A_Hilic_Neg":"110648.0386","D3_TF_B_Hilic_Neg":"106661.1343","D3_TF_C_Hilic_Neg":"97778.43548","D3_TF_D_Hilic_Neg":"101581.4055","D3_TF_E_Hilic_Neg":"122492.3597","D4_TF_A_Hilic_Neg":"353893.7211","D4_TF_B_Hilic_Neg":"225701.9341","D4_TF_C_Hilic_Neg":"310843.6242","D4_TF_D_Hilic_Neg":"357408.0703","D4_TF_E_Hilic_Neg":"336624.0258","D1_TS_A_Hilic_Neg":"228.3108925","D1_TS_B_Hilic_Neg":"317.5786527","D1_TS_C_Hilic_Neg":"247.6128894","D1_TS_D_Hilic_Neg":"239.9299651","D1_TS_E_Hilic_Neg":"215.5977984","D2_TS_A_Hilic_Neg":"973.4700546","D2_TS_B_Hilic_Neg":"316.7530224","D2_TS_C_Hilic_Neg":"740.2168678","D2_TS_D_Hilic_Neg":"541.3696557","D2_TS_E_Hilic_Neg":"836.9014338","D3_TS_A_Hilic_Neg":"438.0041424","D3_TS_B_Hilic_Neg":"924.4608889","D3_TS_C_Hilic_Neg":"539.370204","D3_TS_D_Hilic_Neg":"406.641596","D3_TS_E_Hilic_Neg":"267.9181605","D4_TS_A_Hilic_Neg":"9771.426516","D4_TS_B_Hilic_Neg":"6818.349344","D4_TS_C_Hilic_Neg":"6356.038381","D4_TS_D_Hilic_Neg":"7618.627678","D4_TS_E_Hilic_Neg":"6501.500822"}],
+
+"Metabolites":[{"Metabolite":"alpha-Lactose","Formula":"C12 H22 O11","Molecular Weight":"388.12091","RT [min]":"10.933","mzCloud Best Match":"87.5"},{"Metabolite":"alpha-Eleostearic acid","Formula":"C18 H30 O2","Molecular Weight":"278.22431","RT [min]":"2.069","mzCloud Best Match":"76.4"},{"Metabolite":"Xanthine","Formula":"C5 H4 N4 O2","Molecular Weight":"152.03324","RT [min]":"7.848","mzCloud Best Match":"83.5"},{"Metabolite":"Urocanic acid","Formula":"C6 H6 N2 O2","Molecular Weight":"138.04275","RT [min]":"5.662","mzCloud Best Match":"95.7"},{"Metabolite":"Uric acid","Formula":"C5 H4 N4 O3","Molecular Weight":"168.02818","RT [min]":"9.836","mzCloud Best Match":"92.2"},{"Metabolite":"Uracil","Formula":"C4 H4 N2 O2","Molecular Weight":"112.02717","RT [min]":"3.198","mzCloud Best Match":"97"},{"Metabolite":"trans-Petroselinic acid","Formula":"C18 H34 O2","Molecular Weight":"328.26047","RT [min]":"2.012","mzCloud Best Match":"83.9"},{"Metabolite":"trans-10-Heptadecenoic acid","Formula":"C17 H32 O2","Molecular Weight":"268.23976","RT [min]":"2.066","mzCloud Best Match":"64.8"},{"Metabolite":"Tetranor-12R-HETE","Formula":"C16 H26 O3","Molecular Weight":"266.18752","RT [min]":"2.602","mzCloud Best Match":"53.8"},{"Metabolite":"Tetradecanedioic acid","Formula":"C14 H26 O4","Molecular Weight":"258.18249","RT [min]":"2.978","mzCloud Best Match":"50.1"},{"Metabolite":"Taurine","Formula":"C2 H7 N O3 S","Molecular Weight":"125.01446","RT [min]":"8.993","mzCloud Best Match":"87"},{"Metabolite":"Sucrose","Formula":"C12 H22 O11","Molecular Weight":"342.11571","RT [min]":"10.937","mzCloud Best Match":"93.3"},{"Metabolite":"Stearic acid","Formula":"C18 H36 O2","Molecular Weight":"284.27057","RT [min]":"1.997","mzCloud Best Match":"99.1"},{"Metabolite":"Salicylic acid","Formula":"C7 H6 O3","Molecular Weight":"138.03145","RT [min]":"2.406","mzCloud Best Match":"97"},{"Metabolite":"Saccharin","Formula":"C7 H5 N O3 S","Molecular Weight":"182.99877","RT [min]":"2.187","mzCloud Best Match":"95.7"},{"Metabolite":"Phenylacetic acid","Formula":"C8 H8 O2","Molecular Weight":"136.05224","RT [min]":"3.725","mzCloud Best Match":"81.4"},{"Metabolite":"Perfluorooctanoic acid (PFOA)","Formula":"C8 H F15 O2","Molecular Weight":"413.97292","RT [min]":"1.648","mzCloud Best Match":"95.8"},{"Metabolite":"Perfluorononanoic acid (PFNA)","Formula":"C9 H F17 O2","Molecular Weight":"463.96996","RT [min]":"1.634","mzCloud Best Match":"92"},{"Metabolite":"Perfluorohexanoic acid","Formula":"C6 H F11 O2","Molecular Weight":"313.97948","RT [min]":"1.691","mzCloud Best Match":"88.4"},{"Metabolite":"Perfluoroheptanoic acid","Formula":"C7 H F13 O2","Molecular Weight":"363.97623","RT [min]":"1.667","mzCloud Best Match":"92.9"},{"Metabolite":"Panthenol","Formula":"C9 H19 N O4","Molecular Weight":"205.13101","RT [min]":"2.752","mzCloud Best Match":"86.6"},{"Metabolite":"Palmitoleic acid","Formula":"C16 H30 O2","Molecular Weight":"254.22412","RT [min]":"2.124","mzCloud Best Match":"87.9"},{"Metabolite":"Palmitic acid","Formula":"C16 H32 O2","Molecular Weight":"256.23967","RT [min]":"2.069","mzCloud Best Match":"92.7"},{"Metabolite":"Ostruthin","Formula":"C19 H22 O3","Molecular Weight":"298.15967","RT [min]":"1.766","mzCloud Best Match":"58.7"},{"Metabolite":"Oleic acid","Formula":"C18 H34 O2","Molecular Weight":"282.25504","RT [min]":"2.043","mzCloud Best Match":"86.1"},{"Metabolite":"N-Isovalerylglycine","Formula":"C7 H13 N O3","Molecular Weight":"159.08926","RT [min]":"3.265","mzCloud Best Match":"74.5"},{"Metabolite":"Neopterin","Formula":"C9 H11 N5 O4","Molecular Weight":"253.0802","RT [min]":"1.788","mzCloud Best Match":"58.9"},{"Metabolite":"N-Acetyl-4-aminosalicylic acid","Formula":"C9 H9 N O4","Molecular Weight":"195.05612","RT [min]":"3.414","mzCloud Best Match":"53.2"},{"Metabolite":"Myristyl sulfate","Formula":"C14 H30 O4 S","Molecular Weight":"294.18594","RT [min]":"1.674","mzCloud Best Match":"96.2"},{"Metabolite":"Myristic acid","Formula":"C14 H28 O2","Molecular Weight":"228.20843","RT [min]":"2.431","mzCloud Best Match":"90.7"},{"Metabolite":"Monobutyl phthalate","Formula":"C12 H14 O4","Molecular Weight":"222.08882","RT [min]":"2.588","mzCloud Best Match":"83.7"},{"Metabolite":"Mono(2-ethylhexyl) phthalate (MEHP)","Formula":"C16 H22 O4","Molecular Weight":"278.15123","RT [min]":"2.387","mzCloud Best Match":"84.9"},{"Metabolite":"Methylmalonic acid","Formula":"C4 H6 O4","Molecular Weight":"118.02642","RT [min]":"10.641","mzCloud Best Match":"76.4"},{"Metabolite":"Linoleic acid","Formula":"C18 H32 O2","Molecular Weight":"280.23991","RT [min]":"2.018","mzCloud Best Match":"92.5"},{"Metabolite":"Labdanolic acid","Formula":"C20 H36 O3","Molecular Weight":"324.26552","RT [min]":"2.525","mzCloud Best Match":"76.7"},{"Metabolite":"L-(-)-Arabitol","Formula":"C5 H12 O5","Molecular Weight":"152.06809","RT [min]":"8.042","mzCloud Best Match":"90.2"},{"Metabolite":"Kynurenic acid","Formula":"C10 H7 N O3","Molecular Weight":"189.04216","RT [min]":"5.136","mzCloud Best Match":"85.4"},{"Metabolite":"Hypoxanthine","Formula":"C5 H4 N4 O","Molecular Weight":"136.03832","RT [min]":"5.094","mzCloud Best Match":"95.9"},{"Metabolite":"Hydrocinnamic acid","Formula":"C9 H10 O2","Molecular Weight":"150.06783","RT [min]":"3.243","mzCloud Best Match":"87.2"},{"Metabolite":"Hexadecanedioic acid","Formula":"C16 H30 O4","Molecular Weight":"286.21382","RT [min]":"3.289","mzCloud Best Match":"79.5"},{"Metabolite":"Dodecyl sulfate","Formula":"C12 H26 O4 S","Molecular Weight":"266.15472","RT [min]":"1.697","mzCloud Best Match":"95.7"},{"Metabolite":"Dodecanedioic acid","Formula":"C12 H22 O4","Molecular Weight":"230.15124","RT [min]":"3.05","mzCloud Best Match":"63.9"},{"Metabolite":"Docosahexaenoic acid","Formula":"C22 H32 O2","Molecular Weight":"328.23979","RT [min]":"1.983","mzCloud Best Match":"77.2"},{"Metabolite":"DL-beta-Leucine","Formula":"C6 H13 N O2","Molecular Weight":"131.09453","RT [min]":"7.332","mzCloud Best Match":"72.8"},{"Metabolite":"DL-Mandelic acid","Formula":"C8 H8 O3","Molecular Weight":"152.04722","RT [min]":"3.314","mzCloud Best Match":"87"},{"Metabolite":"Dibutyl phthalate","Formula":"C16 H22 O4","Molecular Weight":"278.15132","RT [min]":"2.04","mzCloud Best Match":"56.5"},{"Metabolite":"D-(+)-Galactose","Formula":"C6 H12 O6","Molecular Weight":"226.06859","RT [min]":"10.856","mzCloud Best Match":"74.2"},{"Metabolite":"D-(-)-Mannitol","Formula":"C6 H14 O6","Molecular Weight":"182.07867","RT [min]":"9.411","mzCloud Best Match":"89.1"},{"Metabolite":"CP 47,497-C8-Homolog C-8-hydroxy metabolite","Formula":"C22 H36 O3","Molecular Weight":"348.26547","RT [min]":"2.456","mzCloud Best Match":"67"},{"Metabolite":"Corchorifatty acid F","Formula":"C18 H32 O5","Molecular Weight":"328.22413","RT [min]":"2.902","mzCloud Best Match":"82"},{"Metabolite":"CAPSO","Formula":"C9 H19 N O4 S","Molecular Weight":"237.10303","RT [min]":"1.913","mzCloud Best Match":"75.8"},{"Metabolite":"Azelaic acid","Formula":"C9 H16 O4","Molecular Weight":"188.10443","RT [min]":"9.848","mzCloud Best Match":"94.5"},{"Metabolite":"Arachidonic acid","Formula":"C20 H32 O2","Molecular Weight":"304.23949","RT [min]":"2.02","mzCloud Best Match":"92.4"},{"Metabolite":"Adrenic acid","Formula":"C22 H36 O2","Molecular Weight":"332.27065","RT [min]":"1.978","mzCloud Best Match":"82.5"},{"Metabolite":"Adenine","Formula":"C5 H5 N5","Molecular Weight":"135.0543","RT [min]":"4.308","mzCloud Best Match":"85.4"},{"Metabolite":"Acamprosate","Formula":"C5 H11 N O4 S","Molecular Weight":"181.04062","RT [min]":"2.488","mzCloud Best Match":"88.4"},{"Metabolite":"8-Iso-15-keto-prostaglandin-F2beta","Formula":"C20 H32 O5","Molecular Weight":"352.22771","RT [min]":"1.956","mzCloud Best Match":"70.1"},{"Metabolite":"8-iso-13,14-dihydro-15-keto Prostaglandin F2alpha","Formula":"C20 H34 O5","Molecular Weight":"354.23982","RT [min]":"3.076","mzCloud Best Match":"83.3"},{"Metabolite":"8(S)-Hydroxy-(5Z,9E,11Z,14Z)-eicosatetraenoic acid","Formula":"C20 H32 O3","Molecular Weight":"320.23428","RT [min]":"2.552","mzCloud Best Match":"84.1"},{"Metabolite":"7-Methylxanthine","Formula":"C6 H6 N4 O2","Molecular Weight":"166.048","RT [min]":"1.742","mzCloud Best Match":"62.7"},{"Metabolite":"5-Nitroindoline","Formula":"C8 H8 N2 O2","Molecular Weight":"164.05848","RT [min]":"2.486","mzCloud Best Match":"69"},{"Metabolite":"5-[(3Z)-5-Hydroxy-3-methyl-3-penten-1-yl]-1,4a-dimethyl-6-methylenedecahydro-1-naphthalenecarboxylic acid","Formula":"C20 H32 O3","Molecular Weight":"320.23774","RT [min]":"1.775","mzCloud Best Match":"72.7"},{"Metabolite":"4-Phenolsulfonic acid","Formula":"C6 H6 O4 S","Molecular Weight":"173.99844","RT [min]":"1.805","mzCloud Best Match":"89.5"},{"Metabolite":"4-Oxoproline","Formula":"C5 H7 N O3","Molecular Weight":"129.04248","RT [min]":"9.178","mzCloud Best Match":"92.4"},{"Metabolite":"4-Hydroxybenzaldehyde","Formula":"C7 H6 O2","Molecular Weight":"122.03658","RT [min]":"3.481","mzCloud Best Match":"95.9"},{"Metabolite":"4-Dodecylbenzenesulfonic acid","Formula":"C18 H30 O3 S","Molecular Weight":"326.19083","RT [min]":"1.727","mzCloud Best Match":"96.6"},{"Metabolite":"3-Indoxyl sulphate","Formula":"C8 H7 N O4 S","Molecular Weight":"213.00925","RT [min]":"1.953","mzCloud Best Match":"93.3"},{"Metabolite":"3-Hydroxydecanoic acid","Formula":"C10 H20 O3","Molecular Weight":"188.14095","RT [min]":"2.661","mzCloud Best Match":"88.4"},{"Metabolite":"3-Hydroxybutyric acid","Formula":"C4 H8 O3","Molecular Weight":"104.04728","RT [min]":"7.697","mzCloud Best Match":"93.1"},{"Metabolite":"3-[(2-Chloro-6-fluoroanilino)methylidene]pentane-2,4-dione","Formula":"C12 H11 Cl F N O2","Molecular Weight":"510.09044","RT [min]":"1.52","mzCloud Best Match":"58.8"},{"Metabolite":"2-Naphthalenesulfonic acid","Formula":"C10 H8 O3 S","Molecular Weight":"208.0191","RT [min]":"2.294","mzCloud Best Match":"97.7"},{"Metabolite":"2,3-Dinor prostaglandin E1","Formula":"C18 H30 O5","Molecular Weight":"308.19808","RT [min]":"2.963","mzCloud Best Match":"72.1"},{"Metabolite":"1-Methyl-3,6-(1H,2H)-pyridazinedione","Formula":"C5 H6 N2 O2","Molecular Weight":"126.0428","RT [min]":"2.859","mzCloud Best Match":"80.4"},{"Metabolite":"16-Hydroxyhexadecanoic acid","Formula":"C16 H32 O3","Molecular Weight":"272.2345","RT [min]":"2.609","mzCloud Best Match":"89.2"},{"Metabolite":"15-OxoEDE","Formula":"C20 H34 O3","Molecular Weight":"322.24982","RT [min]":"2.557","mzCloud Best Match":"75"},{"Metabolite":"13,14-dihydro-15-keto-tetranor Prostaglandin D2","Formula":"C16 H26 O5","Molecular Weight":"280.17033","RT [min]":"1.679","mzCloud Best Match":"56.2"},{"Metabolite":"13,14-dihydro Prostaglandin F1alpha","Formula":"C20 H38 O5","Molecular Weight":"358.27096","RT [min]":"2.984","mzCloud Best Match":"81.5"},{"Metabolite":"13(S)-HpOTrE","Formula":"C18 H30 O4","Molecular Weight":"292.20364","RT [min]":"2.55","mzCloud Best Match":"73.9"},{"Metabolite":"12-Oxo leukotriene B4","Formula":"C20 H30 O4","Molecular Weight":"334.21355","RT [min]":"2.63","mzCloud Best Match":"84.6"},{"Metabolite":"12-Hydroxydodecanoic acid","Formula":"C12 H24 O3","Molecular Weight":"216.17196","RT [min]":"2.925","mzCloud Best Match":"80.4"},{"Metabolite":"11-Dehydro thromboxane B2","Formula":"C20 H32 O6","Molecular Weight":"368.22267","RT [min]":"1.697","mzCloud Best Match":"69.6"},{"Metabolite":"11,12-Epoxy-(5Z,8Z,11Z)-icosatrienoic acid","Formula":"C20 H32 O3","Molecular Weight":"320.23463","RT [min]":"2.142","mzCloud Best Match":"87.1"},{"Metabolite":"11(Z)-Eicosenoic acid","Formula":"C20 H38 O2","Molecular Weight":"310.28635","RT [min]":"1.987","mzCloud Best Match":"65.4"},{"Metabolite":"11(Z),14(Z)-Eicosadienoic acid","Formula":"C20 H36 O2","Molecular Weight":"308.27071","RT [min]":"2","mzCloud Best Match":"63.4"},{"Metabolite":"10-Nitrolinoleate","Formula":"C18 H31 N O4","Molecular Weight":"307.21422","RT [min]":"2.609","mzCloud Best Match":"82.1"},{"Metabolite":"10-Hydroxydecanoic acid","Formula":"C10 H20 O3","Molecular Weight":"188.14088","RT [min]":"3.689","mzCloud Best Match":"86.9"},{"Metabolite":"10-HDA","Formula":"C10 H18 O3","Molecular Weight":"186.1253","RT [min]":"2.625","mzCloud Best Match":"67.1"},{"Metabolite":"1-(Carboxymethyl)cyclohexanecarboxylic acid","Formula":"C9 H14 O4","Molecular Weight":"186.08898","RT [min]":"2.624","mzCloud Best Match":"77"}]
+}
+
+}

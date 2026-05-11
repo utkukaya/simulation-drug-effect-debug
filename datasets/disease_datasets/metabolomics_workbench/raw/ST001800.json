@@ -1,0 +1,420 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST001800","ANALYSIS_ID":"AN002922","VERSION":"1","CREATED_ON":"02-08-2024"},
+
+"PROJECT":{"PROJECT_TITLE":"A scalable workflow for the human exposome","PROJECT_TYPE":"Untargeted GC-MS quantitative analysis","PROJECT_SUMMARY":"Complementing the genome with an understanding of the human exposome is an important challenge for contemporary science and technology. Tens of thousands of chemicals are used in commerce, yet cost for targeted environmental chemical analysis limits surveillance to a few hundred known hazards. To overcome limitations which prevent scaling to thousands of chemicals, we developed a single-step express liquid extraction (XLE), gas chromatography high-resolution mass spectrometry (GC-HRMS) analysis and computational pipeline to operationalize the human exposome. We show that the workflow supports quantification of environmental chemicals in human plasma (200 µL) and tissue (≤ 100 mg) samples. The method also provides high resolution, sensitivity and selectivity for exposome epidemiology of mass spectral features without a priori knowledge of chemical identity. The simplicity of the method can facilitate harmonization of environmental biomonitoring between laboratories and enable population level human exposome research with limited sample volume.","INSTITUTE":"Emory University","DEPARTMENT":"Medicine, Pulmonary","LABORATORY":"Dean Jones","LAST_NAME":"Hu","FIRST_NAME":"Xin","ADDRESS":"Emory University Whitehead building (Rm 225), 615 Michael Street, Atlanta, Georgia, 30322, USA","EMAIL":"xin.hu2@emory.edu","PHONE":"4047275091","FUNDING_SOURCE":"This study was supported by the NIEHS, U2C ES030163 (DPJ), U2C ES030859 (DIW) and P30 ES019776 (CJM), NIDDK RC2 DK118619 (KNL), NHLBI R01 HL086773 (DPJ), US Department of Defense W81XWH2010103 (DPJ), and the Chris M. Carlos and Catharine Nicole Jockisch Carlos Endowment Fund in Primary Sclerosing Cholangitis (PSC) (KNL).","DOI":"http://dx.doi.org/10.21228/M8VQ4D","CONTRIBUTORS":"Xin Hu, Douglas I. Walker, Yongliang Liang, M. Ryan Smith, Michael L. Orr, Brian D. Juran, Chunyu Ma, Karan Uppal, Michael Koval, Greg S. Martin, David C. Neujahr, Carmen J. Marsit, Young-Mi Go, Kurt Pennell, Gary W. Miller, Konstantinos N. Lazaridis, Dean P. Jones"},
+
+"STUDY":{"STUDY_TITLE":"CHDWB human plasma exposomics analysis - 2","STUDY_TYPE":"Untargeted MS anlaysis","STUDY_SUMMARY":"We analyzed 80 archival samples from individuals (57 females, 23 males; aged 41 to 68 y) without known disease or occupational or environmental exposures of concern as a pilot to test the utility of XLE in large-scale human biomonitoring studies. Using a requirement for at least 3 co-eluting accurate mass m/z features ( 5 ppm) within 30 s of database retention time, we identified 49 chemicals belonging to various environmental chemical classes. An unsupervised 2-way hierarchical cluster analysis (HCA) of log transformed intensity showed clustering according to chemical class. In particular, persistent chemicals were highly correlated with each other (all raw P &lt; 0.001), including p,p’-DDE, PCBs 153, 180, 138, 118 and 74, PBDE-47, hexachlorobenzene (HCB) and trans-nonachlor. Results showed a general increase of chemical levels with increasing age quartiles (Q3 and Q4 : 53 to 68 versus Q1 and Q2: 41 to 52) using unsupervised clustering, a trend particularly evident for the cluster of p,p’-DDE, PCBs 153, 180, 138, 118 and 74, PBDE-47, HCB and trans-nonachlor. Examination of data according to body mass index (BMI) showed that individuals with BMI ≥ 40 had lower levels of environmental chemicals, which may be attributed to high lipophilicity and propensity to distribute in adipose tissue versus plasma. Quantification with reference standardization showed that use of two SRM samples with differing environmental chemical concentrations can overcome variable batch effects in quantification for large-scale studies. Examples of the most frequently detected chemicals shows that overall distributions were positively skewed by a small subset of individuals with high concentrations.","INSTITUTE":"Emory University","DEPARTMENT":"Medicine/Pulmonary","LABORATORY":"Dean Jones","LAST_NAME":"Hu","FIRST_NAME":"Xin","ADDRESS":"Emory University Whitehead building (Rm 225), 615 Michael Street","EMAIL":"xin.hu2@emory.edu","PHONE":"4047275091","SUBMIT_DATE":"2021-05-06"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"MHNO_CHD-598491_1",
+"Sample ID":"BL_200220_M393_565",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_565.mzXML","USER_SEX":"1","USER_AGE":"45.44917865","AGE WHOLE":"45","RACE_WHT_OTH":"1","VISIT_ID":"1","RACE_WHT_BLK_OTH":"2","RACE_WHITE":"-","RACE_Black":"-","USER_RACE1":"2","BMI":"17.74468021","htnrx2":".","dmrx2":".","statinrx2":".","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"-","SystolicBP":"95","DiastolicBP":"71","LG_TOTCHOLESTEROL":"164","LG_HDL":"82","LG_TRIGLYCERIDES":"65","LG_LDL":"69","LG_CHOL_HDLC_RATIO":"2","LG_GLUCOSE":"84","LG_INSULIN 2":"1.9","USER_GENDER":"f","INS_WAIS_WAIST1":"66.5","INS_WAIS_WAIST2":"66.5","INS_WAIS_HIP1":"85.5","INS_WAIS_HIP2":"85.5"}
+},
+{
+"Subject ID":"MHNO_CHD-598491_2",
+"Sample ID":"BL_200220_M393_566",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_566.mzXML","USER_SEX":"1","USER_AGE":"45.44917865","AGE WHOLE":"45","RACE_WHT_OTH":"1","VISIT_ID":"1","RACE_WHT_BLK_OTH":"2","RACE_WHITE":"-","RACE_Black":"-","USER_RACE1":"2","BMI":"17.74468021","htnrx2":".","dmrx2":".","statinrx2":".","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"-","SystolicBP":"95","DiastolicBP":"71","LG_TOTCHOLESTEROL":"164","LG_HDL":"82","LG_TRIGLYCERIDES":"65","LG_LDL":"69","LG_CHOL_HDLC_RATIO":"2","LG_GLUCOSE":"84","LG_INSULIN 2":"1.9","USER_GENDER":"f","INS_WAIS_WAIST1":"66.5","INS_WAIS_WAIST2":"66.5","INS_WAIS_HIP1":"85.5","INS_WAIS_HIP2":"85.5"}
+},
+{
+"Subject ID":"MHNO_CHD-598491_3",
+"Sample ID":"BL_200220_M393_567",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_567.mzXML","USER_SEX":"1","USER_AGE":"45.44917865","AGE WHOLE":"45","RACE_WHT_OTH":"1","VISIT_ID":"1","RACE_WHT_BLK_OTH":"2","RACE_WHITE":"-","RACE_Black":"-","USER_RACE1":"2","BMI":"17.74468021","htnrx2":".","dmrx2":".","statinrx2":".","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"-","SystolicBP":"95","DiastolicBP":"71","LG_TOTCHOLESTEROL":"164","LG_HDL":"82","LG_TRIGLYCERIDES":"65","LG_LDL":"69","LG_CHOL_HDLC_RATIO":"2","LG_GLUCOSE":"84","LG_INSULIN 2":"1.9","USER_GENDER":"f","INS_WAIS_WAIST1":"66.5","INS_WAIS_WAIST2":"66.5","INS_WAIS_HIP1":"85.5","INS_WAIS_HIP2":"85.5"}
+},
+{
+"Subject ID":"MHO_CHD-327207_1",
+"Sample ID":"BL_200220_M393_568",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_568.mzXML","USER_SEX":"-","USER_AGE":"41.92060233","AGE WHOLE":"42","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"33.84586687","htnrx2":"1","dmrx2":"-","statinrx2":"1","HX_Dm":"-","HX_HTN":"1","HX_Chol":"1","MH":"1","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"1","WOMENWAIST":"-","glucose>":"-","METS":"2","SystolicBP":"122","DiastolicBP":"77","LG_TOTCHOLESTEROL":"181","LG_HDL":"49","LG_TRIGLYCERIDES":"126","LG_LDL":"107","LG_CHOL_HDLC_RATIO":"3.7","LG_GLUCOSE":"84","LG_INSULIN 2":"19","USER_GENDER":"m","INS_WAIS_WAIST1":"108.5","INS_WAIS_WAIST2":"108.5","INS_WAIS_HIP1":"115","INS_WAIS_HIP2":"114.5"}
+},
+{
+"Subject ID":"MHO_CHD-327207_2",
+"Sample ID":"BL_200220_M393_569",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_569.mzXML","USER_SEX":"-","USER_AGE":"41.92060233","AGE WHOLE":"42","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"33.84586687","htnrx2":"1","dmrx2":"-","statinrx2":"1","HX_Dm":"-","HX_HTN":"1","HX_Chol":"1","MH":"1","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"1","WOMENWAIST":"-","glucose>":"-","METS":"2","SystolicBP":"122","DiastolicBP":"77","LG_TOTCHOLESTEROL":"181","LG_HDL":"49","LG_TRIGLYCERIDES":"126","LG_LDL":"107","LG_CHOL_HDLC_RATIO":"3.7","LG_GLUCOSE":"84","LG_INSULIN 2":"19","USER_GENDER":"m","INS_WAIS_WAIST1":"108.5","INS_WAIS_WAIST2":"108.5","INS_WAIS_HIP1":"115","INS_WAIS_HIP2":"114.5"}
+},
+{
+"Subject ID":"MHO_CHD-327207_3",
+"Sample ID":"BL_200220_M393_570",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_570.mzXML","USER_SEX":"-","USER_AGE":"41.92060233","AGE WHOLE":"42","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"33.84586687","htnrx2":"1","dmrx2":"-","statinrx2":"1","HX_Dm":"-","HX_HTN":"1","HX_Chol":"1","MH":"1","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"1","WOMENWAIST":"-","glucose>":"-","METS":"2","SystolicBP":"122","DiastolicBP":"77","LG_TOTCHOLESTEROL":"181","LG_HDL":"49","LG_TRIGLYCERIDES":"126","LG_LDL":"107","LG_CHOL_HDLC_RATIO":"3.7","LG_GLUCOSE":"84","LG_INSULIN 2":"19","USER_GENDER":"m","INS_WAIS_WAIST1":"108.5","INS_WAIS_WAIST2":"108.5","INS_WAIS_HIP1":"115","INS_WAIS_HIP2":"114.5"}
+},
+{
+"Subject ID":"MHNO_CHD-462547_1",
+"Sample ID":"BL_200220_M393_571",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_571.mzXML","USER_SEX":"-","USER_AGE":"47.42328314","AGE WHOLE":"47","RACE_WHT_OTH":"1","VISIT_ID":"1","RACE_WHT_BLK_OTH":"2","RACE_WHITE":"-","RACE_Black":"-","USER_RACE1":"2","BMI":"22.14284805","htnrx2":".","dmrx2":".","statinrx2":".","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"-","SystolicBP":"109","DiastolicBP":"72","LG_TOTCHOLESTEROL":"145","LG_HDL":"43","LG_TRIGLYCERIDES":"98","LG_LDL":"82","LG_CHOL_HDLC_RATIO":"3.4","LG_GLUCOSE":"78","LG_INSULIN 2":"1.9","USER_GENDER":"m","INS_WAIS_WAIST1":"77","INS_WAIS_WAIST2":"76.9","INS_WAIS_HIP1":"95.8","INS_WAIS_HIP2":"96"}
+},
+{
+"Subject ID":"MHNO_CHD-462547_2",
+"Sample ID":"BL_200220_M393_572",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_572.mzXML","USER_SEX":"-","USER_AGE":"47.42328314","AGE WHOLE":"47","RACE_WHT_OTH":"1","VISIT_ID":"1","RACE_WHT_BLK_OTH":"2","RACE_WHITE":"-","RACE_Black":"-","USER_RACE1":"2","BMI":"22.14284805","htnrx2":".","dmrx2":".","statinrx2":".","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"-","SystolicBP":"109","DiastolicBP":"72","LG_TOTCHOLESTEROL":"145","LG_HDL":"43","LG_TRIGLYCERIDES":"98","LG_LDL":"82","LG_CHOL_HDLC_RATIO":"3.4","LG_GLUCOSE":"78","LG_INSULIN 2":"1.9","USER_GENDER":"m","INS_WAIS_WAIST1":"77","INS_WAIS_WAIST2":"76.9","INS_WAIS_HIP1":"95.8","INS_WAIS_HIP2":"96"}
+},
+{
+"Subject ID":"MHNO_CHD-462547_3",
+"Sample ID":"BL_200220_M393_573",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_573.mzXML","USER_SEX":"-","USER_AGE":"47.42328314","AGE WHOLE":"47","RACE_WHT_OTH":"1","VISIT_ID":"1","RACE_WHT_BLK_OTH":"2","RACE_WHITE":"-","RACE_Black":"-","USER_RACE1":"2","BMI":"22.14284805","htnrx2":".","dmrx2":".","statinrx2":".","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"-","SystolicBP":"109","DiastolicBP":"72","LG_TOTCHOLESTEROL":"145","LG_HDL":"43","LG_TRIGLYCERIDES":"98","LG_LDL":"82","LG_CHOL_HDLC_RATIO":"3.4","LG_GLUCOSE":"78","LG_INSULIN 2":"1.9","USER_GENDER":"m","INS_WAIS_WAIST1":"77","INS_WAIS_WAIST2":"76.9","INS_WAIS_HIP1":"95.8","INS_WAIS_HIP2":"96"}
+},
+{
+"Subject ID":"MUO_CHD-664455_1",
+"Sample ID":"BL_200220_M393_574",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_574.mzXML","USER_SEX":"1","USER_AGE":"45.70379877","AGE WHOLE":"46","RACE_WHT_OTH":"1","VISIT_ID":"1","RACE_WHT_BLK_OTH":"1","RACE_WHITE":"-","RACE_Black":"1","USER_RACE1":"3","BMI":"40.31733627","htnrx2":"1","dmrx2":"1","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"1","HDLMEN<40":"-","HDLWOMEN<50":"1","SBP>":"1","MENWAIST":"-","WOMENWAIST":"1","glucose>":"1","METS":"5","SystolicBP":"127","DiastolicBP":"68","LG_TOTCHOLESTEROL":"161","LG_HDL":"39","LG_TRIGLYCERIDES":"179","LG_LDL":"86","LG_CHOL_HDLC_RATIO":"4.1","LG_GLUCOSE":"117","LG_INSULIN 2":"23","USER_GENDER":"f","INS_WAIS_WAIST1":"98.4","INS_WAIS_WAIST2":"98","INS_WAIS_HIP1":"141.4","INS_WAIS_HIP2":"141"}
+},
+{
+"Subject ID":"MUO_CHD-664455_2",
+"Sample ID":"BL_200220_M393_575",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_575.mzXML","USER_SEX":"1","USER_AGE":"45.70379877","AGE WHOLE":"46","RACE_WHT_OTH":"1","VISIT_ID":"1","RACE_WHT_BLK_OTH":"1","RACE_WHITE":"-","RACE_Black":"1","USER_RACE1":"3","BMI":"40.31733627","htnrx2":"1","dmrx2":"1","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"1","HDLMEN<40":"-","HDLWOMEN<50":"1","SBP>":"1","MENWAIST":"-","WOMENWAIST":"1","glucose>":"1","METS":"5","SystolicBP":"127","DiastolicBP":"68","LG_TOTCHOLESTEROL":"161","LG_HDL":"39","LG_TRIGLYCERIDES":"179","LG_LDL":"86","LG_CHOL_HDLC_RATIO":"4.1","LG_GLUCOSE":"117","LG_INSULIN 2":"23","USER_GENDER":"f","INS_WAIS_WAIST1":"98.4","INS_WAIS_WAIST2":"98","INS_WAIS_HIP1":"141.4","INS_WAIS_HIP2":"141"}
+},
+{
+"Subject ID":"MUO_CHD-664455_3",
+"Sample ID":"BL_200220_M393_576",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_576.mzXML","USER_SEX":"1","USER_AGE":"45.70379877","AGE WHOLE":"46","RACE_WHT_OTH":"1","VISIT_ID":"1","RACE_WHT_BLK_OTH":"1","RACE_WHITE":"-","RACE_Black":"1","USER_RACE1":"3","BMI":"40.31733627","htnrx2":"1","dmrx2":"1","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"1","HDLMEN<40":"-","HDLWOMEN<50":"1","SBP>":"1","MENWAIST":"-","WOMENWAIST":"1","glucose>":"1","METS":"5","SystolicBP":"127","DiastolicBP":"68","LG_TOTCHOLESTEROL":"161","LG_HDL":"39","LG_TRIGLYCERIDES":"179","LG_LDL":"86","LG_CHOL_HDLC_RATIO":"4.1","LG_GLUCOSE":"117","LG_INSULIN 2":"23","USER_GENDER":"f","INS_WAIS_WAIST1":"98.4","INS_WAIS_WAIST2":"98","INS_WAIS_HIP1":"141.4","INS_WAIS_HIP2":"141"}
+},
+{
+"Subject ID":"MHO_CHD-509641_1",
+"Sample ID":"BL_200220_M393_577",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_577.mzXML","USER_SEX":"1","USER_AGE":"51.85597764","AGE WHOLE":"52","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"30.38166885","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"-","WOMENWAIST":"1","glucose>":"-","METS":"2","SystolicBP":"139","DiastolicBP":"76","LG_TOTCHOLESTEROL":"166","LG_HDL":"52","LG_TRIGLYCERIDES":"108","LG_LDL":"92","LG_CHOL_HDLC_RATIO":"3.2","LG_GLUCOSE":"81","LG_INSULIN 2":"8","USER_GENDER":"f","INS_WAIS_WAIST1":"94.6","INS_WAIS_WAIST2":"94.2","INS_WAIS_HIP1":"115","INS_WAIS_HIP2":"114"}
+},
+{
+"Subject ID":"MHO_CHD-509641_2",
+"Sample ID":"BL_200220_M393_578",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_578.mzXML","USER_SEX":"1","USER_AGE":"51.85597764","AGE WHOLE":"52","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"30.38166885","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"-","WOMENWAIST":"1","glucose>":"-","METS":"2","SystolicBP":"139","DiastolicBP":"76","LG_TOTCHOLESTEROL":"166","LG_HDL":"52","LG_TRIGLYCERIDES":"108","LG_LDL":"92","LG_CHOL_HDLC_RATIO":"3.2","LG_GLUCOSE":"81","LG_INSULIN 2":"8","USER_GENDER":"f","INS_WAIS_WAIST1":"94.6","INS_WAIS_WAIST2":"94.2","INS_WAIS_HIP1":"115","INS_WAIS_HIP2":"114"}
+},
+{
+"Subject ID":"MHO_CHD-509641_3",
+"Sample ID":"BL_200220_M393_579",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_579.mzXML","USER_SEX":"1","USER_AGE":"51.85597764","AGE WHOLE":"52","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"30.38166885","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"-","WOMENWAIST":"1","glucose>":"-","METS":"2","SystolicBP":"139","DiastolicBP":"76","LG_TOTCHOLESTEROL":"166","LG_HDL":"52","LG_TRIGLYCERIDES":"108","LG_LDL":"92","LG_CHOL_HDLC_RATIO":"3.2","LG_GLUCOSE":"81","LG_INSULIN 2":"8","USER_GENDER":"f","INS_WAIS_WAIST1":"94.6","INS_WAIS_WAIST2":"94.2","INS_WAIS_HIP1":"115","INS_WAIS_HIP2":"114"}
+},
+{
+"Subject ID":"MHNO_CHD-594818_1",
+"Sample ID":"BL_200220_M393_580",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_580.mzXML","USER_SEX":"-","USER_AGE":"57.46018709","AGE WHOLE":"57","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"28.32510692","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"-","SystolicBP":"112","DiastolicBP":"83","LG_TOTCHOLESTEROL":"133","LG_HDL":"41","LG_TRIGLYCERIDES":"112","LG_LDL":"70","LG_CHOL_HDLC_RATIO":"3.2","LG_GLUCOSE":"93","LG_INSULIN 2":"12","USER_GENDER":"m","INS_WAIS_WAIST1":"102","INS_WAIS_WAIST2":"103","INS_WAIS_HIP1":"106","INS_WAIS_HIP2":"106.3"}
+},
+{
+"Subject ID":"MHNO_CHD-594818_2",
+"Sample ID":"BL_200220_M393_581",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_581.mzXML","USER_SEX":"-","USER_AGE":"57.46018709","AGE WHOLE":"57","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"28.32510692","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"-","SystolicBP":"112","DiastolicBP":"83","LG_TOTCHOLESTEROL":"133","LG_HDL":"41","LG_TRIGLYCERIDES":"112","LG_LDL":"70","LG_CHOL_HDLC_RATIO":"3.2","LG_GLUCOSE":"93","LG_INSULIN 2":"12","USER_GENDER":"m","INS_WAIS_WAIST1":"102","INS_WAIS_WAIST2":"103","INS_WAIS_HIP1":"106","INS_WAIS_HIP2":"106.3"}
+},
+{
+"Subject ID":"MHNO_CHD-594818_3",
+"Sample ID":"BL_200220_M393_582",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_582.mzXML","USER_SEX":"-","USER_AGE":"57.46018709","AGE WHOLE":"57","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"28.32510692","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"-","SystolicBP":"112","DiastolicBP":"83","LG_TOTCHOLESTEROL":"133","LG_HDL":"41","LG_TRIGLYCERIDES":"112","LG_LDL":"70","LG_CHOL_HDLC_RATIO":"3.2","LG_GLUCOSE":"93","LG_INSULIN 2":"12","USER_GENDER":"m","INS_WAIS_WAIST1":"102","INS_WAIS_WAIST2":"103","INS_WAIS_HIP1":"106","INS_WAIS_HIP2":"106.3"}
+},
+{
+"Subject ID":"MHO_CHD-747867_1",
+"Sample ID":"BL_200220_M393_583",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_583.mzXML","USER_SEX":"1","USER_AGE":"55.18794205","AGE WHOLE":"55","RACE_WHT_OTH":"1","VISIT_ID":"1","RACE_WHT_BLK_OTH":"1","RACE_WHITE":"-","RACE_Black":"1","USER_RACE1":"3","BMI":"31.92367306","htnrx2":".","dmrx2":".","statinrx2":".","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"1","glucose>":"-","METS":"1","SystolicBP":"114","DiastolicBP":"74","LG_TOTCHOLESTEROL":"274","LG_HDL":"108","LG_TRIGLYCERIDES":"60","LG_LDL":"154","LG_CHOL_HDLC_RATIO":"2.5","LG_GLUCOSE":"83","LG_INSULIN 2":"6","USER_GENDER":"f","INS_WAIS_WAIST1":"89.5","INS_WAIS_WAIST2":"89.5","INS_WAIS_HIP1":"113.1","INS_WAIS_HIP2":"114"}
+},
+{
+"Subject ID":"MHO_CHD-747867_2",
+"Sample ID":"BL_200220_M393_584",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_584.mzXML","USER_SEX":"1","USER_AGE":"55.18794205","AGE WHOLE":"55","RACE_WHT_OTH":"1","VISIT_ID":"1","RACE_WHT_BLK_OTH":"1","RACE_WHITE":"-","RACE_Black":"1","USER_RACE1":"3","BMI":"31.92367306","htnrx2":".","dmrx2":".","statinrx2":".","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"1","glucose>":"-","METS":"1","SystolicBP":"114","DiastolicBP":"74","LG_TOTCHOLESTEROL":"274","LG_HDL":"108","LG_TRIGLYCERIDES":"60","LG_LDL":"154","LG_CHOL_HDLC_RATIO":"2.5","LG_GLUCOSE":"83","LG_INSULIN 2":"6","USER_GENDER":"f","INS_WAIS_WAIST1":"89.5","INS_WAIS_WAIST2":"89.5","INS_WAIS_HIP1":"113.1","INS_WAIS_HIP2":"114"}
+},
+{
+"Subject ID":"MHO_CHD-747867_3",
+"Sample ID":"BL_200220_M393_585",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_585.mzXML","USER_SEX":"1","USER_AGE":"55.18794205","AGE WHOLE":"55","RACE_WHT_OTH":"1","VISIT_ID":"1","RACE_WHT_BLK_OTH":"1","RACE_WHITE":"-","RACE_Black":"1","USER_RACE1":"3","BMI":"31.92367306","htnrx2":".","dmrx2":".","statinrx2":".","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"1","glucose>":"-","METS":"1","SystolicBP":"114","DiastolicBP":"74","LG_TOTCHOLESTEROL":"274","LG_HDL":"108","LG_TRIGLYCERIDES":"60","LG_LDL":"154","LG_CHOL_HDLC_RATIO":"2.5","LG_GLUCOSE":"83","LG_INSULIN 2":"6","USER_GENDER":"f","INS_WAIS_WAIST1":"89.5","INS_WAIS_WAIST2":"89.5","INS_WAIS_HIP1":"113.1","INS_WAIS_HIP2":"114"}
+},
+{
+"Subject ID":"MHNO_CHD-673023_1",
+"Sample ID":"BL_200220_M393_586",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_586.mzXML","USER_SEX":"1","USER_AGE":"48.70511066","AGE WHOLE":"49","RACE_WHT_OTH":"1","VISIT_ID":"1","RACE_WHT_BLK_OTH":"1","RACE_WHITE":"-","RACE_Black":"1","USER_RACE1":"3","BMI":"26.90019173","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"-","SystolicBP":"115","DiastolicBP":"73","LG_TOTCHOLESTEROL":"220","LG_HDL":"56","LG_TRIGLYCERIDES":"50","LG_LDL":"154","LG_CHOL_HDLC_RATIO":"3.9","LG_GLUCOSE":"75","LG_INSULIN 2":"1.9","USER_GENDER":"f","INS_WAIS_WAIST1":"77.6","INS_WAIS_WAIST2":"77.8","INS_WAIS_HIP1":"104.5","INS_WAIS_HIP2":"105.5"}
+},
+{
+"Subject ID":"MHNO_CHD-673023_2",
+"Sample ID":"BL_200220_M393_587",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_587.mzXML","USER_SEX":"1","USER_AGE":"48.70511066","AGE WHOLE":"49","RACE_WHT_OTH":"1","VISIT_ID":"1","RACE_WHT_BLK_OTH":"1","RACE_WHITE":"-","RACE_Black":"1","USER_RACE1":"3","BMI":"26.90019173","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"-","SystolicBP":"115","DiastolicBP":"73","LG_TOTCHOLESTEROL":"220","LG_HDL":"56","LG_TRIGLYCERIDES":"50","LG_LDL":"154","LG_CHOL_HDLC_RATIO":"3.9","LG_GLUCOSE":"75","LG_INSULIN 2":"1.9","USER_GENDER":"f","INS_WAIS_WAIST1":"77.6","INS_WAIS_WAIST2":"77.8","INS_WAIS_HIP1":"104.5","INS_WAIS_HIP2":"105.5"}
+},
+{
+"Subject ID":"MHNO_CHD-673023_3",
+"Sample ID":"BL_200220_M393_588",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_588.mzXML","USER_SEX":"1","USER_AGE":"48.70511066","AGE WHOLE":"49","RACE_WHT_OTH":"1","VISIT_ID":"1","RACE_WHT_BLK_OTH":"1","RACE_WHITE":"-","RACE_Black":"1","USER_RACE1":"3","BMI":"26.90019173","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"-","SystolicBP":"115","DiastolicBP":"73","LG_TOTCHOLESTEROL":"220","LG_HDL":"56","LG_TRIGLYCERIDES":"50","LG_LDL":"154","LG_CHOL_HDLC_RATIO":"3.9","LG_GLUCOSE":"75","LG_INSULIN 2":"1.9","USER_GENDER":"f","INS_WAIS_WAIST1":"77.6","INS_WAIS_WAIST2":"77.8","INS_WAIS_HIP1":"104.5","INS_WAIS_HIP2":"105.5"}
+},
+{
+"Subject ID":"MUO_CHD-171219_1",
+"Sample ID":"BL_200220_M393_589",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_589.mzXML","USER_SEX":"1","USER_AGE":"56.88255761","AGE WHOLE":"57","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"31.10154838","htnrx2":"1","dmrx2":"-","statinrx2":"1","HX_Dm":"1","HX_HTN":"1","HX_Chol":"1","MH":"1","TG>":"1","HDLMEN<40":"-","HDLWOMEN<50":"1","SBP>":"1","MENWAIST":"-","WOMENWAIST":"1","glucose>":"1","METS":"5","SystolicBP":"104","DiastolicBP":"77","LG_TOTCHOLESTEROL":"119","LG_HDL":"39","LG_TRIGLYCERIDES":"160","LG_LDL":"48","LG_CHOL_HDLC_RATIO":"3.1","LG_GLUCOSE":"111","LG_INSULIN 2":"10","USER_GENDER":"f","INS_WAIS_WAIST1":"98","INS_WAIS_WAIST2":"98","INS_WAIS_HIP1":"114.2","INS_WAIS_HIP2":"114.2"}
+},
+{
+"Subject ID":"MUO_CHD-171219_2",
+"Sample ID":"BL_200220_M393_590",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_590.mzXML","USER_SEX":"1","USER_AGE":"56.88255761","AGE WHOLE":"57","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"31.10154838","htnrx2":"1","dmrx2":"-","statinrx2":"1","HX_Dm":"1","HX_HTN":"1","HX_Chol":"1","MH":"1","TG>":"1","HDLMEN<40":"-","HDLWOMEN<50":"1","SBP>":"1","MENWAIST":"-","WOMENWAIST":"1","glucose>":"1","METS":"5","SystolicBP":"104","DiastolicBP":"77","LG_TOTCHOLESTEROL":"119","LG_HDL":"39","LG_TRIGLYCERIDES":"160","LG_LDL":"48","LG_CHOL_HDLC_RATIO":"3.1","LG_GLUCOSE":"111","LG_INSULIN 2":"10","USER_GENDER":"f","INS_WAIS_WAIST1":"98","INS_WAIS_WAIST2":"98","INS_WAIS_HIP1":"114.2","INS_WAIS_HIP2":"114.2"}
+},
+{
+"Subject ID":"MUO_CHD-171219_3",
+"Sample ID":"BL_200220_M393_591",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_591.mzXML","USER_SEX":"1","USER_AGE":"56.88255761","AGE WHOLE":"57","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"31.10154838","htnrx2":"1","dmrx2":"-","statinrx2":"1","HX_Dm":"1","HX_HTN":"1","HX_Chol":"1","MH":"1","TG>":"1","HDLMEN<40":"-","HDLWOMEN<50":"1","SBP>":"1","MENWAIST":"-","WOMENWAIST":"1","glucose>":"1","METS":"5","SystolicBP":"104","DiastolicBP":"77","LG_TOTCHOLESTEROL":"119","LG_HDL":"39","LG_TRIGLYCERIDES":"160","LG_LDL":"48","LG_CHOL_HDLC_RATIO":"3.1","LG_GLUCOSE":"111","LG_INSULIN 2":"10","USER_GENDER":"f","INS_WAIS_WAIST1":"98","INS_WAIS_WAIST2":"98","INS_WAIS_HIP1":"114.2","INS_WAIS_HIP2":"114.2"}
+},
+{
+"Subject ID":"MHO_CHD-427832_1",
+"Sample ID":"BL_200220_M393_592",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_592.mzXML","USER_SEX":"1","USER_AGE":"47.59080538","AGE WHOLE":"48","RACE_WHT_OTH":"1","VISIT_ID":"1","RACE_WHT_BLK_OTH":"1","RACE_WHITE":"-","RACE_Black":"1","USER_RACE1":"3","BMI":"31.27462724","htnrx2":"1","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"1","MH":"1","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"-","WOMENWAIST":"1","glucose>":"-","METS":"2","SystolicBP":"134","DiastolicBP":"100","LG_TOTCHOLESTEROL":"177","LG_HDL":"71","LG_TRIGLYCERIDES":"84","LG_LDL":"89","LG_CHOL_HDLC_RATIO":"2.5","LG_GLUCOSE":"79","LG_INSULIN 2":"10","USER_GENDER":"f","INS_WAIS_WAIST1":"90.5","INS_WAIS_WAIST2":"91","INS_WAIS_HIP1":"113","INS_WAIS_HIP2":"114"}
+},
+{
+"Subject ID":"MHO_CHD-427832_2",
+"Sample ID":"BL_200220_M393_593",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_593.mzXML","USER_SEX":"1","USER_AGE":"47.59080538","AGE WHOLE":"48","RACE_WHT_OTH":"1","VISIT_ID":"1","RACE_WHT_BLK_OTH":"1","RACE_WHITE":"-","RACE_Black":"1","USER_RACE1":"3","BMI":"31.27462724","htnrx2":"1","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"1","MH":"1","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"-","WOMENWAIST":"1","glucose>":"-","METS":"2","SystolicBP":"134","DiastolicBP":"100","LG_TOTCHOLESTEROL":"177","LG_HDL":"71","LG_TRIGLYCERIDES":"84","LG_LDL":"89","LG_CHOL_HDLC_RATIO":"2.5","LG_GLUCOSE":"79","LG_INSULIN 2":"10","USER_GENDER":"f","INS_WAIS_WAIST1":"90.5","INS_WAIS_WAIST2":"91","INS_WAIS_HIP1":"113","INS_WAIS_HIP2":"114"}
+},
+{
+"Subject ID":"MHO_CHD-427832_3",
+"Sample ID":"BL_200220_M393_594",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_594.mzXML","USER_SEX":"1","USER_AGE":"47.59080538","AGE WHOLE":"48","RACE_WHT_OTH":"1","VISIT_ID":"1","RACE_WHT_BLK_OTH":"1","RACE_WHITE":"-","RACE_Black":"1","USER_RACE1":"3","BMI":"31.27462724","htnrx2":"1","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"1","MH":"1","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"-","WOMENWAIST":"1","glucose>":"-","METS":"2","SystolicBP":"134","DiastolicBP":"100","LG_TOTCHOLESTEROL":"177","LG_HDL":"71","LG_TRIGLYCERIDES":"84","LG_LDL":"89","LG_CHOL_HDLC_RATIO":"2.5","LG_GLUCOSE":"79","LG_INSULIN 2":"10","USER_GENDER":"f","INS_WAIS_WAIST1":"90.5","INS_WAIS_WAIST2":"91","INS_WAIS_HIP1":"113","INS_WAIS_HIP2":"114"}
+},
+{
+"Subject ID":"MUO_CHD-140946_1",
+"Sample ID":"BL_200220_M393_595",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_595.mzXML","USER_SEX":"-","USER_AGE":"55.08937942","AGE WHOLE":"55","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"32.05132564","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"1","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"1","WOMENWAIST":"-","glucose>":"-","METS":"3","SystolicBP":"145","DiastolicBP":"95","LG_TOTCHOLESTEROL":"185","LG_HDL":"47","LG_TRIGLYCERIDES":"202","LG_LDL":"98","LG_CHOL_HDLC_RATIO":"3.9","LG_GLUCOSE":"87","LG_INSULIN 2":"7","USER_GENDER":"m","INS_WAIS_WAIST1":"105.5","INS_WAIS_WAIST2":"106","INS_WAIS_HIP1":"107.7","INS_WAIS_HIP2":"108"}
+},
+{
+"Subject ID":"MUO_CHD-140946_2",
+"Sample ID":"BL_200220_M393_596",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_596.mzXML","USER_SEX":"-","USER_AGE":"55.08937942","AGE WHOLE":"55","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"32.05132564","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"1","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"1","WOMENWAIST":"-","glucose>":"-","METS":"3","SystolicBP":"145","DiastolicBP":"95","LG_TOTCHOLESTEROL":"185","LG_HDL":"47","LG_TRIGLYCERIDES":"202","LG_LDL":"98","LG_CHOL_HDLC_RATIO":"3.9","LG_GLUCOSE":"87","LG_INSULIN 2":"7","USER_GENDER":"m","INS_WAIS_WAIST1":"105.5","INS_WAIS_WAIST2":"106","INS_WAIS_HIP1":"107.7","INS_WAIS_HIP2":"108"}
+},
+{
+"Subject ID":"MUO_CHD-140946_3",
+"Sample ID":"BL_200220_M393_597",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_597.mzXML","USER_SEX":"-","USER_AGE":"55.08937942","AGE WHOLE":"55","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"32.05132564","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"1","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"1","WOMENWAIST":"-","glucose>":"-","METS":"3","SystolicBP":"145","DiastolicBP":"95","LG_TOTCHOLESTEROL":"185","LG_HDL":"47","LG_TRIGLYCERIDES":"202","LG_LDL":"98","LG_CHOL_HDLC_RATIO":"3.9","LG_GLUCOSE":"87","LG_INSULIN 2":"7","USER_GENDER":"m","INS_WAIS_WAIST1":"105.5","INS_WAIS_WAIST2":"106","INS_WAIS_HIP1":"107.7","INS_WAIS_HIP2":"108"}
+},
+{
+"Subject ID":"MHO_CHD-682401_1",
+"Sample ID":"BL_200220_M393_598",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_598.mzXML","USER_SEX":"1","USER_AGE":"43.7215948","AGE WHOLE":"44","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"30.38565241","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"1","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"1","SystolicBP":"113","DiastolicBP":"80","LG_TOTCHOLESTEROL":"171","LG_HDL":"45","LG_TRIGLYCERIDES":"85","LG_LDL":"109","LG_CHOL_HDLC_RATIO":"3.8","LG_GLUCOSE":"88","LG_INSULIN 2":"4","USER_GENDER":"f","INS_WAIS_WAIST1":"84","INS_WAIS_WAIST2":"83.8","INS_WAIS_HIP1":"117.5","INS_WAIS_HIP2":"117"}
+},
+{
+"Subject ID":"MHO_CHD-682401_2",
+"Sample ID":"BL_200220_M393_599",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_599.mzXML","USER_SEX":"1","USER_AGE":"43.7215948","AGE WHOLE":"44","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"30.38565241","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"1","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"1","SystolicBP":"113","DiastolicBP":"80","LG_TOTCHOLESTEROL":"171","LG_HDL":"45","LG_TRIGLYCERIDES":"85","LG_LDL":"109","LG_CHOL_HDLC_RATIO":"3.8","LG_GLUCOSE":"88","LG_INSULIN 2":"4","USER_GENDER":"f","INS_WAIS_WAIST1":"84","INS_WAIS_WAIST2":"83.8","INS_WAIS_HIP1":"117.5","INS_WAIS_HIP2":"117"}
+},
+{
+"Subject ID":"MHO_CHD-682401_3",
+"Sample ID":"BL_200220_M393_600",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_600.mzXML","USER_SEX":"1","USER_AGE":"43.7215948","AGE WHOLE":"44","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"30.38565241","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"1","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"1","SystolicBP":"113","DiastolicBP":"80","LG_TOTCHOLESTEROL":"171","LG_HDL":"45","LG_TRIGLYCERIDES":"85","LG_LDL":"109","LG_CHOL_HDLC_RATIO":"3.8","LG_GLUCOSE":"88","LG_INSULIN 2":"4","USER_GENDER":"f","INS_WAIS_WAIST1":"84","INS_WAIS_WAIST2":"83.8","INS_WAIS_HIP1":"117.5","INS_WAIS_HIP2":"117"}
+},
+{
+"Subject ID":"MHNO_CHD-961864_1",
+"Sample ID":"BL_200220_M393_601",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_601.mzXML","USER_SEX":"1","USER_AGE":"44.88518138","AGE WHOLE":"45","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"22.19398194","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"-","SystolicBP":"111","DiastolicBP":"71","LG_TOTCHOLESTEROL":"168","LG_HDL":"90","LG_TRIGLYCERIDES":"47","LG_LDL":"69","LG_CHOL_HDLC_RATIO":"1.9","LG_GLUCOSE":"75","LG_INSULIN 2":"4","USER_GENDER":"f","INS_WAIS_WAIST1":"68.5","INS_WAIS_WAIST2":"68.5","INS_WAIS_HIP1":"99","INS_WAIS_HIP2":"99"}
+},
+{
+"Subject ID":"MHNO_CHD-961864_2",
+"Sample ID":"BL_200220_M393_602",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_602.mzXML","USER_SEX":"1","USER_AGE":"44.88518138","AGE WHOLE":"45","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"22.19398194","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"-","SystolicBP":"111","DiastolicBP":"71","LG_TOTCHOLESTEROL":"168","LG_HDL":"90","LG_TRIGLYCERIDES":"47","LG_LDL":"69","LG_CHOL_HDLC_RATIO":"1.9","LG_GLUCOSE":"75","LG_INSULIN 2":"4","USER_GENDER":"f","INS_WAIS_WAIST1":"68.5","INS_WAIS_WAIST2":"68.5","INS_WAIS_HIP1":"99","INS_WAIS_HIP2":"99"}
+},
+{
+"Subject ID":"MHNO_CHD-961864_3",
+"Sample ID":"BL_200220_M393_603",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_603.mzXML","USER_SEX":"1","USER_AGE":"44.88518138","AGE WHOLE":"45","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"22.19398194","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"-","SystolicBP":"111","DiastolicBP":"71","LG_TOTCHOLESTEROL":"168","LG_HDL":"90","LG_TRIGLYCERIDES":"47","LG_LDL":"69","LG_CHOL_HDLC_RATIO":"1.9","LG_GLUCOSE":"75","LG_INSULIN 2":"4","USER_GENDER":"f","INS_WAIS_WAIST1":"68.5","INS_WAIS_WAIST2":"68.5","INS_WAIS_HIP1":"99","INS_WAIS_HIP2":"99"}
+},
+{
+"Subject ID":"MHO_CHD-210515_1",
+"Sample ID":"BL_200220_M393_604",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_604.mzXML","USER_SEX":"1","USER_AGE":"67.70807666","AGE WHOLE":"68","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"30.62224814","htnrx2":"1","dmrx2":"-","statinrx2":"1","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"-","WOMENWAIST":"-","glucose>":"1","METS":"2","SystolicBP":"100","DiastolicBP":"57","LG_TOTCHOLESTEROL":"153","LG_HDL":"84","LG_TRIGLYCERIDES":"108","LG_LDL":"47","LG_CHOL_HDLC_RATIO":"1.8","LG_GLUCOSE":"105","LG_INSULIN 2":"9","USER_GENDER":"f","INS_WAIS_WAIST1":"86","INS_WAIS_WAIST2":"86","INS_WAIS_HIP1":"123","INS_WAIS_HIP2":"124"}
+},
+{
+"Subject ID":"MHO_CHD-210515_2",
+"Sample ID":"BL_200220_M393_605",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_605.mzXML","USER_SEX":"1","USER_AGE":"67.70807666","AGE WHOLE":"68","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"30.62224814","htnrx2":"1","dmrx2":"-","statinrx2":"1","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"-","WOMENWAIST":"-","glucose>":"1","METS":"2","SystolicBP":"100","DiastolicBP":"57","LG_TOTCHOLESTEROL":"153","LG_HDL":"84","LG_TRIGLYCERIDES":"108","LG_LDL":"47","LG_CHOL_HDLC_RATIO":"1.8","LG_GLUCOSE":"105","LG_INSULIN 2":"9","USER_GENDER":"f","INS_WAIS_WAIST1":"86","INS_WAIS_WAIST2":"86","INS_WAIS_HIP1":"123","INS_WAIS_HIP2":"124"}
+},
+{
+"Subject ID":"MHO_CHD-210515_3",
+"Sample ID":"BL_200220_M393_606",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_606.mzXML","USER_SEX":"1","USER_AGE":"67.70807666","AGE WHOLE":"68","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"30.62224814","htnrx2":"1","dmrx2":"-","statinrx2":"1","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"-","WOMENWAIST":"-","glucose>":"1","METS":"2","SystolicBP":"100","DiastolicBP":"57","LG_TOTCHOLESTEROL":"153","LG_HDL":"84","LG_TRIGLYCERIDES":"108","LG_LDL":"47","LG_CHOL_HDLC_RATIO":"1.8","LG_GLUCOSE":"105","LG_INSULIN 2":"9","USER_GENDER":"f","INS_WAIS_WAIST1":"86","INS_WAIS_WAIST2":"86","INS_WAIS_HIP1":"123","INS_WAIS_HIP2":"124"}
+},
+{
+"Subject ID":"MHO_CHD-442290_1",
+"Sample ID":"BL_200220_M393_607",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_607.mzXML","USER_SEX":"-","USER_AGE":"58.45471139","AGE WHOLE":"58","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"31.65283995","htnrx2":"1","dmrx2":"-","statinrx2":"1","HX_Dm":"-","HX_HTN":"-","HX_Chol":"1","MH":"1","TG>":"1","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"2","SystolicBP":"129","DiastolicBP":"84","LG_TOTCHOLESTEROL":"194","LG_HDL":"43","LG_TRIGLYCERIDES":"304","LG_LDL":"90","LG_CHOL_HDLC_RATIO":"4.5","LG_GLUCOSE":"87","LG_INSULIN 2":"11","USER_GENDER":"m","INS_WAIS_WAIST1":"101.5","INS_WAIS_WAIST2":"101.5","INS_WAIS_HIP1":"110.6","INS_WAIS_HIP2":"110.4"}
+},
+{
+"Subject ID":"MHO_CHD-442290_2",
+"Sample ID":"BL_200220_M393_608",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_608.mzXML","USER_SEX":"-","USER_AGE":"58.45471139","AGE WHOLE":"58","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"31.65283995","htnrx2":"1","dmrx2":"-","statinrx2":"1","HX_Dm":"-","HX_HTN":"-","HX_Chol":"1","MH":"1","TG>":"1","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"2","SystolicBP":"129","DiastolicBP":"84","LG_TOTCHOLESTEROL":"194","LG_HDL":"43","LG_TRIGLYCERIDES":"304","LG_LDL":"90","LG_CHOL_HDLC_RATIO":"4.5","LG_GLUCOSE":"87","LG_INSULIN 2":"11","USER_GENDER":"m","INS_WAIS_WAIST1":"101.5","INS_WAIS_WAIST2":"101.5","INS_WAIS_HIP1":"110.6","INS_WAIS_HIP2":"110.4"}
+},
+{
+"Subject ID":"MHO_CHD-442290_3",
+"Sample ID":"BL_200220_M393_609",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_609.mzXML","USER_SEX":"-","USER_AGE":"58.45471139","AGE WHOLE":"58","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"31.65283995","htnrx2":"1","dmrx2":"-","statinrx2":"1","HX_Dm":"-","HX_HTN":"-","HX_Chol":"1","MH":"1","TG>":"1","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"2","SystolicBP":"129","DiastolicBP":"84","LG_TOTCHOLESTEROL":"194","LG_HDL":"43","LG_TRIGLYCERIDES":"304","LG_LDL":"90","LG_CHOL_HDLC_RATIO":"4.5","LG_GLUCOSE":"87","LG_INSULIN 2":"11","USER_GENDER":"m","INS_WAIS_WAIST1":"101.5","INS_WAIS_WAIST2":"101.5","INS_WAIS_HIP1":"110.6","INS_WAIS_HIP2":"110.4"}
+},
+{
+"Subject ID":"MHNO_CHD-553772_1",
+"Sample ID":"BL_200220_M393_610",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_610.mzXML","USER_SEX":"-","USER_AGE":"47.11402008","AGE WHOLE":"47","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"26.48423815","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"-","SystolicBP":"114","DiastolicBP":"71","LG_TOTCHOLESTEROL":"171","LG_HDL":"54","LG_TRIGLYCERIDES":"100","LG_LDL":"97","LG_CHOL_HDLC_RATIO":"3.2","LG_GLUCOSE":"87","LG_INSULIN 2":"2","USER_GENDER":"m","INS_WAIS_WAIST1":"86","INS_WAIS_WAIST2":"86.2","INS_WAIS_HIP1":"102","INS_WAIS_HIP2":"102.2"}
+},
+{
+"Subject ID":"MHNO_CHD-553772_2",
+"Sample ID":"BL_200220_M393_611",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_611.mzXML","USER_SEX":"-","USER_AGE":"47.11402008","AGE WHOLE":"47","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"26.48423815","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"-","SystolicBP":"114","DiastolicBP":"71","LG_TOTCHOLESTEROL":"171","LG_HDL":"54","LG_TRIGLYCERIDES":"100","LG_LDL":"97","LG_CHOL_HDLC_RATIO":"3.2","LG_GLUCOSE":"87","LG_INSULIN 2":"2","USER_GENDER":"m","INS_WAIS_WAIST1":"86","INS_WAIS_WAIST2":"86.2","INS_WAIS_HIP1":"102","INS_WAIS_HIP2":"102.2"}
+},
+{
+"Subject ID":"MHNO_CHD-553772_3",
+"Sample ID":"BL_200220_M393_612",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_612.mzXML","USER_SEX":"-","USER_AGE":"47.11402008","AGE WHOLE":"47","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"26.48423815","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"-","SystolicBP":"114","DiastolicBP":"71","LG_TOTCHOLESTEROL":"171","LG_HDL":"54","LG_TRIGLYCERIDES":"100","LG_LDL":"97","LG_CHOL_HDLC_RATIO":"3.2","LG_GLUCOSE":"87","LG_INSULIN 2":"2","USER_GENDER":"m","INS_WAIS_WAIST1":"86","INS_WAIS_WAIST2":"86.2","INS_WAIS_HIP1":"102","INS_WAIS_HIP2":"102.2"}
+},
+{
+"Subject ID":"MUO_CHD-000010_1",
+"Sample ID":"BL_200220_M393_613",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_613.mzXML","USER_SEX":"-","USER_AGE":"51.92419576","AGE WHOLE":"52","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"35.29376802","htnrx2":"-","dmrx2":"1","statinrx2":"1","HX_Dm":"-","HX_HTN":"1","HX_Chol":"-","MH":"1","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"1","WOMENWAIST":"-","glucose>":"1","METS":"3","SystolicBP":"130","DiastolicBP":"91","LG_TOTCHOLESTEROL":"125","LG_HDL":"47","LG_TRIGLYCERIDES":"90","LG_LDL":"60","LG_CHOL_HDLC_RATIO":"2.7","LG_GLUCOSE":"87","LG_INSULIN 2":"9","USER_GENDER":"m","INS_WAIS_WAIST1":"107.8","INS_WAIS_WAIST2":"108.2","INS_WAIS_HIP1":"111.3","INS_WAIS_HIP2":"111.4"}
+},
+{
+"Subject ID":"MUO_CHD-000010_2",
+"Sample ID":"BL_200220_M393_614",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_614.mzXML","USER_SEX":"-","USER_AGE":"51.92419576","AGE WHOLE":"52","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"35.29376802","htnrx2":"-","dmrx2":"1","statinrx2":"1","HX_Dm":"-","HX_HTN":"1","HX_Chol":"-","MH":"1","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"1","WOMENWAIST":"-","glucose>":"1","METS":"3","SystolicBP":"130","DiastolicBP":"91","LG_TOTCHOLESTEROL":"125","LG_HDL":"47","LG_TRIGLYCERIDES":"90","LG_LDL":"60","LG_CHOL_HDLC_RATIO":"2.7","LG_GLUCOSE":"87","LG_INSULIN 2":"9","USER_GENDER":"m","INS_WAIS_WAIST1":"107.8","INS_WAIS_WAIST2":"108.2","INS_WAIS_HIP1":"111.3","INS_WAIS_HIP2":"111.4"}
+},
+{
+"Subject ID":"MUO_CHD-000010_3",
+"Sample ID":"BL_200220_M393_615",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_615.mzXML","USER_SEX":"-","USER_AGE":"51.92419576","AGE WHOLE":"52","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"35.29376802","htnrx2":"-","dmrx2":"1","statinrx2":"1","HX_Dm":"-","HX_HTN":"1","HX_Chol":"-","MH":"1","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"1","WOMENWAIST":"-","glucose>":"1","METS":"3","SystolicBP":"130","DiastolicBP":"91","LG_TOTCHOLESTEROL":"125","LG_HDL":"47","LG_TRIGLYCERIDES":"90","LG_LDL":"60","LG_CHOL_HDLC_RATIO":"2.7","LG_GLUCOSE":"87","LG_INSULIN 2":"9","USER_GENDER":"m","INS_WAIS_WAIST1":"107.8","INS_WAIS_WAIST2":"108.2","INS_WAIS_HIP1":"111.3","INS_WAIS_HIP2":"111.4"}
+},
+{
+"Subject ID":"MHO_CHD-896111_1",
+"Sample ID":"BL_200220_M393_616",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_616.mzXML","USER_SEX":"1","USER_AGE":"45.43001369","AGE WHOLE":"45","RACE_WHT_OTH":"1","VISIT_ID":"1","RACE_WHT_BLK_OTH":"1","RACE_WHITE":"-","RACE_Black":"1","USER_RACE1":"3","BMI":"30.86228282","htnrx2":"1","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"-","WOMENWAIST":"1","glucose>":"-","METS":"2","SystolicBP":"156","DiastolicBP":"101","LG_TOTCHOLESTEROL":"268","LG_HDL":"54","LG_TRIGLYCERIDES":"77","LG_LDL":"199","LG_CHOL_HDLC_RATIO":"5","LG_GLUCOSE":"83","LG_INSULIN 2":"9","USER_GENDER":"f","INS_WAIS_WAIST1":"95","INS_WAIS_WAIST2":"95.5","INS_WAIS_HIP1":"109.5","INS_WAIS_HIP2":"109"}
+},
+{
+"Subject ID":"MHO_CHD-896111_2",
+"Sample ID":"BL_200220_M393_617",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_617.mzXML","USER_SEX":"1","USER_AGE":"45.43001369","AGE WHOLE":"45","RACE_WHT_OTH":"1","VISIT_ID":"1","RACE_WHT_BLK_OTH":"1","RACE_WHITE":"-","RACE_Black":"1","USER_RACE1":"3","BMI":"30.86228282","htnrx2":"1","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"-","WOMENWAIST":"1","glucose>":"-","METS":"2","SystolicBP":"156","DiastolicBP":"101","LG_TOTCHOLESTEROL":"268","LG_HDL":"54","LG_TRIGLYCERIDES":"77","LG_LDL":"199","LG_CHOL_HDLC_RATIO":"5","LG_GLUCOSE":"83","LG_INSULIN 2":"9","USER_GENDER":"f","INS_WAIS_WAIST1":"95","INS_WAIS_WAIST2":"95.5","INS_WAIS_HIP1":"109.5","INS_WAIS_HIP2":"109"}
+},
+{
+"Subject ID":"MHO_CHD-896111_3",
+"Sample ID":"BL_200220_M393_618",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_618.mzXML","USER_SEX":"1","USER_AGE":"45.43001369","AGE WHOLE":"45","RACE_WHT_OTH":"1","VISIT_ID":"1","RACE_WHT_BLK_OTH":"1","RACE_WHITE":"-","RACE_Black":"1","USER_RACE1":"3","BMI":"30.86228282","htnrx2":"1","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"-","WOMENWAIST":"1","glucose>":"-","METS":"2","SystolicBP":"156","DiastolicBP":"101","LG_TOTCHOLESTEROL":"268","LG_HDL":"54","LG_TRIGLYCERIDES":"77","LG_LDL":"199","LG_CHOL_HDLC_RATIO":"5","LG_GLUCOSE":"83","LG_INSULIN 2":"9","USER_GENDER":"f","INS_WAIS_WAIST1":"95","INS_WAIS_WAIST2":"95.5","INS_WAIS_HIP1":"109.5","INS_WAIS_HIP2":"109"}
+},
+{
+"Subject ID":"MUO_CHD-828149_1",
+"Sample ID":"BL_200220_M393_619",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_619.mzXML","USER_SEX":"1","USER_AGE":"50.81810404","AGE WHOLE":"51","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"35.20829617","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"-","WOMENWAIST":"1","glucose>":"1","METS":"3","SystolicBP":"137","DiastolicBP":"79","LG_TOTCHOLESTEROL":"183","LG_HDL":"67","LG_TRIGLYCERIDES":"89","LG_LDL":"98","LG_CHOL_HDLC_RATIO":"2.7","LG_GLUCOSE":"101","LG_INSULIN 2":"5","USER_GENDER":"f","INS_WAIS_WAIST1":"98.5","INS_WAIS_WAIST2":"98.5","INS_WAIS_HIP1":"131.8","INS_WAIS_HIP2":"130.8"}
+},
+{
+"Subject ID":"MUO_CHD-828149_2",
+"Sample ID":"BL_200220_M393_620",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_620.mzXML","USER_SEX":"1","USER_AGE":"50.81810404","AGE WHOLE":"51","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"35.20829617","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"-","WOMENWAIST":"1","glucose>":"1","METS":"3","SystolicBP":"137","DiastolicBP":"79","LG_TOTCHOLESTEROL":"183","LG_HDL":"67","LG_TRIGLYCERIDES":"89","LG_LDL":"98","LG_CHOL_HDLC_RATIO":"2.7","LG_GLUCOSE":"101","LG_INSULIN 2":"5","USER_GENDER":"f","INS_WAIS_WAIST1":"98.5","INS_WAIS_WAIST2":"98.5","INS_WAIS_HIP1":"131.8","INS_WAIS_HIP2":"130.8"}
+},
+{
+"Subject ID":"MUO_CHD-828149_3",
+"Sample ID":"BL_200220_M393_621",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_621.mzXML","USER_SEX":"1","USER_AGE":"50.81810404","AGE WHOLE":"51","RACE_WHT_OTH":"-","VISIT_ID":"1","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"1","RACE_Black":"-","USER_RACE1":"5","BMI":"35.20829617","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"-","WOMENWAIST":"1","glucose>":"1","METS":"3","SystolicBP":"137","DiastolicBP":"79","LG_TOTCHOLESTEROL":"183","LG_HDL":"67","LG_TRIGLYCERIDES":"89","LG_LDL":"98","LG_CHOL_HDLC_RATIO":"2.7","LG_GLUCOSE":"101","LG_INSULIN 2":"5","USER_GENDER":"f","INS_WAIS_WAIST1":"98.5","INS_WAIS_WAIST2":"98.5","INS_WAIS_HIP1":"131.8","INS_WAIS_HIP2":"130.8"}
+},
+{
+"Subject ID":"MHO_CHD-132396_1",
+"Sample ID":"BL_200220_M393_622",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_622.mzXML","USER_SEX":"1","USER_AGE":"54.60472279","AGE WHOLE":"55","RACE_WHT_OTH":"1","VISIT_ID":"1","RACE_WHT_BLK_OTH":"1","RACE_WHITE":"-","RACE_Black":"1","USER_RACE1":"3","BMI":"30.38300615","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"1","SystolicBP":"142","DiastolicBP":"94","LG_TOTCHOLESTEROL":"219","LG_HDL":"68","LG_TRIGLYCERIDES":"62","LG_LDL":"139","LG_CHOL_HDLC_RATIO":"3.2","LG_GLUCOSE":"78","LG_INSULIN 2":"1.9","USER_GENDER":"f","INS_WAIS_WAIST1":"77.5","INS_WAIS_WAIST2":"77","INS_WAIS_HIP1":"125","INS_WAIS_HIP2":"125"}
+},
+{
+"Subject ID":"MHO_CHD-132396_2",
+"Sample ID":"BL_200220_M393_623",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_623.mzXML","USER_SEX":"1","USER_AGE":"54.60472279","AGE WHOLE":"55","RACE_WHT_OTH":"1","VISIT_ID":"1","RACE_WHT_BLK_OTH":"1","RACE_WHITE":"-","RACE_Black":"1","USER_RACE1":"3","BMI":"30.38300615","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"1","SystolicBP":"142","DiastolicBP":"94","LG_TOTCHOLESTEROL":"219","LG_HDL":"68","LG_TRIGLYCERIDES":"62","LG_LDL":"139","LG_CHOL_HDLC_RATIO":"3.2","LG_GLUCOSE":"78","LG_INSULIN 2":"1.9","USER_GENDER":"f","INS_WAIS_WAIST1":"77.5","INS_WAIS_WAIST2":"77","INS_WAIS_HIP1":"125","INS_WAIS_HIP2":"125"}
+},
+{
+"Subject ID":"MHO_CHD-132396_3",
+"Sample ID":"BL_200220_M393_624",
+"Factors":{"type":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_624.mzXML","USER_SEX":"1","USER_AGE":"54.60472279","AGE WHOLE":"55","RACE_WHT_OTH":"1","VISIT_ID":"1","RACE_WHT_BLK_OTH":"1","RACE_WHITE":"-","RACE_Black":"1","USER_RACE1":"3","BMI":"30.38300615","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"1","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"1","SystolicBP":"142","DiastolicBP":"94","LG_TOTCHOLESTEROL":"219","LG_HDL":"68","LG_TRIGLYCERIDES":"62","LG_LDL":"139","LG_CHOL_HDLC_RATIO":"3.2","LG_GLUCOSE":"78","LG_INSULIN 2":"1.9","USER_GENDER":"f","INS_WAIS_WAIST1":"77.5","INS_WAIS_WAIST2":"77","INS_WAIS_HIP1":"125","INS_WAIS_HIP2":"125"}
+},
+{
+"Subject ID":"NIST1957-8_1",
+"Sample ID":"BL_200220_M393_559",
+"Factors":{"type":"SRM1957"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_559.mzXML","USER_SEX":"-","USER_AGE":"-","AGE WHOLE":"-","RACE_WHT_OTH":"-","VISIT_ID":"-","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"-","RACE_Black":"-","USER_RACE1":"-","BMI":"-","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"-","SystolicBP":"-","DiastolicBP":"-","LG_TOTCHOLESTEROL":"-","LG_HDL":"-","LG_TRIGLYCERIDES":"-","LG_LDL":"-","LG_CHOL_HDLC_RATIO":"-","LG_GLUCOSE":"-","LG_INSULIN 2":"-","USER_GENDER":"-","INS_WAIS_WAIST1":"-","INS_WAIS_WAIST2":"-","INS_WAIS_HIP1":"-","INS_WAIS_HIP2":"-"}
+},
+{
+"Subject ID":"NIST1957-8_2",
+"Sample ID":"BL_200220_M393_560",
+"Factors":{"type":"SRM1957"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_560.mzXML","USER_SEX":"-","USER_AGE":"-","AGE WHOLE":"-","RACE_WHT_OTH":"-","VISIT_ID":"-","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"-","RACE_Black":"-","USER_RACE1":"-","BMI":"-","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"-","SystolicBP":"-","DiastolicBP":"-","LG_TOTCHOLESTEROL":"-","LG_HDL":"-","LG_TRIGLYCERIDES":"-","LG_LDL":"-","LG_CHOL_HDLC_RATIO":"-","LG_GLUCOSE":"-","LG_INSULIN 2":"-","USER_GENDER":"-","INS_WAIS_WAIST1":"-","INS_WAIS_WAIST2":"-","INS_WAIS_HIP1":"-","INS_WAIS_HIP2":"-"}
+},
+{
+"Subject ID":"NIST1957-8_3",
+"Sample ID":"BL_200220_M393_561",
+"Factors":{"type":"SRM1957"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_561.mzXML","USER_SEX":"-","USER_AGE":"-","AGE WHOLE":"-","RACE_WHT_OTH":"-","VISIT_ID":"-","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"-","RACE_Black":"-","USER_RACE1":"-","BMI":"-","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"-","SystolicBP":"-","DiastolicBP":"-","LG_TOTCHOLESTEROL":"-","LG_HDL":"-","LG_TRIGLYCERIDES":"-","LG_LDL":"-","LG_CHOL_HDLC_RATIO":"-","LG_GLUCOSE":"-","LG_INSULIN 2":"-","USER_GENDER":"-","INS_WAIS_WAIST1":"-","INS_WAIS_WAIST2":"-","INS_WAIS_HIP1":"-","INS_WAIS_HIP2":"-"}
+},
+{
+"Subject ID":"NIST1958-8_1",
+"Sample ID":"BL_200220_M393_562",
+"Factors":{"type":"SRM1958"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_562.mzXML","USER_SEX":"-","USER_AGE":"-","AGE WHOLE":"-","RACE_WHT_OTH":"-","VISIT_ID":"-","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"-","RACE_Black":"-","USER_RACE1":"-","BMI":"-","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"-","SystolicBP":"-","DiastolicBP":"-","LG_TOTCHOLESTEROL":"-","LG_HDL":"-","LG_TRIGLYCERIDES":"-","LG_LDL":"-","LG_CHOL_HDLC_RATIO":"-","LG_GLUCOSE":"-","LG_INSULIN 2":"-","USER_GENDER":"-","INS_WAIS_WAIST1":"-","INS_WAIS_WAIST2":"-","INS_WAIS_HIP1":"-","INS_WAIS_HIP2":"-"}
+},
+{
+"Subject ID":"NIST1958-8_2",
+"Sample ID":"BL_200220_M393_563",
+"Factors":{"type":"SRM1958"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_563.mzXML","USER_SEX":"-","USER_AGE":"-","AGE WHOLE":"-","RACE_WHT_OTH":"-","VISIT_ID":"-","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"-","RACE_Black":"-","USER_RACE1":"-","BMI":"-","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"-","SystolicBP":"-","DiastolicBP":"-","LG_TOTCHOLESTEROL":"-","LG_HDL":"-","LG_TRIGLYCERIDES":"-","LG_LDL":"-","LG_CHOL_HDLC_RATIO":"-","LG_GLUCOSE":"-","LG_INSULIN 2":"-","USER_GENDER":"-","INS_WAIS_WAIST1":"-","INS_WAIS_WAIST2":"-","INS_WAIS_HIP1":"-","INS_WAIS_HIP2":"-"}
+},
+{
+"Subject ID":"NIST1958-8_3",
+"Sample ID":"BL_200220_M393_564",
+"Factors":{"type":"SRM1958"},
+"Additional sample data":{"RAW_FILE_NAME":"BL_200220_M393_564.mzXML","USER_SEX":"-","USER_AGE":"-","AGE WHOLE":"-","RACE_WHT_OTH":"-","VISIT_ID":"-","RACE_WHT_BLK_OTH":"-","RACE_WHITE":"-","RACE_Black":"-","USER_RACE1":"-","BMI":"-","htnrx2":"-","dmrx2":"-","statinrx2":"-","HX_Dm":"-","HX_HTN":"-","HX_Chol":"-","MH":"-","TG>":"-","HDLMEN<40":"-","HDLWOMEN<50":"-","SBP>":"-","MENWAIST":"-","WOMENWAIST":"-","glucose>":"-","METS":"-","SystolicBP":"-","DiastolicBP":"-","LG_TOTCHOLESTEROL":"-","LG_HDL":"-","LG_TRIGLYCERIDES":"-","LG_LDL":"-","LG_CHOL_HDLC_RATIO":"-","LG_GLUCOSE":"-","LG_INSULIN 2":"-","USER_GENDER":"-","INS_WAIS_WAIST1":"-","INS_WAIS_WAIST2":"-","INS_WAIS_HIP1":"-","INS_WAIS_HIP2":"-"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"200 µL ethylenediaminetetraacetic acid (EDTA)-treated plasma samples were collected following standard operating procedures from 80 individuals without known disease and were randomly selected from archival samples obtained from the Center for Health Discovery and Well Being (CHDWB) cohort of approximately 750 individuals. The original study was conducted under Emory Investigational Review Board (IRB approval No. 00007243) and included both genders and individuals self-identifying as white, black, Hispanic and Asian. SRM-1957 and SRM-1958 were obtained from National Institute of Standard and Technology (NIST) as quality control and assurance measures run in parallel to study samples.","SAMPLE_TYPE":"Blood (plasma)"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"50 µL formic acid (Emprove® Essential DAC, Sigma-Aldrich) was added to 200 µL SRM aliquots and immediately followed by addition of 200 µL hexane – ethyl acetate (2:1 v/v, ≥99% pure, Sigma-Aldrich) containing the internal standards (final concentration: 1 ng/mL). The sample mixture was shaken vigorously on ice using multi-tube vortexer (VWR VX-2500) for 1 h and centrifuged at 1000 g, 4 °C for 10 min. The sample mixture was chilled during entire extraction procedure. The organic supernatant was transferred to a new tube with 25 mg MgSO4 (≥99.99% pure, Sigma-Aldrich) and vortexed vigorously to remove water. After 10 min centrifugation at 1000 g, 80 µL of the final supernatant was spiked with instrumental internal standards (final concentration: 1 ng/mL) for analysis. Two 13C labeled chemicals [13C12]PCB-28 and [13C12]PBB-153 were used as volumetric internal standards added to the final extract, and nine 13C labeled chemicals (99% isotope enrichment for each) were spiked as recovery standards to estimate chemical recovery efficiency by XLE: [13C12]PCB-101, [13C12]PCB-153, [13C12]PCB-180, [13C12]PBDE-47, [13C12]PBDE-99, [13C6]anthracene, [13C10]mirex, [13C6]cis-permethrin, and [13C12]p,p’-DDE."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Same as treatment"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"Samples were analyzed with three injections using GC-HRMS with a Thermo Scientific Q Exactive GC hybrid quadrupole Orbitrap mass spectrometer with 2 µL per injection. A capillary DB-5MS column (15 m × 0.25 mm × 0.25 µm film thickness) was used with the following temperature program: hold 75 °C for 1 min, 25 °C/min to 180 °C, 6 °C/min to 250 °C, 20 °C/min to 350 °C and hold for 5 min. The flow rate of the helium carrier gas was 1 mL/min. Ion source and transfer line temperatures were 250°C and 280°C, respectively. Data were collected from 3 to 24.37 min with positive electron ionization (EI) mode (+70 eV), scanning from m/z 85.0000 to 850.0000 with a resolution of 60,000.","INSTRUMENT_NAME":"Thermo Trace 1310","COLUMN_NAME":"Agilent DB5-MS (15m x 0.25mm,0.25um)","CHROMATOGRAPHY_TYPE":"GC"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"EI","MS_COMMENTS":"Data were collected from 3 to 24.37 min with positive electron ionization (EI) mode (+70 eV), scanning from m/z 85.0000 to 850.0000 with a resolution of 60,000. Raw data were examined by checking signal-to-noise ratio, peak shape and spectral information for surrogate and internal standards using a 5 ppm m/z tolerance and 30 s retention time window in xCalibur Qualbrowser software. Data extraction was performed by XCMS to generate about 40,000 chemical features identified by spectral m/z and retention time.","ION_MODE":"POSITIVE","MS_RESULTS_FILE":"ST001800_AN002922_Results.txt UNITS:raw intensity Has m/z:Yes Has RT:Yes RT units:Seconds"}
+
+}
+

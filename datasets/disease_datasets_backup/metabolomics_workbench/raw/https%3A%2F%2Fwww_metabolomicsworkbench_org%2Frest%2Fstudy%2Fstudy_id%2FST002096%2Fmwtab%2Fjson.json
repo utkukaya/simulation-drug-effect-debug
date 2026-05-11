@@ -1,0 +1,790 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST002096","ANALYSIS_ID":"AN003424","VERSION":"1","CREATED_ON":"March 4, 2022, 6:22 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Addressing batch effects in large-scale metabolomics with augmented experimental design and meta-analysis","PROJECT_SUMMARY":"Untargeted NMR study conducted using a NEO 800 MHz Bruker NMR spectrometer where non-polar extracts were collected on three groups of C. elegans: natural isolates, central metabolism mutants, and UDP-glucuronosyltrasnferase mutants. An augmented design, rank transformation of the raw data, strict QA/QC followed by a meta-analysis was performed.","INSTITUTE":"University of Georgia - Complex Carbohydrate Research Center","LABORATORY":"Edison Lab","LAST_NAME":"Garcia","FIRST_NAME":"Brianna","ADDRESS":"315 Riverbend Road","EMAIL":"brianna.garcia@uga.edu","PHONE":"7065424401","FUNDING_SOURCE":"U2CES030167","CONTRIBUTORS":"Amanda O. Shaver, Goncalo J. Gouveia, Alison M. Morse, Zihao Liu, Carter K. Asef, Ricardo M. Borges, Franklin E. Leach III, Erik C. Andersen, I. Jonathan Amster, Facundo M. Fernández, Arthur S. Edison, and Lauren M. McIntyre"},
+
+"STUDY":{"STUDY_TITLE":"Addressing batch effects in large-scale metabolomics with augmented experimental design and meta-analysis","STUDY_SUMMARY":"Untargeted NMR study conducted using a NEO 800 MHz Bruker NMR spectrometer where non-polar extracts were collected on three groups of C. elegans: natural isolates, central metabolism mutants, and UDP-glucuronosyltrasnferase mutants. An augmented design, rank transformation of the raw data, strict QA/QC followed by a meta-analysis was performed.","INSTITUTE":"University of Georgia - Complex Carbohydrate Research Center","LABORATORY":"Edison Lab","LAST_NAME":"Garcia","FIRST_NAME":"Brianna","ADDRESS":"315 Riverbend Road, Athens, GA, 30602, USA","EMAIL":"brianna.garcia@uga.edu","PHONE":"7065424401","NUM_GROUPS":"3","TOTAL_SUBJECTS":"116","STUDY_COMMENTS":"Three study groups of C. elegans strains were used: central metabolism mutants (CMM), UDP-glucuronosyltransferase (UGT) mutants, and natural isolates."},
+
+"SUBJECT":{"SUBJECT_TYPE":"Invertebrate","SUBJECT_SPECIES":"Caenorhabditis elegans","TAXONOMY_ID":"6239"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"aos100_ga_ms2_73",
+"Factors":{"set":"2","batch":"4","genotype":"KJ550"},
+"Additional sample data":{"RAW_FILE_NAME":"73","rack_position":"C3","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos101_ga_ms2_121",
+"Factors":{"set":"3","batch":"6","genotype":"UGT49"},
+"Additional sample data":{"RAW_FILE_NAME":"121","rack_position":"C3","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos102_ga_ms3_122",
+"Factors":{"set":"3","batch":"6","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"122","rack_position":"C4","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos105_co_ms2_123",
+"Factors":{"set":"3","batch":"6","genotype":"VC2524"},
+"Additional sample data":{"RAW_FILE_NAME":"123","rack_position":"C5","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos106_co_ms2_25",
+"Factors":{"set":"1","batch":"2","genotype":"N2"},
+"Additional sample data":{"RAW_FILE_NAME":"25","rack_position":"C1","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos107_ga_bku_80",
+"Factors":{"set":"2","batch":"4","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"80","rack_position":"C10","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos108_ga_ms2_27",
+"Factors":{"set":"1","batch":"2","genotype":"RB2011"},
+"Additional sample data":{"RAW_FILE_NAME":"27","rack_position":"C3","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos109_ga_ms2_81",
+"Factors":{"set":"2","batch":"4","genotype":"KJ550"},
+"Additional sample data":{"RAW_FILE_NAME":"81","rack_position":"C11","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos111_ga_ms2_82",
+"Factors":{"set":"2","batch":"4","genotype":"RB2550"},
+"Additional sample data":{"RAW_FILE_NAME":"82","rack_position":"C12","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos113_ga_ms1_124",
+"Factors":{"set":"3","batch":"6","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"124","rack_position":"C6","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos113_ga_ms1_28",
+"Factors":{"set":"1","batch":"2","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"28","rack_position":"C4","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos113_ga_ms1_84",
+"Factors":{"set":"2","batch":"4","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"84","rack_position":"D2","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos114_ga_ms2_125",
+"Factors":{"set":"3","batch":"6","genotype":"RB2055"},
+"Additional sample data":{"RAW_FILE_NAME":"125","rack_position":"C7","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos115_gt_ms1_29",
+"Factors":{"set":"1","batch":"2","genotype":"CB4856"},
+"Additional sample data":{"RAW_FILE_NAME":"29","rack_position":"C5","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos116_ga_ms2_83",
+"Factors":{"set":"2","batch":"4","genotype":"RB2347"},
+"Additional sample data":{"RAW_FILE_NAME":"83","rack_position":"D1","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos118_ga_ms2_126",
+"Factors":{"set":"3","batch":"6","genotype":"RB2055"},
+"Additional sample data":{"RAW_FILE_NAME":"126","rack_position":"C8","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos120_ga_ms2_127",
+"Factors":{"set":"3","batch":"6","genotype":"AUM2073"},
+"Additional sample data":{"RAW_FILE_NAME":"127","rack_position":"C9","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos122_ga_ms2_4",
+"Factors":{"set":"1","batch":"1","genotype":"RB2011"},
+"Additional sample data":{"RAW_FILE_NAME":"4","rack_position":"A4","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos125_ga_ms2_85",
+"Factors":{"set":"2","batch":"4","genotype":"VC1265"},
+"Additional sample data":{"RAW_FILE_NAME":"85","rack_position":"D3","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos127_ga_ms2_5",
+"Factors":{"set":"1","batch":"1","genotype":"CX11314"},
+"Additional sample data":{"RAW_FILE_NAME":"5","rack_position":"A5","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos127_ga_ms3_24",
+"Factors":{"set":"1","batch":"2","genotype":"CX11314"},
+"Additional sample data":{"RAW_FILE_NAME":"24","rack_position":"B12","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos129_ga_ms2_6",
+"Factors":{"set":"1","batch":"1","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"6","rack_position":"A6","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos133_ga_ms2_128",
+"Factors":{"set":"3","batch":"6","genotype":"UGT49"},
+"Additional sample data":{"RAW_FILE_NAME":"128","rack_position":"C10","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos134_ga_ms2_86",
+"Factors":{"set":"2","batch":"4","genotype":"KJ550"},
+"Additional sample data":{"RAW_FILE_NAME":"86","rack_position":"D4","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos135_ga_ms2_129",
+"Factors":{"set":"3","batch":"6","genotype":"AUM2073"},
+"Additional sample data":{"RAW_FILE_NAME":"129","rack_position":"C11","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos140_ga_ms3_87",
+"Factors":{"set":"2","batch":"4","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"87","rack_position":"D5","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos140_gt_ms3_130",
+"Factors":{"set":"3","batch":"6","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"130","rack_position":"C12","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos142_ga_ms2_7",
+"Factors":{"set":"1","batch":"1","genotype":"CB4856"},
+"Additional sample data":{"RAW_FILE_NAME":"7","rack_position":"A7","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos145_ga_ms2_8",
+"Factors":{"set":"1","batch":"1","genotype":"CB4856"},
+"Additional sample data":{"RAW_FILE_NAME":"8","rack_position":"A8","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos149_ga_ms2_9",
+"Factors":{"set":"1","batch":"1","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"9","rack_position":"A9","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos165_ga_ms2_30",
+"Factors":{"set":"1","batch":"2","genotype":"DL238"},
+"Additional sample data":{"RAW_FILE_NAME":"30","rack_position":"C6","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos166_ga_ms2_131",
+"Factors":{"set":"3","batch":"6","genotype":"UGT49"},
+"Additional sample data":{"RAW_FILE_NAME":"131","rack_position":"D1","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos167_ga_ms3_31",
+"Factors":{"set":"1","batch":"2","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"31","rack_position":"C7","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos167_ga_ms4_132",
+"Factors":{"set":"3","batch":"6","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"132","rack_position":"D2","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos169_ga_ms2_133",
+"Factors":{"set":"3","batch":"6","genotype":"AUM2073"},
+"Additional sample data":{"RAW_FILE_NAME":"133","rack_position":"D3","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos170_ga_ms2_32",
+"Factors":{"set":"1","batch":"2","genotype":"CB4856"},
+"Additional sample data":{"RAW_FILE_NAME":"32","rack_position":"C8","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos171_ga_ms2_88",
+"Factors":{"set":"2","batch":"4","genotype":"RB2347"},
+"Additional sample data":{"RAW_FILE_NAME":"88","rack_position":"D6","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos173_ga_ms2_33",
+"Factors":{"set":"1","batch":"2","genotype":"RB2011"},
+"Additional sample data":{"RAW_FILE_NAME":"33","rack_position":"C9","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos174_ga_ms2_34",
+"Factors":{"set":"1","batch":"2","genotype":"DL238"},
+"Additional sample data":{"RAW_FILE_NAME":"34","rack_position":"C10","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos175_ga_ms2_35",
+"Factors":{"set":"1","batch":"2","genotype":"CX11314"},
+"Additional sample data":{"RAW_FILE_NAME":"35","rack_position":"C11","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos180_ga_ms2_89",
+"Factors":{"set":"2","batch":"4","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"89","rack_position":"D7","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos181_ga_ms2_99",
+"Factors":{"set":"3","batch":"5","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"99","rack_position":"A5","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos184_ga_ms2_50",
+"Factors":{"set":"2","batch":"3","genotype":"VC1265"},
+"Additional sample data":{"RAW_FILE_NAME":"50","rack_position":"A4","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos185_ga_ms2_51",
+"Factors":{"set":"2","batch":"3","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"51","rack_position":"A5","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos188_ga_ms3_36",
+"Factors":{"set":"1","batch":"2","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"36","rack_position":"C12","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos192_ga_ms2_37",
+"Factors":{"set":"1","batch":"2","genotype":"DL238"},
+"Additional sample data":{"RAW_FILE_NAME":"37","rack_position":"D1","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos193_ga_ms2_136",
+"Factors":{"set":"3","batch":"6","genotype":"UGT60"},
+"Additional sample data":{"RAW_FILE_NAME":"136","rack_position":"D6","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos193_ga_ms3_100",
+"Factors":{"set":"3","batch":"5","genotype":"UGT60"},
+"Additional sample data":{"RAW_FILE_NAME":"100","rack_position":"A6","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos196_ga_ms2_101",
+"Factors":{"set":"3","batch":"5","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"101","rack_position":"A7","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos196_ga_ms3_135",
+"Factors":{"set":"3","batch":"6","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"135","rack_position":"D5","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos197_ga_ms1_134",
+"Factors":{"set":"3","batch":"6","genotype":"RB2055"},
+"Additional sample data":{"RAW_FILE_NAME":"134","rack_position":"D4","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos198_ga_ms2_137",
+"Factors":{"set":"3","batch":"6","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"137","rack_position":"D7","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos199_ga_ms2_38",
+"Factors":{"set":"1","batch":"2","genotype":"CX11314"},
+"Additional sample data":{"RAW_FILE_NAME":"38","rack_position":"D2","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos200_ga_ms2_39",
+"Factors":{"set":"1","batch":"2","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"39","rack_position":"D3","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos25_ga_ms2_10",
+"Factors":{"set":"1","batch":"1","genotype":"CX11314"},
+"Additional sample data":{"RAW_FILE_NAME":"10","rack_position":"A10","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos26_ga_ms2_102",
+"Factors":{"set":"3","batch":"5","genotype":"RB2055"},
+"Additional sample data":{"RAW_FILE_NAME":"102","rack_position":"A8","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos27_ga_ms3_11",
+"Factors":{"set":"1","batch":"1","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"11","rack_position":"A11","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos27_ga_ms4_52",
+"Factors":{"set":"2","batch":"3","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"52","rack_position":"A6","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos28_ga_ms2_53",
+"Factors":{"set":"2","batch":"3","genotype":"KJ550"},
+"Additional sample data":{"RAW_FILE_NAME":"53","rack_position":"A7","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos32_ga_ms2_12",
+"Factors":{"set":"1","batch":"1","genotype":"RB2011"},
+"Additional sample data":{"RAW_FILE_NAME":"12","rack_position":"A12","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos33_ga_ms2_105",
+"Factors":{"set":"3","batch":"5","genotype":"UGT60"},
+"Additional sample data":{"RAW_FILE_NAME":"105","rack_position":"A11","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos35_ga_ms2_54",
+"Factors":{"set":"2","batch":"3","genotype":"RB2550"},
+"Additional sample data":{"RAW_FILE_NAME":"54","rack_position":"A8","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos36_ga_ms2_55",
+"Factors":{"set":"2","batch":"3","genotype":"RB2347"},
+"Additional sample data":{"RAW_FILE_NAME":"55","rack_position":"A9","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos37_ga_ms2_56",
+"Factors":{"set":"2","batch":"3","genotype":"RB2347"},
+"Additional sample data":{"RAW_FILE_NAME":"56","rack_position":"A10","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos38_ga_ms2_57",
+"Factors":{"set":"2","batch":"3","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"57","rack_position":"A11","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos39_ga_ms2_103",
+"Factors":{"set":"3","batch":"5","genotype":"UGT49"},
+"Additional sample data":{"RAW_FILE_NAME":"103","rack_position":"A9","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos40_ga_ms2_58",
+"Factors":{"set":"2","batch":"3","genotype":"RB2550"},
+"Additional sample data":{"RAW_FILE_NAME":"58","rack_position":"A12","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos41_ga_ms2_104",
+"Factors":{"set":"3","batch":"5","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"104","rack_position":"A10","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos42_ga_ms2_59",
+"Factors":{"set":"2","batch":"3","genotype":"VC1265"},
+"Additional sample data":{"RAW_FILE_NAME":"59","rack_position":"B1","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos43_ga_bku_60",
+"Factors":{"set":"2","batch":"3","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"60","rack_position":"B2","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos43_ga_ms4_13",
+"Factors":{"set":"1","batch":"1","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"13","rack_position":"B1","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos44_ga_ms2_106",
+"Factors":{"set":"3","batch":"5","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"106","rack_position":"A12","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos45_ga_ms2_110",
+"Factors":{"set":"3","batch":"5","genotype":"RB2055"},
+"Additional sample data":{"RAW_FILE_NAME":"110","rack_position":"B4","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos46_ga_ms2_14",
+"Factors":{"set":"1","batch":"1","genotype":"DL238"},
+"Additional sample data":{"RAW_FILE_NAME":"14","rack_position":"B2","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos47_ga_ms2_107",
+"Factors":{"set":"3","batch":"5","genotype":"VC2524"},
+"Additional sample data":{"RAW_FILE_NAME":"107","rack_position":"B1","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos48_ga_ms2_15",
+"Factors":{"set":"1","batch":"1","genotype":"N2"},
+"Additional sample data":{"RAW_FILE_NAME":"15","rack_position":"B3","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos49_ga_ms2_108",
+"Factors":{"set":"3","batch":"5","genotype":"UGT49"},
+"Additional sample data":{"RAW_FILE_NAME":"108","rack_position":"B2","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos50_ga_ms2_16",
+"Factors":{"set":"1","batch":"1","genotype":"DL238"},
+"Additional sample data":{"RAW_FILE_NAME":"16","rack_position":"B4","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos51_ga_ms2_109",
+"Factors":{"set":"3","batch":"5","genotype":"AUM2073"},
+"Additional sample data":{"RAW_FILE_NAME":"109","rack_position":"B3","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos53_ga_ms2_40",
+"Factors":{"set":"1","batch":"2","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"40","rack_position":"D4","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos56_ga_ms2_41",
+"Factors":{"set":"1","batch":"2","genotype":"N2"},
+"Additional sample data":{"RAW_FILE_NAME":"41","rack_position":"D5","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos58_ga_ms2_18",
+"Factors":{"set":"1","batch":"1","genotype":"N2"},
+"Additional sample data":{"RAW_FILE_NAME":"18","rack_position":"B6","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos65_ga_ms2_19",
+"Factors":{"set":"1","batch":"1","genotype":"DL238"},
+"Additional sample data":{"RAW_FILE_NAME":"19","rack_position":"B7","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos66_ga_ms2_112",
+"Factors":{"set":"3","batch":"5","genotype":"UGT60"},
+"Additional sample data":{"RAW_FILE_NAME":"112","rack_position":"B6","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos67_ga_ms2_20",
+"Factors":{"set":"1","batch":"1","genotype":"N2"},
+"Additional sample data":{"RAW_FILE_NAME":"20","rack_position":"B8","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos69_ga_ms1_64",
+"Factors":{"set":"2","batch":"3","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"64","rack_position":"B6","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos69_ga_ms3_114",
+"Factors":{"set":"3","batch":"5","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"114","rack_position":"B8","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos70_ga_ms2_113",
+"Factors":{"set":"3","batch":"5","genotype":"VC2524"},
+"Additional sample data":{"RAW_FILE_NAME":"113","rack_position":"B7","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos71_ga_ms2_62",
+"Factors":{"set":"2","batch":"3","genotype":"RB2550"},
+"Additional sample data":{"RAW_FILE_NAME":"62","rack_position":"B4","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos73_ga_ms2_70",
+"Factors":{"set":"2","batch":"4","genotype":"VC1265"},
+"Additional sample data":{"RAW_FILE_NAME":"70","rack_position":"B12","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos74_ga_ms2_63",
+"Factors":{"set":"2","batch":"3","genotype":"RB2347"},
+"Additional sample data":{"RAW_FILE_NAME":"63","rack_position":"B5","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos75_ga_ms4_115",
+"Factors":{"set":"3","batch":"5","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"115","rack_position":"B9","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos76_ga_ms2_21",
+"Factors":{"set":"1","batch":"1","genotype":"CX11314"},
+"Additional sample data":{"RAW_FILE_NAME":"21","rack_position":"B9","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos78_ga_ms4_22",
+"Factors":{"set":"1","batch":"1","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"22","rack_position":"B10","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos79_ga_ms2_116",
+"Factors":{"set":"3","batch":"5","genotype":"AUM2073"},
+"Additional sample data":{"RAW_FILE_NAME":"116","rack_position":"B10","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos81_ga_ms2_71",
+"Factors":{"set":"2","batch":"4","genotype":"RB2550"},
+"Additional sample data":{"RAW_FILE_NAME":"71","rack_position":"C1","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos82_ga_ms2_75",
+"Factors":{"set":"2","batch":"4","genotype":"RB2347"},
+"Additional sample data":{"RAW_FILE_NAME":"75","rack_position":"C5","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos83_ga_ms2_117",
+"Factors":{"set":"3","batch":"5","genotype":"RB2055"},
+"Additional sample data":{"RAW_FILE_NAME":"117","rack_position":"B11","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos84_ga_ms2_76",
+"Factors":{"set":"2","batch":"4","genotype":"VC1265"},
+"Additional sample data":{"RAW_FILE_NAME":"76","rack_position":"C6","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos85_ga_ms2_140",
+"Factors":{"set":"3","batch":"6","genotype":"VC2524"},
+"Additional sample data":{"RAW_FILE_NAME":"140","rack_position":"D10","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos85_ga_ms3_98",
+"Factors":{"set":"3","batch":"5","genotype":"VC2524"},
+"Additional sample data":{"RAW_FILE_NAME":"98","rack_position":"A4","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos86_ga_ms2_65",
+"Factors":{"set":"2","batch":"3","genotype":"KJ550"},
+"Additional sample data":{"RAW_FILE_NAME":"65","rack_position":"B7","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos87_co_ms3_72",
+"Factors":{"set":"2","batch":"4","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"72","rack_position":"C2","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos87_ga_ms3_118",
+"Factors":{"set":"3","batch":"5","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"118","rack_position":"B12","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos88_ga_ms2_138",
+"Factors":{"set":"3","batch":"6","genotype":"UGT49"},
+"Additional sample data":{"RAW_FILE_NAME":"138","rack_position":"D8","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos90_ga_ms3_66",
+"Factors":{"set":"2","batch":"3","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"66","rack_position":"B8","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos91_ga_ms2_119",
+"Factors":{"set":"3","batch":"5","genotype":"AUM2073"},
+"Additional sample data":{"RAW_FILE_NAME":"119","rack_position":"C1","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos92_ga_ms2_77",
+"Factors":{"set":"2","batch":"4","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"77","rack_position":"C7","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos93_ga_ms2_78",
+"Factors":{"set":"2","batch":"4","genotype":"VC1265"},
+"Additional sample data":{"RAW_FILE_NAME":"78","rack_position":"C8","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos94_ga_ms2_139",
+"Factors":{"set":"3","batch":"6","genotype":"VC2524"},
+"Additional sample data":{"RAW_FILE_NAME":"139","rack_position":"D9","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos95_ga_ms2_79",
+"Factors":{"set":"2","batch":"4","genotype":"RB2347"},
+"Additional sample data":{"RAW_FILE_NAME":"79","rack_position":"C9","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos96_ga_ms2_74",
+"Factors":{"set":"2","batch":"4","genotype":"RB2550"},
+"Additional sample data":{"RAW_FILE_NAME":"74","rack_position":"C4","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos98_ga_ms2_67",
+"Factors":{"set":"2","batch":"3","genotype":"VC1265"},
+"Additional sample data":{"RAW_FILE_NAME":"67","rack_position":"B9","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos99_ga_ms2_141",
+"Factors":{"set":"3","batch":"6","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"141","rack_position":"D11","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos99_ga_ms2_26",
+"Factors":{"set":"1","batch":"2","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"26","rack_position":"C2","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos99_ga_ms2_68",
+"Factors":{"set":"2","batch":"3","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"68","rack_position":"B10","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pooled_mutant_142",
+"Factors":{"set":"3","batch":"6","genotype":"pooled_mutant"},
+"Additional sample data":{"RAW_FILE_NAME":"142","rack_position":"D12","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pooled_mutant_90",
+"Factors":{"set":"2","batch":"4","genotype":"pooled_mutant"},
+"Additional sample data":{"RAW_FILE_NAME":"90","rack_position":"D8","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pooled_natural_isolate_42",
+"Factors":{"set":"1","batch":"2","genotype":"pooled_natural_isolate"},
+"Additional sample data":{"RAW_FILE_NAME":"42","rack_position":"D6","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pooled_pd1074_143",
+"Factors":{"set":"3","batch":"6","genotype":"pooled_pd1074"},
+"Additional sample data":{"RAW_FILE_NAME":"143","rack_position":"E1","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pooled_pd1074_43",
+"Factors":{"set":"1","batch":"2","genotype":"pooled_pd1074"},
+"Additional sample data":{"RAW_FILE_NAME":"43","rack_position":"D7","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pooled_pd1074_91",
+"Factors":{"set":"2","batch":"4","genotype":"pooled_pd1074"},
+"Additional sample data":{"RAW_FILE_NAME":"91","rack_position":"D9","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"solera_144",
+"Factors":{"set":"3","batch":"6","genotype":"solera"},
+"Additional sample data":{"RAW_FILE_NAME":"144","rack_position":"E2","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"solera_3",
+"Factors":{"set":"1","batch":"1","genotype":"solera"},
+"Additional sample data":{"RAW_FILE_NAME":"3","rack_position":"A3","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"solera_44",
+"Factors":{"set":"1","batch":"2","genotype":"solera"},
+"Additional sample data":{"RAW_FILE_NAME":"44","rack_position":"D8","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"solera_49",
+"Factors":{"set":"2","batch":"3","genotype":"solera"},
+"Additional sample data":{"RAW_FILE_NAME":"49","rack_position":"A3","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"solera_92",
+"Factors":{"set":"2","batch":"4","genotype":"solera"},
+"Additional sample data":{"RAW_FILE_NAME":"92","rack_position":"D10","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"solera_97",
+"Factors":{"set":"3","batch":"5","genotype":"solera"},
+"Additional sample data":{"RAW_FILE_NAME":"97","rack_position":"A3","parameters":"proton"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Escherichia coli (E. coli) IBAT (iterative batch average method) reference material and food source used throughout this experiment. Briefly, for each biological sample, a large-scale culture plate (LSCP) was used to generate a large mixed-stage population of worms (four to seven LSCP replicates per test strain). For each LSCP, worms were collected, population size estimated, and subsequently divided into at least 12 identical aliquots of 200,000 worms in ddH2O and flash-frozen in liquid nitrogen and stored at -80°C. As a quality control sample, C. elegans IBAT reference material was generated and saved in 200,000 worm aliquots.","SAMPLE_TYPE":"Worms","VOLUMEORAMOUNT_COLLECTED":"200,000 worms","STORAGE_CONDITIONS":"-80℃"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"No treatments."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Frozen lyophilized C. elegans aliquots were retrieved from -80°C. 200 μL of 1 mm zirconia beads were added to each sample and homogenized at 420 rcf for 90 seconds in a FastPrep-96 homogenizer and subsequently placed on dry ice for 90 seconds to avoid overheating, this step was repeated twice for a total of three rounds. Using the homogenized samples, 1 mL of 100% IPA chilled to -20°C was added to the lyophilized/homogenized sample powder and Zirconia beads in two increments of 500 μL. After each addition of 500 μL, samples were vortexed for 30 seconds – 1 minute and left at RT for 15 - 20 minutes. After RT incubation, samples were stored overnight (~12 hours) at -20°C. Samples were centrifuged for 30 minutes at 4°C (20,800 rcf). The supernatant was transferred to a new tube to use for analysis of non-polar molecules. 1 mL of pre-chilled 80:20 MeOH:H2O (4°C) was added to the remaining worm pellet to analyze polar molecules. The polar fraction shook at 4°C for 30 minutes. Samples were centrifuged at 20,800 rcf for 30 minutes at 4°C. The supernatant was transferred to a new tube to use for analysis of non-polar molecules. Both polar and non-polar samples were placed in a Labconco Centrivap at RT and monitored until completely dry. Once dry, polar and non-polar samples were reconstituted in D2O (99%, Cambridge Isotope Laboratories, Inc.) in a buffered solution with DSS (D6) and CDCl3 (99.96%, Cambridge Isotope Laboratories, Inc.) respectively. Samples were vortexed until fully soluble, and 45 μL of each sample were transferred into 1.7 mm NMR tubes (Bruker SampleJet) for acquisition.","PROCESSING_STORAGE_CONDITIONS":"-80℃","EXTRACTION_METHOD":"Sequential extraction of (1) IPA for non-polar molecule followed by (2) 80/20 MeOH/H2O for polar","EXTRACT_STORAGE":"-80℃","SAMPLE_RESUSPENSION":"CDCl3 for non-polar; D2O (99%, Cambridge Isotope Laboratories, Inc.) in a buffered solution with DSS (D6) for polar"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"NMR","LABORATORY_NAME":"Edison Lab – Complex Carbohydrate Research Center","OPERATOR_NAME":"Amanda O. Shaver","DETECTOR_TYPE":"Bruker Neo 1.7 mm TCI Cryo Probe","ACQUISITION_DATE":"2020-03-30","DATA_FORMAT":"ft"},
+
+"NM":{"INSTRUMENT_NAME":"Bruker Neo 800 MHz","INSTRUMENT_TYPE":"FT-NMR","NMR_EXPERIMENT_TYPE":"1D-1H","SPECTROMETER_FREQUENCY":"800","NMR_PROBE":"1.7 mm TCI cryoprobe","NMR_SOLVENT":"CDCl3","NMR_TUBE_SIZE":"1.7 mm","SHIMMING_METHOD":"Automatic (“Topshim”)","PULSE_SEQUENCE":"zg","WATER_SUPPRESSION":"3758.64 @ 4.7 ppm","RECEIVER_GAIN":"65.1","TEMPERATURE":"6","NUMBER_OF_SCANS":"64","DUMMY_SCANS":"4","ACQUISITION_TIME":"1.31 sec","SPECTRAL_WIDTH":"20.2","NUM_DATA_POINTS_ACQUIRED":"65,536","LINE_BROADENING":"1.5","APODIZATION":"exponential","BASELINE_CORRECTION_METHOD":"Polynomial Automatic fit","CHEMICAL_SHIFT_REF_STD":"7.24","NMR_RESULTS_FILE":"ST002096_AN003424_Results.txt UNITS:Ranked Intensity"}
+
+}
+

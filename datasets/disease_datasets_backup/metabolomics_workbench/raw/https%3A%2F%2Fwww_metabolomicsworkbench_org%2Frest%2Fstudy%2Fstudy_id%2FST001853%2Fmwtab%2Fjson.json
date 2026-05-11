@@ -1,0 +1,1472 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST001853","ANALYSIS_ID":"AN003001","VERSION":"1","CREATED_ON":"June 29, 2021, 1:55 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Longitudinal Metabolomics of Human Plasma Reveals Robust Prognostic Markers of COVID-19 Disease Severity","PROJECT_SUMMARY":"There is an urgent need to identify which COVID-19 patients will develop life-threatening illness so that medical resources can be optimally allocated and rapid treatment can be administered early in the disease course, when clinical management is most effective. To aid in the prognostic classification of disease severity, we perform untargeted metabolomics on plasma from 339 patients, with samples collected at six longitudinal time points. Using the temporal metabolic profiles and machine learning, we build a predictive model of disease severity. We discover that a panel of metabolites measured at the time of study entry successfully determine disease severity. Through analysis of longitudinal samples, we confirm that the majority of these markers are directly related to disease progression and that their levels are restored to baseline upon disease recovery. Finally, we validate that these metabolites are also altered in a hamster model of COVID-19. Our results indicate that metabolic changes associated with COVID-19 severity can be effectively used to stratify patients and inform resource allocation during the pandemic.","INSTITUTE":"Washington University, St. Louis","DEPARTMENT":"Chemistry","LABORATORY":"Patti","LAST_NAME":"Patti","FIRST_NAME":"Gary","ADDRESS":"McMillen Chemistry Laboratory, Washington University 1 Brookings Dr @ Throop Drive, Rm 102, St. Louis, MO 63130-4899","EMAIL":"gjpattij@wustl.edu","PHONE":"314-935-3512"},
+
+"STUDY":{"STUDY_TITLE":"Longitudinal Metabolomics of Human Plasma Reveals Robust Prognostic Markers of COVID-19 Disease Severity","STUDY_SUMMARY":"There is an urgent need to identify which COVID-19 patients will develop life-threatening illness so that medical resources can be optimally allocated and rapid treatment can be administered early in the disease course, when clinical management is most effective. To aid in the prognostic classification of disease severity, we perform untargeted metabolomics on plasma from 339 patients, with samples collected at six longitudinal time points. Using the temporal metabolic profiles and machine learning, we build a predictive model of disease severity. We discover that a panel of metabolites measured at the time of study entry successfully determine disease severity. Through analysis of longitudinal samples, we confirm that the majority of these markers are directly related to disease progression and that their levels are restored to baseline upon disease recovery. Finally, we validate that these metabolites are also altered in a hamster model of COVID-19. Our results indicate that metabolic changes associated with COVID-19 severity can be effectively used to stratify patients and inform resource allocation during the pandemic.","INSTITUTE":"Washington University, St. Louis","DEPARTMENT":"Chemistry","LABORATORY":"Patti","LAST_NAME":"Patti","FIRST_NAME":"Gary","ADDRESS":"McMillen Chemistry Laboratory, Washington University 1 Brookings Dr @ Throop Drive, Rm 102, St. Louis, MO 63130-4899","EMAIL":"gjpattij@wustl.edu","NUM_GROUPS":"3","TOTAL_SUBJECTS":"56","NUM_FEMALES":"56","PHONE":"314-935-3512"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mammal","SUBJECT_SPECIES":"Mesocricetus auratus"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"P H-433",
+"Factors":{"Group":"Influenza","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-433_polar_pos.mzML,P H-433_polar_neg.mzML,P H-433_lipid_pos.mzML,P H-433_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-457",
+"Factors":{"Group":"Influenza","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-457_polar_pos.mzML,P H-457_polar_neg.mzML,P H-457_lipid_pos.mzML,P H-457_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-458",
+"Factors":{"Group":"Influenza","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-458_polar_pos.mzML,P H-458_polar_neg.mzML,P H-458_lipid_pos.mzML,P H-458_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-459",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-459_polar_pos.mzML,P H-459_polar_neg.mzML,P H-459_lipid_pos.mzML,P H-459_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-460",
+"Factors":{"Group":"Influenza","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-460_polar_pos.mzML,P H-460_polar_neg.mzML,P H-460_lipid_pos.mzML,P H-460_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-461",
+"Factors":{"Group":"Influenza","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-461_polar_pos.mzML,P H-461_polar_neg.mzML,P H-461_lipid_pos.mzML,P H-461_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-462",
+"Factors":{"Group":"Influenza","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-462_polar_pos.mzML,P H-462_polar_neg.mzML,P H-462_lipid_pos.mzML,P H-462_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-463",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-463_polar_pos.mzML,P H-463_polar_neg.mzML,P H-463_lipid_pos.mzML,P H-463_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-464",
+"Factors":{"Group":"Mock","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-464_polar_pos.mzML,P H-464_polar_neg.mzML,P H-464_lipid_pos.mzML,P H-464_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-466",
+"Factors":{"Group":"Influenza","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-466_polar_pos.mzML,P H-466_polar_neg.mzML,P H-466_lipid_pos.mzML,P H-466_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-467",
+"Factors":{"Group":"Influenza","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-467_polar_pos.mzML,P H-467_polar_neg.mzML,P H-467_lipid_pos.mzML,P H-467_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-468",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-468_polar_pos.mzML,P H-468_polar_neg.mzML,P H-468_lipid_pos.mzML,P H-468_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-469 -1",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-469 -1_polar_pos.mzML,P H-469 -1_polar_neg.mzML,P H-469 -1_lipid_pos.mzML,P H-469 -1_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-469 -2",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-469 -2 _polar_pos.mzML,P H-469 -2 _polar_neg.mzML,P H-469 -2 _lipid_pos.mzML,P H-469 -2 _lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-470",
+"Factors":{"Group":"Mock","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-470_polar_pos.mzML,P H-470_polar_neg.mzML,P H-470_lipid_pos.mzML,P H-470_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-471",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-471_polar_pos.mzML,P H-471_polar_neg.mzML,P H-471_lipid_pos.mzML,P H-471_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-472",
+"Factors":{"Group":"Mock","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-472_polar_pos.mzML,P H-472_polar_neg.mzML,P H-472_lipid_pos.mzML,P H-472_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-473",
+"Factors":{"Group":"Influenza","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-473_polar_pos.mzML,P H-473_polar_neg.mzML,P H-473_lipid_pos.mzML,P H-473_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-474",
+"Factors":{"Group":"Influenza","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-474_polar_pos.mzML,P H-474_polar_neg.mzML,P H-474_lipid_pos.mzML,P H-474_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-475",
+"Factors":{"Group":"Mock","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-475_polar_pos.mzML,P H-475_polar_neg.mzML,P H-475_lipid_pos.mzML,P H-475_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-476",
+"Factors":{"Group":"Mock","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-476_polar_pos.mzML,P H-476_polar_neg.mzML,P H-476_lipid_pos.mzML,P H-476_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-477",
+"Factors":{"Group":"Influenza","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-477_polar_pos.mzML,P H-477_polar_neg.mzML,P H-477_lipid_pos.mzML,P H-477_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-478",
+"Factors":{"Group":"Influenza","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-478_polar_pos.mzML,P H-478_polar_neg.mzML,P H-478_lipid_pos.mzML,P H-478_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-479",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-479_polar_pos.mzML,P H-479_polar_neg.mzML,P H-479_lipid_pos.mzML,P H-479_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-480",
+"Factors":{"Group":"Mock","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-480_polar_pos.mzML,P H-480_polar_neg.mzML,P H-480_lipid_pos.mzML,P H-480_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-481",
+"Factors":{"Group":"Mock","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-481_polar_pos.mzML,P H-481_polar_neg.mzML,P H-481_lipid_pos.mzML,P H-481_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-482",
+"Factors":{"Group":"Mock","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-482_polar_pos.mzML,P H-482_polar_neg.mzML,P H-482_lipid_pos.mzML,P H-482_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-483",
+"Factors":{"Group":"Influenza","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-483_polar_pos.mzML,P H-483_polar_neg.mzML,P H-483_lipid_pos.mzML,P H-483_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-484",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-484_polar_pos.mzML,P H-484_polar_neg.mzML,P H-484_lipid_pos.mzML,P H-484_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-485",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-485_polar_pos.mzML,P H-485_polar_neg.mzML,P H-485_lipid_pos.mzML,P H-485_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-486",
+"Factors":{"Group":"Influenza","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-486_polar_pos.mzML,P H-486_polar_neg.mzML,P H-486_lipid_pos.mzML,P H-486_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-487",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-487_polar_pos.mzML,P H-487_polar_neg.mzML,P H-487_lipid_pos.mzML,P H-487_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-488",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-488_polar_pos.mzML,P H-488_polar_neg.mzML,P H-488_lipid_pos.mzML,P H-488_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-489",
+"Factors":{"Group":"Mock","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-489_polar_pos.mzML,P H-489_polar_neg.mzML,P H-489_lipid_pos.mzML,P H-489_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-490",
+"Factors":{"Group":"Mock","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-490_polar_pos.mzML,P H-490_polar_neg.mzML,P H-490_lipid_pos.mzML,P H-490_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-491",
+"Factors":{"Group":"Influenza","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-491_polar_pos.mzML,P H-491_polar_neg.mzML,P H-491_lipid_pos.mzML,P H-491_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-492",
+"Factors":{"Group":"Influenza","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-492_polar_pos.mzML,P H-492_polar_neg.mzML,P H-492_lipid_pos.mzML,P H-492_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-495",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-495_polar_pos.mzML,P H-495_polar_neg.mzML,P H-495_lipid_pos.mzML,P H-495_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-496",
+"Factors":{"Group":"Influenza","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-496_polar_pos.mzML,P H-496_polar_neg.mzML,P H-496_lipid_pos.mzML,P H-496_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-497",
+"Factors":{"Group":"Influenza","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-497_polar_pos.mzML,P H-497_polar_neg.mzML,P H-497_lipid_pos.mzML,P H-497_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-498",
+"Factors":{"Group":"Influenza","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-498_polar_pos.mzML,P H-498_polar_neg.mzML,P H-498_lipid_pos.mzML,P H-498_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-499",
+"Factors":{"Group":"Influenza","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-499_polar_pos.mzML,P H-499_polar_neg.mzML,P H-499_lipid_pos.mzML,P H-499_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-501",
+"Factors":{"Group":"Mock","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-501_polar_pos.mzML,P H-501_polar_neg.mzML,P H-501_lipid_pos.mzML,P H-501_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-502",
+"Factors":{"Group":"Influenza","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-502_polar_pos.mzML,P H-502_polar_neg.mzML,P H-502_lipid_pos.mzML,P H-502_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-504",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-504_polar_pos.mzML,P H-504_polar_neg.mzML,P H-504_lipid_pos.mzML,P H-504_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-505",
+"Factors":{"Group":"Influenza","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-505_polar_pos.mzML,P H-505_polar_neg.mzML,P H-505_lipid_pos.mzML,P H-505_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-506",
+"Factors":{"Group":"Influenza","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-506_polar_pos.mzML,P H-506_polar_neg.mzML,P H-506_lipid_pos.mzML,P H-506_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-507",
+"Factors":{"Group":"Mock","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-507_polar_pos.mzML,P H-507_polar_neg.mzML,P H-507_lipid_pos.mzML,P H-507_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-509",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-509_polar_pos.mzML,P H-509_polar_neg.mzML,P H-509_lipid_pos.mzML,P H-509_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-510",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-510_polar_pos.mzML,P H-510_polar_neg.mzML,P H-510_lipid_pos.mzML,P H-510_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-511",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-511_polar_pos.mzML,P H-511_polar_neg.mzML,P H-511_lipid_pos.mzML,P H-511_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-512",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-512_polar_pos.mzML,P H-512_polar_neg.mzML,P H-512_lipid_pos.mzML,P H-512_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-513",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-513_polar_pos.mzML,P H-513_polar_neg.mzML,P H-513_lipid_pos.mzML,P H-513_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-514",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-514_polar_pos.mzML,P H-514_polar_neg.mzML,P H-514_lipid_pos.mzML,P H-514_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-515",
+"Factors":{"Group":"Influenza","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-515_polar_pos.mzML,P H-515_polar_neg.mzML,P H-515_lipid_pos.mzML,P H-515_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-516",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-516_polar_pos.mzML,P H-516_polar_neg.mzML,P H-516_lipid_pos.mzML,P H-516_lipid_neg.mzML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Outbred female LVG golden Syrian hamsters (6-8 weeks of age) were obtained from Charles River Laboratories (Kingston, NY). The hamsters were anesthetized by intraperitoneal injection of a mixture of ketamine and xylazine prior to intranasal inoculation with 0.1 mL of 1e5 plaque-forming units (PFU) of SARS-CoV-2 (WA-1) or H1N1 influenza A virus (A/California/04/2009). On day 2, 4, 6, and 14 after infection, 3-6 anesthetized hamsters per infection group were euthanized by exsanguination followed by intracardiac injection of veterinary euthanasia solution (SleepAway; Fort Dodge). Plasma samples were treated by exposure to germicidal UV-C light.","SAMPLE_TYPE":"Blood (plasma)"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"The hamsters were anesthetized by intraperitoneal injection of a mixture of ketamine and xylazine prior to intranasal inoculation with 0.1 mL of 1e5 plaque-forming units (PFU) of SARS-CoV-2 (WA-1) or H1N1 influenza A virus (A/California/04/2009)."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Hamster plasma samples were diluted 1:4 with methanol (v/v), vortexed for 30 seconds, and incubated at -20 C for 2 hours. Samples were centrifuged for 10 minutes at 13,500 x g at 4°C and supernatant was transferred to a new centrifuge tube, concentrated, and stored at -80 C until reconstitution. Hamster plasma was thawed on ice. A 50 µL aliquot was transferred onto the solid-phase-extraction (SPE)-system CAPTIVA-EMR Lipid 96-wellplate (Agilent Technologies) before addition of 250 µL of acetonitrile containing 1% formic acid (v/v) and 10 µM internal standard (consisting of uniformly 13C and 15N labeled amino acids from Cambridge Isotope Laboratories, Inc). The samples were mixed for 1 min at 360 rpm on an orbital shaker at room temperature prior to a 10 min incubation period at 4 C. Afterwards, 200 µL 80% acetonitrile in water (v/v) were added to the samples. The samples were mixed on an orbital shaker (360 rpm) for an additional 10 min at room temperature. The samples were then eluted into a 96-deepwell collection plate by centrifugation (10 min, 57 x g, 4 C followed by 2 min, 1000 x g, 4 C). Polar eluates were stored at -80 C until the day of LC/MS analysis. The SPE-plates were then washed twice with 500 µL 80% acetonitrile in water (v/v). Lipids still bound to the SPE-material were then released into a second elution plate, in two elution steps applying 2x 500 µL 1:1 methyl tert-butyl ether:methanol (v/v) onto the SPE cartridge and centrifuging for 2 min at 1000 g and 4 C. The combined eluates were dried under a stream of nitrogen (Biotage SPE Dry Evaporation System) at room temperature and reconstituted with 100 µL 1:1 2-propanol:methanol (v/v) prior to LC/MS analysis."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"An aliquot of 2 µL of polar metabolite extract was subjected to LC/MS analysis by using an Agilent 1290 Infinity II liquid-chromatography (LC) system coupled to an Agilent 6540 Quadrupole-Time-of-Flight (Q-TOF) mass spectrometer with a dual Agilent Jet Stream electrospray ionization source. Polar metabolites were separated on a SeQuant® ZIC®-pHILIC column (100 x 2.1 mm, 5 µm, polymer, Merck-Millipore) including a ZIC®-pHILIC guard column (2.1 mm x 20 mm, 5 µm). The column compartment temperature was maintained at 40 C and the flow rate was set to 250 µLmin-1. The mobile phases consisted of A: 95% water, 5% acetonitrile, 20 mM ammonium bicarbonate, 0.1% ammonium hydroxide solution (25% ammonia in water), 2.5 µM medronic acid, and B: 95% acetonitrile, 5% water, 2.5 µM medronic acid. The following linear gradient was applied: 0 to 1 min, 90% B; 12 min, 35% B; 12.5 to 14.5 min, 25% B; 15 min, 90% B followed by a re-equilibration phase of 4 min at 400 µLmin-1 and 2 min at 250 µLmin-1.","CHROMATOGRAPHY_TYPE":"HILIC","INSTRUMENT_NAME":"Agilent 1290 Infinity II","COLUMN_NAME":"SeQuant® ZIC®-pHILIC column (100 x 2.1 mm, 5 µm, polymer, Merck-Millipore) including a ZIC®-pHILIC guard column (2.1 mm x 20 mm, 5 µm)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Agilent 6540 QTOF","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"gas temperature 200 C, drying gas flow 10 Lmin-1, nebulizer pressure 44 psi, sheath gas temperature 300 C, sheath gas flow 12 Lmin-1, VCap 3000 V, nozzle voltage 2000 V, Fragmentor 100 V, Skimmer 65 V, Oct 1 RF Vpp 750 V, and m/z range 50-1700. Data were acquired under continuous reference mass correction at m/z 121.0509 and 922.0890 for positive ion mode and m/z 119.0363 and 966.0007 for negative ion mode. Polar metabolite identifications were supported by matching the retention time, accurate mass, and MS/MS fragmentation data to our in-house retention time and MS/MS library created from authentic reference standards (Mass Spectrometry Metabolite Library supplied by IROA Technologies, Millipore Sigma, St. Louis, MO, USA) and online MS/MS libraries (Human Metabolome Database (HMDB, https://hmdb.ca), Mass Bank of North America (MoNA, https://mona.fiehnlab.ucdavis.edu/), and mzCloud (https://mzcloud.org). Lipid iterative MS/MS data were annotated with the Agilent Lipid Annotator software. All data files were then analyzed in Skyline (Version 20.1.0.155) to obtain peak areas."},
+
+"MS_METABOLITE_DATA":{
+"Units":"Relative Intensity",
+
+"Data":[{"Metabolite":"1-Methyladenosine","P H-433":"129968","P H-457":"201495","P H-458":"201083","P H-459":"155339","P H-460":"390358","P H-461":"140509","P H-462":"419072","P H-463":"176878","P H-464":"238032","P H-466":"308269","P H-467":"163809","P H-468":"170782","P H-469 -1":"586683","P H-469 -2":"200759","P H-470":"214682","P H-471":"190591","P H-472":"422414","P H-473":"174060","P H-474":"207941","P H-475":"194851","P H-476":"240053","P H-477":"418939","P H-478":"238593","P H-479":"322142","P H-480":"508282","P H-481":"312534","P H-482":"242036","P H-483":"116349","P H-484":"265152","P H-485":"145763","P H-486":"439080","P H-487":"309240","P H-488":"371790","P H-489":"390501","P H-490":"220979","P H-491":"450745","P H-492":"386527","P H-495":"186233","P H-496":"124442","P H-497":"227018","P H-498":"225565","P H-499":"100035","P H-501":"177615","P H-502":"215001","P H-504":"220112","P H-505":"309960","P H-506":"497434","P H-507":"292544","P H-509":"327112","P H-510":"263290","P H-511":"213774","P H-512":"93612","P H-513":"179217","P H-514":"228939","P H-515":"352018","P H-516":"177092"}],
+
+"Metabolites":[{"metabolite_name":"1-Methyladenosine"}]
+}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST001853","ANALYSIS_ID":"AN003002","VERSION":"1","CREATED_ON":"June 29, 2021, 1:55 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Longitudinal Metabolomics of Human Plasma Reveals Robust Prognostic Markers of COVID-19 Disease Severity","PROJECT_SUMMARY":"There is an urgent need to identify which COVID-19 patients will develop life-threatening illness so that medical resources can be optimally allocated and rapid treatment can be administered early in the disease course, when clinical management is most effective. To aid in the prognostic classification of disease severity, we perform untargeted metabolomics on plasma from 339 patients, with samples collected at six longitudinal time points. Using the temporal metabolic profiles and machine learning, we build a predictive model of disease severity. We discover that a panel of metabolites measured at the time of study entry successfully determine disease severity. Through analysis of longitudinal samples, we confirm that the majority of these markers are directly related to disease progression and that their levels are restored to baseline upon disease recovery. Finally, we validate that these metabolites are also altered in a hamster model of COVID-19. Our results indicate that metabolic changes associated with COVID-19 severity can be effectively used to stratify patients and inform resource allocation during the pandemic.","INSTITUTE":"Washington University, St. Louis","DEPARTMENT":"Chemistry","LABORATORY":"Patti","LAST_NAME":"Patti","FIRST_NAME":"Gary","ADDRESS":"McMillen Chemistry Laboratory, Washington University 1 Brookings Dr @ Throop Drive, Rm 102, St. Louis, MO 63130-4899","EMAIL":"gjpattij@wustl.edu","PHONE":"314-935-3512"},
+
+"STUDY":{"STUDY_TITLE":"Longitudinal Metabolomics of Human Plasma Reveals Robust Prognostic Markers of COVID-19 Disease Severity","STUDY_SUMMARY":"There is an urgent need to identify which COVID-19 patients will develop life-threatening illness so that medical resources can be optimally allocated and rapid treatment can be administered early in the disease course, when clinical management is most effective. To aid in the prognostic classification of disease severity, we perform untargeted metabolomics on plasma from 339 patients, with samples collected at six longitudinal time points. Using the temporal metabolic profiles and machine learning, we build a predictive model of disease severity. We discover that a panel of metabolites measured at the time of study entry successfully determine disease severity. Through analysis of longitudinal samples, we confirm that the majority of these markers are directly related to disease progression and that their levels are restored to baseline upon disease recovery. Finally, we validate that these metabolites are also altered in a hamster model of COVID-19. Our results indicate that metabolic changes associated with COVID-19 severity can be effectively used to stratify patients and inform resource allocation during the pandemic.","INSTITUTE":"Washington University, St. Louis","DEPARTMENT":"Chemistry","LABORATORY":"Patti","LAST_NAME":"Patti","FIRST_NAME":"Gary","ADDRESS":"McMillen Chemistry Laboratory, Washington University 1 Brookings Dr @ Throop Drive, Rm 102, St. Louis, MO 63130-4899","EMAIL":"gjpattij@wustl.edu","NUM_GROUPS":"3","TOTAL_SUBJECTS":"56","NUM_FEMALES":"56","PHONE":"314-935-3512"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mammal","SUBJECT_SPECIES":"Mesocricetus auratus"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"P H-433",
+"Factors":{"Group":"Influenza","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-433_polar_pos.mzML,P H-433_polar_neg.mzML,P H-433_lipid_pos.mzML,P H-433_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-457",
+"Factors":{"Group":"Influenza","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-457_polar_pos.mzML,P H-457_polar_neg.mzML,P H-457_lipid_pos.mzML,P H-457_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-458",
+"Factors":{"Group":"Influenza","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-458_polar_pos.mzML,P H-458_polar_neg.mzML,P H-458_lipid_pos.mzML,P H-458_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-459",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-459_polar_pos.mzML,P H-459_polar_neg.mzML,P H-459_lipid_pos.mzML,P H-459_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-460",
+"Factors":{"Group":"Influenza","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-460_polar_pos.mzML,P H-460_polar_neg.mzML,P H-460_lipid_pos.mzML,P H-460_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-461",
+"Factors":{"Group":"Influenza","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-461_polar_pos.mzML,P H-461_polar_neg.mzML,P H-461_lipid_pos.mzML,P H-461_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-462",
+"Factors":{"Group":"Influenza","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-462_polar_pos.mzML,P H-462_polar_neg.mzML,P H-462_lipid_pos.mzML,P H-462_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-463",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-463_polar_pos.mzML,P H-463_polar_neg.mzML,P H-463_lipid_pos.mzML,P H-463_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-464",
+"Factors":{"Group":"Mock","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-464_polar_pos.mzML,P H-464_polar_neg.mzML,P H-464_lipid_pos.mzML,P H-464_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-466",
+"Factors":{"Group":"Influenza","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-466_polar_pos.mzML,P H-466_polar_neg.mzML,P H-466_lipid_pos.mzML,P H-466_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-467",
+"Factors":{"Group":"Influenza","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-467_polar_pos.mzML,P H-467_polar_neg.mzML,P H-467_lipid_pos.mzML,P H-467_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-468",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-468_polar_pos.mzML,P H-468_polar_neg.mzML,P H-468_lipid_pos.mzML,P H-468_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-469 -1",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-469 -1_polar_pos.mzML,P H-469 -1_polar_neg.mzML,P H-469 -1_lipid_pos.mzML,P H-469 -1_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-469 -2",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-469 -2 _polar_pos.mzML,P H-469 -2 _polar_neg.mzML,P H-469 -2 _lipid_pos.mzML,P H-469 -2 _lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-470",
+"Factors":{"Group":"Mock","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-470_polar_pos.mzML,P H-470_polar_neg.mzML,P H-470_lipid_pos.mzML,P H-470_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-471",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-471_polar_pos.mzML,P H-471_polar_neg.mzML,P H-471_lipid_pos.mzML,P H-471_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-472",
+"Factors":{"Group":"Mock","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-472_polar_pos.mzML,P H-472_polar_neg.mzML,P H-472_lipid_pos.mzML,P H-472_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-473",
+"Factors":{"Group":"Influenza","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-473_polar_pos.mzML,P H-473_polar_neg.mzML,P H-473_lipid_pos.mzML,P H-473_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-474",
+"Factors":{"Group":"Influenza","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-474_polar_pos.mzML,P H-474_polar_neg.mzML,P H-474_lipid_pos.mzML,P H-474_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-475",
+"Factors":{"Group":"Mock","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-475_polar_pos.mzML,P H-475_polar_neg.mzML,P H-475_lipid_pos.mzML,P H-475_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-476",
+"Factors":{"Group":"Mock","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-476_polar_pos.mzML,P H-476_polar_neg.mzML,P H-476_lipid_pos.mzML,P H-476_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-477",
+"Factors":{"Group":"Influenza","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-477_polar_pos.mzML,P H-477_polar_neg.mzML,P H-477_lipid_pos.mzML,P H-477_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-478",
+"Factors":{"Group":"Influenza","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-478_polar_pos.mzML,P H-478_polar_neg.mzML,P H-478_lipid_pos.mzML,P H-478_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-479",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-479_polar_pos.mzML,P H-479_polar_neg.mzML,P H-479_lipid_pos.mzML,P H-479_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-480",
+"Factors":{"Group":"Mock","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-480_polar_pos.mzML,P H-480_polar_neg.mzML,P H-480_lipid_pos.mzML,P H-480_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-481",
+"Factors":{"Group":"Mock","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-481_polar_pos.mzML,P H-481_polar_neg.mzML,P H-481_lipid_pos.mzML,P H-481_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-482",
+"Factors":{"Group":"Mock","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-482_polar_pos.mzML,P H-482_polar_neg.mzML,P H-482_lipid_pos.mzML,P H-482_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-483",
+"Factors":{"Group":"Influenza","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-483_polar_pos.mzML,P H-483_polar_neg.mzML,P H-483_lipid_pos.mzML,P H-483_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-484",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-484_polar_pos.mzML,P H-484_polar_neg.mzML,P H-484_lipid_pos.mzML,P H-484_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-485",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-485_polar_pos.mzML,P H-485_polar_neg.mzML,P H-485_lipid_pos.mzML,P H-485_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-486",
+"Factors":{"Group":"Influenza","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-486_polar_pos.mzML,P H-486_polar_neg.mzML,P H-486_lipid_pos.mzML,P H-486_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-487",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-487_polar_pos.mzML,P H-487_polar_neg.mzML,P H-487_lipid_pos.mzML,P H-487_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-488",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-488_polar_pos.mzML,P H-488_polar_neg.mzML,P H-488_lipid_pos.mzML,P H-488_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-489",
+"Factors":{"Group":"Mock","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-489_polar_pos.mzML,P H-489_polar_neg.mzML,P H-489_lipid_pos.mzML,P H-489_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-490",
+"Factors":{"Group":"Mock","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-490_polar_pos.mzML,P H-490_polar_neg.mzML,P H-490_lipid_pos.mzML,P H-490_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-491",
+"Factors":{"Group":"Influenza","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-491_polar_pos.mzML,P H-491_polar_neg.mzML,P H-491_lipid_pos.mzML,P H-491_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-492",
+"Factors":{"Group":"Influenza","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-492_polar_pos.mzML,P H-492_polar_neg.mzML,P H-492_lipid_pos.mzML,P H-492_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-495",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-495_polar_pos.mzML,P H-495_polar_neg.mzML,P H-495_lipid_pos.mzML,P H-495_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-496",
+"Factors":{"Group":"Influenza","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-496_polar_pos.mzML,P H-496_polar_neg.mzML,P H-496_lipid_pos.mzML,P H-496_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-497",
+"Factors":{"Group":"Influenza","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-497_polar_pos.mzML,P H-497_polar_neg.mzML,P H-497_lipid_pos.mzML,P H-497_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-498",
+"Factors":{"Group":"Influenza","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-498_polar_pos.mzML,P H-498_polar_neg.mzML,P H-498_lipid_pos.mzML,P H-498_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-499",
+"Factors":{"Group":"Influenza","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-499_polar_pos.mzML,P H-499_polar_neg.mzML,P H-499_lipid_pos.mzML,P H-499_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-501",
+"Factors":{"Group":"Mock","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-501_polar_pos.mzML,P H-501_polar_neg.mzML,P H-501_lipid_pos.mzML,P H-501_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-502",
+"Factors":{"Group":"Influenza","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-502_polar_pos.mzML,P H-502_polar_neg.mzML,P H-502_lipid_pos.mzML,P H-502_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-504",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-504_polar_pos.mzML,P H-504_polar_neg.mzML,P H-504_lipid_pos.mzML,P H-504_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-505",
+"Factors":{"Group":"Influenza","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-505_polar_pos.mzML,P H-505_polar_neg.mzML,P H-505_lipid_pos.mzML,P H-505_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-506",
+"Factors":{"Group":"Influenza","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-506_polar_pos.mzML,P H-506_polar_neg.mzML,P H-506_lipid_pos.mzML,P H-506_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-507",
+"Factors":{"Group":"Mock","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-507_polar_pos.mzML,P H-507_polar_neg.mzML,P H-507_lipid_pos.mzML,P H-507_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-509",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-509_polar_pos.mzML,P H-509_polar_neg.mzML,P H-509_lipid_pos.mzML,P H-509_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-510",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-510_polar_pos.mzML,P H-510_polar_neg.mzML,P H-510_lipid_pos.mzML,P H-510_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-511",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-511_polar_pos.mzML,P H-511_polar_neg.mzML,P H-511_lipid_pos.mzML,P H-511_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-512",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-512_polar_pos.mzML,P H-512_polar_neg.mzML,P H-512_lipid_pos.mzML,P H-512_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-513",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-513_polar_pos.mzML,P H-513_polar_neg.mzML,P H-513_lipid_pos.mzML,P H-513_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-514",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-514_polar_pos.mzML,P H-514_polar_neg.mzML,P H-514_lipid_pos.mzML,P H-514_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-515",
+"Factors":{"Group":"Influenza","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-515_polar_pos.mzML,P H-515_polar_neg.mzML,P H-515_lipid_pos.mzML,P H-515_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-516",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-516_polar_pos.mzML,P H-516_polar_neg.mzML,P H-516_lipid_pos.mzML,P H-516_lipid_neg.mzML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Outbred female LVG golden Syrian hamsters (6-8 weeks of age) were obtained from Charles River Laboratories (Kingston, NY). The hamsters were anesthetized by intraperitoneal injection of a mixture of ketamine and xylazine prior to intranasal inoculation with 0.1 mL of 1e5 plaque-forming units (PFU) of SARS-CoV-2 (WA-1) or H1N1 influenza A virus (A/California/04/2009). On day 2, 4, 6, and 14 after infection, 3-6 anesthetized hamsters per infection group were euthanized by exsanguination followed by intracardiac injection of veterinary euthanasia solution (SleepAway; Fort Dodge). Plasma samples were treated by exposure to germicidal UV-C light.","SAMPLE_TYPE":"Blood (plasma)"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"The hamsters were anesthetized by intraperitoneal injection of a mixture of ketamine and xylazine prior to intranasal inoculation with 0.1 mL of 1e5 plaque-forming units (PFU) of SARS-CoV-2 (WA-1) or H1N1 influenza A virus (A/California/04/2009)."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Hamster plasma samples were diluted 1:4 with methanol (v/v), vortexed for 30 seconds, and incubated at -20 C for 2 hours. Samples were centrifuged for 10 minutes at 13,500 x g at 4°C and supernatant was transferred to a new centrifuge tube, concentrated, and stored at -80 C until reconstitution. Hamster plasma was thawed on ice. A 50 µL aliquot was transferred onto the solid-phase-extraction (SPE)-system CAPTIVA-EMR Lipid 96-wellplate (Agilent Technologies) before addition of 250 µL of acetonitrile containing 1% formic acid (v/v) and 10 µM internal standard (consisting of uniformly 13C and 15N labeled amino acids from Cambridge Isotope Laboratories, Inc). The samples were mixed for 1 min at 360 rpm on an orbital shaker at room temperature prior to a 10 min incubation period at 4 C. Afterwards, 200 µL 80% acetonitrile in water (v/v) were added to the samples. The samples were mixed on an orbital shaker (360 rpm) for an additional 10 min at room temperature. The samples were then eluted into a 96-deepwell collection plate by centrifugation (10 min, 57 x g, 4 C followed by 2 min, 1000 x g, 4 C). Polar eluates were stored at -80 C until the day of LC/MS analysis. The SPE-plates were then washed twice with 500 µL 80% acetonitrile in water (v/v). Lipids still bound to the SPE-material were then released into a second elution plate, in two elution steps applying 2x 500 µL 1:1 methyl tert-butyl ether:methanol (v/v) onto the SPE cartridge and centrifuging for 2 min at 1000 g and 4 C. The combined eluates were dried under a stream of nitrogen (Biotage SPE Dry Evaporation System) at room temperature and reconstituted with 100 µL 1:1 2-propanol:methanol (v/v) prior to LC/MS analysis."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"An aliquot of 2 µL of polar metabolite extract was subjected to LC/MS analysis by using an Agilent 1290 Infinity II liquid-chromatography (LC) system coupled to an Agilent 6540 Quadrupole-Time-of-Flight (Q-TOF) mass spectrometer with a dual Agilent Jet Stream electrospray ionization source. Polar metabolites were separated on a SeQuant® ZIC®-pHILIC column (100 x 2.1 mm, 5 µm, polymer, Merck-Millipore) including a ZIC®-pHILIC guard column (2.1 mm x 20 mm, 5 µm). The column compartment temperature was maintained at 40 C and the flow rate was set to 250 µLmin-1. The mobile phases consisted of A: 95% water, 5% acetonitrile, 20 mM ammonium bicarbonate, 0.1% ammonium hydroxide solution (25% ammonia in water), 2.5 µM medronic acid, and B: 95% acetonitrile, 5% water, 2.5 µM medronic acid. The following linear gradient was applied: 0 to 1 min, 90% B; 12 min, 35% B; 12.5 to 14.5 min, 25% B; 15 min, 90% B followed by a re-equilibration phase of 4 min at 400 µLmin-1 and 2 min at 250 µLmin-1.","CHROMATOGRAPHY_TYPE":"HILIC","INSTRUMENT_NAME":"Agilent 1290 Infinity II","COLUMN_NAME":"SeQuant® ZIC®-pHILIC column (100 x 2.1 mm, 5 µm, polymer, Merck-Millipore) including a ZIC®-pHILIC guard column (2.1 mm x 20 mm, 5 µm)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Agilent 6540 QTOF","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"gas temperature 200 C, drying gas flow 10 Lmin-1, nebulizer pressure 44 psi, sheath gas temperature 300 C, sheath gas flow 12 Lmin-1, VCap 3000 V, nozzle voltage 2000 V, Fragmentor 100 V, Skimmer 65 V, Oct 1 RF Vpp 750 V, and m/z range 50-1700. Data were acquired under continuous reference mass correction at m/z 121.0509 and 922.0890 for positive ion mode and m/z 119.0363 and 966.0007 for negative ion mode. Polar metabolite identifications were supported by matching the retention time, accurate mass, and MS/MS fragmentation data to our in-house retention time and MS/MS library created from authentic reference standards (Mass Spectrometry Metabolite Library supplied by IROA Technologies, Millipore Sigma, St. Louis, MO, USA) and online MS/MS libraries (Human Metabolome Database (HMDB, https://hmdb.ca), Mass Bank of North America (MoNA, https://mona.fiehnlab.ucdavis.edu/), and mzCloud (https://mzcloud.org). Lipid iterative MS/MS data were annotated with the Agilent Lipid Annotator software. All data files were then analyzed in Skyline (Version 20.1.0.155) to obtain peak areas."},
+
+"MS_METABOLITE_DATA":{
+"Units":"Relative Intensity",
+
+"Data":[{"Metabolite":"Kynurenate","P H-433":"7847","P H-457":"5644","P H-458":"6149","P H-459":"4111","P H-460":"5202","P H-461":"4387","P H-462":"3507","P H-463":"6240","P H-464":"2883","P H-466":"3373","P H-467":"1876","P H-468":"4151","P H-469 -1":"4577","P H-469 -2":"3635","P H-470":"3042","P H-471":"4603","P H-472":"1813","P H-473":"4381","P H-474":"2359","P H-475":"1042","P H-476":"5736","P H-477":"3883","P H-478":"5379","P H-479":"2719","P H-480":"5121","P H-481":"5350","P H-482":"2853","P H-483":"3048","P H-484":"6147","P H-485":"3681","P H-486":"1822","P H-487":"2938","P H-488":"3763","P H-489":"4948","P H-490":"5686","P H-491":"4683","P H-492":"13170","P H-495":"3583","P H-496":"4966","P H-497":"3873","P H-498":"3683","P H-499":"5790","P H-501":"4059","P H-502":"9966","P H-504":"4923","P H-505":"18032","P H-506":"4135","P H-507":"3354","P H-509":"985","P H-510":"6914","P H-511":"8827","P H-512":"3368","P H-513":"6169","P H-514":"2727","P H-515":"4381","P H-516":"3838"},{"Metabolite":"L-Serine","P H-433":"10919","P H-457":"10529","P H-458":"11324","P H-459":"14306","P H-460":"10556","P H-461":"15640","P H-462":"127829","P H-463":"16647","P H-464":"11556","P H-466":"34426","P H-467":"9625","P H-468":"221841","P H-469 -1":"134268","P H-469 -2":"16787","P H-470":"8318","P H-471":"10903","P H-472":"16656","P H-473":"8934","P H-474":"201378","P H-475":"19059","P H-476":"39802","P H-477":"108634","P H-478":"178561","P H-479":"23273","P H-480":"79789","P H-481":"13978","P H-482":"11925","P H-483":"14747","P H-484":"11827","P H-485":"10075","P H-486":"96741","P H-487":"14515","P H-488":"15896","P H-489":"18540","P H-490":"14618","P H-491":"9056","P H-492":"141421","P H-495":"10253","P H-496":"12899","P H-497":"111522","P H-498":"11832","P H-499":"197382","P H-501":"11730","P H-502":"153336","P H-504":"13164","P H-505":"101536","P H-506":"125491","P H-507":"12190","P H-509":"184130","P H-510":"12234","P H-511":"13808","P H-512":"219381","P H-513":"188114","P H-514":"14925","P H-515":"10053","P H-516":"209251"}],
+
+"Metabolites":[{"metabolite_name":"Kynurenate"},{"metabolite_name":"L-Serine"}]
+}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST001853","ANALYSIS_ID":"AN003003","VERSION":"1","CREATED_ON":"June 29, 2021, 1:55 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Longitudinal Metabolomics of Human Plasma Reveals Robust Prognostic Markers of COVID-19 Disease Severity","PROJECT_SUMMARY":"There is an urgent need to identify which COVID-19 patients will develop life-threatening illness so that medical resources can be optimally allocated and rapid treatment can be administered early in the disease course, when clinical management is most effective. To aid in the prognostic classification of disease severity, we perform untargeted metabolomics on plasma from 339 patients, with samples collected at six longitudinal time points. Using the temporal metabolic profiles and machine learning, we build a predictive model of disease severity. We discover that a panel of metabolites measured at the time of study entry successfully determine disease severity. Through analysis of longitudinal samples, we confirm that the majority of these markers are directly related to disease progression and that their levels are restored to baseline upon disease recovery. Finally, we validate that these metabolites are also altered in a hamster model of COVID-19. Our results indicate that metabolic changes associated with COVID-19 severity can be effectively used to stratify patients and inform resource allocation during the pandemic.","INSTITUTE":"Washington University, St. Louis","DEPARTMENT":"Chemistry","LABORATORY":"Patti","LAST_NAME":"Patti","FIRST_NAME":"Gary","ADDRESS":"McMillen Chemistry Laboratory, Washington University 1 Brookings Dr @ Throop Drive, Rm 102, St. Louis, MO 63130-4899","EMAIL":"gjpattij@wustl.edu","PHONE":"314-935-3512"},
+
+"STUDY":{"STUDY_TITLE":"Longitudinal Metabolomics of Human Plasma Reveals Robust Prognostic Markers of COVID-19 Disease Severity","STUDY_SUMMARY":"There is an urgent need to identify which COVID-19 patients will develop life-threatening illness so that medical resources can be optimally allocated and rapid treatment can be administered early in the disease course, when clinical management is most effective. To aid in the prognostic classification of disease severity, we perform untargeted metabolomics on plasma from 339 patients, with samples collected at six longitudinal time points. Using the temporal metabolic profiles and machine learning, we build a predictive model of disease severity. We discover that a panel of metabolites measured at the time of study entry successfully determine disease severity. Through analysis of longitudinal samples, we confirm that the majority of these markers are directly related to disease progression and that their levels are restored to baseline upon disease recovery. Finally, we validate that these metabolites are also altered in a hamster model of COVID-19. Our results indicate that metabolic changes associated with COVID-19 severity can be effectively used to stratify patients and inform resource allocation during the pandemic.","INSTITUTE":"Washington University, St. Louis","DEPARTMENT":"Chemistry","LABORATORY":"Patti","LAST_NAME":"Patti","FIRST_NAME":"Gary","ADDRESS":"McMillen Chemistry Laboratory, Washington University 1 Brookings Dr @ Throop Drive, Rm 102, St. Louis, MO 63130-4899","EMAIL":"gjpattij@wustl.edu","NUM_GROUPS":"3","TOTAL_SUBJECTS":"56","NUM_FEMALES":"56","PHONE":"314-935-3512"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mammal","SUBJECT_SPECIES":"Mesocricetus auratus"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"P H-433",
+"Factors":{"Group":"Influenza","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-433_polar_pos.mzML,P H-433_polar_neg.mzML,P H-433_lipid_pos.mzML,P H-433_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-457",
+"Factors":{"Group":"Influenza","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-457_polar_pos.mzML,P H-457_polar_neg.mzML,P H-457_lipid_pos.mzML,P H-457_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-458",
+"Factors":{"Group":"Influenza","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-458_polar_pos.mzML,P H-458_polar_neg.mzML,P H-458_lipid_pos.mzML,P H-458_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-459",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-459_polar_pos.mzML,P H-459_polar_neg.mzML,P H-459_lipid_pos.mzML,P H-459_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-460",
+"Factors":{"Group":"Influenza","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-460_polar_pos.mzML,P H-460_polar_neg.mzML,P H-460_lipid_pos.mzML,P H-460_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-461",
+"Factors":{"Group":"Influenza","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-461_polar_pos.mzML,P H-461_polar_neg.mzML,P H-461_lipid_pos.mzML,P H-461_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-462",
+"Factors":{"Group":"Influenza","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-462_polar_pos.mzML,P H-462_polar_neg.mzML,P H-462_lipid_pos.mzML,P H-462_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-463",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-463_polar_pos.mzML,P H-463_polar_neg.mzML,P H-463_lipid_pos.mzML,P H-463_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-464",
+"Factors":{"Group":"Mock","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-464_polar_pos.mzML,P H-464_polar_neg.mzML,P H-464_lipid_pos.mzML,P H-464_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-466",
+"Factors":{"Group":"Influenza","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-466_polar_pos.mzML,P H-466_polar_neg.mzML,P H-466_lipid_pos.mzML,P H-466_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-467",
+"Factors":{"Group":"Influenza","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-467_polar_pos.mzML,P H-467_polar_neg.mzML,P H-467_lipid_pos.mzML,P H-467_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-468",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-468_polar_pos.mzML,P H-468_polar_neg.mzML,P H-468_lipid_pos.mzML,P H-468_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-469 -1",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-469 -1_polar_pos.mzML,P H-469 -1_polar_neg.mzML,P H-469 -1_lipid_pos.mzML,P H-469 -1_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-469 -2",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-469 -2 _polar_pos.mzML,P H-469 -2 _polar_neg.mzML,P H-469 -2 _lipid_pos.mzML,P H-469 -2 _lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-470",
+"Factors":{"Group":"Mock","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-470_polar_pos.mzML,P H-470_polar_neg.mzML,P H-470_lipid_pos.mzML,P H-470_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-471",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-471_polar_pos.mzML,P H-471_polar_neg.mzML,P H-471_lipid_pos.mzML,P H-471_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-472",
+"Factors":{"Group":"Mock","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-472_polar_pos.mzML,P H-472_polar_neg.mzML,P H-472_lipid_pos.mzML,P H-472_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-473",
+"Factors":{"Group":"Influenza","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-473_polar_pos.mzML,P H-473_polar_neg.mzML,P H-473_lipid_pos.mzML,P H-473_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-474",
+"Factors":{"Group":"Influenza","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-474_polar_pos.mzML,P H-474_polar_neg.mzML,P H-474_lipid_pos.mzML,P H-474_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-475",
+"Factors":{"Group":"Mock","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-475_polar_pos.mzML,P H-475_polar_neg.mzML,P H-475_lipid_pos.mzML,P H-475_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-476",
+"Factors":{"Group":"Mock","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-476_polar_pos.mzML,P H-476_polar_neg.mzML,P H-476_lipid_pos.mzML,P H-476_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-477",
+"Factors":{"Group":"Influenza","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-477_polar_pos.mzML,P H-477_polar_neg.mzML,P H-477_lipid_pos.mzML,P H-477_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-478",
+"Factors":{"Group":"Influenza","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-478_polar_pos.mzML,P H-478_polar_neg.mzML,P H-478_lipid_pos.mzML,P H-478_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-479",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-479_polar_pos.mzML,P H-479_polar_neg.mzML,P H-479_lipid_pos.mzML,P H-479_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-480",
+"Factors":{"Group":"Mock","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-480_polar_pos.mzML,P H-480_polar_neg.mzML,P H-480_lipid_pos.mzML,P H-480_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-481",
+"Factors":{"Group":"Mock","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-481_polar_pos.mzML,P H-481_polar_neg.mzML,P H-481_lipid_pos.mzML,P H-481_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-482",
+"Factors":{"Group":"Mock","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-482_polar_pos.mzML,P H-482_polar_neg.mzML,P H-482_lipid_pos.mzML,P H-482_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-483",
+"Factors":{"Group":"Influenza","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-483_polar_pos.mzML,P H-483_polar_neg.mzML,P H-483_lipid_pos.mzML,P H-483_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-484",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-484_polar_pos.mzML,P H-484_polar_neg.mzML,P H-484_lipid_pos.mzML,P H-484_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-485",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-485_polar_pos.mzML,P H-485_polar_neg.mzML,P H-485_lipid_pos.mzML,P H-485_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-486",
+"Factors":{"Group":"Influenza","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-486_polar_pos.mzML,P H-486_polar_neg.mzML,P H-486_lipid_pos.mzML,P H-486_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-487",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-487_polar_pos.mzML,P H-487_polar_neg.mzML,P H-487_lipid_pos.mzML,P H-487_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-488",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-488_polar_pos.mzML,P H-488_polar_neg.mzML,P H-488_lipid_pos.mzML,P H-488_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-489",
+"Factors":{"Group":"Mock","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-489_polar_pos.mzML,P H-489_polar_neg.mzML,P H-489_lipid_pos.mzML,P H-489_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-490",
+"Factors":{"Group":"Mock","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-490_polar_pos.mzML,P H-490_polar_neg.mzML,P H-490_lipid_pos.mzML,P H-490_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-491",
+"Factors":{"Group":"Influenza","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-491_polar_pos.mzML,P H-491_polar_neg.mzML,P H-491_lipid_pos.mzML,P H-491_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-492",
+"Factors":{"Group":"Influenza","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-492_polar_pos.mzML,P H-492_polar_neg.mzML,P H-492_lipid_pos.mzML,P H-492_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-495",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-495_polar_pos.mzML,P H-495_polar_neg.mzML,P H-495_lipid_pos.mzML,P H-495_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-496",
+"Factors":{"Group":"Influenza","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-496_polar_pos.mzML,P H-496_polar_neg.mzML,P H-496_lipid_pos.mzML,P H-496_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-497",
+"Factors":{"Group":"Influenza","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-497_polar_pos.mzML,P H-497_polar_neg.mzML,P H-497_lipid_pos.mzML,P H-497_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-498",
+"Factors":{"Group":"Influenza","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-498_polar_pos.mzML,P H-498_polar_neg.mzML,P H-498_lipid_pos.mzML,P H-498_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-499",
+"Factors":{"Group":"Influenza","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-499_polar_pos.mzML,P H-499_polar_neg.mzML,P H-499_lipid_pos.mzML,P H-499_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-501",
+"Factors":{"Group":"Mock","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-501_polar_pos.mzML,P H-501_polar_neg.mzML,P H-501_lipid_pos.mzML,P H-501_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-502",
+"Factors":{"Group":"Influenza","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-502_polar_pos.mzML,P H-502_polar_neg.mzML,P H-502_lipid_pos.mzML,P H-502_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-504",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-504_polar_pos.mzML,P H-504_polar_neg.mzML,P H-504_lipid_pos.mzML,P H-504_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-505",
+"Factors":{"Group":"Influenza","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-505_polar_pos.mzML,P H-505_polar_neg.mzML,P H-505_lipid_pos.mzML,P H-505_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-506",
+"Factors":{"Group":"Influenza","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-506_polar_pos.mzML,P H-506_polar_neg.mzML,P H-506_lipid_pos.mzML,P H-506_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-507",
+"Factors":{"Group":"Mock","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-507_polar_pos.mzML,P H-507_polar_neg.mzML,P H-507_lipid_pos.mzML,P H-507_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-509",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-509_polar_pos.mzML,P H-509_polar_neg.mzML,P H-509_lipid_pos.mzML,P H-509_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-510",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-510_polar_pos.mzML,P H-510_polar_neg.mzML,P H-510_lipid_pos.mzML,P H-510_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-511",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-511_polar_pos.mzML,P H-511_polar_neg.mzML,P H-511_lipid_pos.mzML,P H-511_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-512",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-512_polar_pos.mzML,P H-512_polar_neg.mzML,P H-512_lipid_pos.mzML,P H-512_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-513",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-513_polar_pos.mzML,P H-513_polar_neg.mzML,P H-513_lipid_pos.mzML,P H-513_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-514",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-514_polar_pos.mzML,P H-514_polar_neg.mzML,P H-514_lipid_pos.mzML,P H-514_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-515",
+"Factors":{"Group":"Influenza","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-515_polar_pos.mzML,P H-515_polar_neg.mzML,P H-515_lipid_pos.mzML,P H-515_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-516",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-516_polar_pos.mzML,P H-516_polar_neg.mzML,P H-516_lipid_pos.mzML,P H-516_lipid_neg.mzML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Outbred female LVG golden Syrian hamsters (6-8 weeks of age) were obtained from Charles River Laboratories (Kingston, NY). The hamsters were anesthetized by intraperitoneal injection of a mixture of ketamine and xylazine prior to intranasal inoculation with 0.1 mL of 1e5 plaque-forming units (PFU) of SARS-CoV-2 (WA-1) or H1N1 influenza A virus (A/California/04/2009). On day 2, 4, 6, and 14 after infection, 3-6 anesthetized hamsters per infection group were euthanized by exsanguination followed by intracardiac injection of veterinary euthanasia solution (SleepAway; Fort Dodge). Plasma samples were treated by exposure to germicidal UV-C light.","SAMPLE_TYPE":"Blood (plasma)"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"The hamsters were anesthetized by intraperitoneal injection of a mixture of ketamine and xylazine prior to intranasal inoculation with 0.1 mL of 1e5 plaque-forming units (PFU) of SARS-CoV-2 (WA-1) or H1N1 influenza A virus (A/California/04/2009)."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Hamster plasma samples were diluted 1:4 with methanol (v/v), vortexed for 30 seconds, and incubated at -20 C for 2 hours. Samples were centrifuged for 10 minutes at 13,500 x g at 4°C and supernatant was transferred to a new centrifuge tube, concentrated, and stored at -80 C until reconstitution. Hamster plasma was thawed on ice. A 50 µL aliquot was transferred onto the solid-phase-extraction (SPE)-system CAPTIVA-EMR Lipid 96-wellplate (Agilent Technologies) before addition of 250 µL of acetonitrile containing 1% formic acid (v/v) and 10 µM internal standard (consisting of uniformly 13C and 15N labeled amino acids from Cambridge Isotope Laboratories, Inc). The samples were mixed for 1 min at 360 rpm on an orbital shaker at room temperature prior to a 10 min incubation period at 4 C. Afterwards, 200 µL 80% acetonitrile in water (v/v) were added to the samples. The samples were mixed on an orbital shaker (360 rpm) for an additional 10 min at room temperature. The samples were then eluted into a 96-deepwell collection plate by centrifugation (10 min, 57 x g, 4 C followed by 2 min, 1000 x g, 4 C). Polar eluates were stored at -80 C until the day of LC/MS analysis. The SPE-plates were then washed twice with 500 µL 80% acetonitrile in water (v/v). Lipids still bound to the SPE-material were then released into a second elution plate, in two elution steps applying 2x 500 µL 1:1 methyl tert-butyl ether:methanol (v/v) onto the SPE cartridge and centrifuging for 2 min at 1000 g and 4 C. The combined eluates were dried under a stream of nitrogen (Biotage SPE Dry Evaporation System) at room temperature and reconstituted with 100 µL 1:1 2-propanol:methanol (v/v) prior to LC/MS analysis."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"An aliquot of 2 µL of lipid extract was subjected to LC/MS analysis by using an Agilent 1290 Infinity II LC-system coupled to an Agilent 6545 Q-TOF mass spectrometer with a dual Agilent Jet Stream electrospray ionization source. Lipids were separated on an Acquity UPLC® HSS T3 column (2.1 x 150 mm, 1.8 µm) including an Acquity UPLC® HSS T3 VanGuard Pre-Column (2.1 x 5mm, 1.8 µm) at a temperature of 60 C and a flow rate of 250 µLmin-1. The mobile phases consisted of A: 60% acetonitrile, 40% water, 0.1% formic acid, 10 mM ammonium formate, 2.5 µM medronic acid, and B: 90% 2-propanol, 10% acetonitrile, 0.1% formic acid, 10 mM ammonium formate (dissolved in 1 mL water). The following linear gradient was used: 0-2 min, 30% B; 17 min, 75% B; 20 min, 85%; 23-26 min, 100% B; 26, 30% B followed by a re-equilibration phase of 5 min.","CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Agilent 1290 Infinity II","COLUMN_NAME":"Acquity UPLC® HSS T3 column (2.1 x 150 mm, 1.8 µm) including an Acquity UPLC® HSS T3 VanGuard Pre-Column (2.1 x 5mm, 1.8 µm)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Agilent 6545 QTOF","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"gas temperature 250 C, drying gas flow 11 L*min-1, nebulizer pressure 35 psi, sheath gas temperature 300 C, sheath gas flow 12 Lmin-1, VCap 3000 V, nozzle voltage 500 V, Fragmentor 160 V, Skimmer 65 V, Oct 1 RF Vpp 750 V, and m/z range 50-1700. Data were acquired under continuous reference mass correction at m/z 121.0509 and 922.0890 in positive ion mode and m/z 119.0363 and 966.0007 in negative ion mode. Polar metabolite identifications were supported by matching the retention time, accurate mass, and MS/MS fragmentation data to our in-house retention time and MS/MS library created from authentic reference standards (Mass Spectrometry Metabolite Library supplied by IROA Technologies, Millipore Sigma, St. Louis, MO, USA) and online MS/MS libraries (Human Metabolome Database (HMDB, https://hmdb.ca), Mass Bank of North America (MoNA, https://mona.fiehnlab.ucdavis.edu/), and mzCloud (https://mzcloud.org). Lipid iterative MS/MS data were annotated with the Agilent Lipid Annotator software. All data files were then analyzed in Skyline (Version 20.1.0.155) to obtain peak areas."},
+
+"MS_METABOLITE_DATA":{
+"Units":"Relative Intensity",
+
+"Data":[{"Metabolite":"Cer_NS d18:1_16:0","P H-433":"254263","P H-457":"338849","P H-458":"148495","P H-459":"269975","P H-460":"358078","P H-461":"247441","P H-462":"182812","P H-463":"248128","P H-464":"276197","P H-466":"576899","P H-467":"275332","P H-468":"216990","P H-469 -1":"362849","P H-469 -2":"276684","P H-470":"229309","P H-471":"188073","P H-472":"209832","P H-473":"211748","P H-474":"237251","P H-475":"228607","P H-476":"390029","P H-477":"361735","P H-478":"347434","P H-479":"170321","P H-480":"341832","P H-481":"259747","P H-482":"238260","P H-483":"322755","P H-484":"286627","P H-485":"251894","P H-486":"399423","P H-487":"390744","P H-488":"197281","P H-489":"254991","P H-490":"257959","P H-491":"170617","P H-492":"415055","P H-495":"273645","P H-496":"260668","P H-497":"248765","P H-498":"207894","P H-499":"239111","P H-501":"294522","P H-502":"392768","P H-504":"358476","P H-505":"488211","P H-506":"266364","P H-507":"174129","P H-509":"316397","P H-510":"196582","P H-511":"210051","P H-512":"176058","P H-513":"408851","P H-514":"297508","P H-515":"250234","P H-516":"289705"},{"Metabolite":"LPC 18:2/0:0","P H-433":"578418240","P H-457":"911317248","P H-458":"801721728","P H-459":"1125390080","P H-460":"872803712","P H-461":"1137050624","P H-462":"1111922688","P H-463":"968802304","P H-464":"1119400704","P H-466":"1073702528","P H-467":"891318208","P H-468":"1090295168","P H-469 -1":"1134288000","P H-469 -2":"955946432","P H-470":"833977024","P H-471":"928133312","P H-472":"1078359808","P H-473":"970661184","P H-474":"1078633088","P H-475":"973532864","P H-476":"1175225344","P H-477":"1123546496","P H-478":"1120357376","P H-479":"971301184","P H-480":"1135108992","P H-481":"964439232","P H-482":"907638720","P H-483":"1114620416","P H-484":"996172480","P H-485":"1026803968","P H-486":"1098875776","P H-487":"542429504","P H-488":"832621184","P H-489":"1009140736","P H-490":"966559744","P H-491":"997369280","P H-492":"968036288","P H-495":"996107264","P H-496":"1152047744","P H-497":"1121969280","P H-498":"891428416","P H-499":"1130332032","P H-501":"921211264","P H-502":"937638976","P H-504":"951064384","P H-505":"988608256","P H-506":"1045766912","P H-507":"903860608","P H-509":"985089344","P H-510":"889221248","P H-511":"1013376256","P H-512":"1083412608","P H-513":"1015451968","P H-514":"725445312","P H-515":"917849920","P H-516":"1105954048"},{"Metabolite":"LPC 18:0/0:0","P H-433":"597503104","P H-457":"853489216","P H-458":"861625216","P H-459":"825121024","P H-460":"1034325632","P H-461":"882868032","P H-462":"1159614464","P H-463":"873599232","P H-464":"1089117056","P H-466":"880207744","P H-467":"763800896","P H-468":"934184448","P H-469 -1":"1165932416","P H-469 -2":"1031901504","P H-470":"858973248","P H-471":"830878016","P H-472":"1005041792","P H-473":"888512256","P H-474":"1148513408","P H-475":"1007942080","P H-476":"1152252672","P H-477":"1022445632","P H-478":"1160473600","P H-479":"802190656","P H-480":"995284864","P H-481":"1077072512","P H-482":"933992640","P H-483":"926503360","P H-484":"822235840","P H-485":"719038272","P H-486":"1111214848","P H-487":"898249664","P H-488":"893475968","P H-489":"855351744","P H-490":"891364288","P H-491":"959977664","P H-492":"919765952","P H-495":"831865600","P H-496":"889480512","P H-497":"986933760","P H-498":"893643584","P H-499":"990818944","P H-501":"872441088","P H-502":"992937280","P H-504":"905376960","P H-505":"1152856192","P H-506":"1100822272","P H-507":"955756032","P H-509":"1043870400","P H-510":"811032384","P H-511":"829679808","P H-512":"1052327552","P H-513":"915407744","P H-514":"745802560","P H-515":"828069120","P H-516":"1150666880"},{"Metabolite":"LPC 18:1/0:0","P H-433":"365801056","P H-457":"594430016","P H-458":"506042912","P H-459":"915069248","P H-460":"570706624","P H-461":"1028225152","P H-462":"982430016","P H-463":"687404864","P H-464":"958847808","P H-466":"793419520","P H-467":"701412672","P H-468":"867946816","P H-469 -1":"842502144","P H-469 -2":"607129408","P H-470":"486218464","P H-471":"497632800","P H-472":"877117056","P H-473":"751756160","P H-474":"660546432","P H-475":"640029056","P H-476":"1109343744","P H-477":"975792384","P H-478":"761865472","P H-479":"649821120","P H-480":"1031407872","P H-481":"677229824","P H-482":"617308096","P H-483":"936125376","P H-484":"770905984","P H-485":"749040448","P H-486":"1003933056","P H-487":"244921824","P H-488":"446340960","P H-489":"928684544","P H-490":"701693696","P H-491":"763589760","P H-492":"750518464","P H-495":"703308480","P H-496":"953737216","P H-497":"1063614272","P H-498":"644831744","P H-499":"974461760","P H-501":"581005696","P H-502":"747145536","P H-504":"698019904","P H-505":"730570048","P H-506":"836028800","P H-507":"624217920","P H-509":"569749824","P H-510":"574435712","P H-511":"704298304","P H-512":"634251200","P H-513":"708909312","P H-514":"331547136","P H-515":"683869248","P H-516":"872845440"},{"Metabolite":"LPC 20:4/0:0","P H-433":"140709952","P H-457":"248640704","P H-458":"286603040","P H-459":"325806976","P H-460":"236002336","P H-461":"314764224","P H-462":"382756480","P H-463":"271392896","P H-464":"313667744","P H-466":"291243072","P H-467":"254385888","P H-468":"330639168","P H-469 -1":"327076896","P H-469 -2":"361985472","P H-470":"197841888","P H-471":"287601856","P H-472":"331287232","P H-473":"305904416","P H-474":"406260064","P H-475":"333552672","P H-476":"413692384","P H-477":"344447872","P H-478":"338342016","P H-479":"238550272","P H-480":"373351744","P H-481":"262157872","P H-482":"323350592","P H-483":"303690752","P H-484":"271071616","P H-485":"267525312","P H-486":"382974432","P H-487":"318110368","P H-488":"241523056","P H-489":"276681280","P H-490":"266693920","P H-491":"295195264","P H-492":"300858016","P H-495":"296800544","P H-496":"327785984","P H-497":"394664864","P H-498":"292348800","P H-499":"377783904","P H-501":"265961840","P H-502":"311895104","P H-504":"279881024","P H-505":"369250144","P H-506":"342359808","P H-507":"300876736","P H-509":"261733056","P H-510":"246410304","P H-511":"263534496","P H-512":"366535232","P H-513":"270502432","P H-514":"181906480","P H-515":"272069984","P H-516":"328309312"},{"Metabolite":"LPC 0:0/16:0","P H-433":"219307536","P H-457":"435038784","P H-458":"372533472","P H-459":"495196640","P H-460":"425404672","P H-461":"557875072","P H-462":"534394624","P H-463":"483557920","P H-464":"563380416","P H-466":"522313568","P H-467":"427876800","P H-468":"516675168","P H-469 -1":"494085056","P H-469 -2":"409103744","P H-470":"376360960","P H-471":"376621920","P H-472":"584242880","P H-473":"453636096","P H-474":"489336448","P H-475":"473999488","P H-476":"629655616","P H-477":"507850560","P H-478":"541204352","P H-479":"439380608","P H-480":"573105536","P H-481":"484669568","P H-482":"454087648","P H-483":"552469824","P H-484":"410214720","P H-485":"391129920","P H-486":"510995232","P H-487":"374807456","P H-488":"335657216","P H-489":"542142272","P H-490":"469781632","P H-491":"465370208","P H-492":"454251648","P H-495":"453669024","P H-496":"559949376","P H-497":"518192896","P H-498":"443550720","P H-499":"516039040","P H-501":"459772480","P H-502":"450164256","P H-504":"453980768","P H-505":"477940928","P H-506":"499013664","P H-507":"426785376","P H-509":"438891680","P H-510":"352907584","P H-511":"406271264","P H-512":"419827360","P H-513":"447858656","P H-514":"263299040","P H-515":"418865088","P H-516":"460014592"},{"Metabolite":"LPC 16:0/0:0","P H-433":"827090432","P H-457":"1137591424","P H-458":"1047973760","P H-459":"1247890560","P H-460":"1117744640","P H-461":"1304097664","P H-462":"1268717184","P H-463":"1202875136","P H-464":"1307764608","P H-466":"1240885376","P H-467":"1147135104","P H-468":"1253974144","P H-469 -1":"1234143360","P H-469 -2":"1103850752","P H-470":"1049488704","P H-471":"1064127552","P H-472":"1302893312","P H-473":"1176926208","P H-474":"1201161344","P H-475":"1186788736","P H-476":"1395116032","P H-477":"1236240384","P H-478":"1256587008","P H-479":"1141635456","P H-480":"1298271232","P H-481":"1183319808","P H-482":"1162646912","P H-483":"1293089152","P H-484":"1109902592","P H-485":"1106019584","P H-486":"1242665856","P H-487":"1035554048","P H-488":"994320000","P H-489":"1277241216","P H-490":"1199760768","P H-491":"1206704384","P H-492":"1163626880","P H-495":"1169409664","P H-496":"1297134848","P H-497":"1257552768","P H-498":"1149563648","P H-499":"1268695808","P H-501":"1159248512","P H-502":"1164400768","P H-504":"1172723968","P H-505":"1192379776","P H-506":"1215525376","P H-507":"1145636864","P H-509":"1163040768","P H-510":"1044841856","P H-511":"1112999680","P H-512":"1128998272","P H-513":"1160771968","P H-514":"900866432","P H-515":"1138577280","P H-516":"1196272768"},{"Metabolite":"LPC 0:0/18:0","P H-433":"108745104","P H-457":"210460528","P H-458":"212340048","P H-459":"193363648","P H-460":"268271456","P H-461":"195124080","P H-462":"333212704","P H-463":"196742496","P H-464":"315035264","P H-466":"211993664","P H-467":"156548768","P H-468":"223495984","P H-469 -1":"370883008","P H-469 -2":"283255904","P H-470":"208670752","P H-471":"192034144","P H-472":"250545680","P H-473":"225308448","P H-474":"321951456","P H-475":"273433664","P H-476":"344960640","P H-477":"262132096","P H-478":"330205344","P H-479":"184720256","P H-480":"246685120","P H-481":"288809536","P H-482":"244201520","P H-483":"220802384","P H-484":"187274336","P H-485":"153483440","P H-486":"303990880","P H-487":"212041008","P H-488":"215053744","P H-489":"185762944","P H-490":"222180496","P H-491":"238936352","P H-492":"221394624","P H-495":"192481952","P H-496":"200455664","P H-497":"250094736","P H-498":"219302256","P H-499":"262658272","P H-501":"208366992","P H-502":"259114528","P H-504":"210193568","P H-505":"316033312","P H-506":"297157664","P H-507":"242866960","P H-509":"286687968","P H-510":"177483920","P H-511":"184679584","P H-512":"287274784","P H-513":"222458176","P H-514":"152495344","P H-515":"181722768","P H-516":"337654272"},{"Metabolite":"LPC 16:1/0:0","P H-433":"27396354","P H-457":"41870536","P H-458":"51146616","P H-459":"77802280","P H-460":"60472400","P H-461":"112645104","P H-462":"78151936","P H-463":"73628736","P H-464":"100996280","P H-466":"58163632","P H-467":"74588488","P H-468":"84575920","P H-469 -1":"72545968","P H-469 -2":"51257176","P H-470":"41421988","P H-471":"41245764","P H-472":"107410936","P H-473":"89705616","P H-474":"57752952","P H-475":"50229888","P H-476":"114424344","P H-477":"93813104","P H-478":"70303920","P H-479":"66000092","P H-480":"86961480","P H-481":"55799584","P H-482":"60811216","P H-483":"91285256","P H-484":"63447444","P H-485":"52171112","P H-486":"104701440","P H-487":"18788782","P H-488":"44723772","P H-489":"111905000","P H-490":"72761112","P H-491":"57059880","P H-492":"73007704","P H-495":"75464464","P H-496":"80043416","P H-497":"125985992","P H-498":"84402896","P H-499":"91863880","P H-501":"44015760","P H-502":"105191568","P H-504":"58076620","P H-505":"68063056","P H-506":"85087080","P H-507":"63180060","P H-509":"43738196","P H-510":"46841636","P H-511":"44855780","P H-512":"49855736","P H-513":"71635600","P H-514":"25178090","P H-515":"63869216","P H-516":"67937472"},{"Metabolite":"LPC 17:0/0:0","P H-433":"37923008","P H-457":"57661236","P H-458":"82023824","P H-459":"59030424","P H-460":"59974948","P H-461":"66944860","P H-462":"82088288","P H-463":"61873060","P H-464":"75325760","P H-466":"65435220","P H-467":"54995400","P H-468":"75400368","P H-469 -1":"83933136","P H-469 -2":"62922640","P H-470":"83990640","P H-471":"63786236","P H-472":"64702004","P H-473":"64945016","P H-474":"96703144","P H-475":"80136272","P H-476":"98360800","P H-477":"62089468","P H-478":"71987928","P H-479":"64344028","P H-480":"56963444","P H-481":"83341384","P H-482":"72369288","P H-483":"50863472","P H-484":"49183352","P H-485":"49516872","P H-486":"65848840","P H-487":"48336868","P H-488":"56178904","P H-489":"55904032","P H-490":"66991116","P H-491":"79050320","P H-492":"54066256","P H-495":"56447632","P H-496":"59203048","P H-497":"57636560","P H-498":"79178632","P H-499":"72519408","P H-501":"70858928","P H-502":"72382432","P H-504":"57167292","P H-505":"69703008","P H-506":"65594516","P H-507":"78097144","P H-509":"67686288","P H-510":"43737856","P H-511":"56559064","P H-512":"87424120","P H-513":"66101244","P H-514":"50081620","P H-515":"62519984","P H-516":"71047888"},{"Metabolite":"LPC 20:3/0:0","P H-433":"19776628","P H-457":"41586752","P H-458":"35789336","P H-459":"68395352","P H-460":"39659668","P H-461":"66798436","P H-462":"84017416","P H-463":"39377500","P H-464":"69026312","P H-466":"51141624","P H-467":"45761668","P H-468":"58814888","P H-469 -1":"73627744","P H-469 -2":"62493516","P H-470":"23016058","P H-471":"41055424","P H-472":"75557752","P H-473":"55831788","P H-474":"76664056","P H-475":"58936940","P H-476":"95989096","P H-477":"74383768","P H-478":"70305728","P H-479":"41842416","P H-480":"90888032","P H-481":"36185340","P H-482":"55476344","P H-483":"67189296","P H-484":"49893932","P H-485":"54010964","P H-486":"90770232","P H-487":"16573480","P H-488":"29972712","P H-489":"54508400","P H-490":"44683704","P H-491":"56673728","P H-492":"57395512","P H-495":"52022512","P H-496":"76696720","P H-497":"100295520","P H-498":"44539328","P H-499":"89075592","P H-501":"39799324","P H-502":"54716072","P H-504":"46203580","P H-505":"74041792","P H-506":"73194240","P H-507":"47647796","P H-509":"43561752","P H-510":"41399712","P H-511":"48646452","P H-512":"60870604","P H-513":"46891416","P H-514":"19350550","P H-515":"49947804","P H-516":"65643108"},{"Metabolite":"LPC 20:2/0:0","P H-433":"13742236","P H-457":"33540566","P H-458":"20096488","P H-459":"46496928","P H-460":"26868282","P H-461":"43210860","P H-462":"55161452","P H-463":"25611224","P H-464":"47096536","P H-466":"35365988","P H-467":"33320736","P H-468":"34055400","P H-469 -1":"48631724","P H-469 -2":"30925114","P H-470":"19265148","P H-471":"21829172","P H-472":"41972304","P H-473":"30979396","P H-474":"39177740","P H-475":"32503762","P H-476":"61522188","P H-477":"46327412","P H-478":"38290092","P H-479":"25815582","P H-480":"58157372","P H-481":"25926238","P H-482":"30966386","P H-483":"43172100","P H-484":"29193346","P H-485":"34776276","P H-486":"57702484","P H-487":"6126602","P H-488":"19054980","P H-489":"35148760","P H-490":"27952070","P H-491":"37021688","P H-492":"33905592","P H-495":"27880664","P H-496":"50947612","P H-497":"62817492","P H-498":"25999404","P H-499":"57331048","P H-501":"29836380","P H-502":"33585272","P H-504":"22601204","P H-505":"46874912","P H-506":"45621520","P H-507":"30120472","P H-509":"26667098","P H-510":"20447414","P H-511":"31444508","P H-512":"32775092","P H-513":"28753754","P H-514":"12212919","P H-515":"30929044","P H-516":"43481244"},{"Metabolite":"LPC 14:0/0:0","P H-433":"11363385","P H-457":"19903580","P H-458":"14398058","P H-459":"22687516","P H-460":"19154584","P H-461":"28388220","P H-462":"36174428","P H-463":"15020375","P H-464":"27693670","P H-466":"24074622","P H-467":"22071994","P H-468":"20122946","P H-469 -1":"20772752","P H-469 -2":"14474736","P H-470":"14225460","P H-471":"13106789","P H-472":"35842236","P H-473":"21653150","P H-474":"26081956","P H-475":"22259858","P H-476":"38670716","P H-477":"28462468","P H-478":"26761686","P H-479":"19797720","P H-480":"36393192","P H-481":"22452422","P H-482":"21092918","P H-483":"26199334","P H-484":"18889862","P H-485":"14505290","P H-486":"28595674","P H-487":"4549388","P H-488":"9496055","P H-489":"30386588","P H-490":"21625898","P H-491":"25331254","P H-492":"18322346","P H-495":"21483008","P H-496":"28355932","P H-497":"32003814","P H-498":"22742158","P H-499":"28467758","P H-501":"17512860","P H-502":"25406554","P H-504":"15875677","P H-505":"21314270","P H-506":"24486806","P H-507":"25817214","P H-509":"10931109","P H-510":"13778306","P H-511":"14636942","P H-512":"15549986","P H-513":"16204788","P H-514":"7994703","P H-515":"23010886","P H-516":"19880106"},{"Metabolite":"PC 38:6","P H-433":"17771774","P H-457":"16678404","P H-458":"19271692","P H-459":"22359820","P H-460":"12673147","P H-461":"28281322","P H-462":"24418696","P H-463":"16145294","P H-464":"22826034","P H-466":"18118424","P H-467":"22197302","P H-468":"22045346","P H-469 -1":"4956395","P H-469 -2":"11414523","P H-470":"11983366","P H-471":"10678878","P H-472":"16974996","P H-473":"21736670","P H-474":"10742377","P H-475":"15001309","P H-476":"31553548","P H-477":"24432890","P H-478":"16657365","P H-479":"8345140","P H-480":"19546340","P H-481":"21421886","P H-482":"19955752","P H-483":"20209862","P H-484":"17509756","P H-485":"17860196","P H-486":"30491456","P H-487":"7069394","P H-488":"8522772","P H-489":"18785942","P H-490":"21401044","P H-491":"21432112","P H-492":"15110967","P H-495":"17516290","P H-496":"21079398","P H-497":"28474170","P H-498":"19394438","P H-499":"28895178","P H-501":"14903794","P H-502":"24411258","P H-504":"18072002","P H-505":"21398756","P H-506":"18514580","P H-507":"19339788","P H-509":"6252755","P H-510":"10159738","P H-511":"14642579","P H-512":"19102178","P H-513":"19335750","P H-514":"10062041","P H-515":"16401026","P H-516":"25492798"},{"Metabolite":"PC 18:2_22:6","P H-433":"13419641","P H-457":"14080592","P H-458":"24320842","P H-459":"18721814","P H-460":"15380894","P H-461":"18931786","P H-462":"26493088","P H-463":"23084176","P H-464":"23511922","P H-466":"14644991","P H-467":"14639470","P H-468":"23784212","P H-469 -1":"39053684","P H-469 -2":"16873176","P H-470":"16594439","P H-471":"16546222","P H-472":"16220788","P H-473":"23116774","P H-474":"23593226","P H-475":"19786370","P H-476":"25792008","P H-477":"19912450","P H-478":"20373964","P H-479":"20259102","P H-480":"19916084","P H-481":"29222254","P H-482":"25140594","P H-483":"12886388","P H-484":"18953000","P H-485":"15712073","P H-486":"28802012","P H-487":"8970259","P H-488":"10955366","P H-489":"16159997","P H-490":"18159644","P H-491":"18576402","P H-492":"16971742","P H-495":"21942254","P H-496":"15750219","P H-497":"28860044","P H-498":"21296476","P H-499":"25905614","P H-501":"15256595","P H-502":"23679374","P H-504":"22249696","P H-505":"27607222","P H-506":"27100870","P H-507":"22679172","P H-509":"17830408","P H-510":"19295924","P H-511":"15478288","P H-512":"28042352","P H-513":"22840594","P H-514":"11439129","P H-515":"14883133","P H-516":"32390620"}],
+
+"Metabolites":[{"metabolite_name":"Cer_NS d18:1_16:0"},{"metabolite_name":"LPC 18:2/0:0"},{"metabolite_name":"LPC 18:0/0:0"},{"metabolite_name":"LPC 18:1/0:0"},{"metabolite_name":"LPC 20:4/0:0"},{"metabolite_name":"LPC 0:0/16:0"},{"metabolite_name":"LPC 16:0/0:0"},{"metabolite_name":"LPC 0:0/18:0"},{"metabolite_name":"LPC 16:1/0:0"},{"metabolite_name":"LPC 17:0/0:0"},{"metabolite_name":"LPC 20:3/0:0"},{"metabolite_name":"LPC 20:2/0:0"},{"metabolite_name":"LPC 14:0/0:0"},{"metabolite_name":"PC 38:6"},{"metabolite_name":"PC 18:2_22:6"}]
+}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST001853","ANALYSIS_ID":"AN003004","VERSION":"1","CREATED_ON":"June 29, 2021, 1:55 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Longitudinal Metabolomics of Human Plasma Reveals Robust Prognostic Markers of COVID-19 Disease Severity","PROJECT_SUMMARY":"There is an urgent need to identify which COVID-19 patients will develop life-threatening illness so that medical resources can be optimally allocated and rapid treatment can be administered early in the disease course, when clinical management is most effective. To aid in the prognostic classification of disease severity, we perform untargeted metabolomics on plasma from 339 patients, with samples collected at six longitudinal time points. Using the temporal metabolic profiles and machine learning, we build a predictive model of disease severity. We discover that a panel of metabolites measured at the time of study entry successfully determine disease severity. Through analysis of longitudinal samples, we confirm that the majority of these markers are directly related to disease progression and that their levels are restored to baseline upon disease recovery. Finally, we validate that these metabolites are also altered in a hamster model of COVID-19. Our results indicate that metabolic changes associated with COVID-19 severity can be effectively used to stratify patients and inform resource allocation during the pandemic.","INSTITUTE":"Washington University, St. Louis","DEPARTMENT":"Chemistry","LABORATORY":"Patti","LAST_NAME":"Patti","FIRST_NAME":"Gary","ADDRESS":"McMillen Chemistry Laboratory, Washington University 1 Brookings Dr @ Throop Drive, Rm 102, St. Louis, MO 63130-4899","EMAIL":"gjpattij@wustl.edu","PHONE":"314-935-3512"},
+
+"STUDY":{"STUDY_TITLE":"Longitudinal Metabolomics of Human Plasma Reveals Robust Prognostic Markers of COVID-19 Disease Severity","STUDY_SUMMARY":"There is an urgent need to identify which COVID-19 patients will develop life-threatening illness so that medical resources can be optimally allocated and rapid treatment can be administered early in the disease course, when clinical management is most effective. To aid in the prognostic classification of disease severity, we perform untargeted metabolomics on plasma from 339 patients, with samples collected at six longitudinal time points. Using the temporal metabolic profiles and machine learning, we build a predictive model of disease severity. We discover that a panel of metabolites measured at the time of study entry successfully determine disease severity. Through analysis of longitudinal samples, we confirm that the majority of these markers are directly related to disease progression and that their levels are restored to baseline upon disease recovery. Finally, we validate that these metabolites are also altered in a hamster model of COVID-19. Our results indicate that metabolic changes associated with COVID-19 severity can be effectively used to stratify patients and inform resource allocation during the pandemic.","INSTITUTE":"Washington University, St. Louis","DEPARTMENT":"Chemistry","LABORATORY":"Patti","LAST_NAME":"Patti","FIRST_NAME":"Gary","ADDRESS":"McMillen Chemistry Laboratory, Washington University 1 Brookings Dr @ Throop Drive, Rm 102, St. Louis, MO 63130-4899","EMAIL":"gjpattij@wustl.edu","NUM_GROUPS":"3","TOTAL_SUBJECTS":"56","NUM_FEMALES":"56","PHONE":"314-935-3512"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mammal","SUBJECT_SPECIES":"Mesocricetus auratus"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"P H-433",
+"Factors":{"Group":"Influenza","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-433_polar_pos.mzML,P H-433_polar_neg.mzML,P H-433_lipid_pos.mzML,P H-433_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-457",
+"Factors":{"Group":"Influenza","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-457_polar_pos.mzML,P H-457_polar_neg.mzML,P H-457_lipid_pos.mzML,P H-457_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-458",
+"Factors":{"Group":"Influenza","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-458_polar_pos.mzML,P H-458_polar_neg.mzML,P H-458_lipid_pos.mzML,P H-458_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-459",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-459_polar_pos.mzML,P H-459_polar_neg.mzML,P H-459_lipid_pos.mzML,P H-459_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-460",
+"Factors":{"Group":"Influenza","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-460_polar_pos.mzML,P H-460_polar_neg.mzML,P H-460_lipid_pos.mzML,P H-460_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-461",
+"Factors":{"Group":"Influenza","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-461_polar_pos.mzML,P H-461_polar_neg.mzML,P H-461_lipid_pos.mzML,P H-461_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-462",
+"Factors":{"Group":"Influenza","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-462_polar_pos.mzML,P H-462_polar_neg.mzML,P H-462_lipid_pos.mzML,P H-462_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-463",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-463_polar_pos.mzML,P H-463_polar_neg.mzML,P H-463_lipid_pos.mzML,P H-463_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-464",
+"Factors":{"Group":"Mock","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-464_polar_pos.mzML,P H-464_polar_neg.mzML,P H-464_lipid_pos.mzML,P H-464_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-466",
+"Factors":{"Group":"Influenza","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-466_polar_pos.mzML,P H-466_polar_neg.mzML,P H-466_lipid_pos.mzML,P H-466_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-467",
+"Factors":{"Group":"Influenza","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-467_polar_pos.mzML,P H-467_polar_neg.mzML,P H-467_lipid_pos.mzML,P H-467_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-468",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-468_polar_pos.mzML,P H-468_polar_neg.mzML,P H-468_lipid_pos.mzML,P H-468_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-469 -1",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-469 -1_polar_pos.mzML,P H-469 -1_polar_neg.mzML,P H-469 -1_lipid_pos.mzML,P H-469 -1_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-469 -2",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-469 -2 _polar_pos.mzML,P H-469 -2 _polar_neg.mzML,P H-469 -2 _lipid_pos.mzML,P H-469 -2 _lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-470",
+"Factors":{"Group":"Mock","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-470_polar_pos.mzML,P H-470_polar_neg.mzML,P H-470_lipid_pos.mzML,P H-470_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-471",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-471_polar_pos.mzML,P H-471_polar_neg.mzML,P H-471_lipid_pos.mzML,P H-471_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-472",
+"Factors":{"Group":"Mock","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-472_polar_pos.mzML,P H-472_polar_neg.mzML,P H-472_lipid_pos.mzML,P H-472_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-473",
+"Factors":{"Group":"Influenza","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-473_polar_pos.mzML,P H-473_polar_neg.mzML,P H-473_lipid_pos.mzML,P H-473_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-474",
+"Factors":{"Group":"Influenza","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-474_polar_pos.mzML,P H-474_polar_neg.mzML,P H-474_lipid_pos.mzML,P H-474_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-475",
+"Factors":{"Group":"Mock","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-475_polar_pos.mzML,P H-475_polar_neg.mzML,P H-475_lipid_pos.mzML,P H-475_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-476",
+"Factors":{"Group":"Mock","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-476_polar_pos.mzML,P H-476_polar_neg.mzML,P H-476_lipid_pos.mzML,P H-476_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-477",
+"Factors":{"Group":"Influenza","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-477_polar_pos.mzML,P H-477_polar_neg.mzML,P H-477_lipid_pos.mzML,P H-477_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-478",
+"Factors":{"Group":"Influenza","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-478_polar_pos.mzML,P H-478_polar_neg.mzML,P H-478_lipid_pos.mzML,P H-478_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-479",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-479_polar_pos.mzML,P H-479_polar_neg.mzML,P H-479_lipid_pos.mzML,P H-479_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-480",
+"Factors":{"Group":"Mock","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-480_polar_pos.mzML,P H-480_polar_neg.mzML,P H-480_lipid_pos.mzML,P H-480_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-481",
+"Factors":{"Group":"Mock","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-481_polar_pos.mzML,P H-481_polar_neg.mzML,P H-481_lipid_pos.mzML,P H-481_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-482",
+"Factors":{"Group":"Mock","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-482_polar_pos.mzML,P H-482_polar_neg.mzML,P H-482_lipid_pos.mzML,P H-482_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-483",
+"Factors":{"Group":"Influenza","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-483_polar_pos.mzML,P H-483_polar_neg.mzML,P H-483_lipid_pos.mzML,P H-483_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-484",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-484_polar_pos.mzML,P H-484_polar_neg.mzML,P H-484_lipid_pos.mzML,P H-484_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-485",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-485_polar_pos.mzML,P H-485_polar_neg.mzML,P H-485_lipid_pos.mzML,P H-485_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-486",
+"Factors":{"Group":"Influenza","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-486_polar_pos.mzML,P H-486_polar_neg.mzML,P H-486_lipid_pos.mzML,P H-486_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-487",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-487_polar_pos.mzML,P H-487_polar_neg.mzML,P H-487_lipid_pos.mzML,P H-487_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-488",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-488_polar_pos.mzML,P H-488_polar_neg.mzML,P H-488_lipid_pos.mzML,P H-488_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-489",
+"Factors":{"Group":"Mock","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-489_polar_pos.mzML,P H-489_polar_neg.mzML,P H-489_lipid_pos.mzML,P H-489_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-490",
+"Factors":{"Group":"Mock","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-490_polar_pos.mzML,P H-490_polar_neg.mzML,P H-490_lipid_pos.mzML,P H-490_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-491",
+"Factors":{"Group":"Influenza","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-491_polar_pos.mzML,P H-491_polar_neg.mzML,P H-491_lipid_pos.mzML,P H-491_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-492",
+"Factors":{"Group":"Influenza","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-492_polar_pos.mzML,P H-492_polar_neg.mzML,P H-492_lipid_pos.mzML,P H-492_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-495",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-495_polar_pos.mzML,P H-495_polar_neg.mzML,P H-495_lipid_pos.mzML,P H-495_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-496",
+"Factors":{"Group":"Influenza","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-496_polar_pos.mzML,P H-496_polar_neg.mzML,P H-496_lipid_pos.mzML,P H-496_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-497",
+"Factors":{"Group":"Influenza","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-497_polar_pos.mzML,P H-497_polar_neg.mzML,P H-497_lipid_pos.mzML,P H-497_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-498",
+"Factors":{"Group":"Influenza","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-498_polar_pos.mzML,P H-498_polar_neg.mzML,P H-498_lipid_pos.mzML,P H-498_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-499",
+"Factors":{"Group":"Influenza","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-499_polar_pos.mzML,P H-499_polar_neg.mzML,P H-499_lipid_pos.mzML,P H-499_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-501",
+"Factors":{"Group":"Mock","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-501_polar_pos.mzML,P H-501_polar_neg.mzML,P H-501_lipid_pos.mzML,P H-501_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-502",
+"Factors":{"Group":"Influenza","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-502_polar_pos.mzML,P H-502_polar_neg.mzML,P H-502_lipid_pos.mzML,P H-502_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-504",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-504_polar_pos.mzML,P H-504_polar_neg.mzML,P H-504_lipid_pos.mzML,P H-504_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-505",
+"Factors":{"Group":"Influenza","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-505_polar_pos.mzML,P H-505_polar_neg.mzML,P H-505_lipid_pos.mzML,P H-505_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-506",
+"Factors":{"Group":"Influenza","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-506_polar_pos.mzML,P H-506_polar_neg.mzML,P H-506_lipid_pos.mzML,P H-506_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-507",
+"Factors":{"Group":"Mock","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-507_polar_pos.mzML,P H-507_polar_neg.mzML,P H-507_lipid_pos.mzML,P H-507_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-509",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-509_polar_pos.mzML,P H-509_polar_neg.mzML,P H-509_lipid_pos.mzML,P H-509_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-510",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-510_polar_pos.mzML,P H-510_polar_neg.mzML,P H-510_lipid_pos.mzML,P H-510_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-511",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"14"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-511_polar_pos.mzML,P H-511_polar_neg.mzML,P H-511_lipid_pos.mzML,P H-511_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-512",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-512_polar_pos.mzML,P H-512_polar_neg.mzML,P H-512_lipid_pos.mzML,P H-512_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-513",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-513_polar_pos.mzML,P H-513_polar_neg.mzML,P H-513_lipid_pos.mzML,P H-513_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-514",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"4"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-514_polar_pos.mzML,P H-514_polar_neg.mzML,P H-514_lipid_pos.mzML,P H-514_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-515",
+"Factors":{"Group":"Influenza","Day post infection":"6"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-515_polar_pos.mzML,P H-515_polar_neg.mzML,P H-515_lipid_pos.mzML,P H-515_lipid_neg.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P H-516",
+"Factors":{"Group":"SARS-CoV-2","Day post infection":"2"},
+"Additional sample data":{"RAW_FILE_NAME":"P H-516_polar_pos.mzML,P H-516_polar_neg.mzML,P H-516_lipid_pos.mzML,P H-516_lipid_neg.mzML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Outbred female LVG golden Syrian hamsters (6-8 weeks of age) were obtained from Charles River Laboratories (Kingston, NY). The hamsters were anesthetized by intraperitoneal injection of a mixture of ketamine and xylazine prior to intranasal inoculation with 0.1 mL of 1e5 plaque-forming units (PFU) of SARS-CoV-2 (WA-1) or H1N1 influenza A virus (A/California/04/2009). On day 2, 4, 6, and 14 after infection, 3-6 anesthetized hamsters per infection group were euthanized by exsanguination followed by intracardiac injection of veterinary euthanasia solution (SleepAway; Fort Dodge). Plasma samples were treated by exposure to germicidal UV-C light.","SAMPLE_TYPE":"Blood (plasma)"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"The hamsters were anesthetized by intraperitoneal injection of a mixture of ketamine and xylazine prior to intranasal inoculation with 0.1 mL of 1e5 plaque-forming units (PFU) of SARS-CoV-2 (WA-1) or H1N1 influenza A virus (A/California/04/2009)."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Hamster plasma samples were diluted 1:4 with methanol (v/v), vortexed for 30 seconds, and incubated at -20 C for 2 hours. Samples were centrifuged for 10 minutes at 13,500 x g at 4°C and supernatant was transferred to a new centrifuge tube, concentrated, and stored at -80 C until reconstitution. Hamster plasma was thawed on ice. A 50 µL aliquot was transferred onto the solid-phase-extraction (SPE)-system CAPTIVA-EMR Lipid 96-wellplate (Agilent Technologies) before addition of 250 µL of acetonitrile containing 1% formic acid (v/v) and 10 µM internal standard (consisting of uniformly 13C and 15N labeled amino acids from Cambridge Isotope Laboratories, Inc). The samples were mixed for 1 min at 360 rpm on an orbital shaker at room temperature prior to a 10 min incubation period at 4 C. Afterwards, 200 µL 80% acetonitrile in water (v/v) were added to the samples. The samples were mixed on an orbital shaker (360 rpm) for an additional 10 min at room temperature. The samples were then eluted into a 96-deepwell collection plate by centrifugation (10 min, 57 x g, 4 C followed by 2 min, 1000 x g, 4 C). Polar eluates were stored at -80 C until the day of LC/MS analysis. The SPE-plates were then washed twice with 500 µL 80% acetonitrile in water (v/v). Lipids still bound to the SPE-material were then released into a second elution plate, in two elution steps applying 2x 500 µL 1:1 methyl tert-butyl ether:methanol (v/v) onto the SPE cartridge and centrifuging for 2 min at 1000 g and 4 C. The combined eluates were dried under a stream of nitrogen (Biotage SPE Dry Evaporation System) at room temperature and reconstituted with 100 µL 1:1 2-propanol:methanol (v/v) prior to LC/MS analysis."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"An aliquot of 2 µL of lipid extract was subjected to LC/MS analysis by using an Agilent 1290 Infinity II LC-system coupled to an Agilent 6545 Q-TOF mass spectrometer with a dual Agilent Jet Stream electrospray ionization source. Lipids were separated on an Acquity UPLC® HSS T3 column (2.1 x 150 mm, 1.8 µm) including an Acquity UPLC® HSS T3 VanGuard Pre-Column (2.1 x 5mm, 1.8 µm) at a temperature of 60 C and a flow rate of 250 µLmin-1. The mobile phases consisted of A: 60% acetonitrile, 40% water, 0.1% formic acid, 10 mM ammonium formate, 2.5 µM medronic acid, and B: 90% 2-propanol, 10% acetonitrile, 0.1% formic acid, 10 mM ammonium formate (dissolved in 1 mL water). The following linear gradient was used: 0-2 min, 30% B; 17 min, 75% B; 20 min, 85%; 23-26 min, 100% B; 26, 30% B followed by a re-equilibration phase of 5 min.","CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Agilent 1290 Infinity II","COLUMN_NAME":"Acquity UPLC® HSS T3 column (2.1 x 150 mm, 1.8 µm) including an Acquity UPLC® HSS T3 VanGuard Pre-Column (2.1 x 5mm, 1.8 µm)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Agilent 6545 QTOF","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"gas temperature 250 C, drying gas flow 11 L*min-1, nebulizer pressure 35 psi, sheath gas temperature 300 C, sheath gas flow 12 Lmin-1, VCap 3000 V, nozzle voltage 500 V, Fragmentor 160 V, Skimmer 65 V, Oct 1 RF Vpp 750 V, and m/z range 50-1700. Data were acquired under continuous reference mass correction at m/z 121.0509 and 922.0890 in positive ion mode and m/z 119.0363 and 966.0007 in negative ion mode. Polar metabolite identifications were supported by matching the retention time, accurate mass, and MS/MS fragmentation data to our in-house retention time and MS/MS library created from authentic reference standards (Mass Spectrometry Metabolite Library supplied by IROA Technologies, Millipore Sigma, St. Louis, MO, USA) and online MS/MS libraries (Human Metabolome Database (HMDB, https://hmdb.ca), Mass Bank of North America (MoNA, https://mona.fiehnlab.ucdavis.edu/), and mzCloud (https://mzcloud.org). Lipid iterative MS/MS data were annotated with the Agilent Lipid Annotator software. All data files were then analyzed in Skyline (Version 20.1.0.155) to obtain peak areas."},
+
+"MS_METABOLITE_DATA":{
+"Units":"Relative Intensity",
+
+"Data":[{"Metabolite":"Cer_NS d18:2_16:0","P H-433":"68374","P H-457":"65549","P H-458":"61692","P H-459":"97078","P H-460":"52750","P H-461":"123486","P H-462":"100931","P H-463":"102544","P H-464":"70498","P H-466":"626204","P H-467":"55611","P H-468":"72375","P H-469 -1":"194827","P H-469 -2":"49265","P H-470":"83494","P H-471":"110670","P H-472":"299743","P H-473":"71989","P H-474":"209161","P H-475":"58616","P H-476":"254835","P H-477":"233257","P H-478":"113172","P H-479":"100782","P H-480":"415292","P H-481":"175207","P H-482":"87579","P H-483":"138990","P H-484":"57039","P H-485":"91384","P H-486":"288342","P H-487":"252931","P H-488":"115782","P H-489":"311563","P H-490":"76973","P H-491":"3905","P H-492":"237059","P H-495":"73758","P H-496":"116033","P H-497":"195411","P H-498":"73115","P H-499":"113357","P H-501":"68763","P H-502":"206502","P H-504":"167559","P H-505":"404090","P H-506":"132536","P H-507":"25281","P H-509":"194436","P H-510":"101028","P H-511":"72893","P H-512":"28425","P H-513":"130360","P H-514":"124234","P H-515":"112588","P H-516":"99824"},{"Metabolite":"PE 16:0_18:2","P H-433":"452595","P H-457":"287439","P H-458":"203791","P H-459":"973719","P H-460":"521200","P H-461":"770970","P H-462":"353824","P H-463":"773061","P H-464":"757250","P H-466":"373608","P H-467":"310846","P H-468":"742228","P H-469 -1":"562208","P H-469 -2":"710019","P H-470":"482139","P H-471":"1020264","P H-472":"1061455","P H-473":"704792","P H-474":"1065997","P H-475":"344578","P H-476":"371210","P H-477":"1038583","P H-478":"874134","P H-479":"1156423","P H-480":"676663","P H-481":"1011527","P H-482":"379839","P H-483":"674583","P H-484":"712173","P H-485":"381219","P H-486":"857317","P H-487":"220732","P H-488":"680996","P H-489":"1387477","P H-490":"453818","P H-491":"4805","P H-492":"958897","P H-495":"488504","P H-496":"786587","P H-497":"338232","P H-498":"310868","P H-499":"868044","P H-501":"643263","P H-502":"666904","P H-504":"664147","P H-505":"308608","P H-506":"573628","P H-507":"534865","P H-509":"450243","P H-510":"921397","P H-511":"538965","P H-512":"325012","P H-513":"968536","P H-514":"920223","P H-515":"878967","P H-516":"694608"},{"Metabolite":"PE 16:0_20:4","P H-433":"58843","P H-457":"31924","P H-458":"43207","P H-459":"110559","P H-460":"71229","P H-461":"72179","P H-462":"42209","P H-463":"102436","P H-464":"110001","P H-466":"44834","P H-467":"30237","P H-468":"91804","P H-469 -1":"93777","P H-469 -2":"119130","P H-470":"45673","P H-471":"129235","P H-472":"106268","P H-473":"90305","P H-474":"176930","P H-475":"46079","P H-476":"40360","P H-477":"111168","P H-478":"107893","P H-479":"149707","P H-480":"86312","P H-481":"102380","P H-482":"57093","P H-483":"49232","P H-484":"98023","P H-485":"48353","P H-486":"100656","P H-487":"134984","P H-488":"108039","P H-489":"125856","P H-490":"50422","P H-491":"89544","P H-492":"121642","P H-495":"73934","P H-496":"83754","P H-497":"52482","P H-498":"45329","P H-499":"108383","P H-501":"83040","P H-502":"85372","P H-504":"85638","P H-505":"59784","P H-506":"83235","P H-507":"57734","P H-509":"76565","P H-510":"113991","P H-511":"57839","P H-512":"51065","P H-513":"111927","P H-514":"107537","P H-515":"106450","P H-516":"96229"}],
+
+"Metabolites":[{"metabolite_name":"Cer_NS d18:2_16:0"},{"metabolite_name":"PE 16:0_18:2"},{"metabolite_name":"PE 16:0_20:4"}]
+}
+
+}
+

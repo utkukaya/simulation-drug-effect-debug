@@ -1,0 +1,5556 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST002276","ANALYSIS_ID":"AN003719","VERSION":"1","CREATED_ON":"September 1, 2022, 3:40 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Machine Learning Reveals Lipidome Dynamics in a Mouse Model of Ovarian Cancer","PROJECT_SUMMARY":"Ovarian cancer (OC) is one of the deadliest cancers affecting the female reproductive system. It presents little or no symptoms at the early stages, and typically unspecific symptoms at later stages. Of the OC subtypes, high-grade serous carcinoma (HGSC) is responsible for most OC deaths. However, very little is known about the metabolic course of this disease. In this longitudinal study, we investigated the temporal course of lipidome changes in a Dicer-Pten Double-Knockout (DKO) HGSC mouse model using machine and statistical learning approaches. Early progression of HGSC was marked by increased levels of phosphatidylcholines and phosphatidylethanolamines. In contrast, later stages were marked by more diverse lipids alterations, including fatty acids and their derivatives, triglycerides, ceramides, hexosylceramides, sphingomyelins, lysophosphatidylcholines, and phosphatidylinositols. These alterations provided evidence of perturbations in cell membrane stability, proliferation, and survival and candidates for early-stage and prognostic markers in humans.","INSTITUTE":"Georgia Institute of Technology","DEPARTMENT":"Chemistry and Biochemistry","LABORATORY":"Fernandez group","LAST_NAME":"Sah","FIRST_NAME":"Samyukta","ADDRESS":"901 Atlantic Dr NW, Atlanta, GA, 30332, USA","EMAIL":"ssah9@gatech.edu","PHONE":"5746780124"},
+
+"STUDY":{"STUDY_TITLE":"Machine Learning Reveals Lipidome Dynamics in a Mouse Model of Ovarian Cancer","STUDY_SUMMARY":"Ovarian cancer (OC) is one of the deadliest cancers affecting the female reproductive system. It presents little or no symptoms at the early stages, and typically unspecific symptoms at later stages. Of the OC subtypes, high-grade serous carcinoma (HGSC) is responsible for most OC deaths. However, very little is known about the metabolic course of this disease. In this longitudinal study, we investigated the temporal course of lipidome changes in a Dicer-Pten Double-Knockout (DKO) HGSC mouse model using machine and statistical learning approaches. Early progression of HGSC was marked by increased levels of phosphatidylcholines and phosphatidylethanolamines. In contrast, later stages were marked by more diverse lipids alterations, including fatty acids and their derivatives, triglycerides, ceramides, hexosylceramides, sphingomyelins, lysophosphatidylcholines, and phosphatidylinositols. These alterations provided evidence of perturbations in cell membrane stability, proliferation, and survival and candidates for early-stage and prognostic markers in humans.","INSTITUTE":"Georgia Institute of Technology","DEPARTMENT":"Chemistry and Biochemistry","LABORATORY":"Fernandez group","LAST_NAME":"Sah","FIRST_NAME":"Samyukta","ADDRESS":"901 Atlantic Dr NW, Atlanta, GA, 30332, USA","EMAIL":"ssah9@gatech.edu","PHONE":"5746780124"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mammal","SUBJECT_SPECIES":"Mus musculus","TAXONOMY_ID":"10090"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T14",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T15",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T16",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T17",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T17","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T18",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T18","subject":"mouse","Age  (weeks)":"42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T19",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T19","subject":"mouse","Age  (weeks)":"44"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T14",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T15",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T16",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T17",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T17","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T18",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T18","subject":"mouse","Age  (weeks)":"42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T19",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T19","subject":"mouse","Age  (weeks)":"44"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T14",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T15",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T16",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T17",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T17","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T18",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T18","subject":"mouse","Age  (weeks)":"42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T19",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T19","subject":"mouse","Age  (weeks)":"44"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T15",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T15",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T9","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T10","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T11","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T12","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T13","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T14",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T14","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T15",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T15","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T16",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T16","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T17",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T17","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T18",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T18","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T14",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T15",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T16",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T17",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T17","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T18",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T18","subject":"mouse","Age  (weeks)":"42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T14",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T14",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T15",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T16",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T18",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T18","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"N15_T20",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"N15_T20","subject":"mouse","Age  (weeks)":"42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T14",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T15",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T16",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T18",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T18","subject":"mouse","Age  (weeks)":"42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T20",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T20","subject":"mouse","Age  (weeks)":"46"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T14",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T15",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T16",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T17",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T17","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T18",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T18","subject":"mouse","Age  (weeks)":"42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T20",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T20","subject":"mouse","Age  (weeks)":"46"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC19_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC19_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC19_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC19_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC19_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC19_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC19_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC19_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC19_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC19_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC19_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC19_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC19_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC19_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC19_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC19_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC19_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC19_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC19_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC19_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC19_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC19_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC19_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC19_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC20_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC20_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC20_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC20_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC20_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC20_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC20_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC20_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC20_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC20_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC20_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC20_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC20_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC20_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC20_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC20_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC20_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC20_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC20_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC20_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC20_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC20_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P2_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P2_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P2_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P2_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P2_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P2_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P2_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P2_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P2_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P2_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P2_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P2_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T13",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P5_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P5_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P5_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P5_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P5_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P5_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P5_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P5_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P5_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P5_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P5_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P5_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P5_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P5_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P5_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P5_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P5_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P5_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P5_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P5_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P5_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P5_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P5_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P5_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P6_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P6_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P6_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P6_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P6_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P6_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P6_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P6_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P6_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P6_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P6_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P6_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P6_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P6_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P6_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P6_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P6_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P6_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P6_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P6_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P6_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P6_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P6_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P6_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P7_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P7_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P7_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P7_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P7_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P7_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P7_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P7_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P7_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P7_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P7_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P7_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P7_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P7_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P7_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P7_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P7_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P7_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P7_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P7_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P7_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P7_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T13",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T14",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T15",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T16",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T17",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T17","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T18",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T18","subject":"mouse","Age  (weeks)":"42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T19",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T19","subject":"mouse","Age  (weeks)":"44"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T13",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T14",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T15",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T16",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T17",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T17","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P11_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P11_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P11_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P11_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P11_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P11_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P11_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P11_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P11_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P11_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P11_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P11_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P11_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P11_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P11_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P11_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P11_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P11_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P11_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P11_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P11_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P11_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P11_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P11_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T13",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T14",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T13",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T14",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T15",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T16",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T17",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T17","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P16_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P16_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P16_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P16_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P16_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P16_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P16_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P16_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P16_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P16_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P16_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P16_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P16_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P16_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P16_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P16_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P16_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P16_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P16_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P16_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P16_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P16_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P16_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P16_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T13",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T14",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T15",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T16",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T17",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T17","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T18",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T18","subject":"mouse","Age  (weeks)":"42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T20",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T20","subject":"mouse","Age  (weeks)":"46"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T13",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T13",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T14",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T15",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T16",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T17",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T17","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T18",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T18","subject":"mouse","Age  (weeks)":"42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T20",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T20","subject":"mouse","Age  (weeks)":"46"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T13",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T14",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T15",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T16",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T17",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T17","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T18",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T18","subject":"mouse","Age  (weeks)":"42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T20",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T20","subject":"mouse","Age  (weeks)":"46"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Serum samples were collected from Dicerflox/flox Ptenflox/flox Amhr2cre/+ (DKO) and Dicerflox/flox Ptenflox/flox without Amhr2cre/+ (Control) mice every two weeks until humane end point for sacrifice or development of ascites. Samples from 15 DKO mice (n = 231) and 15 control mice (n = 238) were used for lipidomics analyses.","SAMPLE_TYPE":"Blood (serum)"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Dicerflox/flox Ptenflox/flox without Amhr2cre/+ (DKO Control mice) Dicerflox/flox Ptenflox/flox (DKO mice with high grade serous carcinoma )"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"The lipid extraction solvent was prepared by adding 700 µL of the isotopically labeled lipid standard mixture to 42 mL of 2-propanol. Serum samples were thawed on ice, followed by extraction of non-polar metabolites. The extraction procedure was carried out by adding the prepared extraction solvent to 10-25 µL serum sample in a 3:1 ratio. Following this step, samples were vortex-mixed for 30 s and centrifuged at 13,000 rpm for 7 min. The resulting supernatant was transferred to LC vials and stored at -80 °C until analysis, which was performed within a week. A blank sample, prepared with LC-MS grade water, underwent the same sample preparation process as the serum samples. A pooled quality control (QC) sample was prepared by adding 2-5 µL aliquot of supernatant to each serum sample. This QC sample was analyzed every 10 runs to assess LC-MS instrument stability through the course of the experiment. Samples were run in a randomized order on consecutive days."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Thermo Vanquish","COLUMN_NAME":"Thermo Accucore C30, 150 × 2.1 mm, 2.6 µm"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Orbitrap ID-X tribrid","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"Spectral features (described as retention time, m/z pairs) were extracted with Compound Discoverer v3.2 (ThermoFisher Scientific) from the LC-MS datasets.","MS_RESULTS_FILE":"ST002276_AN003719_Results.txt UNITS:chromatographic peak area  Has m/z:Neutral masses Has RT:Yes RT units:Minutes"}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST002276","ANALYSIS_ID":"AN003720","VERSION":"1","CREATED_ON":"September 1, 2022, 3:40 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Machine Learning Reveals Lipidome Dynamics in a Mouse Model of Ovarian Cancer","PROJECT_SUMMARY":"Ovarian cancer (OC) is one of the deadliest cancers affecting the female reproductive system. It presents little or no symptoms at the early stages, and typically unspecific symptoms at later stages. Of the OC subtypes, high-grade serous carcinoma (HGSC) is responsible for most OC deaths. However, very little is known about the metabolic course of this disease. In this longitudinal study, we investigated the temporal course of lipidome changes in a Dicer-Pten Double-Knockout (DKO) HGSC mouse model using machine and statistical learning approaches. Early progression of HGSC was marked by increased levels of phosphatidylcholines and phosphatidylethanolamines. In contrast, later stages were marked by more diverse lipids alterations, including fatty acids and their derivatives, triglycerides, ceramides, hexosylceramides, sphingomyelins, lysophosphatidylcholines, and phosphatidylinositols. These alterations provided evidence of perturbations in cell membrane stability, proliferation, and survival and candidates for early-stage and prognostic markers in humans.","INSTITUTE":"Georgia Institute of Technology","DEPARTMENT":"Chemistry and Biochemistry","LABORATORY":"Fernandez group","LAST_NAME":"Sah","FIRST_NAME":"Samyukta","ADDRESS":"901 Atlantic Dr NW, Atlanta, GA, 30332, USA","EMAIL":"ssah9@gatech.edu","PHONE":"5746780124"},
+
+"STUDY":{"STUDY_TITLE":"Machine Learning Reveals Lipidome Dynamics in a Mouse Model of Ovarian Cancer","STUDY_SUMMARY":"Ovarian cancer (OC) is one of the deadliest cancers affecting the female reproductive system. It presents little or no symptoms at the early stages, and typically unspecific symptoms at later stages. Of the OC subtypes, high-grade serous carcinoma (HGSC) is responsible for most OC deaths. However, very little is known about the metabolic course of this disease. In this longitudinal study, we investigated the temporal course of lipidome changes in a Dicer-Pten Double-Knockout (DKO) HGSC mouse model using machine and statistical learning approaches. Early progression of HGSC was marked by increased levels of phosphatidylcholines and phosphatidylethanolamines. In contrast, later stages were marked by more diverse lipids alterations, including fatty acids and their derivatives, triglycerides, ceramides, hexosylceramides, sphingomyelins, lysophosphatidylcholines, and phosphatidylinositols. These alterations provided evidence of perturbations in cell membrane stability, proliferation, and survival and candidates for early-stage and prognostic markers in humans.","INSTITUTE":"Georgia Institute of Technology","DEPARTMENT":"Chemistry and Biochemistry","LABORATORY":"Fernandez group","LAST_NAME":"Sah","FIRST_NAME":"Samyukta","ADDRESS":"901 Atlantic Dr NW, Atlanta, GA, 30332, USA","EMAIL":"ssah9@gatech.edu","PHONE":"5746780124"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mammal","SUBJECT_SPECIES":"Mus musculus","TAXONOMY_ID":"10090"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC1_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC1_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC2_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC2_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T14",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T15",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T16",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T17",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T17","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T18",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T18","subject":"mouse","Age  (weeks)":"42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC4_T19",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC4_T19","subject":"mouse","Age  (weeks)":"44"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T14",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T15",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T16",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T17",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T17","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T18",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T18","subject":"mouse","Age  (weeks)":"42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC6_T19",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC6_T19","subject":"mouse","Age  (weeks)":"44"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T14",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T15",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T16",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T17",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T17","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T18",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T18","subject":"mouse","Age  (weeks)":"42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC7_T19",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC7_T19","subject":"mouse","Age  (weeks)":"44"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC8_T15",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC8_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC9_T15",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC9_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T9","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T10","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T11","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T12","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T13","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T14",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T14","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T15",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T15","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T16",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T16","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T17",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T17","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC10_T18",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC10_T18","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T14",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T15",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T16",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T17",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T17","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC11_T18",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC11_T18","subject":"mouse","Age  (weeks)":"42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC13_T14",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC13_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T14",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T15",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T16",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC15_T18",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC15_T18","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"N15_T20",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"N15_T20","subject":"mouse","Age  (weeks)":"42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T14",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T15",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T16",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T18",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T18","subject":"mouse","Age  (weeks)":"42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC16_T20",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC16_T20","subject":"mouse","Age  (weeks)":"46"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T13",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T14",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T15",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T16",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T17",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T17","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T18",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T18","subject":"mouse","Age  (weeks)":"42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC17_T20",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC17_T20","subject":"mouse","Age  (weeks)":"46"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC19_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC19_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC19_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC19_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC19_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC19_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC19_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC19_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC19_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC19_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC19_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC19_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC19_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC19_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC19_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC19_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC19_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC19_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC19_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC19_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC19_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC19_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC19_T12",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC19_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC20_T1",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC20_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC20_T2",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC20_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC20_T3",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC20_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC20_T4",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC20_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC20_T5",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC20_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC20_T6",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC20_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC20_T7",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC20_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC20_T8",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC20_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC20_T9",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC20_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC20_T10",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC20_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NC20_T11",
+"Factors":{"phenotype":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"NC20_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P2_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P2_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P2_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P2_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P2_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P2_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P2_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P2_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P2_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P2_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P2_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P2_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P3_T13",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P3_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P5_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P5_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P5_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P5_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P5_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P5_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P5_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P5_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P5_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P5_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P5_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P5_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P5_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P5_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P5_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P5_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P5_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P5_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P5_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P5_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P5_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P5_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P5_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P5_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P6_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P6_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P6_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P6_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P6_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P6_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P6_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P6_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P6_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P6_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P6_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P6_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P6_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P6_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P6_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P6_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P6_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P6_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P6_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P6_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P6_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P6_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P6_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P6_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P7_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P7_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P7_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P7_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P7_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P7_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P7_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P7_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P7_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P7_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P7_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P7_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P7_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P7_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P7_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P7_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P7_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P7_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P7_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P7_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P7_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P7_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T13",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T14",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T15",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T16",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T17",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T17","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T18",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T18","subject":"mouse","Age  (weeks)":"42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P8_T19",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P8_T19","subject":"mouse","Age  (weeks)":"44"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T13",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T14",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T15",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T16",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P9_T17",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P9_T17","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P11_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P11_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P11_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P11_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P11_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P11_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P11_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P11_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P11_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P11_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P11_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P11_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P11_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P11_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P11_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P11_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P11_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P11_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P11_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P11_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P11_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P11_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P11_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P11_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T13",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P12_T14",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P12_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T13",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T14",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T15",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T16",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P15_T17",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P15_T17","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P16_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P16_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P16_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P16_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P16_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P16_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P16_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P16_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P16_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P16_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P16_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P16_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P16_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P16_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P16_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P16_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P16_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P16_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P16_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P16_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P16_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P16_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P16_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P16_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T13",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T14",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T15",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T16",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T17",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T17","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T18",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T18","subject":"mouse","Age  (weeks)":"42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P18_T20",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P18_T20","subject":"mouse","Age  (weeks)":"46"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P19_T13",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P19_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T13",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T14",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T15",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T16",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T17",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T17","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T18",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T18","subject":"mouse","Age  (weeks)":"42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P21_T20",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P21_T20","subject":"mouse","Age  (weeks)":"46"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T1",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T1","subject":"mouse","Age  (weeks)":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T2",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T2","subject":"mouse","Age  (weeks)":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T3",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T3","subject":"mouse","Age  (weeks)":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T4",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T4","subject":"mouse","Age  (weeks)":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T5",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T5","subject":"mouse","Age  (weeks)":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T6",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T6","subject":"mouse","Age  (weeks)":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T7",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T7","subject":"mouse","Age  (weeks)":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T8",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T8","subject":"mouse","Age  (weeks)":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T9",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T9","subject":"mouse","Age  (weeks)":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T10",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T10","subject":"mouse","Age  (weeks)":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T11",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T11","subject":"mouse","Age  (weeks)":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T12",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T12","subject":"mouse","Age  (weeks)":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T13",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T13","subject":"mouse","Age  (weeks)":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T14",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T14","subject":"mouse","Age  (weeks)":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T15",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T15","subject":"mouse","Age  (weeks)":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T16",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T16","subject":"mouse","Age  (weeks)":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T17",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T17","subject":"mouse","Age  (weeks)":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T18",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T18","subject":"mouse","Age  (weeks)":"42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P22_T20",
+"Factors":{"phenotype":"DKO"},
+"Additional sample data":{"RAW_FILE_NAME":"P22_T20","subject":"mouse","Age  (weeks)":"46"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Serum samples were collected from Dicerflox/flox Ptenflox/flox Amhr2cre/+ (DKO) and Dicerflox/flox Ptenflox/flox without Amhr2cre/+ (Control) mice every two weeks until humane end point for sacrifice or development of ascites. Samples from 15 DKO mice (n = 231) and 15 control mice (n = 238) were used for lipidomics analyses.","SAMPLE_TYPE":"Blood (serum)"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Dicerflox/flox Ptenflox/flox without Amhr2cre/+ (DKO Control mice) Dicerflox/flox Ptenflox/flox (DKO mice with high grade serous carcinoma )"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"The lipid extraction solvent was prepared by adding 700 µL of the isotopically labeled lipid standard mixture to 42 mL of 2-propanol. Serum samples were thawed on ice, followed by extraction of non-polar metabolites. The extraction procedure was carried out by adding the prepared extraction solvent to 10-25 µL serum sample in a 3:1 ratio. Following this step, samples were vortex-mixed for 30 s and centrifuged at 13,000 rpm for 7 min. The resulting supernatant was transferred to LC vials and stored at -80 °C until analysis, which was performed within a week. A blank sample, prepared with LC-MS grade water, underwent the same sample preparation process as the serum samples. A pooled quality control (QC) sample was prepared by adding 2-5 µL aliquot of supernatant to each serum sample. This QC sample was analyzed every 10 runs to assess LC-MS instrument stability through the course of the experiment. Samples were run in a randomized order on consecutive days."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Thermo Vanquish","COLUMN_NAME":"Thermo Accucore C30, 150 × 2.1 mm, 2.6 µm"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Orbitrap ID-X tribrid","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"spectral features (described as retention time, m/z pairs) were extracted with Compound Discoverer v3.2 (ThermoFisher Scientific) from the LC-MS datasets.","MS_RESULTS_FILE":"ST002276_AN003720_Results.txt UNITS:chromatographic peak area  Has m/z:Neutral masses Has RT:Yes RT units:Minutes"}
+
+}
+

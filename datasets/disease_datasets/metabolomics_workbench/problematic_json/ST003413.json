@@ -1,0 +1,612 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003413","ANALYSIS_ID":"AN005606","PROJECT_ID":"PR002112","VERSION":"1","CREATED_ON":"August 19, 2024, 3:03 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"LampreyDB: a spatial metabolomics dataset for lampreys","PROJECT_TYPE":"Database","PROJECT_SUMMARY":"Lampreys are blood-sucking vampires in marine environments. However, the lamprey-specific metabolomics database is still missing. As such, we have established LampreyDB (https://www.lampreydb.com), a tissue-wide spatial lamprey metabolomics database that contains all the identified and annotated metabolites from our experiment. LampreyDB allows users to explore lamprey-specific metabolites with text-based searches, i.e., chemical formula, m/z value, or a list of MS/MS fragments.","INSTITUTE":"Liaoning Normal University","DEPARTMENT":"College of Life Science","LABORATORY":"Lamprey research center","LAST_NAME":"Meng","FIRST_NAME":"Gou","ADDRESS":"No. 850, Huanghe Road, Shahekou District","EMAIL":"gouer602@lnnu.edu.cn","PHONE":"+8613942673656","FUNDING_SOURCE":"Chinese National Natural Science Foundation Grant","PUBLICATIONS":"Spatial Metabolomics Reveals the Multifaceted Nature of Lamprey Buccal Gland and Its Diverse Mechanisms for Blood-Feeding","CONTRIBUTORS":"Meng Gou , Xuyuan Duan , Jun Li , Yaocen Wang , Qingwei Li , Yue Pang , Yonghui Dong"},
+
+"STUDY":{"STUDY_TITLE":"LampreyDB: a spatial metabolomics dataset for lampreys","STUDY_SUMMARY":"Lampreys are blood-sucking vampires in marine environments. However, the lamprey-specific metabolomics database is still missing. As such, we have established LampreyDB (https://www.lampreydb.com), a tissue-wide spatial lamprey metabolomics database that contains all the identified and annotated metabolites from our experiment. LampreyDB allows users to explore lamprey-specific metabolites with text-based searches, i.e., chemical formula, m/z value, or a list of MS/MS fragments.","INSTITUTE":"Liaoning Normal university","LAST_NAME":"Gou","FIRST_NAME":"Meng","ADDRESS":"Liaoning Normal University","EMAIL":"gouer602@lnnu.edu.cn","PHONE":"+8613942673656"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Fish","SUBJECT_SPECIES":"Lethenteron camtschaticum","TAXONOMY_ID":"980415"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"B1",
+"Factors":{"Sample source":"Brain","Tissue":"Brain"},
+"Additional sample data":{"RAW_FILE_NAME":"B1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B2",
+"Factors":{"Sample source":"Brain","Tissue":"Brain"},
+"Additional sample data":{"RAW_FILE_NAME":"B2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B3",
+"Factors":{"Sample source":"Brain","Tissue":"Brain"},
+"Additional sample data":{"RAW_FILE_NAME":"B3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Bu1",
+"Factors":{"Sample source":"Buccal","Tissue":"Buccal"},
+"Additional sample data":{"RAW_FILE_NAME":"Bu1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Bu2",
+"Factors":{"Sample source":"Buccal","Tissue":"Buccal"},
+"Additional sample data":{"RAW_FILE_NAME":"Bu2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Bu3",
+"Factors":{"Sample source":"Buccal","Tissue":"Buccal"},
+"Additional sample data":{"RAW_FILE_NAME":"Bu3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"E1",
+"Factors":{"Sample source":"Eye","Tissue":"Eye"},
+"Additional sample data":{"RAW_FILE_NAME":"E1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"E2",
+"Factors":{"Sample source":"Eye","Tissue":"Eye"},
+"Additional sample data":{"RAW_FILE_NAME":"E2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"E3",
+"Factors":{"Sample source":"Eye","Tissue":"Eye"},
+"Additional sample data":{"RAW_FILE_NAME":"E3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"G1",
+"Factors":{"Sample source":"Gill","Tissue":"Gill"},
+"Additional sample data":{"RAW_FILE_NAME":"G1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"G2",
+"Factors":{"Sample source":"Gill","Tissue":"Gill"},
+"Additional sample data":{"RAW_FILE_NAME":"G2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"G3",
+"Factors":{"Sample source":"Gill","Tissue":"Gill"},
+"Additional sample data":{"RAW_FILE_NAME":"G3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"H1",
+"Factors":{"Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"RAW_FILE_NAME":"H1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"H2",
+"Factors":{"Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"RAW_FILE_NAME":"H2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"H3",
+"Factors":{"Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"RAW_FILE_NAME":"H3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"I1",
+"Factors":{"Sample source":"Intestine","Tissue":"Intestine"},
+"Additional sample data":{"RAW_FILE_NAME":"I1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"I2",
+"Factors":{"Sample source":"Intestine","Tissue":"Intestine"},
+"Additional sample data":{"RAW_FILE_NAME":"I2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"I3",
+"Factors":{"Sample source":"Intestine","Tissue":"Intestine"},
+"Additional sample data":{"RAW_FILE_NAME":"I3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"K1",
+"Factors":{"Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"RAW_FILE_NAME":"K1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"K2",
+"Factors":{"Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"RAW_FILE_NAME":"K2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"K3",
+"Factors":{"Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"RAW_FILE_NAME":"K3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"L1",
+"Factors":{"Sample source":"Liver","Tissue":"Liver"},
+"Additional sample data":{"RAW_FILE_NAME":"L1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"L2",
+"Factors":{"Sample source":"Liver","Tissue":"Liver"},
+"Additional sample data":{"RAW_FILE_NAME":"L2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"L3",
+"Factors":{"Sample source":"Liver","Tissue":"Liver"},
+"Additional sample data":{"RAW_FILE_NAME":"L3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"M1",
+"Factors":{"Sample source":"Muscle","Tissue":"Muscle"},
+"Additional sample data":{"RAW_FILE_NAME":"M1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"M2",
+"Factors":{"Sample source":"Muscle","Tissue":"Muscle"},
+"Additional sample data":{"RAW_FILE_NAME":"M2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"M3",
+"Factors":{"Sample source":"Muscle","Tissue":"Muscle"},
+"Additional sample data":{"RAW_FILE_NAME":"M3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"N1",
+"Factors":{"Sample source":"Notochord","Tissue":"Notochord"},
+"Additional sample data":{"RAW_FILE_NAME":"N1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"N2",
+"Factors":{"Sample source":"Notochord","Tissue":"Notochord"},
+"Additional sample data":{"RAW_FILE_NAME":"N2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"N3",
+"Factors":{"Sample source":"Notochord","Tissue":"Notochord"},
+"Additional sample data":{"RAW_FILE_NAME":"N3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"O1",
+"Factors":{"Sample source":"Ovary","Tissue":"Ovary"},
+"Additional sample data":{"RAW_FILE_NAME":"O1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"O2",
+"Factors":{"Sample source":"Ovary","Tissue":"Ovary"},
+"Additional sample data":{"RAW_FILE_NAME":"O2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"O3",
+"Factors":{"Sample source":"Ovary","Tissue":"Ovary"},
+"Additional sample data":{"RAW_FILE_NAME":"O3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S1",
+"Factors":{"Sample source":"Supraneuralbody","Tissue":"Supraneuralbody"},
+"Additional sample data":{"RAW_FILE_NAME":"S1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S2",
+"Factors":{"Sample source":"Supraneuralbody","Tissue":"Supraneuralbody"},
+"Additional sample data":{"RAW_FILE_NAME":"S2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S3",
+"Factors":{"Sample source":"Supraneuralbody","Tissue":"Supraneuralbody"},
+"Additional sample data":{"RAW_FILE_NAME":"S3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"T1",
+"Factors":{"Sample source":"Testis","Tissue":"Testis"},
+"Additional sample data":{"RAW_FILE_NAME":"T1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"T2",
+"Factors":{"Sample source":"Testis","Tissue":"Testis"},
+"Additional sample data":{"RAW_FILE_NAME":"T2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"T3",
+"Factors":{"Sample source":"Testis","Tissue":"Testis"},
+"Additional sample data":{"RAW_FILE_NAME":"T3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"X1",
+"Factors":{"Sample source":"Blood","Tissue":"Blood"},
+"Additional sample data":{"RAW_FILE_NAME":"X1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"X2",
+"Factors":{"Sample source":"Blood","Tissue":"Blood"},
+"Additional sample data":{"RAW_FILE_NAME":"X2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"X3",
+"Factors":{"Sample source":"Blood","Tissue":"Blood"},
+"Additional sample data":{"RAW_FILE_NAME":"X3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC1",
+"Factors":{"Sample source":"QC","Tissue":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC2",
+"Factors":{"Sample source":"QC","Tissue":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC3",
+"Factors":{"Sample source":"QC","Tissue":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC4",
+"Factors":{"Sample source":"QC","Tissue":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC4.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC5",
+"Factors":{"Sample source":"QC","Tissue":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC5.mzML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"The adult Arctic lamprey (Lethenteron camtschaticum) at spawning migration stage were obtained in December 2020 in Songhua River in Heilongjiang province of China. Fourteen lamprey tissues, i.e., heart, liver, kidney, brain, supraneural body, muscle, intestine, gill, eye, testis, ovary, buccal gland, blood, and notochord, were carefully dissected, and subjected to untargeted metabolomics using liquid chromatography mass spectrometry (LCMS).","SAMPLE_TYPE":"heart, liver, kidney, brain, supraneural body, muscle, intestine, gill, eye, testis, ovary, buccal gland, blood, and notochord"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Fourteen different lamprey tissues, i.e., heart, liver, kidney, brain, supraneural body, muscle, intestine, gill, eye, testis, ovary, buccal gland, blood, and notochord, were carefully dissected and washed in sterile phosphate buffered saline (PBS: 10 mM phosphate buffer, 2.7 mM potassium chloride, 137 mM sodium chloride, pH 7.4). The secretion of lamprey buccal gland was collected through a syringe. All the samples were snap frozen in liquid N2 and stored at −80 °C before LCMS analysis."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"To extract the samples, 30 mg of each sample, 20 μL IS (L-2-chlorophenylalanine, 0.3 mg/mL) and 400 μL extraction solution (80% methanol/water, v/v) were added into a 2 mL Eppendorf tube, followed by adding two small steel balls. After precooling the tube at −20 °C for 2 min, each sample was ground at 60 Hz for 2 min using a Tissuelyser-48 grinding miller (Jingxing Limited Company, Shanghai, China). The resulting extract was briefly vortexed and sonicated at ambient temperature (25–28 °C) for 10 min. Subsequently, the extracts were centrifuged at 13,000 rpm and 4 °C for 10 min. Next, 300 μL of the supernatant was transferred into a brown glass vial and dried using a freeze concentration centrifugal dryer. To each sample, 300 μL of a methanol and water mixture (1/4, v/v) was added. The mixture was vortexed for 30 s and then placed at −20 °C for 2 h. Afterward, the samples were centrifuged at 13,000 rpm and 4 °C for 5 min. The resulting supernatants (150 μL) from each tube were collected using crystal syringes, filtered through a 0.22 μm PTFE filter (Acrodisc® CR 13 mm; PALL), and transferred to LC vials for LCMS analysis. Pooled QC samples were prepared by combining aliquots of 20 μL from each extracted sample."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Ultimate 3000","COLUMN_NAME":"ACQUITY UPLC HSS T3 column (1.8 μm, 2.1 × 100 mm)","SOLVENT_A":"100% water; 0.1% formic acid","SOLVENT_B":"100% acetonitrile ; 0.1% formic acid","FLOW_GRADIENT":"5% B over 0–2 min, 5–25% B over 2–4 min, 25–50 B over 4–8 min, 50–80% B over 8–10 min, 80–100% B over 10–14 min, the composition was held at 100% B for 1 min, then 15–15.1 min, 100% to 5% B, and 15.1–18 min holding at 5% B.","FLOW_RATE":"0.35 mL/min","COLUMN_TEMPERATURE":"45 °C"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive Plus Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"The mass range was from m/z 66.7 to 1000.5. The resolution was set at 70,000 for the full MS scans and 35,000 for HCD MS/MS scans. The Collision energy was set at 10, 20 and 40 eV. The mass spectrometer operated as follows: spray voltage, 3800 V (+) and −3000 V (−); sheath gas flow rate, 35 arbitrary units; auxiliary gas flow rate, 8 arbitrary units; capillary temperature, 320 °C. The QCs were injected at regular intervals (every 10 samples) throughout the analytical run to provide a set of data from which repeatability can be assessed.Raw data quality was first checked using R package RawHummus on QC samples in both positive and negative ion modes. Data pre-processing and metabolite identification were performed using three different software tools, i.e., Compound Discoverer (v.3.3, Thermo Scientific), Progenesis QI (v.2.3, Waters), and MS-DIAL (v.4.0).","MS_RESULTS_FILE":"ST003413_AN005606_Results.txt UNITS:da Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003413","ANALYSIS_ID":"AN005607","PROJECT_ID":"PR002112","VERSION":"1","CREATED_ON":"August 19, 2024, 3:03 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"LampreyDB: a spatial metabolomics dataset for lampreys","PROJECT_TYPE":"Database","PROJECT_SUMMARY":"Lampreys are blood-sucking vampires in marine environments. However, the lamprey-specific metabolomics database is still missing. As such, we have established LampreyDB (https://www.lampreydb.com), a tissue-wide spatial lamprey metabolomics database that contains all the identified and annotated metabolites from our experiment. LampreyDB allows users to explore lamprey-specific metabolites with text-based searches, i.e., chemical formula, m/z value, or a list of MS/MS fragments.","INSTITUTE":"Liaoning Normal University","DEPARTMENT":"College of Life Science","LABORATORY":"Lamprey research center","LAST_NAME":"Meng","FIRST_NAME":"Gou","ADDRESS":"No. 850, Huanghe Road, Shahekou District","EMAIL":"gouer602@lnnu.edu.cn","PHONE":"+8613942673656","FUNDING_SOURCE":"Chinese National Natural Science Foundation Grant","PUBLICATIONS":"Spatial Metabolomics Reveals the Multifaceted Nature of Lamprey Buccal Gland and Its Diverse Mechanisms for Blood-Feeding","CONTRIBUTORS":"Meng Gou , Xuyuan Duan , Jun Li , Yaocen Wang , Qingwei Li , Yue Pang , Yonghui Dong"},
+
+"STUDY":{"STUDY_TITLE":"LampreyDB: a spatial metabolomics dataset for lampreys","STUDY_SUMMARY":"Lampreys are blood-sucking vampires in marine environments. However, the lamprey-specific metabolomics database is still missing. As such, we have established LampreyDB (https://www.lampreydb.com), a tissue-wide spatial lamprey metabolomics database that contains all the identified and annotated metabolites from our experiment. LampreyDB allows users to explore lamprey-specific metabolites with text-based searches, i.e., chemical formula, m/z value, or a list of MS/MS fragments.","INSTITUTE":"Liaoning Normal university","LAST_NAME":"Gou","FIRST_NAME":"Meng","ADDRESS":"Liaoning Normal University","EMAIL":"gouer602@lnnu.edu.cn","PHONE":"+8613942673656"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Fish","SUBJECT_SPECIES":"Lethenteron camtschaticum","TAXONOMY_ID":"980415"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"B1",
+"Factors":{"Sample source":"Brain","Tissue":"Brain"},
+"Additional sample data":{"RAW_FILE_NAME":"B1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B2",
+"Factors":{"Sample source":"Brain","Tissue":"Brain"},
+"Additional sample data":{"RAW_FILE_NAME":"B2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B3",
+"Factors":{"Sample source":"Brain","Tissue":"Brain"},
+"Additional sample data":{"RAW_FILE_NAME":"B3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Bu1",
+"Factors":{"Sample source":"Buccal","Tissue":"Buccal"},
+"Additional sample data":{"RAW_FILE_NAME":"Bu1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Bu2",
+"Factors":{"Sample source":"Buccal","Tissue":"Buccal"},
+"Additional sample data":{"RAW_FILE_NAME":"Bu2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Bu3",
+"Factors":{"Sample source":"Buccal","Tissue":"Buccal"},
+"Additional sample data":{"RAW_FILE_NAME":"Bu3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"E1",
+"Factors":{"Sample source":"Eye","Tissue":"Eye"},
+"Additional sample data":{"RAW_FILE_NAME":"E1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"E2",
+"Factors":{"Sample source":"Eye","Tissue":"Eye"},
+"Additional sample data":{"RAW_FILE_NAME":"E2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"E3",
+"Factors":{"Sample source":"Eye","Tissue":"Eye"},
+"Additional sample data":{"RAW_FILE_NAME":"E3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"G1",
+"Factors":{"Sample source":"Gill","Tissue":"Gill"},
+"Additional sample data":{"RAW_FILE_NAME":"G1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"G2",
+"Factors":{"Sample source":"Gill","Tissue":"Gill"},
+"Additional sample data":{"RAW_FILE_NAME":"G2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"G3",
+"Factors":{"Sample source":"Gill","Tissue":"Gill"},
+"Additional sample data":{"RAW_FILE_NAME":"G3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"H1",
+"Factors":{"Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"RAW_FILE_NAME":"H1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"H2",
+"Factors":{"Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"RAW_FILE_NAME":"H2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"H3",
+"Factors":{"Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"RAW_FILE_NAME":"H3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"I1",
+"Factors":{"Sample source":"Intestine","Tissue":"Intestine"},
+"Additional sample data":{"RAW_FILE_NAME":"I1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"I2",
+"Factors":{"Sample source":"Intestine","Tissue":"Intestine"},
+"Additional sample data":{"RAW_FILE_NAME":"I2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"I3",
+"Factors":{"Sample source":"Intestine","Tissue":"Intestine"},
+"Additional sample data":{"RAW_FILE_NAME":"I3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"K1",
+"Factors":{"Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"RAW_FILE_NAME":"K1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"K2",
+"Factors":{"Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"RAW_FILE_NAME":"K2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"K3",
+"Factors":{"Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"RAW_FILE_NAME":"K3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"L1",
+"Factors":{"Sample source":"Liver","Tissue":"Liver"},
+"Additional sample data":{"RAW_FILE_NAME":"L1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"L2",
+"Factors":{"Sample source":"Liver","Tissue":"Liver"},
+"Additional sample data":{"RAW_FILE_NAME":"L2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"L3",
+"Factors":{"Sample source":"Liver","Tissue":"Liver"},
+"Additional sample data":{"RAW_FILE_NAME":"L3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"M1",
+"Factors":{"Sample source":"Muscle","Tissue":"Muscle"},
+"Additional sample data":{"RAW_FILE_NAME":"M1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"M2",
+"Factors":{"Sample source":"Muscle","Tissue":"Muscle"},
+"Additional sample data":{"RAW_FILE_NAME":"M2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"M3",
+"Factors":{"Sample source":"Muscle","Tissue":"Muscle"},
+"Additional sample data":{"RAW_FILE_NAME":"M3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"N1",
+"Factors":{"Sample source":"Notochord","Tissue":"Notochord"},
+"Additional sample data":{"RAW_FILE_NAME":"N1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"N2",
+"Factors":{"Sample source":"Notochord","Tissue":"Notochord"},
+"Additional sample data":{"RAW_FILE_NAME":"N2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"N3",
+"Factors":{"Sample source":"Notochord","Tissue":"Notochord"},
+"Additional sample data":{"RAW_FILE_NAME":"N3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"O1",
+"Factors":{"Sample source":"Ovary","Tissue":"Ovary"},
+"Additional sample data":{"RAW_FILE_NAME":"O1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"O2",
+"Factors":{"Sample source":"Ovary","Tissue":"Ovary"},
+"Additional sample data":{"RAW_FILE_NAME":"O2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"O3",
+"Factors":{"Sample source":"Ovary","Tissue":"Ovary"},
+"Additional sample data":{"RAW_FILE_NAME":"O3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S1",
+"Factors":{"Sample source":"Supraneuralbody","Tissue":"Supraneuralbody"},
+"Additional sample data":{"RAW_FILE_NAME":"S1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S2",
+"Factors":{"Sample source":"Supraneuralbody","Tissue":"Supraneuralbody"},
+"Additional sample data":{"RAW_FILE_NAME":"S2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S3",
+"Factors":{"Sample source":"Supraneuralbody","Tissue":"Supraneuralbody"},
+"Additional sample data":{"RAW_FILE_NAME":"S3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"T1",
+"Factors":{"Sample source":"Testis","Tissue":"Testis"},
+"Additional sample data":{"RAW_FILE_NAME":"T1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"T2",
+"Factors":{"Sample source":"Testis","Tissue":"Testis"},
+"Additional sample data":{"RAW_FILE_NAME":"T2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"T3",
+"Factors":{"Sample source":"Testis","Tissue":"Testis"},
+"Additional sample data":{"RAW_FILE_NAME":"T3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"X1",
+"Factors":{"Sample source":"Blood","Tissue":"Blood"},
+"Additional sample data":{"RAW_FILE_NAME":"X1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"X2",
+"Factors":{"Sample source":"Blood","Tissue":"Blood"},
+"Additional sample data":{"RAW_FILE_NAME":"X2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"X3",
+"Factors":{"Sample source":"Blood","Tissue":"Blood"},
+"Additional sample data":{"RAW_FILE_NAME":"X3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC1",
+"Factors":{"Sample source":"QC","Tissue":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC2",
+"Factors":{"Sample source":"QC","Tissue":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC3",
+"Factors":{"Sample source":"QC","Tissue":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC4",
+"Factors":{"Sample source":"QC","Tissue":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC4.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC5",
+"Factors":{"Sample source":"QC","Tissue":"QC"},
+"Additional sample data":{"RAW_FILE_NAME":"QC5.mzML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"The adult Arctic lamprey (Lethenteron camtschaticum) at spawning migration stage were obtained in December 2020 in Songhua River in Heilongjiang province of China. Fourteen lamprey tissues, i.e., heart, liver, kidney, brain, supraneural body, muscle, intestine, gill, eye, testis, ovary, buccal gland, blood, and notochord, were carefully dissected, and subjected to untargeted metabolomics using liquid chromatography mass spectrometry (LCMS).","SAMPLE_TYPE":"heart, liver, kidney, brain, supraneural body, muscle, intestine, gill, eye, testis, ovary, buccal gland, blood, and notochord"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Fourteen different lamprey tissues, i.e., heart, liver, kidney, brain, supraneural body, muscle, intestine, gill, eye, testis, ovary, buccal gland, blood, and notochord, were carefully dissected and washed in sterile phosphate buffered saline (PBS: 10 mM phosphate buffer, 2.7 mM potassium chloride, 137 mM sodium chloride, pH 7.4). The secretion of lamprey buccal gland was collected through a syringe. All the samples were snap frozen in liquid N2 and stored at −80 °C before LCMS analysis."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"To extract the samples, 30 mg of each sample, 20 μL IS (L-2-chlorophenylalanine, 0.3 mg/mL) and 400 μL extraction solution (80% methanol/water, v/v) were added into a 2 mL Eppendorf tube, followed by adding two small steel balls. After precooling the tube at −20 °C for 2 min, each sample was ground at 60 Hz for 2 min using a Tissuelyser-48 grinding miller (Jingxing Limited Company, Shanghai, China). The resulting extract was briefly vortexed and sonicated at ambient temperature (25–28 °C) for 10 min. Subsequently, the extracts were centrifuged at 13,000 rpm and 4 °C for 10 min. Next, 300 μL of the supernatant was transferred into a brown glass vial and dried using a freeze concentration centrifugal dryer. To each sample, 300 μL of a methanol and water mixture (1/4, v/v) was added. The mixture was vortexed for 30 s and then placed at −20 °C for 2 h. Afterward, the samples were centrifuged at 13,000 rpm and 4 °C for 5 min. The resulting supernatants (150 μL) from each tube were collected using crystal syringes, filtered through a 0.22 μm PTFE filter (Acrodisc® CR 13 mm; PALL), and transferred to LC vials for LCMS analysis. Pooled QC samples were prepared by combining aliquots of 20 μL from each extracted sample."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Ultimate 3000","COLUMN_NAME":"ACQUITY UPLC HSS T3 column (1.8 μm, 2.1 × 100 mm)","SOLVENT_A":"100% water; 0.1% formic acid","SOLVENT_B":"100% acetonitrile ; 0.1% formic acid","FLOW_GRADIENT":"5% B over 0–2 min, 5–25% B over 2–4 min, 25–50 B over 4–8 min, 50–80% B over 8–10 min, 80–100% B over 10–14 min, the composition was held at 100% B for 1 min, then 15–15.1 min, 100% to 5% B, and 15.1–18 min holding at 5% B.","FLOW_RATE":"0.35 mL/min","COLUMN_TEMPERATURE":"45 °C"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive Plus Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"The mass range was from m/z 66.7 to 1000.5. The resolution was set at 70,000 for the full MS scans and 35,000 for HCD MS/MS scans. The Collision energy was set at 10, 20 and 40 eV. The mass spectrometer operated as follows: spray voltage, 3800 V (+) and −3000 V (−); sheath gas flow rate, 35 arbitrary units; auxiliary gas flow rate, 8 arbitrary units; capillary temperature, 320 °C. The QCs were injected at regular intervals (every 10 samples) throughout the analytical run to provide a set of data from which repeatability can be assessed.Raw data quality was first checked using R package RawHummus on QC samples in both positive and negative ion modes. Data pre-processing and metabolite identification were performed using three different software tools, i.e., Compound Discoverer (v.3.3, Thermo Scientific), Progenesis QI (v.2.3, Waters), and MS-DIAL (v.4.0).","MS_RESULTS_FILE":"ST003413_AN005607_Results.txt UNITS:da Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+

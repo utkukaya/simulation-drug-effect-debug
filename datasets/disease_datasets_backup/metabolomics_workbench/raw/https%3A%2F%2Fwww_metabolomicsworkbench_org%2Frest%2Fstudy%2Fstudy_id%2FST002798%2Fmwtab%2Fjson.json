@@ -1,0 +1,2688 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST002798","ANALYSIS_ID":"AN004552","VERSION":"1","CREATED_ON":"07-27-2023"},
+
+"PROJECT":{"PROJECT_TITLE":"MetaboAnalystR 4.0: towards a unified LC-MS workflow for global metabolomics","PROJECT_TYPE":"MS/MS qualification and MS quantification study","PROJECT_SUMMARY":"Here we introduce MetaboAnalystR 4.0, an open-source R package that have been developed to provide a unified workflow to help address three key bioinformatics bottlenecks facing LC-MS-based global metabolomics, including: 1) auto-optimized LC-MS spectral processing for feature detection and quantification; 2) streamlined MS/MS spectral deconvolution and compound annotation coupled with comprehensive spectral reference databases (~1.5 million MS2 spectra); 3) a sensitive functional interpretation module for functional analysis directly from LC-MS and MS/MS results. During our validation case studies in comparison with other well-established approaches, MetaboAnalystR 4.0 has identified &gt; 10% more high-quality MS and MS/MS features; it has also significantly increased true positive rate of identification (&gt; 40%) without increasing false positives using both data-dependent acquisition (DDA) and data-independent acquisition (DIA) datasets; finally, pathway enrichment analysis integrating LC-MS and MS/MS spectra from COVID-19 datasets has produced results that are better aligned with literature report.","INSTITUTE":"McGill University","DEPARTMENT":"Faculty of Agricultural and Environmental Sciences","LABORATORY":"Xia Lab, Institute of Parasitology","LAST_NAME":"Xia","FIRST_NAME":"Jeff","ADDRESS":"Macdonald Campus, McGill University 21,111 Lakeshore Road","EMAIL":"jeff.xia@mcgill.ca","PHONE":"5146605018","FUNDING_SOURCE":"NIH, TIMIC, Genome Canada, Génome Québec","DOI":"http://dx.doi.org/10.21228/M88Q6W","CONTRIBUTORS":"Zhiqiang Pang, Lei Xu, Charles Viau"},
+
+"STUDY":{"STUDY_TITLE":"Evaluation of quantitative performance with serial dilutions","STUDY_TYPE":"Untargeted Metabolomics","STUDY_SUMMARY":"To benchmark the quantitative performance of MetaboAnalystR, a dilution series was prepared by mixing serum and urine in a cross-gradient manner (0:100, 1:1024, 1:256, 1:64, 1:16, 1:4, 1:1, 4:1, 16:1, 64:1, 256:1, 1024:1, 100:0).","INSTITUTE":"McGill University","DEPARTMENT":"Faculty of Agricultural and Environmental Sciences","LABORATORY":"Xia Lab, Institute of Parasitology","LAST_NAME":"Xia","FIRST_NAME":"Jeff","ADDRESS":"Macdonald Campus, McGill University 21,111 Lakeshore Road","EMAIL":"jeff.xia@mcgill.ca","PHONE":"5143988668","SUBMIT_DATE":"2023-07-26"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","AGE_OR_AGE_RANGE":"22-32","GENDER":"Male"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"SA_01_C18neg",
+"Sample ID":"SA_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"0;100"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SA_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SA_02_C18neg",
+"Sample ID":"SA_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"0;100"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SA_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SA_03_C18neg",
+"Sample ID":"SA_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"0;100"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SA_03_C18neg.mzML"}
+},
+{
+"Subject ID":"SM_01_C18neg",
+"Sample ID":"SM_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"100;0"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SM_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SM_02_C18neg",
+"Sample ID":"SM_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"100;0"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SM_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SM_03_C18neg",
+"Sample ID":"SM_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"100;0"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SM_03_C18neg.mzML"}
+},
+{
+"Subject ID":"SL_01_C18neg",
+"Sample ID":"SL_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1024;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SL_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SL_02_C18neg",
+"Sample ID":"SL_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1024;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SL_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SL_03_C18neg",
+"Sample ID":"SL_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1024;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SL_03_C18neg.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_DIA_01_NEGATIVE_RPLC",
+"Sample ID":"20220406_URINE_DIA_01_NEGATIVE_RPLC",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20220406_URINE_DIA_01_NEGATIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_DIA_02_NEGATIVE_RPLC",
+"Sample ID":"20220406_URINE_DIA_02_NEGATIVE_RPLC",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20220406_URINE_DIA_02_NEGATIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_NonTargetDDMS2_SCAN01_NEGATIVE_RPLC",
+"Sample ID":"20220406_URINE_NonTargetDDMS2_SCAN01_NEGATIVE_RPLC",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220406_URINE_NonTargetDDMS2_SCAN01_NEGATIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_NonTargetDDMS2_SCAN02_NEGATIVE_RPLC",
+"Sample ID":"20220406_URINE_NonTargetDDMS2_SCAN02_NEGATIVE_RPLC",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220406_URINE_NonTargetDDMS2_SCAN02_NEGATIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_NonTargetDDMS2_SCAN03_NEGATIVE_RPLC",
+"Sample ID":"20220406_URINE_NonTargetDDMS2_SCAN03_NEGATIVE_RPLC",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220406_URINE_NonTargetDDMS2_SCAN03_NEGATIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_NonTargetDDMS2_SCAN04_NEGATIVE_RPLC",
+"Sample ID":"20220406_URINE_NonTargetDDMS2_SCAN04_NEGATIVE_RPLC",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220406_URINE_NonTargetDDMS2_SCAN04_NEGATIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_NonTargetDDMS2_SCAN05_NEGATIVE_RPLC",
+"Sample ID":"20220406_URINE_NonTargetDDMS2_SCAN05_NEGATIVE_RPLC",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220406_URINE_NonTargetDDMS2_SCAN05_NEGATIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_NonTargetDDMS2_SCAN06_NEGATIVE_RPLC",
+"Sample ID":"20220406_URINE_NonTargetDDMS2_SCAN06_NEGATIVE_RPLC",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220406_URINE_NonTargetDDMS2_SCAN06_NEGATIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"SG_01_C18neg",
+"Sample ID":"SG_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SG_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SG_02_C18neg",
+"Sample ID":"SG_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SG_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SG_03_C18neg",
+"Sample ID":"SG_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SG_03_C18neg.mzML"}
+},
+{
+"Subject ID":"URINEDDA1_1_C18neg",
+"Sample ID":"URINEDDA1_1_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"URINEDDA1_1_C18neg.mzML"}
+},
+{
+"Subject ID":"URINEDDA1_C18neg",
+"Sample ID":"URINEDDA1_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"URINEDDA1_C18neg.mzML"}
+},
+{
+"Subject ID":"URINEDDA2_1_C18neg",
+"Sample ID":"URINEDDA2_1_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"URINEDDA2_1_C18neg.mzML"}
+},
+{
+"Subject ID":"URINEDDA2_C18neg",
+"Sample ID":"URINEDDA2_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"URINEDDA2_C18neg.mzML"}
+},
+{
+"Subject ID":"URINEDDA3_1_C18neg",
+"Sample ID":"URINEDDA3_1_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"URINEDDA3_1_C18neg.mzML"}
+},
+{
+"Subject ID":"URINEDDA3_C18neg",
+"Sample ID":"URINEDDA3_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"URINEDDA3_C18neg.mzML"}
+},
+{
+"Subject ID":"URINEDIA1_1_C18neg",
+"Sample ID":"URINEDIA1_1_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"URINEDIA1_1_C18neg.mzML"}
+},
+{
+"Subject ID":"URINEDIA1_C18neg",
+"Sample ID":"URINEDIA1_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"URINEDIA1_C18neg.mzML"}
+},
+{
+"Subject ID":"URINEDIA2_1_C18neg",
+"Sample ID":"URINEDIA2_1_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"URINEDIA2_1_C18neg.mzML"}
+},
+{
+"Subject ID":"URINEDIA2_C18neg",
+"Sample ID":"URINEDIA2_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"URINEDIA2_C18neg.mzML"}
+},
+{
+"Subject ID":"URINEDIA3_1_C18neg",
+"Sample ID":"URINEDIA3_1_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"URINEDIA3_1_C18neg.mzML"}
+},
+{
+"Subject ID":"URINEDIA3_C18neg",
+"Sample ID":"URINEDIA3_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"URINEDIA3_C18neg.mzML"}
+},
+{
+"Subject ID":"SB_01_C18neg",
+"Sample ID":"SB_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1024"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SB_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SB_02_C18neg",
+"Sample ID":"SB_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1024"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SB_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SB_03_C18neg",
+"Sample ID":"SB_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1024"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SB_03_C18neg.mzML"}
+},
+{
+"Subject ID":"SE_01_C18neg",
+"Sample ID":"SE_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;16"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SE_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SE_02_C18neg",
+"Sample ID":"SE_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;16"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SE_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SE_03_C18neg",
+"Sample ID":"SE_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;16"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SE_03_C18neg.mzML"}
+},
+{
+"Subject ID":"SC_01_C18neg",
+"Sample ID":"SC_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;256"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SC_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SC_02_C18neg",
+"Sample ID":"SC_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;256"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SC_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SC_03_C18neg",
+"Sample ID":"SC_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;256"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SC_03_C18neg.mzML"}
+},
+{
+"Subject ID":"SF_01_C18neg",
+"Sample ID":"SF_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;4"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SF_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SF_02_C18neg",
+"Sample ID":"SF_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;4"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SF_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SF_03_C18neg",
+"Sample ID":"SF_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;4"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SF_03_C18neg.mzML"}
+},
+{
+"Subject ID":"SI_01_C18neg",
+"Sample ID":"SI_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"16;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SI_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SI_02_C18neg",
+"Sample ID":"SI_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"16;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SI_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SI_03_C18neg",
+"Sample ID":"SI_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"16;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SI_03_C18neg.mzML"}
+},
+{
+"Subject ID":"SD_01_C18neg",
+"Sample ID":"SD_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;64"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SD_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SD_02_C18neg",
+"Sample ID":"SD_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;64"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SD_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SD_03_C18neg",
+"Sample ID":"SD_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;64"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SD_03_C18neg.mzML"}
+},
+{
+"Subject ID":"SK_01_C18neg",
+"Sample ID":"SK_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"256;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SK_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SK_02_C18neg",
+"Sample ID":"SK_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"256;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SK_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SK_03_C18neg",
+"Sample ID":"SK_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"256;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SK_03_C18neg.mzML"}
+},
+{
+"Subject ID":"SH_01_C18neg",
+"Sample ID":"SH_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"4;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SH_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SH_02_C18neg",
+"Sample ID":"SH_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"4;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SH_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SH_03_C18neg",
+"Sample ID":"SH_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"4;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SH_03_C18neg.mzML"}
+},
+{
+"Subject ID":"SJ_01_C18neg",
+"Sample ID":"SJ_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"64;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SJ_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SJ_02_C18neg",
+"Sample ID":"SJ_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"64;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SJ_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SJ_03_C18neg",
+"Sample ID":"SJ_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"64;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SJ_03_C18neg.mzML"}
+},
+{
+"Subject ID":"SA_01_C18pos",
+"Sample ID":"SA_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"0;100"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SA_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SA_02_C18pos",
+"Sample ID":"SA_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"0;100"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SA_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SA_03_C18pos",
+"Sample ID":"SA_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"0;100"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SA_03_C18pos.mzML"}
+},
+{
+"Subject ID":"SM_01_C18pos",
+"Sample ID":"SM_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"100;0"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SM_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SM_02_C18pos",
+"Sample ID":"SM_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"100;0"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SM_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SM_03_C18pos",
+"Sample ID":"SM_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"100;0"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SM_03_C18pos.mzML"}
+},
+{
+"Subject ID":"SL_01_C18pos",
+"Sample ID":"SL_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1024;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SL_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SL_02_C18pos",
+"Sample ID":"SL_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1024;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SL_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SL_03_C18pos",
+"Sample ID":"SL_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1024;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SL_03_C18pos.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_DIA_01_POSITIVE_RPLC",
+"Sample ID":"20220406_URINE_DIA_01_POSITIVE_RPLC",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20220406_URINE_DIA_01_POSITIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_DIA_02_POSITIVE_RPLC",
+"Sample ID":"20220406_URINE_DIA_02_POSITIVE_RPLC",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20220406_URINE_DIA_02_POSITIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_NonTargetDDMS2_SCAN01_POSITIVE_RPLC",
+"Sample ID":"20220406_URINE_NonTargetDDMS2_SCAN01_POSITIVE_RPLC",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220406_URINE_NonTargetDDMS2_SCAN01_POSITIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_NonTargetDDMS2_SCAN02_POSITIVE_RPLC",
+"Sample ID":"20220406_URINE_NonTargetDDMS2_SCAN02_POSITIVE_RPLC",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220406_URINE_NonTargetDDMS2_SCAN02_POSITIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_NonTargetDDMS2_SCAN03_POSITIVE_RPLC",
+"Sample ID":"20220406_URINE_NonTargetDDMS2_SCAN03_POSITIVE_RPLC",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220406_URINE_NonTargetDDMS2_SCAN03_POSITIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_NonTargetDDMS2_SCAN04_POSITIVE_RPLC",
+"Sample ID":"20220406_URINE_NonTargetDDMS2_SCAN04_POSITIVE_RPLC",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220406_URINE_NonTargetDDMS2_SCAN04_POSITIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_NonTargetDDMS2_SCAN05_POSITIVE_RPLC",
+"Sample ID":"20220406_URINE_NonTargetDDMS2_SCAN05_POSITIVE_RPLC",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220406_URINE_NonTargetDDMS2_SCAN05_POSITIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_NonTargetDDMS2_SCAN06_POSITIVE_RPLC",
+"Sample ID":"20220406_URINE_NonTargetDDMS2_SCAN06_POSITIVE_RPLC",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220406_URINE_NonTargetDDMS2_SCAN06_POSITIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"SG_01_C18pos",
+"Sample ID":"SG_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SG_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SG_02_C18pos",
+"Sample ID":"SG_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SG_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SG_03_C18pos",
+"Sample ID":"SG_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SG_03_C18pos.mzML"}
+},
+{
+"Subject ID":"URINEDDA1_1_C18pos",
+"Sample ID":"URINEDDA1_1_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"URINEDDA1_1_C18pos.mzML"}
+},
+{
+"Subject ID":"URINEDDA1_C18pos",
+"Sample ID":"URINEDDA1_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"URINEDDA1_C18pos.mzML"}
+},
+{
+"Subject ID":"URINEDDA2_1_C18pos",
+"Sample ID":"URINEDDA2_1_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"URINEDDA2_1_C18pos.mzML"}
+},
+{
+"Subject ID":"URINEDDA2_C18pos",
+"Sample ID":"URINEDDA2_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"URINEDDA2_C18pos.mzML"}
+},
+{
+"Subject ID":"URINEDDA3_1_C18pos",
+"Sample ID":"URINEDDA3_1_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"URINEDDA3_1_C18pos.mzML"}
+},
+{
+"Subject ID":"URINEDDA3_C18pos",
+"Sample ID":"URINEDDA3_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"URINEDDA3_C18pos.mzML"}
+},
+{
+"Subject ID":"URINEDIA1_1_C18pos",
+"Sample ID":"URINEDIA1_1_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"URINEDIA1_1_C18pos.mzML"}
+},
+{
+"Subject ID":"URINEDIA1_C18pos",
+"Sample ID":"URINEDIA1_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"URINEDIA1_C18pos.mzML"}
+},
+{
+"Subject ID":"URINEDIA2_1_C18pos",
+"Sample ID":"URINEDIA2_1_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"URINEDIA2_1_C18pos.mzML"}
+},
+{
+"Subject ID":"URINEDIA2_C18pos",
+"Sample ID":"URINEDIA2_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"URINEDIA2_C18pos.mzML"}
+},
+{
+"Subject ID":"URINEDIA3_1_C18pos",
+"Sample ID":"URINEDIA3_1_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"URINEDIA3_1_C18pos.mzML"}
+},
+{
+"Subject ID":"URINEDIA3_C18pos",
+"Sample ID":"URINEDIA3_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"URINEDIA3_C18pos.mzML"}
+},
+{
+"Subject ID":"SB_01_C18pos",
+"Sample ID":"SB_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1024"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SB_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SB_02_C18pos",
+"Sample ID":"SB_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1024"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SB_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SB_03_C18pos",
+"Sample ID":"SB_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1024"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SB_03_C18pos.mzML"}
+},
+{
+"Subject ID":"SE_01_C18pos",
+"Sample ID":"SE_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;16"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SE_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SE_02_C18pos",
+"Sample ID":"SE_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;16"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SE_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SE_03_C18pos",
+"Sample ID":"SE_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;16"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SE_03_C18pos.mzML"}
+},
+{
+"Subject ID":"SC_01_C18pos",
+"Sample ID":"SC_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;256"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SC_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SC_02_C18pos",
+"Sample ID":"SC_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;256"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SC_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SC_03_C18pos",
+"Sample ID":"SC_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;256"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SC_03_C18pos.mzML"}
+},
+{
+"Subject ID":"SF_01_C18pos",
+"Sample ID":"SF_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;4"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SF_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SF_02_C18pos",
+"Sample ID":"SF_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;4"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SF_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SF_03_C18pos",
+"Sample ID":"SF_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;4"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SF_03_C18pos.mzML"}
+},
+{
+"Subject ID":"SI_01_C18pos",
+"Sample ID":"SI_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"16;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SI_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SI_02_C18pos",
+"Sample ID":"SI_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"16;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SI_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SI_03_C18pos",
+"Sample ID":"SI_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"16;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SI_03_C18pos.mzML"}
+},
+{
+"Subject ID":"SD_01_C18pos",
+"Sample ID":"SD_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;64"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SD_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SD_02_C18pos",
+"Sample ID":"SD_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;64"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SD_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SD_03_C18pos",
+"Sample ID":"SD_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;64"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SD_03_C18pos.mzML"}
+},
+{
+"Subject ID":"SK_01_C18pos",
+"Sample ID":"SK_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"256;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SK_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SK_02_C18pos",
+"Sample ID":"SK_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"256;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SK_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SK_03_C18pos",
+"Sample ID":"SK_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"256;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SK_03_C18pos.mzML"}
+},
+{
+"Subject ID":"SH_01_C18pos",
+"Sample ID":"SH_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"4;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SH_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SH_02_C18pos",
+"Sample ID":"SH_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"4;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SH_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SH_03_C18pos",
+"Sample ID":"SH_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"4;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SH_03_C18pos.mzML"}
+},
+{
+"Subject ID":"SJ_01_C18pos",
+"Sample ID":"SJ_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"64;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SJ_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SJ_02_C18pos",
+"Sample ID":"SJ_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"64;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SJ_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SJ_03_C18pos",
+"Sample ID":"SJ_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"64;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SJ_03_C18pos.mzML"}
+},
+{
+"Subject ID":"SA_01_HILICneg",
+"Sample ID":"SA_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"0;100"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SA_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SA_02_HILICneg",
+"Sample ID":"SA_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"0;100"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SA_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SA_03_HILICneg",
+"Sample ID":"SA_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"0;100"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SA_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"SM_01_HILICneg",
+"Sample ID":"SM_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"100;0"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SM_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SM_02_HILICneg",
+"Sample ID":"SM_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"100;0"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SM_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SM_03_HILICneg",
+"Sample ID":"SM_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"100;0"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SM_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"SL_01_HILICneg",
+"Sample ID":"SL_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1024;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SL_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SL_02_HILICneg",
+"Sample ID":"SL_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1024;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SL_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SL_03_HILICneg",
+"Sample ID":"SL_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1024;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SL_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"20210908urineHILICDDMS_HILICneg",
+"Sample ID":"20210908urineHILICDDMS_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20210908urineHILICDDMS_HILICneg.mzML"}
+},
+{
+"Subject ID":"20210908urineHILICDIA1_HILICneg",
+"Sample ID":"20210908urineHILICDIA1_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20210908urineHILICDIA1_HILICneg.mzML"}
+},
+{
+"Subject ID":"20210908urineHILICDIA2_HILICneg",
+"Sample ID":"20210908urineHILICDIA2_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20210908urineHILICDIA2_HILICneg.mzML"}
+},
+{
+"Subject ID":"20210908urineHILICDIA3_HILICneg",
+"Sample ID":"20210908urineHILICDIA3_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20210908urineHILICDIA3_HILICneg.mzML"}
+},
+{
+"Subject ID":"20220413_URINE_HILIC_DIA01_NEGATIVE",
+"Sample ID":"20220413_URINE_HILIC_DIA01_NEGATIVE",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20220413_URINE_HILIC_DIA01_NEGATIVE.mzML"}
+},
+{
+"Subject ID":"20220413_URINE_HILIC_DIA02_NEGATIVE",
+"Sample ID":"20220413_URINE_HILIC_DIA02_NEGATIVE",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20220413_URINE_HILIC_DIA02_NEGATIVE.mzML"}
+},
+{
+"Subject ID":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN01_NEGATIVE",
+"Sample ID":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN01_NEGATIVE",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN01_NEGATIVE.mzML"}
+},
+{
+"Subject ID":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN02_NEGATIVE",
+"Sample ID":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN02_NEGATIVE",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN02_NEGATIVE.mzML"}
+},
+{
+"Subject ID":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN03_NEGATIVE",
+"Sample ID":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN03_NEGATIVE",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN03_NEGATIVE.mzML"}
+},
+{
+"Subject ID":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN04_NEGATIVE",
+"Sample ID":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN04_NEGATIVE",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN04_NEGATIVE.mzML"}
+},
+{
+"Subject ID":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN05_NEGATIVE",
+"Sample ID":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN05_NEGATIVE",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN05_NEGATIVE.mzML"}
+},
+{
+"Subject ID":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN06_NEGATIVE",
+"Sample ID":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN06_NEGATIVE",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN06_NEGATIVE.mzML"}
+},
+{
+"Subject ID":"SG_01_HILICneg",
+"Sample ID":"SG_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SG_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SG_02_HILICneg",
+"Sample ID":"SG_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SG_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SG_03_HILICneg",
+"Sample ID":"SG_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SG_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"SB_01_HILICneg",
+"Sample ID":"SB_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1024"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SB_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SB_02_HILICneg",
+"Sample ID":"SB_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1024"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SB_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SB_03_HILICneg",
+"Sample ID":"SB_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1024"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SB_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"SE_01_HILICneg",
+"Sample ID":"SE_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;16"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SE_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SE_02_HILICneg",
+"Sample ID":"SE_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;16"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SE_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SE_03_HILICneg",
+"Sample ID":"SE_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;16"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SE_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"SC_01_HILICneg",
+"Sample ID":"SC_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;256"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SC_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SC_02_HILICneg",
+"Sample ID":"SC_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;256"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SC_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SC_03_HILICneg",
+"Sample ID":"SC_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;256"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SC_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"SF_01_HILICneg",
+"Sample ID":"SF_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;4"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SF_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SF_02_HILICneg",
+"Sample ID":"SF_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;4"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SF_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SF_03_HILICneg",
+"Sample ID":"SF_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;4"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SF_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"SI_01_HILICneg",
+"Sample ID":"SI_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"16;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SI_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SI_02_HILICneg",
+"Sample ID":"SI_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"16;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SI_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SI_03_HILICneg",
+"Sample ID":"SI_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"16;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SI_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"SD_01_HILICneg",
+"Sample ID":"SD_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;64"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SD_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SD_02_HILICneg",
+"Sample ID":"SD_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;64"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SD_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SD_03_HILICneg",
+"Sample ID":"SD_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;64"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SD_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"SK_01_HILICneg",
+"Sample ID":"SK_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"256;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SK_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SK_02_HILICneg",
+"Sample ID":"SK_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"256;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SK_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SK_03_HILICneg",
+"Sample ID":"SK_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"256;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SK_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"SH_01_HILICneg",
+"Sample ID":"SH_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"4;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SH_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SH_02_HILICneg",
+"Sample ID":"SH_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"4;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SH_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SH_03_HILICneg",
+"Sample ID":"SH_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"4;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SH_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"SJ_01_HILICneg",
+"Sample ID":"SJ_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"64;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SJ_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SJ_02_HILICneg",
+"Sample ID":"SJ_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"64;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SJ_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SJ_03_HILICneg",
+"Sample ID":"SJ_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"64;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SJ_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"SA_01_HILICpos",
+"Sample ID":"SA_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"0;100"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SA_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SA_02_HILICpos",
+"Sample ID":"SA_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"0;100"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SA_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SA_03_HILICpos",
+"Sample ID":"SA_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"0;100"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SA_03_HILICpos.mzML"}
+},
+{
+"Subject ID":"SM_01_HILICpos",
+"Sample ID":"SM_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"100;0"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SM_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SM_02_HILICpos",
+"Sample ID":"SM_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"100;0"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SM_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SM_03_HILICpos",
+"Sample ID":"SM_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"100;0"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SM_03_HILICpos.mzML"}
+},
+{
+"Subject ID":"SL_01_HILICpos",
+"Sample ID":"SL_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1024;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SL_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SL_02_HILICpos",
+"Sample ID":"SL_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1024;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SL_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SL_03_HILICpos",
+"Sample ID":"SL_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1024;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SL_03_HILICpos.mzML"}
+},
+{
+"Subject ID":"20210908urineHILICDDMS_HILICpos",
+"Sample ID":"20210908urineHILICDDMS_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20210908urineHILICDDMS_HILICpos.mzML"}
+},
+{
+"Subject ID":"20210908urineHILICDIA1_HILICpos",
+"Sample ID":"20210908urineHILICDIA1_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20210908urineHILICDIA1_HILICpos.mzML"}
+},
+{
+"Subject ID":"20210908urineHILICDIA2_HILICpos",
+"Sample ID":"20210908urineHILICDIA2_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20210908urineHILICDIA2_HILICpos.mzML"}
+},
+{
+"Subject ID":"20210908urineHILICDIA3_HILICpos",
+"Sample ID":"20210908urineHILICDIA3_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20210908urineHILICDIA3_HILICpos.mzML"}
+},
+{
+"Subject ID":"20220412_URINE_HILIC_DIA_01_POS",
+"Sample ID":"20220412_URINE_HILIC_DIA_01_POS",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20220412_URINE_HILIC_DIA_01_POS.mzML"}
+},
+{
+"Subject ID":"20220412_URINE_HILIC_DIA_02_POS",
+"Sample ID":"20220412_URINE_HILIC_DIA_02_POS",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20220412_URINE_HILIC_DIA_02_POS.mzML"}
+},
+{
+"Subject ID":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN01_POS",
+"Sample ID":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN01_POS",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN01_POS.mzML"}
+},
+{
+"Subject ID":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN02_POS",
+"Sample ID":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN02_POS",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN02_POS.mzML"}
+},
+{
+"Subject ID":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN03_POS",
+"Sample ID":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN03_POS",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN03_POS.mzML"}
+},
+{
+"Subject ID":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN04_POS",
+"Sample ID":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN04_POS",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN04_POS.mzML"}
+},
+{
+"Subject ID":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN05_POS",
+"Sample ID":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN05_POS",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN05_POS.mzML"}
+},
+{
+"Subject ID":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN06_POS",
+"Sample ID":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN06_POS",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN06_POS.mzML"}
+},
+{
+"Subject ID":"SG_01_HILICpos",
+"Sample ID":"SG_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SG_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SG_02_HILICpos",
+"Sample ID":"SG_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SG_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SG_03_HILICpos",
+"Sample ID":"SG_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SG_03_HILICpos.mzML"}
+},
+{
+"Subject ID":"SB_01_HILICpos",
+"Sample ID":"SB_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1024"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SB_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SB_02_HILICpos",
+"Sample ID":"SB_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1024"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SB_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SB_03_HILICpos",
+"Sample ID":"SB_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1024"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SB_03_HILICpos.mzML"}
+},
+{
+"Subject ID":"SE_01_HILICpos",
+"Sample ID":"SE_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;16"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SE_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SE_02_HILICpos",
+"Sample ID":"SE_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;16"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SE_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SE_03_HILICpos",
+"Sample ID":"SE_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;16"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SE_03_HILICpos.mzML"}
+},
+{
+"Subject ID":"SC_01_HILICpos",
+"Sample ID":"SC_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;256"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SC_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SC_02_HILICpos",
+"Sample ID":"SC_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;256"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SC_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SC_03_HILICpos",
+"Sample ID":"SC_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;256"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SC_03_HILICpos.mzML"}
+},
+{
+"Subject ID":"SF_01_HILICpos",
+"Sample ID":"SF_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;4"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SF_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SF_02_HILICpos",
+"Sample ID":"SF_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;4"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SF_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SF_03_HILICpos",
+"Sample ID":"SF_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;4"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SF_03_HILICpos.mzML"}
+},
+{
+"Subject ID":"SI_01_HILICpos",
+"Sample ID":"SI_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"16;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SI_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SI_02_HILICpos",
+"Sample ID":"SI_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"16;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SI_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SI_03_HILICpos",
+"Sample ID":"SI_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"16;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SI_03_HILICpos.mzML"}
+},
+{
+"Subject ID":"SD_01_HILICpos",
+"Sample ID":"SD_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;64"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SD_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SD_02_HILICpos",
+"Sample ID":"SD_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;64"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SD_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SD_03_HILICpos",
+"Sample ID":"SD_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;64"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SD_03_HILICpos.mzML"}
+},
+{
+"Subject ID":"SK_01_HILICpos",
+"Sample ID":"SK_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"256;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SK_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SK_02_HILICpos",
+"Sample ID":"SK_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"256;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SK_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SK_03_HILICpos",
+"Sample ID":"SK_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"256;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SK_03_HILICpos.mzML"}
+},
+{
+"Subject ID":"SH_01_HILICpos",
+"Sample ID":"SH_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"4;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SH_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SH_02_HILICpos",
+"Sample ID":"SH_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"4;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SH_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SH_03_HILICpos",
+"Sample ID":"SH_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"4;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SH_03_HILICpos.mzML"}
+},
+{
+"Subject ID":"SJ_01_HILICpos",
+"Sample ID":"SJ_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"64;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SJ_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SJ_02_HILICpos",
+"Sample ID":"SJ_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"64;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SJ_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SJ_03_HILICpos",
+"Sample ID":"SJ_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"64;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SJ_03_HILICpos.mzML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"serum standards and an urine sample is mixed based on a series of dilution ratio","SAMPLE_TYPE":"Urine","STORAGE_CONDITIONS":"-80℃"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Healthy volunteers were recruited. About 1 mL urine were collected. The urine sample was mixed with a serum sample then. No other treatment applied."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"A urine sample was collected from a donor of McGill University45. A total of 100mL urine was sub-sampled and frozen at -80°C. A human standard serum sample (Sigma-Aldrich, Sigma, St. Louis, MO, USA) and the urine were thawed in ice for 1 hour, and then vortexed for 30 seconds to ensure homogeneity. A total of 13 Eppendorf microcentrifuge tubes were prepared and labelled from A to M. For tubes A to E, 150 µl urine was transferred into each of them. For tube G to K, 150 µl standard serum was transferred into each of them. 250 µl pure urine were transferred into tube L, and 250 µl pure serum were transferred into tube M. Then, 50 µl pure serum were extracted and mixed into tube E. Then, 50 µl liquids were extracted and mixed into tube D, and so on until tube A. Same operations were repeated for pure urine tube L, and tube G-K. Finally, 75 µl pure urine and serum were extracted respectively and mixed into tube F. At a result, a total of 11 dilution mixtures and 2 pure samples were generated.","PROCESSING_STORAGE_CONDITIONS":"On ice","EXTRACTION_METHOD":"Organic reagent","EXTRACT_STORAGE":"On ice"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"For C18 columns, the composition of the mobile phases A and B were 0.1% FA in water and 0.1% FA in ACN, respectively.","INSTRUMENT_NAME":"Thermo Vanquish","COLUMN_NAME":"Thermo Hypersil GOLD aQ (100 x 2.1mm,1.9um)","COLUMN_TEMPERATURE":"40","FLOW_GRADIENT":"0-1min: 95%A; 1-3min:50%A; 3-15min:20%A; 15-15.5:0%A; 15.5-19.5min: 0%A; 19.5%-20: 95%A","FLOW_RATE":"0.4 mL/min","SOLVENT_A":"100% water; 0.1% formic acid","SOLVENT_B":"100% acetonitrile; 0.1% formic acid","CHROMATOGRAPHY_TYPE":"Reversed phase"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","MS_COMMENTS":"For the C18 column, an electrospray ion (ESI) source with a spray voltage of 4 keV in positive mode and 3.5 keV in negative mode were used","ION_MODE":"POSITIVE and NEGATIVE","MS_RESULTS_FILE":"ST002798_AN004552_Results.txt UNITS:Peak area Has m/z:Yes Has RT:Yes RT units:Seconds"}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST002798","ANALYSIS_ID":"AN004553","VERSION":"1","CREATED_ON":"07-27-2023"},
+
+"PROJECT":{"PROJECT_TITLE":"MetaboAnalystR 4.0: towards a unified LC-MS workflow for global metabolomics","PROJECT_TYPE":"MS/MS qualification and MS quantification study","PROJECT_SUMMARY":"Here we introduce MetaboAnalystR 4.0, an open-source R package that have been developed to provide a unified workflow to help address three key bioinformatics bottlenecks facing LC-MS-based global metabolomics, including: 1) auto-optimized LC-MS spectral processing for feature detection and quantification; 2) streamlined MS/MS spectral deconvolution and compound annotation coupled with comprehensive spectral reference databases (~1.5 million MS2 spectra); 3) a sensitive functional interpretation module for functional analysis directly from LC-MS and MS/MS results. During our validation case studies in comparison with other well-established approaches, MetaboAnalystR 4.0 has identified &gt; 10% more high-quality MS and MS/MS features; it has also significantly increased true positive rate of identification (&gt; 40%) without increasing false positives using both data-dependent acquisition (DDA) and data-independent acquisition (DIA) datasets; finally, pathway enrichment analysis integrating LC-MS and MS/MS spectra from COVID-19 datasets has produced results that are better aligned with literature report.","INSTITUTE":"McGill University","DEPARTMENT":"Faculty of Agricultural and Environmental Sciences","LABORATORY":"Xia Lab, Institute of Parasitology","LAST_NAME":"Xia","FIRST_NAME":"Jeff","ADDRESS":"Macdonald Campus, McGill University 21,111 Lakeshore Road","EMAIL":"jeff.xia@mcgill.ca","PHONE":"5146605018","FUNDING_SOURCE":"NIH, TIMIC, Genome Canada, Génome Québec","DOI":"http://dx.doi.org/10.21228/M88Q6W","CONTRIBUTORS":"Zhiqiang Pang, Lei Xu, Charles Viau"},
+
+"STUDY":{"STUDY_TITLE":"Evaluation of quantitative performance with serial dilutions","STUDY_TYPE":"Untargeted Metabolomics","STUDY_SUMMARY":"To benchmark the quantitative performance of MetaboAnalystR, a dilution series was prepared by mixing serum and urine in a cross-gradient manner (0:100, 1:1024, 1:256, 1:64, 1:16, 1:4, 1:1, 4:1, 16:1, 64:1, 256:1, 1024:1, 100:0).","INSTITUTE":"McGill University","DEPARTMENT":"Faculty of Agricultural and Environmental Sciences","LABORATORY":"Xia Lab, Institute of Parasitology","LAST_NAME":"Xia","FIRST_NAME":"Jeff","ADDRESS":"Macdonald Campus, McGill University 21,111 Lakeshore Road","EMAIL":"jeff.xia@mcgill.ca","PHONE":"5143988668","SUBMIT_DATE":"2023-07-26"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","AGE_OR_AGE_RANGE":"22-32","GENDER":"Male"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"SA_01_C18neg",
+"Sample ID":"SA_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"0;100"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SA_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SA_02_C18neg",
+"Sample ID":"SA_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"0;100"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SA_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SA_03_C18neg",
+"Sample ID":"SA_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"0;100"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SA_03_C18neg.mzML"}
+},
+{
+"Subject ID":"SM_01_C18neg",
+"Sample ID":"SM_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"100;0"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SM_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SM_02_C18neg",
+"Sample ID":"SM_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"100;0"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SM_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SM_03_C18neg",
+"Sample ID":"SM_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"100;0"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SM_03_C18neg.mzML"}
+},
+{
+"Subject ID":"SL_01_C18neg",
+"Sample ID":"SL_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1024;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SL_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SL_02_C18neg",
+"Sample ID":"SL_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1024;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SL_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SL_03_C18neg",
+"Sample ID":"SL_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1024;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SL_03_C18neg.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_DIA_01_NEGATIVE_RPLC",
+"Sample ID":"20220406_URINE_DIA_01_NEGATIVE_RPLC",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20220406_URINE_DIA_01_NEGATIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_DIA_02_NEGATIVE_RPLC",
+"Sample ID":"20220406_URINE_DIA_02_NEGATIVE_RPLC",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20220406_URINE_DIA_02_NEGATIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_NonTargetDDMS2_SCAN01_NEGATIVE_RPLC",
+"Sample ID":"20220406_URINE_NonTargetDDMS2_SCAN01_NEGATIVE_RPLC",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220406_URINE_NonTargetDDMS2_SCAN01_NEGATIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_NonTargetDDMS2_SCAN02_NEGATIVE_RPLC",
+"Sample ID":"20220406_URINE_NonTargetDDMS2_SCAN02_NEGATIVE_RPLC",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220406_URINE_NonTargetDDMS2_SCAN02_NEGATIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_NonTargetDDMS2_SCAN03_NEGATIVE_RPLC",
+"Sample ID":"20220406_URINE_NonTargetDDMS2_SCAN03_NEGATIVE_RPLC",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220406_URINE_NonTargetDDMS2_SCAN03_NEGATIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_NonTargetDDMS2_SCAN04_NEGATIVE_RPLC",
+"Sample ID":"20220406_URINE_NonTargetDDMS2_SCAN04_NEGATIVE_RPLC",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220406_URINE_NonTargetDDMS2_SCAN04_NEGATIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_NonTargetDDMS2_SCAN05_NEGATIVE_RPLC",
+"Sample ID":"20220406_URINE_NonTargetDDMS2_SCAN05_NEGATIVE_RPLC",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220406_URINE_NonTargetDDMS2_SCAN05_NEGATIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_NonTargetDDMS2_SCAN06_NEGATIVE_RPLC",
+"Sample ID":"20220406_URINE_NonTargetDDMS2_SCAN06_NEGATIVE_RPLC",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220406_URINE_NonTargetDDMS2_SCAN06_NEGATIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"SG_01_C18neg",
+"Sample ID":"SG_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SG_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SG_02_C18neg",
+"Sample ID":"SG_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SG_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SG_03_C18neg",
+"Sample ID":"SG_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SG_03_C18neg.mzML"}
+},
+{
+"Subject ID":"URINEDDA1_1_C18neg",
+"Sample ID":"URINEDDA1_1_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"URINEDDA1_1_C18neg.mzML"}
+},
+{
+"Subject ID":"URINEDDA1_C18neg",
+"Sample ID":"URINEDDA1_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"URINEDDA1_C18neg.mzML"}
+},
+{
+"Subject ID":"URINEDDA2_1_C18neg",
+"Sample ID":"URINEDDA2_1_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"URINEDDA2_1_C18neg.mzML"}
+},
+{
+"Subject ID":"URINEDDA2_C18neg",
+"Sample ID":"URINEDDA2_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"URINEDDA2_C18neg.mzML"}
+},
+{
+"Subject ID":"URINEDDA3_1_C18neg",
+"Sample ID":"URINEDDA3_1_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"URINEDDA3_1_C18neg.mzML"}
+},
+{
+"Subject ID":"URINEDDA3_C18neg",
+"Sample ID":"URINEDDA3_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"URINEDDA3_C18neg.mzML"}
+},
+{
+"Subject ID":"URINEDIA1_1_C18neg",
+"Sample ID":"URINEDIA1_1_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"URINEDIA1_1_C18neg.mzML"}
+},
+{
+"Subject ID":"URINEDIA1_C18neg",
+"Sample ID":"URINEDIA1_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"URINEDIA1_C18neg.mzML"}
+},
+{
+"Subject ID":"URINEDIA2_1_C18neg",
+"Sample ID":"URINEDIA2_1_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"URINEDIA2_1_C18neg.mzML"}
+},
+{
+"Subject ID":"URINEDIA2_C18neg",
+"Sample ID":"URINEDIA2_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"URINEDIA2_C18neg.mzML"}
+},
+{
+"Subject ID":"URINEDIA3_1_C18neg",
+"Sample ID":"URINEDIA3_1_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"URINEDIA3_1_C18neg.mzML"}
+},
+{
+"Subject ID":"URINEDIA3_C18neg",
+"Sample ID":"URINEDIA3_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"URINEDIA3_C18neg.mzML"}
+},
+{
+"Subject ID":"SB_01_C18neg",
+"Sample ID":"SB_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1024"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SB_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SB_02_C18neg",
+"Sample ID":"SB_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1024"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SB_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SB_03_C18neg",
+"Sample ID":"SB_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;1024"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SB_03_C18neg.mzML"}
+},
+{
+"Subject ID":"SE_01_C18neg",
+"Sample ID":"SE_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;16"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SE_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SE_02_C18neg",
+"Sample ID":"SE_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;16"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SE_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SE_03_C18neg",
+"Sample ID":"SE_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;16"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SE_03_C18neg.mzML"}
+},
+{
+"Subject ID":"SC_01_C18neg",
+"Sample ID":"SC_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;256"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SC_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SC_02_C18neg",
+"Sample ID":"SC_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;256"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SC_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SC_03_C18neg",
+"Sample ID":"SC_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;256"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SC_03_C18neg.mzML"}
+},
+{
+"Subject ID":"SF_01_C18neg",
+"Sample ID":"SF_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;4"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SF_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SF_02_C18neg",
+"Sample ID":"SF_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;4"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SF_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SF_03_C18neg",
+"Sample ID":"SF_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;4"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SF_03_C18neg.mzML"}
+},
+{
+"Subject ID":"SI_01_C18neg",
+"Sample ID":"SI_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"16;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SI_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SI_02_C18neg",
+"Sample ID":"SI_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"16;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SI_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SI_03_C18neg",
+"Sample ID":"SI_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"16;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SI_03_C18neg.mzML"}
+},
+{
+"Subject ID":"SD_01_C18neg",
+"Sample ID":"SD_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;64"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SD_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SD_02_C18neg",
+"Sample ID":"SD_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;64"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SD_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SD_03_C18neg",
+"Sample ID":"SD_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"1;64"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SD_03_C18neg.mzML"}
+},
+{
+"Subject ID":"SK_01_C18neg",
+"Sample ID":"SK_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"256;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SK_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SK_02_C18neg",
+"Sample ID":"SK_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"256;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SK_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SK_03_C18neg",
+"Sample ID":"SK_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"256;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SK_03_C18neg.mzML"}
+},
+{
+"Subject ID":"SH_01_C18neg",
+"Sample ID":"SH_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"4;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SH_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SH_02_C18neg",
+"Sample ID":"SH_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"4;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SH_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SH_03_C18neg",
+"Sample ID":"SH_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"4;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SH_03_C18neg.mzML"}
+},
+{
+"Subject ID":"SJ_01_C18neg",
+"Sample ID":"SJ_01_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"64;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SJ_01_C18neg.mzML"}
+},
+{
+"Subject ID":"SJ_02_C18neg",
+"Sample ID":"SJ_02_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"64;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SJ_02_C18neg.mzML"}
+},
+{
+"Subject ID":"SJ_03_C18neg",
+"Sample ID":"SJ_03_C18neg",
+"Factors":{"Mode":"C18 Negative","Ratio":"64;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SJ_03_C18neg.mzML"}
+},
+{
+"Subject ID":"SA_01_C18pos",
+"Sample ID":"SA_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"0;100"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SA_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SA_02_C18pos",
+"Sample ID":"SA_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"0;100"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SA_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SA_03_C18pos",
+"Sample ID":"SA_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"0;100"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SA_03_C18pos.mzML"}
+},
+{
+"Subject ID":"SM_01_C18pos",
+"Sample ID":"SM_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"100;0"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SM_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SM_02_C18pos",
+"Sample ID":"SM_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"100;0"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SM_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SM_03_C18pos",
+"Sample ID":"SM_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"100;0"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SM_03_C18pos.mzML"}
+},
+{
+"Subject ID":"SL_01_C18pos",
+"Sample ID":"SL_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1024;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SL_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SL_02_C18pos",
+"Sample ID":"SL_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1024;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SL_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SL_03_C18pos",
+"Sample ID":"SL_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1024;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SL_03_C18pos.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_DIA_01_POSITIVE_RPLC",
+"Sample ID":"20220406_URINE_DIA_01_POSITIVE_RPLC",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20220406_URINE_DIA_01_POSITIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_DIA_02_POSITIVE_RPLC",
+"Sample ID":"20220406_URINE_DIA_02_POSITIVE_RPLC",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20220406_URINE_DIA_02_POSITIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_NonTargetDDMS2_SCAN01_POSITIVE_RPLC",
+"Sample ID":"20220406_URINE_NonTargetDDMS2_SCAN01_POSITIVE_RPLC",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220406_URINE_NonTargetDDMS2_SCAN01_POSITIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_NonTargetDDMS2_SCAN02_POSITIVE_RPLC",
+"Sample ID":"20220406_URINE_NonTargetDDMS2_SCAN02_POSITIVE_RPLC",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220406_URINE_NonTargetDDMS2_SCAN02_POSITIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_NonTargetDDMS2_SCAN03_POSITIVE_RPLC",
+"Sample ID":"20220406_URINE_NonTargetDDMS2_SCAN03_POSITIVE_RPLC",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220406_URINE_NonTargetDDMS2_SCAN03_POSITIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_NonTargetDDMS2_SCAN04_POSITIVE_RPLC",
+"Sample ID":"20220406_URINE_NonTargetDDMS2_SCAN04_POSITIVE_RPLC",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220406_URINE_NonTargetDDMS2_SCAN04_POSITIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_NonTargetDDMS2_SCAN05_POSITIVE_RPLC",
+"Sample ID":"20220406_URINE_NonTargetDDMS2_SCAN05_POSITIVE_RPLC",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220406_URINE_NonTargetDDMS2_SCAN05_POSITIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"20220406_URINE_NonTargetDDMS2_SCAN06_POSITIVE_RPLC",
+"Sample ID":"20220406_URINE_NonTargetDDMS2_SCAN06_POSITIVE_RPLC",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220406_URINE_NonTargetDDMS2_SCAN06_POSITIVE_RPLC.mzML"}
+},
+{
+"Subject ID":"SG_01_C18pos",
+"Sample ID":"SG_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SG_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SG_02_C18pos",
+"Sample ID":"SG_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SG_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SG_03_C18pos",
+"Sample ID":"SG_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SG_03_C18pos.mzML"}
+},
+{
+"Subject ID":"URINEDDA1_1_C18pos",
+"Sample ID":"URINEDDA1_1_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"URINEDDA1_1_C18pos.mzML"}
+},
+{
+"Subject ID":"URINEDDA1_C18pos",
+"Sample ID":"URINEDDA1_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"URINEDDA1_C18pos.mzML"}
+},
+{
+"Subject ID":"URINEDDA2_1_C18pos",
+"Sample ID":"URINEDDA2_1_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"URINEDDA2_1_C18pos.mzML"}
+},
+{
+"Subject ID":"URINEDDA2_C18pos",
+"Sample ID":"URINEDDA2_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"URINEDDA2_C18pos.mzML"}
+},
+{
+"Subject ID":"URINEDDA3_1_C18pos",
+"Sample ID":"URINEDDA3_1_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"URINEDDA3_1_C18pos.mzML"}
+},
+{
+"Subject ID":"URINEDDA3_C18pos",
+"Sample ID":"URINEDDA3_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"URINEDDA3_C18pos.mzML"}
+},
+{
+"Subject ID":"URINEDIA1_1_C18pos",
+"Sample ID":"URINEDIA1_1_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"URINEDIA1_1_C18pos.mzML"}
+},
+{
+"Subject ID":"URINEDIA1_C18pos",
+"Sample ID":"URINEDIA1_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"URINEDIA1_C18pos.mzML"}
+},
+{
+"Subject ID":"URINEDIA2_1_C18pos",
+"Sample ID":"URINEDIA2_1_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"URINEDIA2_1_C18pos.mzML"}
+},
+{
+"Subject ID":"URINEDIA2_C18pos",
+"Sample ID":"URINEDIA2_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"URINEDIA2_C18pos.mzML"}
+},
+{
+"Subject ID":"URINEDIA3_1_C18pos",
+"Sample ID":"URINEDIA3_1_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"URINEDIA3_1_C18pos.mzML"}
+},
+{
+"Subject ID":"URINEDIA3_C18pos",
+"Sample ID":"URINEDIA3_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"URINEDIA3_C18pos.mzML"}
+},
+{
+"Subject ID":"SB_01_C18pos",
+"Sample ID":"SB_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1024"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SB_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SB_02_C18pos",
+"Sample ID":"SB_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1024"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SB_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SB_03_C18pos",
+"Sample ID":"SB_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;1024"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SB_03_C18pos.mzML"}
+},
+{
+"Subject ID":"SE_01_C18pos",
+"Sample ID":"SE_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;16"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SE_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SE_02_C18pos",
+"Sample ID":"SE_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;16"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SE_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SE_03_C18pos",
+"Sample ID":"SE_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;16"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SE_03_C18pos.mzML"}
+},
+{
+"Subject ID":"SC_01_C18pos",
+"Sample ID":"SC_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;256"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SC_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SC_02_C18pos",
+"Sample ID":"SC_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;256"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SC_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SC_03_C18pos",
+"Sample ID":"SC_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;256"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SC_03_C18pos.mzML"}
+},
+{
+"Subject ID":"SF_01_C18pos",
+"Sample ID":"SF_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;4"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SF_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SF_02_C18pos",
+"Sample ID":"SF_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;4"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SF_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SF_03_C18pos",
+"Sample ID":"SF_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;4"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SF_03_C18pos.mzML"}
+},
+{
+"Subject ID":"SI_01_C18pos",
+"Sample ID":"SI_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"16;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SI_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SI_02_C18pos",
+"Sample ID":"SI_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"16;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SI_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SI_03_C18pos",
+"Sample ID":"SI_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"16;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SI_03_C18pos.mzML"}
+},
+{
+"Subject ID":"SD_01_C18pos",
+"Sample ID":"SD_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;64"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SD_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SD_02_C18pos",
+"Sample ID":"SD_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;64"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SD_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SD_03_C18pos",
+"Sample ID":"SD_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"1;64"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SD_03_C18pos.mzML"}
+},
+{
+"Subject ID":"SK_01_C18pos",
+"Sample ID":"SK_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"256;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SK_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SK_02_C18pos",
+"Sample ID":"SK_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"256;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SK_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SK_03_C18pos",
+"Sample ID":"SK_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"256;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SK_03_C18pos.mzML"}
+},
+{
+"Subject ID":"SH_01_C18pos",
+"Sample ID":"SH_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"4;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SH_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SH_02_C18pos",
+"Sample ID":"SH_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"4;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SH_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SH_03_C18pos",
+"Sample ID":"SH_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"4;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SH_03_C18pos.mzML"}
+},
+{
+"Subject ID":"SJ_01_C18pos",
+"Sample ID":"SJ_01_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"64;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SJ_01_C18pos.mzML"}
+},
+{
+"Subject ID":"SJ_02_C18pos",
+"Sample ID":"SJ_02_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"64;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SJ_02_C18pos.mzML"}
+},
+{
+"Subject ID":"SJ_03_C18pos",
+"Sample ID":"SJ_03_C18pos",
+"Factors":{"Mode":"C18 Positive","Ratio":"64;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SJ_03_C18pos.mzML"}
+},
+{
+"Subject ID":"SA_01_HILICneg",
+"Sample ID":"SA_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"0;100"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SA_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SA_02_HILICneg",
+"Sample ID":"SA_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"0;100"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SA_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SA_03_HILICneg",
+"Sample ID":"SA_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"0;100"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SA_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"SM_01_HILICneg",
+"Sample ID":"SM_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"100;0"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SM_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SM_02_HILICneg",
+"Sample ID":"SM_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"100;0"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SM_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SM_03_HILICneg",
+"Sample ID":"SM_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"100;0"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SM_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"SL_01_HILICneg",
+"Sample ID":"SL_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1024;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SL_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SL_02_HILICneg",
+"Sample ID":"SL_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1024;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SL_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SL_03_HILICneg",
+"Sample ID":"SL_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1024;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SL_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"20210908urineHILICDDMS_HILICneg",
+"Sample ID":"20210908urineHILICDDMS_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20210908urineHILICDDMS_HILICneg.mzML"}
+},
+{
+"Subject ID":"20210908urineHILICDIA1_HILICneg",
+"Sample ID":"20210908urineHILICDIA1_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20210908urineHILICDIA1_HILICneg.mzML"}
+},
+{
+"Subject ID":"20210908urineHILICDIA2_HILICneg",
+"Sample ID":"20210908urineHILICDIA2_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20210908urineHILICDIA2_HILICneg.mzML"}
+},
+{
+"Subject ID":"20210908urineHILICDIA3_HILICneg",
+"Sample ID":"20210908urineHILICDIA3_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20210908urineHILICDIA3_HILICneg.mzML"}
+},
+{
+"Subject ID":"20220413_URINE_HILIC_DIA01_NEGATIVE",
+"Sample ID":"20220413_URINE_HILIC_DIA01_NEGATIVE",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20220413_URINE_HILIC_DIA01_NEGATIVE.mzML"}
+},
+{
+"Subject ID":"20220413_URINE_HILIC_DIA02_NEGATIVE",
+"Sample ID":"20220413_URINE_HILIC_DIA02_NEGATIVE",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20220413_URINE_HILIC_DIA02_NEGATIVE.mzML"}
+},
+{
+"Subject ID":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN01_NEGATIVE",
+"Sample ID":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN01_NEGATIVE",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN01_NEGATIVE.mzML"}
+},
+{
+"Subject ID":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN02_NEGATIVE",
+"Sample ID":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN02_NEGATIVE",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN02_NEGATIVE.mzML"}
+},
+{
+"Subject ID":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN03_NEGATIVE",
+"Sample ID":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN03_NEGATIVE",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN03_NEGATIVE.mzML"}
+},
+{
+"Subject ID":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN04_NEGATIVE",
+"Sample ID":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN04_NEGATIVE",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN04_NEGATIVE.mzML"}
+},
+{
+"Subject ID":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN05_NEGATIVE",
+"Sample ID":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN05_NEGATIVE",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN05_NEGATIVE.mzML"}
+},
+{
+"Subject ID":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN06_NEGATIVE",
+"Sample ID":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN06_NEGATIVE",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220413_URINE_HILIC_NonTargetedDDMS_SCAN06_NEGATIVE.mzML"}
+},
+{
+"Subject ID":"SG_01_HILICneg",
+"Sample ID":"SG_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SG_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SG_02_HILICneg",
+"Sample ID":"SG_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SG_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SG_03_HILICneg",
+"Sample ID":"SG_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SG_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"SB_01_HILICneg",
+"Sample ID":"SB_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1024"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SB_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SB_02_HILICneg",
+"Sample ID":"SB_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1024"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SB_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SB_03_HILICneg",
+"Sample ID":"SB_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;1024"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SB_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"SE_01_HILICneg",
+"Sample ID":"SE_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;16"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SE_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SE_02_HILICneg",
+"Sample ID":"SE_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;16"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SE_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SE_03_HILICneg",
+"Sample ID":"SE_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;16"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SE_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"SC_01_HILICneg",
+"Sample ID":"SC_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;256"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SC_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SC_02_HILICneg",
+"Sample ID":"SC_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;256"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SC_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SC_03_HILICneg",
+"Sample ID":"SC_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;256"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SC_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"SF_01_HILICneg",
+"Sample ID":"SF_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;4"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SF_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SF_02_HILICneg",
+"Sample ID":"SF_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;4"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SF_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SF_03_HILICneg",
+"Sample ID":"SF_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;4"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SF_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"SI_01_HILICneg",
+"Sample ID":"SI_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"16;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SI_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SI_02_HILICneg",
+"Sample ID":"SI_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"16;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SI_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SI_03_HILICneg",
+"Sample ID":"SI_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"16;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SI_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"SD_01_HILICneg",
+"Sample ID":"SD_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;64"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SD_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SD_02_HILICneg",
+"Sample ID":"SD_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;64"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SD_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SD_03_HILICneg",
+"Sample ID":"SD_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"1;64"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SD_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"SK_01_HILICneg",
+"Sample ID":"SK_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"256;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SK_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SK_02_HILICneg",
+"Sample ID":"SK_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"256;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SK_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SK_03_HILICneg",
+"Sample ID":"SK_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"256;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SK_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"SH_01_HILICneg",
+"Sample ID":"SH_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"4;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SH_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SH_02_HILICneg",
+"Sample ID":"SH_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"4;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SH_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SH_03_HILICneg",
+"Sample ID":"SH_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"4;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SH_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"SJ_01_HILICneg",
+"Sample ID":"SJ_01_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"64;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SJ_01_HILICneg.mzML"}
+},
+{
+"Subject ID":"SJ_02_HILICneg",
+"Sample ID":"SJ_02_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"64;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SJ_02_HILICneg.mzML"}
+},
+{
+"Subject ID":"SJ_03_HILICneg",
+"Sample ID":"SJ_03_HILICneg",
+"Factors":{"Mode":"HILIC Negative","Ratio":"64;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SJ_03_HILICneg.mzML"}
+},
+{
+"Subject ID":"SA_01_HILICpos",
+"Sample ID":"SA_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"0;100"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SA_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SA_02_HILICpos",
+"Sample ID":"SA_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"0;100"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SA_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SA_03_HILICpos",
+"Sample ID":"SA_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"0;100"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SA_03_HILICpos.mzML"}
+},
+{
+"Subject ID":"SM_01_HILICpos",
+"Sample ID":"SM_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"100;0"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SM_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SM_02_HILICpos",
+"Sample ID":"SM_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"100;0"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SM_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SM_03_HILICpos",
+"Sample ID":"SM_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"100;0"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SM_03_HILICpos.mzML"}
+},
+{
+"Subject ID":"SL_01_HILICpos",
+"Sample ID":"SL_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1024;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SL_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SL_02_HILICpos",
+"Sample ID":"SL_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1024;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SL_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SL_03_HILICpos",
+"Sample ID":"SL_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1024;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SL_03_HILICpos.mzML"}
+},
+{
+"Subject ID":"20210908urineHILICDDMS_HILICpos",
+"Sample ID":"20210908urineHILICDDMS_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20210908urineHILICDDMS_HILICpos.mzML"}
+},
+{
+"Subject ID":"20210908urineHILICDIA1_HILICpos",
+"Sample ID":"20210908urineHILICDIA1_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20210908urineHILICDIA1_HILICpos.mzML"}
+},
+{
+"Subject ID":"20210908urineHILICDIA2_HILICpos",
+"Sample ID":"20210908urineHILICDIA2_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20210908urineHILICDIA2_HILICpos.mzML"}
+},
+{
+"Subject ID":"20210908urineHILICDIA3_HILICpos",
+"Sample ID":"20210908urineHILICDIA3_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20210908urineHILICDIA3_HILICpos.mzML"}
+},
+{
+"Subject ID":"20220412_URINE_HILIC_DIA_01_POS",
+"Sample ID":"20220412_URINE_HILIC_DIA_01_POS",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20220412_URINE_HILIC_DIA_01_POS.mzML"}
+},
+{
+"Subject ID":"20220412_URINE_HILIC_DIA_02_POS",
+"Sample ID":"20220412_URINE_HILIC_DIA_02_POS",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS SWATH-DIA","RAW_FILE_NAME":"20220412_URINE_HILIC_DIA_02_POS.mzML"}
+},
+{
+"Subject ID":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN01_POS",
+"Sample ID":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN01_POS",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN01_POS.mzML"}
+},
+{
+"Subject ID":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN02_POS",
+"Sample ID":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN02_POS",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN02_POS.mzML"}
+},
+{
+"Subject ID":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN03_POS",
+"Sample ID":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN03_POS",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN03_POS.mzML"}
+},
+{
+"Subject ID":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN04_POS",
+"Sample ID":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN04_POS",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN04_POS.mzML"}
+},
+{
+"Subject ID":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN05_POS",
+"Sample ID":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN05_POS",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN05_POS.mzML"}
+},
+{
+"Subject ID":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN06_POS",
+"Sample ID":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN06_POS",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS/MS DDA","RAW_FILE_NAME":"20220412_URINE_HILIC_NonTargetedDDMS_SCAN06_POS.mzML"}
+},
+{
+"Subject ID":"SG_01_HILICpos",
+"Sample ID":"SG_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SG_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SG_02_HILICpos",
+"Sample ID":"SG_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SG_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SG_03_HILICpos",
+"Sample ID":"SG_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SG_03_HILICpos.mzML"}
+},
+{
+"Subject ID":"SB_01_HILICpos",
+"Sample ID":"SB_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1024"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SB_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SB_02_HILICpos",
+"Sample ID":"SB_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1024"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SB_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SB_03_HILICpos",
+"Sample ID":"SB_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;1024"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SB_03_HILICpos.mzML"}
+},
+{
+"Subject ID":"SE_01_HILICpos",
+"Sample ID":"SE_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;16"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SE_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SE_02_HILICpos",
+"Sample ID":"SE_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;16"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SE_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SE_03_HILICpos",
+"Sample ID":"SE_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;16"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SE_03_HILICpos.mzML"}
+},
+{
+"Subject ID":"SC_01_HILICpos",
+"Sample ID":"SC_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;256"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SC_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SC_02_HILICpos",
+"Sample ID":"SC_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;256"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SC_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SC_03_HILICpos",
+"Sample ID":"SC_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;256"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SC_03_HILICpos.mzML"}
+},
+{
+"Subject ID":"SF_01_HILICpos",
+"Sample ID":"SF_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;4"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SF_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SF_02_HILICpos",
+"Sample ID":"SF_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;4"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SF_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SF_03_HILICpos",
+"Sample ID":"SF_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;4"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SF_03_HILICpos.mzML"}
+},
+{
+"Subject ID":"SI_01_HILICpos",
+"Sample ID":"SI_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"16;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SI_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SI_02_HILICpos",
+"Sample ID":"SI_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"16;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SI_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SI_03_HILICpos",
+"Sample ID":"SI_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"16;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SI_03_HILICpos.mzML"}
+},
+{
+"Subject ID":"SD_01_HILICpos",
+"Sample ID":"SD_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;64"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SD_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SD_02_HILICpos",
+"Sample ID":"SD_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;64"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SD_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SD_03_HILICpos",
+"Sample ID":"SD_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"1;64"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SD_03_HILICpos.mzML"}
+},
+{
+"Subject ID":"SK_01_HILICpos",
+"Sample ID":"SK_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"256;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SK_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SK_02_HILICpos",
+"Sample ID":"SK_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"256;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SK_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SK_03_HILICpos",
+"Sample ID":"SK_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"256;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SK_03_HILICpos.mzML"}
+},
+{
+"Subject ID":"SH_01_HILICpos",
+"Sample ID":"SH_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"4;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SH_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SH_02_HILICpos",
+"Sample ID":"SH_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"4;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SH_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SH_03_HILICpos",
+"Sample ID":"SH_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"4;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SH_03_HILICpos.mzML"}
+},
+{
+"Subject ID":"SJ_01_HILICpos",
+"Sample ID":"SJ_01_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"64;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SJ_01_HILICpos.mzML"}
+},
+{
+"Subject ID":"SJ_02_HILICpos",
+"Sample ID":"SJ_02_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"64;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SJ_02_HILICpos.mzML"}
+},
+{
+"Subject ID":"SJ_03_HILICpos",
+"Sample ID":"SJ_03_HILICpos",
+"Factors":{"Mode":"HILIC Positive","Ratio":"64;1"},
+"Additional sample data":{"MS_mode":"MS1","RAW_FILE_NAME":"SJ_03_HILICpos.mzML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"serum standards and an urine sample is mixed based on a series of dilution ratio","SAMPLE_TYPE":"Urine","STORAGE_CONDITIONS":"-80℃"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Healthy volunteers were recruited. About 1 mL urine were collected. The urine sample was mixed with a serum sample then. No other treatment applied."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"A urine sample was collected from a donor of McGill University45. A total of 100mL urine was sub-sampled and frozen at -80°C. A human standard serum sample (Sigma-Aldrich, Sigma, St. Louis, MO, USA) and the urine were thawed in ice for 1 hour, and then vortexed for 30 seconds to ensure homogeneity. A total of 13 Eppendorf microcentrifuge tubes were prepared and labelled from A to M. For tubes A to E, 150 µl urine was transferred into each of them. For tube G to K, 150 µl standard serum was transferred into each of them. 250 µl pure urine were transferred into tube L, and 250 µl pure serum were transferred into tube M. Then, 50 µl pure serum were extracted and mixed into tube E. Then, 50 µl liquids were extracted and mixed into tube D, and so on until tube A. Same operations were repeated for pure urine tube L, and tube G-K. Finally, 75 µl pure urine and serum were extracted respectively and mixed into tube F. At a result, a total of 11 dilution mixtures and 2 pure samples were generated.","PROCESSING_STORAGE_CONDITIONS":"On ice","EXTRACTION_METHOD":"Organic reagent","EXTRACT_STORAGE":"On ice"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"For HILIC chromatography, the composition of the mobile phases A and B were 50% ACN in water with 5 mmol/L NH4AC and 95% ACN in Water with 5mmol/L NH4AC, respectively.","INSTRUMENT_NAME":"Thermo Vanquish","COLUMN_NAME":"Thermo Accucore HILIC (100 x 2.1mm,2.6um)","COLUMN_TEMPERATURE":"35","FLOW_GRADIENT":"0-3min:1%A; 3-20min:50%A; 20-21min: 95%A; 21-24min:95%A; 24-25min:1%A","FLOW_RATE":"0.4 mL/min","SOLVENT_A":"50% acetonitrile/50% water; 5 mM ammonium acetate","SOLVENT_B":"95% acetonitrile/5% water; 5 mM ammonium acetate","CHROMATOGRAPHY_TYPE":"HILIC"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","MS_COMMENTS":"for HILIC a voltage of 4 keV in positive mode and 3.8 keV in negative mode were used","ION_MODE":"POSITIVE and NEGATIVE","MS_RESULTS_FILE":"ST002798_AN004553_Results.txt UNITS:Peak area Has m/z:Yes Has RT:Yes RT units:Seconds"}
+
+}
+

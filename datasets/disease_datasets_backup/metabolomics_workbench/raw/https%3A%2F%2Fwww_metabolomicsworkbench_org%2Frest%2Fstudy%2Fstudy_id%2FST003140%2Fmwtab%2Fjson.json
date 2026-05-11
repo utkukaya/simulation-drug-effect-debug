@@ -1,0 +1,528 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003140","ANALYSIS_ID":"AN005153","VERSION":"1","CREATED_ON":"March 26, 2024, 1:50 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Spatial analysis of murine GI reveals role of small intestinal bile acid metabolism in amoxicillin-induced dysbiosis","PROJECT_SUMMARY":"Antibiotics cause collateral damage to resident microbes that is associated with various health risks. To-date, studies have largely focused on impacts of antibiotics on large intestinal and fecal microbiota. Here, we employ a GI-wide integrated multiomic approach to reveal that amoxicillin (AMX) treatment reduces overall bacterial abundance, bile salt hydrolase activity and unconjugated bile acids in the small intestine (SI). An accompanying loss of fatty acids and increase in acyl-carnitines in the large intestine corresponded with spatially-distinct expansions of proteobacteria. Parasutterella excrementihominis utilized fatty acid biosynthesis, becoming dominant in the SI while multiple Klebsiella species employed fatty acid oxidation during expansion in the large intestine. Depletion of bile acids and lipids may contribute to AMX-induced dysbiosis in the lower GI. To test this, we demonstrate that restoration of unconjugated bile acids can mitigate losses of commensals in the large intestine while also inhibiting the expansion of Proteobacteria during AMX treatment.","INSTITUTE":"Brown University","DEPARTMENT":"MMI","LABORATORY":"MMI, Belenky Lab","LAST_NAME":"Beekman","FIRST_NAME":"Chapman","ADDRESS":"BMC 613, 171 Meeting Street, Providence RI 02912","EMAIL":"Chapman_Beekman@brown.edu","PHONE":"4012071832"},
+
+"STUDY":{"STUDY_TITLE":"Untargeted metabolomic analysis of lumenal contents from AMX-treated and untreated mice","STUDY_SUMMARY":"Antibiotics cause collateral damage to resident microbes that is associated with various health risks. To-date, studies have largely focused on impacts of antibiotics on large intestinal and fecal microbiota. Here, we employ a GI-wide integrated multiomic approach to reveal that amoxicillin (AMX) treatment reduces overall bacterial abundance, bile salt hydrolase activity and unconjugated bile acids in the small intestine (SI). An accompanying loss of fatty acids and increase in acyl-carnitines in the large intestine corresponded with spatially-distinct expansions of proteobacteria. Parasutterella excrementihominis utilized fatty acid biosynthesis, becoming dominant in the SI while multiple Klebsiella species employed fatty acid oxidation during expansion in the large intestine. Depletion of bile acids and lipids may contribute to AMX-induced dysbiosis in the lower GI. To test this, we demonstrate that restoration of unconjugated bile acids can mitigate losses of commensals in the large intestine while also inhibiting the expansion of Proteobacteria during AMX treatment.","INSTITUTE":"Brown University","LAST_NAME":"Beekman","FIRST_NAME":"Chapman","ADDRESS":"BMC 613, 171 Meeting Street, Providence RI 02912","EMAIL":"Chapman_Beekman@brown.edu","NUM_GROUPS":"2","TOTAL_SUBJECTS":"12","NUM_FEMALES":"12","PHONE":"4012071832"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mammal","SUBJECT_SPECIES":"Mus musculus","TAXONOMY_ID":"10090","GENOTYPE_STRAIN":"C57/BL6","ANIMAL_ANIMAL_SUPPLIER":"JAX"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"Mouse1",
+"Sample ID":"CB1",
+"Factors":{"Treatment":"Amox","Sample source":"Stomach"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"A1"}
+},
+{
+"Subject ID":"Mouse1",
+"Sample ID":"CB2",
+"Factors":{"Treatment":"Amox","Sample source":"PSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"A2"}
+},
+{
+"Subject ID":"Mouse1",
+"Sample ID":"CB3",
+"Factors":{"Treatment":"Amox","Sample source":"MSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"A3"}
+},
+{
+"Subject ID":"Mouse1",
+"Sample ID":"CB4",
+"Factors":{"Treatment":"Amox","Sample source":"DSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"A4"}
+},
+{
+"Subject ID":"Mouse1",
+"Sample ID":"CB5",
+"Factors":{"Treatment":"Amox","Sample source":"Cecum"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"A5"}
+},
+{
+"Subject ID":"Mouse1",
+"Sample ID":"CB6",
+"Factors":{"Treatment":"Amox","Sample source":"Colon"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"A6"}
+},
+{
+"Subject ID":"Mouse2",
+"Sample ID":"CB7",
+"Factors":{"Treatment":"Amox","Sample source":"Stomach"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"A7"}
+},
+{
+"Subject ID":"Mouse2",
+"Sample ID":"CB8",
+"Factors":{"Treatment":"Amox","Sample source":"PSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"A8"}
+},
+{
+"Subject ID":"Mouse2",
+"Sample ID":"CB9",
+"Factors":{"Treatment":"Amox","Sample source":"MSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"A9"}
+},
+{
+"Subject ID":"Mouse2",
+"Sample ID":"CB10",
+"Factors":{"Treatment":"Amox","Sample source":"DSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"A10"}
+},
+{
+"Subject ID":"Mouse2",
+"Sample ID":"CB11",
+"Factors":{"Treatment":"Amox","Sample source":"Cecum"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"A11"}
+},
+{
+"Subject ID":"Mouse2",
+"Sample ID":"CB12",
+"Factors":{"Treatment":"Amox","Sample source":"Colon"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"A12"}
+},
+{
+"Subject ID":"Mouse3",
+"Sample ID":"CB13",
+"Factors":{"Treatment":"Amox","Sample source":"Stomach"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"B1"}
+},
+{
+"Subject ID":"Mouse3",
+"Sample ID":"CB14",
+"Factors":{"Treatment":"Amox","Sample source":"PSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"B2"}
+},
+{
+"Subject ID":"Mouse3",
+"Sample ID":"CB15",
+"Factors":{"Treatment":"Amox","Sample source":"MSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"B3"}
+},
+{
+"Subject ID":"Mouse3",
+"Sample ID":"CB16",
+"Factors":{"Treatment":"Amox","Sample source":"DSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"B4"}
+},
+{
+"Subject ID":"Mouse3",
+"Sample ID":"CB17",
+"Factors":{"Treatment":"Amox","Sample source":"Cecum"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"B5"}
+},
+{
+"Subject ID":"Mouse3",
+"Sample ID":"CB18",
+"Factors":{"Treatment":"Amox","Sample source":"Colon"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"B6"}
+},
+{
+"Subject ID":"Mouse4",
+"Sample ID":"CB19",
+"Factors":{"Treatment":"Control","Sample source":"Stomach"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"B7"}
+},
+{
+"Subject ID":"Mouse4",
+"Sample ID":"CB20",
+"Factors":{"Treatment":"Control","Sample source":"PSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"B8"}
+},
+{
+"Subject ID":"Mouse4",
+"Sample ID":"CB21",
+"Factors":{"Treatment":"Control","Sample source":"MSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"B9"}
+},
+{
+"Subject ID":"Mouse4",
+"Sample ID":"CB22",
+"Factors":{"Treatment":"Control","Sample source":"DSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"B10"}
+},
+{
+"Subject ID":"Mouse4",
+"Sample ID":"CB23",
+"Factors":{"Treatment":"Control","Sample source":"Cecum"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"B11"}
+},
+{
+"Subject ID":"Mouse4",
+"Sample ID":"CB24",
+"Factors":{"Treatment":"Control","Sample source":"Colon"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"B12"}
+},
+{
+"Subject ID":"Mouse5",
+"Sample ID":"CB25",
+"Factors":{"Treatment":"Control","Sample source":"Stomach"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"C1"}
+},
+{
+"Subject ID":"Mouse5",
+"Sample ID":"CB26",
+"Factors":{"Treatment":"Control","Sample source":"PSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"C2"}
+},
+{
+"Subject ID":"Mouse5",
+"Sample ID":"CB27",
+"Factors":{"Treatment":"Control","Sample source":"MSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"C3"}
+},
+{
+"Subject ID":"Mouse5",
+"Sample ID":"CB28",
+"Factors":{"Treatment":"Control","Sample source":"DSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"C4"}
+},
+{
+"Subject ID":"Mouse5",
+"Sample ID":"CB29",
+"Factors":{"Treatment":"Control","Sample source":"Cecum"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"C5"}
+},
+{
+"Subject ID":"Mouse5",
+"Sample ID":"CB30",
+"Factors":{"Treatment":"Control","Sample source":"Colon"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"C6"}
+},
+{
+"Subject ID":"Mouse6",
+"Sample ID":"CB31",
+"Factors":{"Treatment":"Control","Sample source":"Stomach"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"C7"}
+},
+{
+"Subject ID":"Mouse6",
+"Sample ID":"CB32",
+"Factors":{"Treatment":"Control","Sample source":"PSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"C8"}
+},
+{
+"Subject ID":"Mouse6",
+"Sample ID":"CB33",
+"Factors":{"Treatment":"Control","Sample source":"MSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"C9"}
+},
+{
+"Subject ID":"Mouse6",
+"Sample ID":"CB34",
+"Factors":{"Treatment":"Control","Sample source":"DSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"C10"}
+},
+{
+"Subject ID":"Mouse6",
+"Sample ID":"CB35",
+"Factors":{"Treatment":"Control","Sample source":"Cecum"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"C11"}
+},
+{
+"Subject ID":"Mouse6",
+"Sample ID":"CB36",
+"Factors":{"Treatment":"Control","Sample source":"Colon"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"C12"}
+},
+{
+"Subject ID":"Mouse7",
+"Sample ID":"CB37",
+"Factors":{"Treatment":"Amox","Sample source":"Stomach"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"D1"}
+},
+{
+"Subject ID":"Mouse7",
+"Sample ID":"CB38",
+"Factors":{"Treatment":"Amox","Sample source":"PSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"D2"}
+},
+{
+"Subject ID":"Mouse7",
+"Sample ID":"CB39",
+"Factors":{"Treatment":"Amox","Sample source":"MSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"D3"}
+},
+{
+"Subject ID":"Mouse7",
+"Sample ID":"CB40",
+"Factors":{"Treatment":"Amox","Sample source":"DSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"D4"}
+},
+{
+"Subject ID":"Mouse7",
+"Sample ID":"CB41",
+"Factors":{"Treatment":"Amox","Sample source":"Cecum"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"D5"}
+},
+{
+"Subject ID":"Mouse7",
+"Sample ID":"CB42",
+"Factors":{"Treatment":"Amox","Sample source":"Colon"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"D6"}
+},
+{
+"Subject ID":"Mouse8",
+"Sample ID":"CB43",
+"Factors":{"Treatment":"Amox","Sample source":"Stomach"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"D7"}
+},
+{
+"Subject ID":"Mouse8",
+"Sample ID":"CB44",
+"Factors":{"Treatment":"Amox","Sample source":"PSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"D8"}
+},
+{
+"Subject ID":"Mouse8",
+"Sample ID":"CB45",
+"Factors":{"Treatment":"Amox","Sample source":"MSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"D9"}
+},
+{
+"Subject ID":"Mouse8",
+"Sample ID":"CB46",
+"Factors":{"Treatment":"Amox","Sample source":"DSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"D10"}
+},
+{
+"Subject ID":"Mouse8",
+"Sample ID":"CB47",
+"Factors":{"Treatment":"Amox","Sample source":"Cecum"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"D11"}
+},
+{
+"Subject ID":"Mouse8",
+"Sample ID":"CB48",
+"Factors":{"Treatment":"Amox","Sample source":"Colon"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"D12"}
+},
+{
+"Subject ID":"Mouse9",
+"Sample ID":"CB49",
+"Factors":{"Treatment":"Amox","Sample source":"Stomach"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"E1"}
+},
+{
+"Subject ID":"Mouse9",
+"Sample ID":"CB50",
+"Factors":{"Treatment":"Amox","Sample source":"PSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"E2"}
+},
+{
+"Subject ID":"Mouse9",
+"Sample ID":"CB51",
+"Factors":{"Treatment":"Amox","Sample source":"MSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"E3"}
+},
+{
+"Subject ID":"Mouse9",
+"Sample ID":"CB52",
+"Factors":{"Treatment":"Amox","Sample source":"DSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"E4"}
+},
+{
+"Subject ID":"Mouse9",
+"Sample ID":"CB53",
+"Factors":{"Treatment":"Amox","Sample source":"Cecum"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"E5"}
+},
+{
+"Subject ID":"Mouse9",
+"Sample ID":"CB54",
+"Factors":{"Treatment":"Amox","Sample source":"Colon"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"E6"}
+},
+{
+"Subject ID":"Mouse10",
+"Sample ID":"CB55",
+"Factors":{"Treatment":"Control","Sample source":"Stomach"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"E7"}
+},
+{
+"Subject ID":"Mouse10",
+"Sample ID":"CB56",
+"Factors":{"Treatment":"Control","Sample source":"PSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"E8"}
+},
+{
+"Subject ID":"Mouse10",
+"Sample ID":"CB57",
+"Factors":{"Treatment":"Control","Sample source":"MSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"E9"}
+},
+{
+"Subject ID":"Mouse10",
+"Sample ID":"CB58",
+"Factors":{"Treatment":"Control","Sample source":"DSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"E10"}
+},
+{
+"Subject ID":"Mouse10",
+"Sample ID":"CB59",
+"Factors":{"Treatment":"Control","Sample source":"Cecum"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"E11"}
+},
+{
+"Subject ID":"Mouse10",
+"Sample ID":"CB60",
+"Factors":{"Treatment":"Control","Sample source":"Colon"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"E12"}
+},
+{
+"Subject ID":"Mouse11",
+"Sample ID":"CB61",
+"Factors":{"Treatment":"Control","Sample source":"Stomach"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"F1"}
+},
+{
+"Subject ID":"Mouse11",
+"Sample ID":"CB62",
+"Factors":{"Treatment":"Control","Sample source":"PSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"F2"}
+},
+{
+"Subject ID":"Mouse11",
+"Sample ID":"CB63",
+"Factors":{"Treatment":"Control","Sample source":"MSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"F3"}
+},
+{
+"Subject ID":"Mouse11",
+"Sample ID":"CB64",
+"Factors":{"Treatment":"Control","Sample source":"DSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"F4"}
+},
+{
+"Subject ID":"Mouse11",
+"Sample ID":"CB65",
+"Factors":{"Treatment":"Control","Sample source":"Cecum"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"F5"}
+},
+{
+"Subject ID":"Mouse11",
+"Sample ID":"CB66",
+"Factors":{"Treatment":"Control","Sample source":"Colon"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"F6"}
+},
+{
+"Subject ID":"Mouse12",
+"Sample ID":"CB67",
+"Factors":{"Treatment":"Control","Sample source":"Stomach"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"F7"}
+},
+{
+"Subject ID":"Mouse12",
+"Sample ID":"CB68",
+"Factors":{"Treatment":"Control","Sample source":"PSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"F8"}
+},
+{
+"Subject ID":"Mouse12",
+"Sample ID":"CB69",
+"Factors":{"Treatment":"Control","Sample source":"MSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"F9"}
+},
+{
+"Subject ID":"Mouse12",
+"Sample ID":"CB70",
+"Factors":{"Treatment":"Control","Sample source":"DSI"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"F10"}
+},
+{
+"Subject ID":"Mouse12",
+"Sample ID":"CB71",
+"Factors":{"Treatment":"Control","Sample source":"Cecum"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"F11"}
+},
+{
+"Subject ID":"Mouse12",
+"Sample ID":"CB72",
+"Factors":{"Treatment":"Control","Sample source":"Colon"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"F12"}
+},
+{
+"Subject ID":"Mouse1",
+"Sample ID":"CB73",
+"Factors":{"Treatment":"Amox","Sample source":"Blood"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"H1"}
+},
+{
+"Subject ID":"Mouse2",
+"Sample ID":"CB74",
+"Factors":{"Treatment":"Amox","Sample source":"Blood"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"H2"}
+},
+{
+"Subject ID":"Mouse3",
+"Sample ID":"CB75",
+"Factors":{"Treatment":"Amox","Sample source":"Blood"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"H3"}
+},
+{
+"Subject ID":"Mouse4",
+"Sample ID":"CB76",
+"Factors":{"Treatment":"Control","Sample source":"Blood"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"H4"}
+},
+{
+"Subject ID":"Mouse5",
+"Sample ID":"CB77",
+"Factors":{"Treatment":"Control","Sample source":"Blood"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"H5"}
+},
+{
+"Subject ID":"Mouse6",
+"Sample ID":"CB78",
+"Factors":{"Treatment":"Control","Sample source":"Blood"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"H6"}
+},
+{
+"Subject ID":"Mouse7",
+"Sample ID":"CB79",
+"Factors":{"Treatment":"Amox","Sample source":"Blood"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"H7"}
+},
+{
+"Subject ID":"Mouse8",
+"Sample ID":"CB80",
+"Factors":{"Treatment":"Amox","Sample source":"Blood"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"H8"}
+},
+{
+"Subject ID":"Mouse9",
+"Sample ID":"CB81",
+"Factors":{"Treatment":"Amox","Sample source":"Blood"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"H9"}
+},
+{
+"Subject ID":"Mouse10",
+"Sample ID":"CB82",
+"Factors":{"Treatment":"Control","Sample source":"Blood"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"H10"}
+},
+{
+"Subject ID":"Mouse11",
+"Sample ID":"CB83",
+"Factors":{"Treatment":"Control","Sample source":"Blood"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"H11"}
+},
+{
+"Subject ID":"Mouse12",
+"Sample ID":"CB84",
+"Factors":{"Treatment":"Control","Sample source":"Blood"},
+"Additional sample data":{"plate_nr":"SPB83Z","position":"H12"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Lumenal contents collected from multiple GI sites and immediately flash frozen in liquid nitrogen","SAMPLE_TYPE":"Intestine"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Mice were treated for 24h with amoxicillin/vehicle in drinking water","TREATMENT_COMPOUND":"Amoxicillin","TREATMENT_ROUTE":"oral","ANIMAL_ENDP_EUTHANASIA":"isoflurane, cervical dislocation"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Frozen lumenal contents were lyophilized and 10mg of dry contents were extracted twice in 300µL in (2:1) acetone and isopropanol. Samples were maintained on dry ice during extraction steps. Extracts were diluted 1:10 in a solution of 80% methanol in water. All solvents were LC-MS grade purchased from Fisher Scientific"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"None (Direct infusion)","INSTRUMENT_NAME":"Agilent 6550 iFunnel LC-MS Q-TOF mass spectrometer","COLUMN_NAME":"none","SOLVENT_A":"none","SOLVENT_B":"none","FLOW_GRADIENT":"none","FLOW_RATE":"0.150 mL/min","COLUMN_TEMPERATURE":"na"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","LABORATORY_NAME":"General Metabolics"},
+
+"MS":{"INSTRUMENT_NAME":"Agilent 6550 QTOF","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"A pooled study sample (pSS) was prepared by combining 5 µL of each sample. The pSS was injected every ten samples during data acquisition. Instrumental Analysis Metabolome profiles of the sample extracts were acquired using flow-injection mass spectrometry. The method described here is adapted from Fuhrer et al 2011. The instrumentation consisted of an Agilent 6550 iFunnel LC-MS Q-TOF mass spectrometer in tandem with an MPS3 autosampler (Gerstel) and an Agilent 1260 Infinity II quaternary pump. The running buffer was 60% isopropanol in water (v/v) with 1 mM ammonium fluoride. Hexakis (1H, 1H, 3H-tetrafluoropropoxy)-phosphazene) (Agilent) and 3-amino-1-propanesulfonic acid (HOT) (Sigma Aldrich) were added to the running buffer to serve as lockmasses. The isocratic flow rate was set to 0.150 mL/min. The instrument was run in 4GHz High Resolution, negative ionization mode. Mass spectra between 50 and 1,000 m/z were collected in profile mode. 5 µL of each sample were injected twice, consecutively, within 0.96 minutes to serve as technical replicates. The pooled study sample was injected periodically throughout the batch. Data Processing & Annotation Raw profile data were centroided, merged, and recalibrated using MATLAB software described by Fuhrer et al (10.1021/ac201267k).","MS_RESULTS_FILE":"ST003140_AN005153_Results.txt UNITS:ion counts Has m/z:Yes Has RT:No RT units:No RT data"}
+
+}
+

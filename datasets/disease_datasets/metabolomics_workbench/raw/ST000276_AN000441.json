@@ -1,0 +1,81 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000276","ANALYSIS_ID":"AN000441","VERSION":"1","CREATED_ON":"01-15-2019"},
+
+"PROJECT":{"PROJECT_TITLE":"Isocitrate dehydrogenase-1 and Glioma Studies","PROJECT_SUMMARY":"Dr. Stegh will define the role of a novel glioma oncoprotein, termed isocitrate dehydrogenase-1 (IDH1), in driving progression and therapy resistance of glioblastoma (GBM).  Understanding the molecular basis of the therapy refractoriness of GBM is one of the most important areas of glioma research. IDH1 is a critical enzyme of the citric acid cycle (CAC) and is a master regulator of metabolism. Building on his preliminary studies, Dr. Stegh will molecularly characterize the precise mechanism, by which IDH1 protects glioma cells from therapy-induced cell death using glioma cell and mouse models. To target IDH1 signaling in GBM, he will leverage these model systems and mechanistical knowledge to develop and preclinically characterize RNA interference RNAi-based nanomaterials. He will generate RNAi-functionalized spherical nucleic acids (SNAs) that neutralize IDH1 expression in established gliomas. Due to the negative charge of the RNA backbone, however, siRNA oligonucleotides have many downsides, such as they trigger auto-immune responses, and cannot cross the blood-brain-barrier (BBB). In contrast, SNAs are able to transverse cellular membranes, do not require the use of toxic auxiliary reagents, and accumulate in cells and intracranial tumors very effectively. They also exhibit extraordinary stability in physiological environments, cross the BBB, are highly resistant to nuclease degradation, and thus, can move through biological fluids and avoid being destroyed as “foreign materials.” Dr. Stegh proposes to preclinically evaluate these IDH1-targeting nanoconjugates to provide a fundamentally novel treatment option of patients diagnosed with GBM, and will aid in successfully implementing RNAi-based therapies into neuro-oncological practice.","INSTITUTE":"Northwestern University","DEPARTMENT":"Neurology","LABORATORY":"Stegh Lab","LAST_NAME":"Stegh","FIRST_NAME":"Alexander","ADDRESS":"Evanston, IL","EMAIL":"a-stegh@northwestern.edu","PHONE":"312-503-2879","DOI":"http://dx.doi.org/10.21228/M8688J"},
+
+"STUDY":{"STUDY_TITLE":"IDH1 and Glioma knockdown idh1","STUDY_SUMMARY":"This study is a part of series performed for the same researcher through pilot/feasibility grant program, so the publication is relevant reference for other studies (ST000199)This specific experiment is a pilot study to compare the metabolism of cells transformed using empty vector against cells transformed with vector carrying short hairpin RNA (shRNA) targeted to silence isocitrate dehydrogenase-1 (IDH1) gene.","INSTITUTE":"University of Michigan","DEPARTMENT":"Neurology","LABORATORY":"Stegh Lab (Northwestern University)","LAST_NAME":"Calvert","FIRST_NAME":"Andrea","ADDRESS":"Evanston, IL","EMAIL":"a-calvert@u.northwestern.edu","PHONE":"312-503-3134"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","SPECIES_GROUP":"Human"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"S00014999",
+"Factors":{"IDH1 Knockdown":"No"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S00015000",
+"Factors":{"IDH1 Knockdown":"No"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S00015001",
+"Factors":{"IDH1 Knockdown":"No"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S00015002",
+"Factors":{"IDH1 Knockdown":"No"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S00015003",
+"Factors":{"IDH1 Knockdown":"No"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S00015004",
+"Factors":{"IDH1 Knockdown":"yes"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S00015005",
+"Factors":{"IDH1 Knockdown":"yes"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S00015006",
+"Factors":{"IDH1 Knockdown":"yes"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S00015007",
+"Factors":{"IDH1 Knockdown":"yes"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S00015008",
+"Factors":{"IDH1 Knockdown":"yes"}
+}
+],
+"COLLECTION":{"SAMPLE_TYPE":"Cells, Cultured","COLLECTION_SUMMARY":"-"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"-"},
+
+"SAMPLEPREP":{"SAMPLEPREP_PROTOCOL_FILENAME":"Gly-TCA-nucleotides_analysis_protocol-2015-03-09.docx","SAMPLEPREP_SUMMARY":"-"},
+
+"CHROMATOGRAPHY":{"METHODS_ID":"AQM011","METHODS_FILENAME":"ALPHA_KETO_ACIDS-FULL.M.zip","INSTRUMENT_NAME":"Agilent 7890A","COLUMN_NAME":"Agilent DB5-MS (30m Ã— 0.25mm, 0.25um)","CHROMATOGRAPHY_TYPE":"GC"},
+
+"ANALYSIS":{"LABORATORY_NAME":"MRC2 (University of Michigan)","ANALYSIS_TYPE":"MS","ACQUISITION_PARAMETERS_FILE":"ALPHA_KETO_ACIDS-FULL.M","PROCESSING_PARAMETERS_FILE":"EX00317-MassHunterQuant-GlyTCA-DataAnalysis-GCMS-Method.m"},
+
+"MS":{"MS_COMMENTS":"-","INSTRUMENT_NAME":"Agilent 5975C","INSTRUMENT_TYPE":"Single quadrupole","MS_TYPE":"EI","ION_MODE":"POSITIVE"},
+
+"MS_METABOLITE_DATA":{
+"Units":"pmol/µg protein",
+
+"Data":[{"Metabolite":"Alanine","S00014999":"996.2817","S00015000":"910.7413","S00015001":"1281.7169","S00015002":"698.7935","S00015003":"844.0850","S00015004":"1041.1305","S00015005":"647.4352","S00015006":"946.3281","S00015007":"1024.3858","S00015008":"867.1329"},{"Metabolite":"alpha-Ketoglutarate","S00014999":"16.4588","S00015000":"22.3602","S00015001":"23.5513","S00015002":"12.7843","S00015003":"16.7499","S00015004":"21.2418","S00015005":"14.1643","S00015006":"22.3870","S00015007":"15.7013","S00015008":"16.7397"},{"Metabolite":"Aspartate","S00014999":"356.2586","S00015000":"276.7119","S00015001":"578.6748","S00015002":"312.8998","S00015003":"191.0696","S00015004":"702.4607","S00015005":"502.8527","S00015006":"628.2349","S00015007":"574.3030","S00015008":"566.6498"},{"Metabolite":"fumarate","S00014999":"14.7099","S00015000":"11.9777","S00015001":"17.9796","S00015002":"11.6283","S00015003":"8.9059","S00015004":"13.2667","S00015005":"8.3125","S00015006":"11.3369","S00015007":"11.5190","S00015008":"11.8588"},{"Metabolite":"Glutamate","S00014999":"166.5818","S00015000":"120.7442","S00015001":"184.1360","S00015002":"121.4537","S00015003":"85.6198","S00015004":"227.2815","S00015005":"154.6118","S00015006":"246.7419","S00015007":"168.0500","S00015008":"157.7775"},{"Metabolite":"glutamine","S00014999":"2409.2674","S00015000":"2039.1899","S00015001":"2390.0722","S00015002":"1695.1824","S00015003":"1966.8836","S00015004":"1442.3682","S00015005":"1002.0822","S00015006":"1743.0489","S00015007":"1836.5683","S00015008":"1482.1244"},{"Metabolite":"Lactate","S00014999":"4859.4627","S00015000":"5828.3572","S00015001":"7505.5884","S00015002":"3540.7433","S00015003":"6401.0627","S00015004":"3732.3973","S00015005":"2521.0120","S00015006":"3340.4079","S00015007":"3761.1185","S00015008":"3620.8429"},{"Metabolite":"Oxaloacetate","S00014999":"","S00015000":"","S00015001":"","S00015002":"","S00015003":"","S00015004":"","S00015005":"","S00015006":"","S00015007":"","S00015008":""},{"Metabolite":"pyruvate","S00014999":"53.1017","S00015000":"59.6396","S00015001":"61.5282","S00015002":"24.5963","S00015003":"64.7677","S00015004":"33.9041","S00015005":"31.0891","S00015006":"34.9901","S00015007":"35.0506","S00015008":"41.2705"}],
+
+"Metabolites":[{"Metabolite":"Alanine","pubchem_id":"5950","inchi_key":"","kegg_id":"C00041","other_id":"ALA","other_id_type":"UM_Target_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"alpha-Ketoglutarate","pubchem_id":"51","inchi_key":"","kegg_id":"C00026","other_id":"AKG","other_id_type":"UM_Target_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"Aspartate","pubchem_id":"5960","inchi_key":"","kegg_id":"C00049","other_id":"ASP","other_id_type":"UM_Target_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"fumarate","pubchem_id":"444972","inchi_key":"","kegg_id":"C00122","other_id":"FUM","other_id_type":"UM_Target_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"Glutamate","pubchem_id":"611","inchi_key":"","kegg_id":"","other_id":"GLU","other_id_type":"UM_Target_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"glutamine","pubchem_id":"5961","inchi_key":"","kegg_id":"C00064","other_id":"GLN","other_id_type":"UM_Target_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"Lactate","pubchem_id":"107689","inchi_key":"","kegg_id":"C00186","other_id":"LAC","other_id_type":"UM_Target_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"Oxaloacetate","pubchem_id":"970","inchi_key":"","kegg_id":"C00036","other_id":"OAA","other_id_type":"UM_Target_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"pyruvate","pubchem_id":"1060","inchi_key":"","kegg_id":"C00022","other_id":"PYR","other_id_type":"UM_Target_ID","ri":"","ri_type":"","moverz_quant":"","":""}]
+}
+
+}

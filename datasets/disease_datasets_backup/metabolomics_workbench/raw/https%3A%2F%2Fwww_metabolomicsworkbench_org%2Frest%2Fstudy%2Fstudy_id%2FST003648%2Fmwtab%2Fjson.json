@@ -1,0 +1,80 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003648","ANALYSIS_ID":"AN005994","PROJECT_ID":"PR002258","VERSION":"1","CREATED_ON":"January 2, 2025, 10:01 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Function of retinal pigment epithelium in the absence of PNPLA6","PROJECT_SUMMARY":"Deletion of PNPLA6 has been reported to cause retinitis pigmentosa with neurodegeneration.Since PNPLA6 is predominantly expressed in retinal pigment epithelial cells in the retina, in this study PNPLA6 was knocked down in retinal pigment epithelial cells and its lipid composition was analysed.","INSTITUTE":"University of Tokyo","LAST_NAME":"Ono","FIRST_NAME":"Takashi","ADDRESS":"7-3-1, Hongo, Bunkyo-ku","EMAIL":"taono-tky@umin.ac.jp","PHONE":"+81-338155411"},
+
+"STUDY":{"STUDY_TITLE":"Analysis of the role of PNPLA6 in the mouse retina","STUDY_SUMMARY":"We generated PNPLA6 flox/flox CreER(+) mice, knocked out PNPLA6 by treatment with tamoxifen and isolated their retinal pigment epithelium. Lipid analysis of the retinal pigment epithelial cells was subsequently performed.","INSTITUTE":"University of Tokyo","LAST_NAME":"Ono","FIRST_NAME":"Takashi","ADDRESS":"7-3-1, Hongo, Bunkyo-ku","EMAIL":"taono-tky@umin.ac.jp","PHONE":"0338155411"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mammal","SUBJECT_SPECIES":"Mus musculus","TAXONOMY_ID":"10090"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"control1",
+"Sample ID":"C-1",
+"Factors":{"Sample source":"RPE (Retinal pigment epithelium)","Genotype":"Wild"},
+"Additional sample data":{"Treatment":"-","Batch":"B1a","RAW_FILE_NAME(RAW_file_name)":"MS-c1.mzML"}
+},
+{
+"Subject ID":"control2",
+"Sample ID":"C-2",
+"Factors":{"Sample source":"RPE (Retinal pigment epithelium)","Genotype":"Wild"},
+"Additional sample data":{"Treatment":"-","Batch":"B1a","RAW_FILE_NAME(RAW_file_name)":"MS-c2.mzML"}
+},
+{
+"Subject ID":"control3",
+"Sample ID":"C-3",
+"Factors":{"Sample source":"RPE (Retinal pigment epithelium)","Genotype":"Wild"},
+"Additional sample data":{"Treatment":"-","Batch":"B1a","RAW_FILE_NAME(RAW_file_name)":"MS-c3.mzML"}
+},
+{
+"Subject ID":"control4",
+"Sample ID":"C-4",
+"Factors":{"Sample source":"RPE (Retinal pigment epithelium)","Genotype":"Wild"},
+"Additional sample data":{"Treatment":"-","Batch":"B1a","RAW_FILE_NAME(RAW_file_name)":"MS-c4.mzML"}
+},
+{
+"Subject ID":"6ko1",
+"Sample ID":"PN6KO-1",
+"Factors":{"Sample source":"RPE (Retinal pigment epithelium)","Genotype":"KO"},
+"Additional sample data":{"Treatment":"-","Batch":"B1a","RAW_FILE_NAME(RAW_file_name)":"MS-6ko1.mzML"}
+},
+{
+"Subject ID":"6ko2",
+"Sample ID":"PN6KO-2",
+"Factors":{"Sample source":"RPE (Retinal pigment epithelium)","Genotype":"KO"},
+"Additional sample data":{"Treatment":"-","Batch":"B1a","RAW_FILE_NAME(RAW_file_name)":"MS-6ko2.mzML"}
+},
+{
+"Subject ID":"6ko3",
+"Sample ID":"PN6KO-3",
+"Factors":{"Sample source":"RPE (Retinal pigment epithelium)","Genotype":"KO"},
+"Additional sample data":{"Treatment":"-","Batch":"B1a","RAW_FILE_NAME(RAW_file_name)":"MS-6ko3.mzML"}
+},
+{
+"Subject ID":"6ko4",
+"Sample ID":"PN6KO-4",
+"Factors":{"Sample source":"RPE (Retinal pigment epithelium)","Genotype":"KO"},
+"Additional sample data":{"Treatment":"-","Batch":"B1a","RAW_FILE_NAME(RAW_file_name)":"MS-6ko4.mzML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"We established PNPLA6 flox/flox CreER(+) mice by mating and knocking out PNPLA6 by treatment with tamoxifen. PNPLA6 flox/flox CreER(-) mice were used as a control group. The eye was excised, the corneal ring was incised under a microscope, the retina was removed and the retinal pigment epithelium was isolated bluntly. The isolated retinal pigment epithelial cells were analyzed for lipids using LC-MS/MS.","SAMPLE_TYPE":"Eye tissue"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"After Pnpla6fl/flCAG-CreER (+) and Pnpla6fl/flCAG-CreER (-) were euthanized by cervical dislocation, the eyes were isolated, periocular connective tissue was removed, and the optic nerve was isolated. The cornea was separated at the corneal ring using a Vannas shear (and then the iris and lens were removed. An intact RPE sheet was removed from the underlying Bruch''s membrane using a microsurgical crescent knife under a dissecting microscope."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Retinal pigment epithelium was collected from the retina with microscope. After two washes with culture medium, retinal pigment epithelial cells were carefully collected in 1.5 mL centrifuge tubes and carefully resuspended using micropipette, avoiding contamination of other tissues such as retinal debris and choroid."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"HILIC","INSTRUMENT_NAME":"LC-30AD","COLUMN_NAME":"SeQuant ZIC-HILIC (100 x 2.1 mm, 3.5 µm)","SOLVENT_A":"95% Acetonitrile/5% Water; 10 mM ammonium acetate","SOLVENT_B":"50% Acetonitrile/50% Water; 20 mM ammonium acetate","FLOW_GRADIENT":"0–3 min 0% B; 3–6 min 0–60% B; 6–17 min 60–62.2% B; 17–17.01 min 62.2–69.8% B; 17.01–20 min 69.8–100% B; 20–23 min 100% B; 23–23.10 min 100–0% B; 23.10–26 min 0% B","FLOW_RATE":"0.2 mL/min","COLUMN_TEMPERATURE":"50°C"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"ABI Sciex 4000 QTRAP","INSTRUMENT_TYPE":"QTRAP","MS_TYPE":"API","ION_MODE":"POSITIVE","MS_COMMENTS":"4500 QTRAP LC-MS/MS/MS system (AB Sciex), a triple quadrupole lipid molecular apparatus, was employed to quantify individual lipid molecules. Lipid samples (5 nmol of phospholipids) or standard lipids (Avanti Polar Lipids), prepared as previously described, were transferred to vials with added internal standards for each lipid type. The solvent was then evaporated using nitrogen gas, and the residue was dissolved in 50 µl of isopropanol:methanol (1:1, v/v) before being placed in an autosampler. Lipid profiling was conducted using a concurrent quantification method for phospholipids and lysophospholipids via multiple reaction monitoring (MRM). MultiQuant software (AB Sciex) was utilized to analyze the data, yielding peak area under the curve (AUC) values for each lipid molecule. Quantification of individual lipid species was achieved using calibration curves generated from AUCs obtained at LC elution times matching those of the standard lipids."},
+
+"MS_METABOLITE_DATA":{
+"Units":"nmol/10^6 cells",
+
+"Data":[{"Metabolite":"LPC 16:0","C-1":"0.077574768","C-2":"0.07288051","C-3":"0.07029789","C-4":"0.084329413","PN6KO-1":"0.057101309","PN6KO-2":"0.049448014","PN6KO-3":"0.064715251","PN6KO-4":"0.045029556"},{"Metabolite":"LPC 18:0","C-1":"0.062548415","C-2":"0.059356362","C-3":"0.058393512","C-4":"0.070574559","PN6KO-1":"0.052729595","PN6KO-2":"0.047574301","PN6KO-3":"","PN6KO-4":"0.041384331"},{"Metabolite":"LPC 18:1","C-1":"0.020017598","C-2":"0.01898331","C-3":"0.018152766","C-4":"0.022456259","PN6KO-1":"0.012986742","PN6KO-2":"0.011934369","PN6KO-3":"0.017823245","PN6KO-4":"0.011022833"},{"Metabolite":"LPC 18:2","C-1":"0.01606369","C-2":"0.015387413","C-3":"0.012884655","C-4":"0.017434395","PN6KO-1":"0.012668799","PN6KO-2":"0.011298545","PN6KO-3":"0.013635082","PN6KO-4":"0.008761871"},{"Metabolite":"LPC 18:3","C-1":"3.72013E-05","C-2":"3.95686E-05","C-3":"3.65806E-05","C-4":"0.000307313","PN6KO-1":"3.96328E-06","PN6KO-2":"0.00012829","PN6KO-3":"1.22048E-05","PN6KO-4":"0.000163446"},{"Metabolite":"LPC 20:4","C-1":"0.006239808","C-2":"0.00747369","C-3":"0.006167286","C-4":"0.006642915","PN6KO-1":"0.003998743","PN6KO-2":"0.003794128","PN6KO-3":"0.005373524","PN6KO-4":"0.003344789"},{"Metabolite":"LPC 20:5","C-1":"0.000727038","C-2":"0.000503907","C-3":"0.000687393","C-4":"0.00066216","PN6KO-1":"0.000463341","PN6KO-2":"0.000396237","PN6KO-3":"0.000376592","PN6KO-4":"0.000503"},{"Metabolite":"LPC 22:5","C-1":"0.001146333","C-2":"0.00119359","C-3":"0.001103694","C-4":"0.001147291","PN6KO-1":"0.000793023","PN6KO-2":"0.000573367","PN6KO-3":"0.001057747","PN6KO-4":"0.000522431"},{"Metabolite":"LPC 22:6","C-1":"0.010147862","C-2":"0.008326254","C-3":"0.009887404","C-4":"0.011757162","PN6KO-1":"0.004715337","PN6KO-2":"0.005490035","PN6KO-3":"0.006082685","PN6KO-4":"0.00414356"}],
+
+"Metabolites":[{"Metabolite":"LPC 16:0","retention index":"10.73212685","quantified m/z":"496.3"},{"Metabolite":"LPC 18:0","retention index":"10.59116749","quantified m/z":"524.3"},{"Metabolite":"LPC 18:1","retention index":"10.50917107","quantified m/z":"522.3"},{"Metabolite":"LPC 18:2","retention index":"10.79771404","quantified m/z":"520.3"},{"Metabolite":"LPC 18:3","retention index":"10.93419458","quantified m/z":"518.3"},{"Metabolite":"LPC 20:4","retention index":"10.6031658","quantified m/z":"544.3"},{"Metabolite":"LPC 20:5","retention index":"10.5644","quantified m/z":"542.3"},{"Metabolite":"LPC 22:5","retention index":"10.47639134","quantified m/z":"570.2"},{"Metabolite":"LPC 22:6","retention index":"10.57170707","quantified m/z":"568.2"}]
+}
+
+}
+

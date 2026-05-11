@@ -1,0 +1,1223 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST001450","ANALYSIS_ID":"AN002421","VERSION":"1","CREATED_ON":"August 21, 2020, 11:29 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Five Easy Metrics of Data Quality for LC-MS based Global Metabolomics","PROJECT_TYPE":"MS global profiling","PROJECT_SUMMARY":"Data quality in global metabolomics is of great importance for biomarker discovery and systems biology studies. However, comprehensive metrics and methods to evaluate and compare the data quality of global metabolomics data sets are lacking. In this work, we combine newly developed metrics, along with well-known measures, to comprehensively and quantitatively characterize the data quality across two similar LC-MS platforms, with the goal of providing an efficient and improved ability to evaluate the data quality in global metabolite profiling experiments. A pooled human serum sample was run 50 times on two high-resolution LC-QTOF-MS platforms to provide profile and centroid MS data. These data were processed using Progenesis Qi software and then analyzed using five important data quality measures, including retention time drift, compound coverage, missing values and MS reproducibility (2 measures). The coverage was fit to a Gamma distribution versus compound abundance, which was normalized to allow comparison of different platforms. To evaluate missing values, characteristic curves were obtained by plotting the compound detection percentage versus extraction frequency. To characterize reproducibility, the accumulative coefficient of variation (CV) versus percentage of total compounds detected and CV vs intra-class correlation coefficient (ICC) were investigated. Key findings include significantly better performance using profile mode data compared to centroid mode as well quantitatively better performance from the newer, higher resolution instrument. A summary of the results given in tabulated form gives a snapshot of the experimental results and provides a template to evaluate the global metabolite profiling workflow. In total, these measures give a good overall view of data quality in global profiling and allow comparisons of data acquisition strategies and platforms as well as optimization of parameters.","INSTITUTE":"University of Washington","DEPARTMENT":"Anesthesiology and Pain","LABORATORY":"Daniel Raftery","LAST_NAME":"Zhang","FIRST_NAME":"Xinyu","ADDRESS":"850 Republican Street, Seattle, WA, 98109, USA","EMAIL":"xinyu.z@live.com","PHONE":"8505672757"},
+
+"STUDY":{"STUDY_TITLE":"Five Easy Metrics of Data Quality for LC-MS based Global Metabolomics","STUDY_SUMMARY":"Data quality in global metabolomics is of great importance for biomarker discovery and systems biology studies. However, comprehensive metrics and methods to evaluate and compare the data quality of global metabolomics data sets are lacking. In this work, we combine newly developed metrics, along with well-known measures, to comprehensively and quantitatively characterize the data quality across two similar LC-MS platforms, with the goal of providing an efficient and improved ability to evaluate the data quality in global metabolite profiling experiments. A pooled human serum sample was run 50 times on two high-resolution LC-QTOF-MS platforms to provide profile and centroid MS data. These data were processed using Progenesis Qi software and then analyzed using five important data quality measures, including retention time drift, compound coverage, missing values and MS reproducibility (2 measures). The coverage was fit to a Gamma distribution versus compound abundance, which was normalized to allow comparison of different platforms. To evaluate missing values, characteristic curves were obtained by plotting the compound detection percentage versus extraction frequency. To characterize reproducibility, the accumulative coefficient of variation (CV) versus percentage of total compounds detected and CV vs intra-class correlation coefficient (ICC) were investigated. Key findings include significantly better performance using profile mode data compared to centroid mode as well quantitatively better performance from the newer, higher resolution instrument. A summary of the results given in tabulated form gives a snapshot of the experimental results and provides a template to evaluate the global metabolite profiling workflow. In total, these measures give a good overall view of data quality in global profiling and allow comparisons of data acquisition strategies and platforms as well as optimization of parameters.","INSTITUTE":"University of Washington","DEPARTMENT":"Anesthesiology and Pain","LABORATORY":"Daniel Raftery","LAST_NAME":"Zhang","FIRST_NAME":"Xinyu","ADDRESS":"850 Republican Street, Seattle, Washington 98109, United States","EMAIL":"xinyu.z@live.com","PHONE":"850-567-2757"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"1",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"2",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"3",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"4",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"5",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"5"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"6",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"6"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"7",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"7"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"8",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"9",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"9"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"10",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"11",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"11"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"12",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"13",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"13"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"14",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"15",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"15"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"16",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"17",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"17"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"18",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"19",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"19"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"20",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"21",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"21"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"22",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"23",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"23"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"24",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"25",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"25"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"26",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"27",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"27"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"28",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"29",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"29"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"30",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"31",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"31"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"32",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"33",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"33"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"34",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"35",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"35"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"36",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"37",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"37"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"38",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"39",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"39"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"40",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"41",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"41"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"42",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"43",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"43"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"44",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"44"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"45",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"45"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"46",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"46"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"47",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"47"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"48",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"48"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"49",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"49"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"50",
+"Factors":{"Data type":"Agilent 6520 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"50"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"51",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"51"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"52",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"52"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"53",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"53"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"54",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"54"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"55",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"55"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"56",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"56"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"57",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"57"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"58",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"58"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"59",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"59"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"60",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"60"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"61",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"61"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"62",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"62"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"63",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"63"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"64",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"64"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"65",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"65"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"66",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"66"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"67",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"67"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"68",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"68"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"69",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"69"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"70",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"70"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"71",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"71"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"72",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"72"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"73",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"73"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"74",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"74"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"75",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"75"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"76",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"76"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"77",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"77"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"78",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"78"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"79",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"79"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"80",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"80"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"81",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"81"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"82",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"82"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"83",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"83"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"84",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"84"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"85",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"85"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"86",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"86"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"87",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"87"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"88",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"88"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"89",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"89"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"90",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"90"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"91",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"91"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"92",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"92"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"93",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"93"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"94",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"94"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"95",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"95"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"96",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"96"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"97",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"97"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"98",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"98"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"99",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"99"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"100",
+"Factors":{"Data type":"Agilent 6520 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"100"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"101",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"101"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"102",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"102"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"103",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"103"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"104",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"104"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"105",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"105"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"106",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"106"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"107",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"107"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"108",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"108"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"109",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"109"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"110",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"110"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"111",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"111"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"112",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"112"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"113",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"113"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"114",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"114"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"115",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"115"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"116",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"116"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"117",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"117"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"118",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"118"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"119",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"119"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"120",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"120"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"121",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"121"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"122",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"122"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"123",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"123"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"124",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"124"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"125",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"125"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"126",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"126"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"127",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"127"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"128",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"128"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"129",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"129"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"130",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"130"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"131",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"131"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"132",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"132"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"133",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"133"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"134",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"134"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"135",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"135"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"136",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"136"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"137",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"137"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"138",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"138"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"139",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"139"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"140",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"140"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"141",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"141"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"142",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"142"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"143",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"143"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"144",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"144"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"145",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"145"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"146",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"146"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"147",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"147"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"148",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"148"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"149",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"149"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"150",
+"Factors":{"Data type":"Agilent 6545 profile data"},
+"Additional sample data":{"RAW_FILE_NAME":"150"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"151",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"151"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"152",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"152"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"153",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"153"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"154",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"154"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"155",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"155"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"156",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"156"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"157",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"157"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"158",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"158"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"159",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"159"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"160",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"160"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"161",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"161"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"162",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"162"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"163",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"163"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"164",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"164"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"165",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"165"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"166",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"166"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"167",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"167"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"168",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"168"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"169",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"169"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"170",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"170"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"171",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"171"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"172",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"172"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"173",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"173"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"174",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"174"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"175",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"175"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"176",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"176"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"177",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"177"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"178",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"178"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"179",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"179"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"180",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"180"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"181",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"181"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"182",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"182"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"183",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"183"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"184",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"184"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"185",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"185"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"186",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"186"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"187",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"187"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"188",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"188"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"189",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"189"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"190",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"190"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"191",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"191"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"192",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"192"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"193",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"193"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"194",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"194"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"195",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"195"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"196",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"196"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"197",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"197"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"198",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"198"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"199",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"199"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"200",
+"Factors":{"Data type":"Agilent 6545 centroid data"},
+"Additional sample data":{"RAW_FILE_NAME":"200"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Human serum was frozen at -80 C.","SAMPLE_TYPE":"Blood (serum)"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"See sampleprep"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"4 mL frozen commercial pooled human serum (Innovative Research, Novi, MI, USA) was thawed at 4 °C, vortexed and aliquoted into 50 µL portions in 2 mL Eppendorf vials. Every 50 µL portion was mixed with 250 µL cold methanol and vortexed to precipitate proteins.38 After 20 min incubation at −20 °C, these mixtures were centrifuged at 20,800 x g for 10 min at 4 °C. The supernatants were transferred into clean 2.0 mL Eppendorf vials and then dried in an Eppendorf Vacufuge (Brinkmann Instruments, Westbury, NY, USA). The residue in each Eppendorf vial was reconstituted in 50 µL H2O:ACN (2:3 v/v), vortexed and centrifuged at 20,800 x g for 10 min at 4 °C. The supernatant in all Eppendorf vials was pooled into a 5 mL Eppendorf vial, vortexed and centrifuged at xx,xxx x g (To Dan: I should have used 5000 rpm or a typical rpm in the big centrifuge in the biosample prep lab) for 10 min at 4 °C to further remove any solid residue. The resultant supernatant was aliquoted into 50 µL portions in 1.5 mL Eppendorf vials and stored at −80 °C. Prior to repeated injections to LC-MS in this work, 8 portions were diluted to 200 µL each with H2O:ACN (2:3 v/v), pooled into a 2 mL LC vial and vortexed."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"The mobile phase consisted of (A) H2O:ACN (95:5, v/v) with 5 mM ammonium acetate and 0.1% acetic acid, and (B) H2O:ACN (5:95, v/v), 5 mM ammonium acetate and 0.1% acetic acid. Gradient elution was performed as follows: 100% mobile phase B for 1.5 min, 100 to 78% B from 1.5-6.0 min, 78 to 50% B from 6.0-9.0 min, 50% B from 9.0-15.0 min, restoration to 100% B from 15.0-17.0 min, and continued 100% B from 17.0-30.0 to equilibrate the LC column. The flow rate was 0.3 mL/min, the injection volume was 5 µL, followed by an H2O:ACN (5:95, v/v) needle wash for 10 s, and the column temperature was 35 oC.","CHROMATOGRAPHY_TYPE":"HILIC","INSTRUMENT_NAME":"Agilent 1260 Infinity","COLUMN_NAME":"Waters XBridge BEH Amide column (15 cm x 2.1 mm, 2.5 Âµm)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","DATA_FORMAT":".d (profile)"},
+
+"MS":{"INSTRUMENT_NAME":"Agilent 6520 QTOF","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"The ESI conditions were as follows: Electrospray ion source ESI Agilent Jet Stream Technology in positive ionization mode; voltage 3.8 kV; desolvation temperature 325 °C; cone flow 20 L/h; desolvation gas flow 600 L/h; nebulizer pressure 45 psi, N2 drying gas; MS scan rate of 1.03 spectra/s across the range m/z 60-1000. The software, Progenesis Qi, was used to process raw data. In the results, every compound (feature) had at least two ions, like an ion and its isotope ion or adduct ion. Compounds with single ions were filtered out. If a compound had m/z information only, the m/z was directly used in the compound name. If a compound had neutral mass information, the neutral mass was converted to m/z.","MS_RESULTS_FILE":"ST001450_AN002421_Results.txt UNITS:Peak area Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}

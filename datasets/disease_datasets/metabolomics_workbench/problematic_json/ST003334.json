@@ -1,0 +1,788 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003334","ANALYSIS_ID":"AN005462","PROJECT_ID":"PR002073","VERSION":"1","CREATED_ON":"July 17, 2024, 5:09 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Impact of partial body shielding from very high dose rates on untargeted metabolomics in biodosimetry","PROJECT_SUMMARY":"A realistic exposure to ionizing radiation (IR) from an improvised nuclear device will likely include individuals that are partially shielded from the initial blast delivered at a very high-dose rate (VHDR). As different tissues have varying levels of radiosensitivity, e.g. hematopoietic vs. gastrointestinal tissues, the effects of shielding on radiation biomarkers needs to be addressed. Here, we explore how biofluid (urine and serum) metabolite signatures from male and female C57BL/6 mice exposed to VHDR (5 – 10 Gy/sec) total body irradiation (TBI, 0, 4, and 8 Gy) compare to individuals exposed to partial body irradiation (PBI) (lower body irradiated [LBI] or upper body irradiated [UBI] at an 8 Gy dose) using a data-independent acquisition untargeted metabolomics approach. Although sex differences were observed in the spatial groupings of urine signatures from TBI and PBI mice, a metabolite signature (N6,N6,N6-trimethyllysine, carnitine, propionylcarnitine, hexosamine-valine-isoleucine, taurine, and creatine) previously developed from variable dose rate experiments was able to identify individuals with high sensitivity and specificity irrespective of radiation shielding. A panel of serum metabolites composed from previous untargeted studies on nonhuman primates had excellent performance for separating irradiated cohorts; however, a multi-omic approach to complement the metabolome could increase dose estimation confidence intervals. Overall, these results support the inclusion of small molecule markers in biodosimetry assays without substantial interference from upper or lower body shielding.","INSTITUTE":"Georgetown University","LAST_NAME":"Pannkuk","FIRST_NAME":"Evan","ADDRESS":"3970 Reservoir Rd, NW New Research Build, washington dc, District of Columbia, 20057, USA","EMAIL":"elp44@georgetown.edu","PHONE":"2026875650"},
+
+"STUDY":{"STUDY_TITLE":"Impact of partial body shielding from very high dose rates on untargeted metabolomics in biodosimetry","STUDY_SUMMARY":"A realistic exposure to ionizing radiation (IR) from an improvised nuclear device will likely include individuals that are partially shielded from the initial blast delivered at a very high-dose rate (VHDR). As different tissues have varying levels of radiosensitivity, e.g. hematopoietic vs. gastrointestinal tissues, the effects of shielding on radiation biomarkers needs to be addressed. Here, we explore how biofluid (urine and serum) metabolite signatures from male and female C57BL/6 mice exposed to VHDR (5 – 10 Gy/sec) total body irradiation (TBI, 0, 4, and 8 Gy) compare to individuals exposed to partial body irradiation (PBI) (lower body irradiated [LBI] or upper body irradiated [UBI] at an 8 Gy dose) using a data-independent acquisition untargeted metabolomics approach. Although sex differences were observed in the spatial groupings of urine signatures from TBI and PBI mice, a metabolite signature (N6,N6,N6-trimethyllysine, carnitine, propionylcarnitine, hexosamine-valine-isoleucine, taurine, and creatine) previously developed from variable dose rate experiments was able to identify individuals with high sensitivity and specificity irrespective of radiation shielding. A panel of serum metabolites composed from previous untargeted studies on nonhuman primates had excellent performance for separating irradiated cohorts; however, a multi-omic approach to complement the metabolome could increase dose estimation confidence intervals. Overall, these results support the inclusion of small molecule markers in biodosimetry assays without substantial interference from upper or lower body shielding.","INSTITUTE":"Georgetown University","LAST_NAME":"Pannkuk","FIRST_NAME":"Evan","ADDRESS":"3970 Reservoir Rd, NW New Research Build, washington dc, District of Columbia, 20057, USA","EMAIL":"elp44@georgetown.edu","PHONE":"2026875650"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mammal","SUBJECT_SPECIES":"Mus musculus","TAXONOMY_ID":"10090","GENDER":"Male and female"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"8Gy24",
+"Sample ID":"POS_009",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy27",
+"Sample ID":"POS_010",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"CTL5",
+"Sample ID":"POS_011",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"4Gy7",
+"Sample ID":"POS_012",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"CTL2",
+"Sample ID":"POS_013",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"8Gy12",
+"Sample ID":"POS_014",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy23",
+"Sample ID":"POS_015",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy17",
+"Sample ID":"POS_016",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"4Gy6",
+"Sample ID":"POS_017",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"8Gy18",
+"Sample ID":"POS_018",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"CTL1",
+"Sample ID":"POS_022",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"4Gy6",
+"Sample ID":"POS_023",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"CTL5",
+"Sample ID":"POS_024",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"8Gy19",
+"Sample ID":"POS_025",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy23",
+"Sample ID":"POS_026",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"CTL4",
+"Sample ID":"POS_027",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"8Gy30",
+"Sample ID":"POS_028",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy15",
+"Sample ID":"POS_029",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy20",
+"Sample ID":"POS_030",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"CTL1",
+"Sample ID":"POS_031",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"8Gy11",
+"Sample ID":"POS_036",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"4Gy9",
+"Sample ID":"POS_037",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"4Gy8",
+"Sample ID":"POS_038",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"CTL1",
+"Sample ID":"POS_039",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"CTL4",
+"Sample ID":"POS_040",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"4Gy6",
+"Sample ID":"POS_041",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"8Gy21",
+"Sample ID":"POS_042",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"CTL2",
+"Sample ID":"POS_043",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"4Gy8",
+"Sample ID":"POS_044",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"8Gy22",
+"Sample ID":"POS_045",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"4Gy7",
+"Sample ID":"POS_049",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"8Gy12",
+"Sample ID":"POS_050",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy22",
+"Sample ID":"POS_051",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy13",
+"Sample ID":"POS_052",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy11",
+"Sample ID":"POS_053",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"4Gy10",
+"Sample ID":"POS_054",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"8Gy18",
+"Sample ID":"POS_055",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy16",
+"Sample ID":"POS_056",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy14",
+"Sample ID":"POS_057",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"4Gy9",
+"Sample ID":"POS_058",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"8Gy21",
+"Sample ID":"POS_063",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy25",
+"Sample ID":"POS_064",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy25",
+"Sample ID":"POS_065",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"CTL4",
+"Sample ID":"POS_066",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"8Gy15",
+"Sample ID":"POS_067",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy29",
+"Sample ID":"POS_068",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy13",
+"Sample ID":"POS_069",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy23",
+"Sample ID":"POS_070",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy26",
+"Sample ID":"POS_071",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"4Gy10",
+"Sample ID":"POS_072",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"8Gy28",
+"Sample ID":"POS_076",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"CTL3",
+"Sample ID":"POS_077",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"4Gy10",
+"Sample ID":"POS_078",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"8Gy12",
+"Sample ID":"POS_079",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"CTL3",
+"Sample ID":"POS_080",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"8Gy17",
+"Sample ID":"POS_081",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy25",
+"Sample ID":"POS_082",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy22",
+"Sample ID":"POS_083",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"4Gy9",
+"Sample ID":"POS_084",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"CTL2",
+"Sample ID":"POS_085",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"8Gy24",
+"Sample ID":"POS_090",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy14",
+"Sample ID":"POS_091",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"4Gy7",
+"Sample ID":"POS_092",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"8Gy14",
+"Sample ID":"POS_093",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy13",
+"Sample ID":"POS_094",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy16",
+"Sample ID":"POS_095",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy21",
+"Sample ID":"POS_096",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"4Gy8",
+"Sample ID":"POS_097",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"CTL3",
+"Sample ID":"POS_098",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"8Gy20",
+"Sample ID":"POS_099",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy24",
+"Sample ID":"POS_103",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy19",
+"Sample ID":"POS_104",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy15",
+"Sample ID":"POS_105",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"CTL5",
+"Sample ID":"POS_106",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"No exposure","Irradiation":"0Gy"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Serum samples were prepared using BD Microtainer Tube (REF 365967) with ~100 µL of whole blood added to each tube, kept at room temperature for 30 min, then spun at 1300× g at 4 °C for 10 min. Serum was stored at −80 °C and then shipped on dry ice to Georgetown University Medical Center","SAMPLE_TYPE":"Blood (serum)","STORAGE_CONDITIONS":"-80℃"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"All animal experiments were approved by the Columbia University Institutional Animal Care and Use Committee (IACUC, protocol #AABA9603) and were conducted under all relevant federal and state guidelines. Male (n=5) and female (n=10) C57BL/6 mice (ages 12 – 14 weeks) were purchased from Charles River Laboratories (Frederick, MD) and randomly assigned to the zero-dose sham (0 Gy) and irradiated (4 and 8 Gy, total and partial body exposure) cohorts. Samples were collected at 1 day."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"A 5 μl aliquot of serum was mixed with 195 μl of cold 66% acetonitrile containing internal standards (2 μM debrisoquine [M+H]+ = 176.1188; 5 μM chlorpropamide [M+H]+ = 277.0414, [M-H]- = 275.0257; 30 μM 4-nitrobenzoic acid [M-H]- = 166.0141). The samples were vortexed and then incubated on ice for 10 min. Residual solids were pelleted to the bottom by centrifugation for 10 min (10,000 x g, 4°C), and then an aliquot was placed in a liquid chromatography (LC) vial."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"The LC and MS conditions for serum was as follows: LC solvent A (water/0.1% formic acid [FA]), solvent B (acetonitrile/0.1% FA), and solvent C (isopropanol/0.1% FA). Operating conditions for ESI were, capillary voltage 3 kV, cone voltage 30 V, desolvation temperature 500°C, desolvation gas flow 600 L/Hr. The gradient for serum was: 4 min 98% A 2% B, 4 min 40% A 60% B, 1.5 min 2% A 98% B, 2 min 11.8% B 88.2% C, 0.5 min 50% A 50% B, and 1 min 98% A 2% B at a flow rate of 0.5 ml/min, column temp 60 °C (S3 Fig).","CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Waters Acquity","COLUMN_NAME":"Waters ACQUITY UPLC BEH C18 (50 x 2.1mm,1.7um)","SOLVENT_A":"100% water; 0.1% formic acid","SOLVENT_B":"100% acetonitrile; 0.1% formic acid","SOLVENT_C":"100% isopropanol; 0.1% formic acid","FLOW_GRADIENT":"4 min 98% A 2% B, 4 min 40% A 60% B, 1.5 min 2% A 98% B, 2 min 11.8% B 88.2% C, 0.5 min 50% A 50% B, and 1 min 98% A 2% B","FLOW_RATE":"0.5 ml/min","COLUMN_TEMPERATURE":"60"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Waters Xevo-G2-S","INSTRUMENT_TYPE":"QTRAP","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"Operating conditions for ESI were, capillary voltage 3 kV, cone voltage 30 V, desolvation temperature 500°C, desolvation gas flow 600 L/Hr.","MS_RESULTS_FILE":"ST003334_AN005462_Results.txt UNITS:peak area Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003334","ANALYSIS_ID":"AN005463","PROJECT_ID":"PR002073","VERSION":"1","CREATED_ON":"July 17, 2024, 5:09 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Impact of partial body shielding from very high dose rates on untargeted metabolomics in biodosimetry","PROJECT_SUMMARY":"A realistic exposure to ionizing radiation (IR) from an improvised nuclear device will likely include individuals that are partially shielded from the initial blast delivered at a very high-dose rate (VHDR). As different tissues have varying levels of radiosensitivity, e.g. hematopoietic vs. gastrointestinal tissues, the effects of shielding on radiation biomarkers needs to be addressed. Here, we explore how biofluid (urine and serum) metabolite signatures from male and female C57BL/6 mice exposed to VHDR (5 – 10 Gy/sec) total body irradiation (TBI, 0, 4, and 8 Gy) compare to individuals exposed to partial body irradiation (PBI) (lower body irradiated [LBI] or upper body irradiated [UBI] at an 8 Gy dose) using a data-independent acquisition untargeted metabolomics approach. Although sex differences were observed in the spatial groupings of urine signatures from TBI and PBI mice, a metabolite signature (N6,N6,N6-trimethyllysine, carnitine, propionylcarnitine, hexosamine-valine-isoleucine, taurine, and creatine) previously developed from variable dose rate experiments was able to identify individuals with high sensitivity and specificity irrespective of radiation shielding. A panel of serum metabolites composed from previous untargeted studies on nonhuman primates had excellent performance for separating irradiated cohorts; however, a multi-omic approach to complement the metabolome could increase dose estimation confidence intervals. Overall, these results support the inclusion of small molecule markers in biodosimetry assays without substantial interference from upper or lower body shielding.","INSTITUTE":"Georgetown University","LAST_NAME":"Pannkuk","FIRST_NAME":"Evan","ADDRESS":"3970 Reservoir Rd, NW New Research Build, washington dc, District of Columbia, 20057, USA","EMAIL":"elp44@georgetown.edu","PHONE":"2026875650"},
+
+"STUDY":{"STUDY_TITLE":"Impact of partial body shielding from very high dose rates on untargeted metabolomics in biodosimetry","STUDY_SUMMARY":"A realistic exposure to ionizing radiation (IR) from an improvised nuclear device will likely include individuals that are partially shielded from the initial blast delivered at a very high-dose rate (VHDR). As different tissues have varying levels of radiosensitivity, e.g. hematopoietic vs. gastrointestinal tissues, the effects of shielding on radiation biomarkers needs to be addressed. Here, we explore how biofluid (urine and serum) metabolite signatures from male and female C57BL/6 mice exposed to VHDR (5 – 10 Gy/sec) total body irradiation (TBI, 0, 4, and 8 Gy) compare to individuals exposed to partial body irradiation (PBI) (lower body irradiated [LBI] or upper body irradiated [UBI] at an 8 Gy dose) using a data-independent acquisition untargeted metabolomics approach. Although sex differences were observed in the spatial groupings of urine signatures from TBI and PBI mice, a metabolite signature (N6,N6,N6-trimethyllysine, carnitine, propionylcarnitine, hexosamine-valine-isoleucine, taurine, and creatine) previously developed from variable dose rate experiments was able to identify individuals with high sensitivity and specificity irrespective of radiation shielding. A panel of serum metabolites composed from previous untargeted studies on nonhuman primates had excellent performance for separating irradiated cohorts; however, a multi-omic approach to complement the metabolome could increase dose estimation confidence intervals. Overall, these results support the inclusion of small molecule markers in biodosimetry assays without substantial interference from upper or lower body shielding.","INSTITUTE":"Georgetown University","LAST_NAME":"Pannkuk","FIRST_NAME":"Evan","ADDRESS":"3970 Reservoir Rd, NW New Research Build, washington dc, District of Columbia, 20057, USA","EMAIL":"elp44@georgetown.edu","PHONE":"2026875650"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mammal","SUBJECT_SPECIES":"Mus musculus","TAXONOMY_ID":"10090","GENDER":"Male and female"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"8Gy24",
+"Sample ID":"POS_009",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy27",
+"Sample ID":"POS_010",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"CTL5",
+"Sample ID":"POS_011",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"4Gy7",
+"Sample ID":"POS_012",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"CTL2",
+"Sample ID":"POS_013",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"8Gy12",
+"Sample ID":"POS_014",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy23",
+"Sample ID":"POS_015",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy17",
+"Sample ID":"POS_016",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"4Gy6",
+"Sample ID":"POS_017",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"8Gy18",
+"Sample ID":"POS_018",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"CTL1",
+"Sample ID":"POS_022",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"4Gy6",
+"Sample ID":"POS_023",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"CTL5",
+"Sample ID":"POS_024",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"8Gy19",
+"Sample ID":"POS_025",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy23",
+"Sample ID":"POS_026",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"CTL4",
+"Sample ID":"POS_027",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"8Gy30",
+"Sample ID":"POS_028",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy15",
+"Sample ID":"POS_029",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy20",
+"Sample ID":"POS_030",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"CTL1",
+"Sample ID":"POS_031",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"8Gy11",
+"Sample ID":"POS_036",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"4Gy9",
+"Sample ID":"POS_037",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"4Gy8",
+"Sample ID":"POS_038",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"CTL1",
+"Sample ID":"POS_039",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"CTL4",
+"Sample ID":"POS_040",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"4Gy6",
+"Sample ID":"POS_041",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"8Gy21",
+"Sample ID":"POS_042",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"CTL2",
+"Sample ID":"POS_043",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"4Gy8",
+"Sample ID":"POS_044",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"8Gy22",
+"Sample ID":"POS_045",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"4Gy7",
+"Sample ID":"POS_049",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"8Gy12",
+"Sample ID":"POS_050",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy22",
+"Sample ID":"POS_051",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy13",
+"Sample ID":"POS_052",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy11",
+"Sample ID":"POS_053",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"4Gy10",
+"Sample ID":"POS_054",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"8Gy18",
+"Sample ID":"POS_055",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy16",
+"Sample ID":"POS_056",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy14",
+"Sample ID":"POS_057",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"4Gy9",
+"Sample ID":"POS_058",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"8Gy21",
+"Sample ID":"POS_063",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy25",
+"Sample ID":"POS_064",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy25",
+"Sample ID":"POS_065",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"CTL4",
+"Sample ID":"POS_066",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"8Gy15",
+"Sample ID":"POS_067",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy29",
+"Sample ID":"POS_068",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy13",
+"Sample ID":"POS_069",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy23",
+"Sample ID":"POS_070",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy26",
+"Sample ID":"POS_071",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"4Gy10",
+"Sample ID":"POS_072",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"8Gy28",
+"Sample ID":"POS_076",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"CTL3",
+"Sample ID":"POS_077",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"4Gy10",
+"Sample ID":"POS_078",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"8Gy12",
+"Sample ID":"POS_079",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"CTL3",
+"Sample ID":"POS_080",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"8Gy17",
+"Sample ID":"POS_081",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy25",
+"Sample ID":"POS_082",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy22",
+"Sample ID":"POS_083",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"4Gy9",
+"Sample ID":"POS_084",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"CTL2",
+"Sample ID":"POS_085",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"8Gy24",
+"Sample ID":"POS_090",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy14",
+"Sample ID":"POS_091",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"4Gy7",
+"Sample ID":"POS_092",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"8Gy14",
+"Sample ID":"POS_093",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy13",
+"Sample ID":"POS_094",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy16",
+"Sample ID":"POS_095",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy21",
+"Sample ID":"POS_096",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"LB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"4Gy8",
+"Sample ID":"POS_097",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"TB","Irradiation":"4Gy"}
+},
+{
+"Subject ID":"CTL3",
+"Sample ID":"POS_098",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"No exposure","Irradiation":"0Gy"}
+},
+{
+"Subject ID":"8Gy20",
+"Sample ID":"POS_099",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy24",
+"Sample ID":"POS_103",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy19",
+"Sample ID":"POS_104",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"UB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"8Gy15",
+"Sample ID":"POS_105",
+"Factors":{"Sample source":"Serum","Sex":"M","Exposure":"TB","Irradiation":"8Gy"}
+},
+{
+"Subject ID":"CTL5",
+"Sample ID":"POS_106",
+"Factors":{"Sample source":"Serum","Sex":"F","Exposure":"No exposure","Irradiation":"0Gy"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Serum samples were prepared using BD Microtainer Tube (REF 365967) with ~100 µL of whole blood added to each tube, kept at room temperature for 30 min, then spun at 1300× g at 4 °C for 10 min. Serum was stored at −80 °C and then shipped on dry ice to Georgetown University Medical Center","SAMPLE_TYPE":"Blood (serum)","STORAGE_CONDITIONS":"-80℃"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"All animal experiments were approved by the Columbia University Institutional Animal Care and Use Committee (IACUC, protocol #AABA9603) and were conducted under all relevant federal and state guidelines. Male (n=5) and female (n=10) C57BL/6 mice (ages 12 – 14 weeks) were purchased from Charles River Laboratories (Frederick, MD) and randomly assigned to the zero-dose sham (0 Gy) and irradiated (4 and 8 Gy, total and partial body exposure) cohorts. Samples were collected at 1 day."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"A 5 μl aliquot of serum was mixed with 195 μl of cold 66% acetonitrile containing internal standards (2 μM debrisoquine [M+H]+ = 176.1188; 5 μM chlorpropamide [M+H]+ = 277.0414, [M-H]- = 275.0257; 30 μM 4-nitrobenzoic acid [M-H]- = 166.0141). The samples were vortexed and then incubated on ice for 10 min. Residual solids were pelleted to the bottom by centrifugation for 10 min (10,000 x g, 4°C), and then an aliquot was placed in a liquid chromatography (LC) vial."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"The LC and MS conditions for serum was as follows: LC solvent A (water/0.1% formic acid [FA]), solvent B (acetonitrile/0.1% FA), and solvent C (isopropanol/0.1% FA). Operating conditions for ESI were, capillary voltage 3 kV, cone voltage 30 V, desolvation temperature 500°C, desolvation gas flow 600 L/Hr. The gradient for serum was: 4 min 98% A 2% B, 4 min 40% A 60% B, 1.5 min 2% A 98% B, 2 min 11.8% B 88.2% C, 0.5 min 50% A 50% B, and 1 min 98% A 2% B at a flow rate of 0.5 ml/min, column temp 60 °C (S3 Fig).","CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Waters Acquity","COLUMN_NAME":"Waters ACQUITY UPLC BEH C18 (50 x 2.1mm,1.7um)","SOLVENT_A":"100% water; 0.1% formic acid","SOLVENT_B":"100% acetonitrile; 0.1% formic acid","SOLVENT_C":"100% isopropanol; 0.1% formic acid","FLOW_GRADIENT":"4 min 98% A 2% B, 4 min 40% A 60% B, 1.5 min 2% A 98% B, 2 min 11.8% B 88.2% C, 0.5 min 50% A 50% B, and 1 min 98% A 2% B","FLOW_RATE":"0.5 ml/min","COLUMN_TEMPERATURE":"60"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Waters Xevo-G2-S","INSTRUMENT_TYPE":"QTRAP","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"Operating conditions for ESI were, capillary voltage 3 kV, cone voltage 30 V, desolvation temperature 500°C, desolvation gas flow 600 L/Hr.","MS_RESULTS_FILE":"ST003334_AN005463_Results.txt UNITS:peak area Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+

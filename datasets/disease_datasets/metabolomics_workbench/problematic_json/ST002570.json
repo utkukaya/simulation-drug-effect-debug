@@ -1,0 +1,696 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST002570","ANALYSIS_ID":"AN004234","VERSION":"1","CREATED_ON":"April 20, 2023, 10:02 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Plant lipidomics studies","PROJECT_TYPE":"MS untargeted analysis","PROJECT_SUMMARY":"Untargeted analysis on Bromeliades leaf samples. The aim of this study was to preliminary evaluate the lipid profile alterations on Pitcairnia flammea leaves based on variations in solvent proportion and ultrasonic ice bath extraction time, followed by a lipid class-enriched analysis employing chemometric techniques.","INSTITUTE":"University of Campinas","DEPARTMENT":"Chemistry's Institute","LABORATORY":"Laboratory of Bioanalytics and Integrated Omics","LAST_NAME":"Matos","FIRST_NAME":"Taynara","ADDRESS":"Rua Josué de Castro, s/n – Cidade Universitária, 13083-970, Campinas – SP, Brazil","EMAIL":"t262827@dac.unicamp.br","PHONE":"(85)996154192"},
+
+"STUDY":{"STUDY_TITLE":"Evaluation of Extraction Parameters for the Analysis of Lipid Classes in Plants","STUDY_SUMMARY":"The aim of this study was to preliminary evaluate the lipid profile alterations on Pitcairnia flammea leaves based on variations in solvent proportion and ultrasonic ice bath extraction time, followed by a lipid class-enriched analysis employing chemometric techniques. In the plant extraction method employed, the sample was separated in 3 phases 2 : organic, aqueous and protein phases. The parameters evaluated in our study were different solvent proportion (1:2, 1:3 or 1:4 v/v) and time under ultrasonic in ice-cold bath (10, 20 or 30 min). The extraction solvents were methanol (MeOH) and methyl tert-butyl ether (MTBE). For each condition, experiments were prepared in triplicate resulting in 27 samples. Samples extracted in MeOH:MTBE (1:2 v/v) for 10 min and 20 min ultrasonic bath did not separate in three phases. Then, their organic phase chromatographic analyses were not performed resulting on 42 experimental samples chromatograms. Ultra-high performance liquid chromatography coupled to electrospray ionization mass spectrometry (UHPLC-ESI-MS) was used to acquire raw data and MS-DIAL and MetaboAnalyst platforms were used to perform data preprocessing and statistical analysis. The statistical analysis of UHPLC-ESI-MS data in both ionization modes enabled the visualization of a trend distribution based on extraction time. Furthermore, we were able to establish that the solvent proportion had a greater impact on group separation in data samples extracted for 30 min versus 10 and 20 min. Moreover, diacylglycerol or/and lysophophatidylcholine are lipid subclasses that can be favored depending on the extraction time in the MS analyses using positive ESI mode.","INSTITUTE":"University of Campinas","DEPARTMENT":"Chemistry's Institute","LABORATORY":"Laboratory of Bioanalytics and Integrated Omics","LAST_NAME":"Matos","FIRST_NAME":"Taynara","ADDRESS":"Rua Josué de Castro, s/n – Cidade Universitária, 13083-970, Campinas – SP, Brazil","EMAIL":"t262827@dac.unicamp.br","PHONE":"(85)996154192"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Plant","SUBJECT_SPECIES":"Pitcairnia flammea"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"A2_1-POS",
+"Factors":{"Time":"10 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"A2_1-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"A2_2-POS",
+"Factors":{"Time":"10 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"A2_2-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"A2_3-POS",
+"Factors":{"Time":"10 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"A2_3-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"A3_1-POS",
+"Factors":{"Time":"10 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"A3_1-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"A3_2-POS",
+"Factors":{"Time":"10 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"A3_2-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"A3_3-POS",
+"Factors":{"Time":"10 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"A3_3-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B2_1-POS",
+"Factors":{"Time":"20 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"B2_1-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B2_2-POS",
+"Factors":{"Time":"20 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"B2_2-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B2_3-POS",
+"Factors":{"Time":"20 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"B2_3-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B3_1-POS",
+"Factors":{"Time":"20 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"B3_1-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B3_2-POS",
+"Factors":{"Time":"20 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"B3_2-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B3_3-POS",
+"Factors":{"Time":"20 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"B3_3-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C1_1-POS",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;2 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C1_1-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C1_2-POS",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;2 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C1_2-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C1_3-POS",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;2 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C1_3-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C2_1-POS",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C2_1-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C2_2-POS",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C2_2-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C2_3-POS",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C2_3-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C3_1-POS",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C3_1-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C3_2-POS",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C3_2-POS_.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C3_3-POS",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C3_3-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC01-POS",
+"Factors":{"Time":"Pooled QC","Solvent":"Pooled QC","Sample_type":"Quality Control (QC)"},
+"Additional sample data":{"RAW_FILE_NAME":"QC01-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC02-POS",
+"Factors":{"Time":"Pooled QC","Solvent":"Pooled QC","Sample_type":"Quality Control (QC)"},
+"Additional sample data":{"RAW_FILE_NAME":"QC02-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC4-POS",
+"Factors":{"Time":"Pooled QC","Solvent":"Pooled QC","Sample_type":"Quality Control (QC)"},
+"Additional sample data":{"RAW_FILE_NAME":"QC4-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC5-POS",
+"Factors":{"Time":"Pooled QC","Solvent":"Pooled QC","Sample_type":"Quality Control (QC)"},
+"Additional sample data":{"RAW_FILE_NAME":"QC5-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC6-POS",
+"Factors":{"Time":"Pooled QC","Solvent":"Pooled QC","Sample_type":"Quality Control (QC)"},
+"Additional sample data":{"RAW_FILE_NAME":"QC6-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC7-POS",
+"Factors":{"Time":"Pooled QC","Solvent":"Pooled QC","Sample_type":"Quality Control (QC)"},
+"Additional sample data":{"RAW_FILE_NAME":"QC7-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"A2_1-NEG",
+"Factors":{"Time":"10 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"A2_1-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"A2_2-NEG",
+"Factors":{"Time":"10 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"A2_2-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"A2_3-NEG",
+"Factors":{"Time":"10 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"A2_3-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"A3_1-NEG",
+"Factors":{"Time":"10 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"A3_1-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"A3_2-NEG",
+"Factors":{"Time":"10 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"A3_2-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"A3_3-NEG",
+"Factors":{"Time":"10 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"A3_3-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B2_1-NEG",
+"Factors":{"Time":"20 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"B2_1-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B2_2-NEG",
+"Factors":{"Time":"20 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"B2_2-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B2_3-NEG",
+"Factors":{"Time":"20 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"B2_3-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B3_1-NEG",
+"Factors":{"Time":"20 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"B3_1-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B3_2-NEG",
+"Factors":{"Time":"20 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"B3_2-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B3_3-NEG",
+"Factors":{"Time":"20 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"B3_3-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C1_1-NEG",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;2 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C1_1-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C1_2-NEG",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;2 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C1_2-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C1_3-NEG",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;2 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C1_3-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C2_1-NEG",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C2_1-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C2_2-NEG",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C2_2-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C2_3-NEG",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C2_3-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C3_1-NEG",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C3_1-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C3_2-NEG",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C3_2-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C3_3-NEG",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C3_3-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC01-NEG",
+"Factors":{"Time":"Pooled QC","Solvent":"Pooled QC","Sample_type":"Quality Control (QC)"},
+"Additional sample data":{"RAW_FILE_NAME":"QC01-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC02-NEG",
+"Factors":{"Time":"Pooled QC","Solvent":"Pooled QC","Sample_type":"Quality Control (QC)"},
+"Additional sample data":{"RAW_FILE_NAME":"QC02-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC4-NEG",
+"Factors":{"Time":"Pooled QC","Solvent":"Pooled QC","Sample_type":"Quality Control (QC)"},
+"Additional sample data":{"RAW_FILE_NAME":"QC4-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC5-NEG",
+"Factors":{"Time":"Pooled QC","Solvent":"Pooled QC","Sample_type":"Quality Control (QC)"},
+"Additional sample data":{"RAW_FILE_NAME":"QC5-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC6-NEG",
+"Factors":{"Time":"Pooled QC","Solvent":"Pooled QC","Sample_type":"Quality Control (QC)"},
+"Additional sample data":{"RAW_FILE_NAME":"QC6-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC7-NEG",
+"Factors":{"Time":"Pooled QC","Solvent":"Pooled QC","Sample_type":"Quality Control (QC)"},
+"Additional sample data":{"RAW_FILE_NAME":"QC7-NEG.raw"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Leaves of cultivated Pitcairnia flammea were harvested, and immediately frozen in liquid nitrogen, followed the -80ºC storage until sample preparation.","SAMPLE_TYPE":"Leaves","COLLECTION_LOCATION":"Institute of Biology (UNICAMP, Brazil)"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Leaves were macerated to fine powder using a mortar and pestle in liquid nitrogen condition."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Lipid extraction was based on Hummel et al. Method. 10 mL of solvent mixture were prepared in 3 different proportions - 1:2, 1:3 or 1:4 (v/v) -, pre-cooled at 20 ºC methanol (MeOH) and methyl tert-butyl ether (MTBE). In 2 mL tubes, 50 mg of macerated sample were added and 1 mL of the solvent mixture. The samples were incubated for 5 min under agitation at 500 rpm at 4 ºC, followed by an ultrasonication in ice-cold bath in different times (10, 20, 30 minutes). Each condition was performed in technical triplicate, totalizing 27 samples. After adding 500 µL mixture of water type I:MeOH (3:1 v/v), the samples were vortexed and centrifuged for 5 min at 4 ºC, 10000 rpm. The three phases were separated and dried in a vacuum concentrator, at ambient temperature under vacuum - alcoholic mode, and stored at -80 ºC until the chromatographic analysis."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Thermo Scientific UltiMate™ 3000 UHPLC RSLCnano system","COLUMN_NAME":"Supelco Sigma-Aldrich Titan C18 column (100 mm x 2.1 mm x 1.9 µm)","SOLVENT_A":"40% acetonitrile/60% water; 10 mM ammonium acetate","SOLVENT_B":"10% acetonitrile/90% isopropanol; 10 mM ammonium acetate","FLOW_GRADIENT":"250 µL/min: 0-2 min: 40% B, 2-3 min: 50% B, 3-6 min: 50% B, 6.1-8 min: 70% B, 8-9 min: 100% B, 9-11 min: 100% B, 11-12 min: 40% B, 12-14 min: 40% B.","FLOW_RATE":"250 µL/min","COLUMN_TEMPERATURE":"40"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"-","MS_RESULTS_FILE":"ST002570_AN004234_Results.txt UNITS:Peak area Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST002570","ANALYSIS_ID":"AN004235","VERSION":"1","CREATED_ON":"April 20, 2023, 10:02 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Plant lipidomics studies","PROJECT_TYPE":"MS untargeted analysis","PROJECT_SUMMARY":"Untargeted analysis on Bromeliades leaf samples. The aim of this study was to preliminary evaluate the lipid profile alterations on Pitcairnia flammea leaves based on variations in solvent proportion and ultrasonic ice bath extraction time, followed by a lipid class-enriched analysis employing chemometric techniques.","INSTITUTE":"University of Campinas","DEPARTMENT":"Chemistry's Institute","LABORATORY":"Laboratory of Bioanalytics and Integrated Omics","LAST_NAME":"Matos","FIRST_NAME":"Taynara","ADDRESS":"Rua Josué de Castro, s/n – Cidade Universitária, 13083-970, Campinas – SP, Brazil","EMAIL":"t262827@dac.unicamp.br","PHONE":"(85)996154192"},
+
+"STUDY":{"STUDY_TITLE":"Evaluation of Extraction Parameters for the Analysis of Lipid Classes in Plants","STUDY_SUMMARY":"The aim of this study was to preliminary evaluate the lipid profile alterations on Pitcairnia flammea leaves based on variations in solvent proportion and ultrasonic ice bath extraction time, followed by a lipid class-enriched analysis employing chemometric techniques. In the plant extraction method employed, the sample was separated in 3 phases 2 : organic, aqueous and protein phases. The parameters evaluated in our study were different solvent proportion (1:2, 1:3 or 1:4 v/v) and time under ultrasonic in ice-cold bath (10, 20 or 30 min). The extraction solvents were methanol (MeOH) and methyl tert-butyl ether (MTBE). For each condition, experiments were prepared in triplicate resulting in 27 samples. Samples extracted in MeOH:MTBE (1:2 v/v) for 10 min and 20 min ultrasonic bath did not separate in three phases. Then, their organic phase chromatographic analyses were not performed resulting on 42 experimental samples chromatograms. Ultra-high performance liquid chromatography coupled to electrospray ionization mass spectrometry (UHPLC-ESI-MS) was used to acquire raw data and MS-DIAL and MetaboAnalyst platforms were used to perform data preprocessing and statistical analysis. The statistical analysis of UHPLC-ESI-MS data in both ionization modes enabled the visualization of a trend distribution based on extraction time. Furthermore, we were able to establish that the solvent proportion had a greater impact on group separation in data samples extracted for 30 min versus 10 and 20 min. Moreover, diacylglycerol or/and lysophophatidylcholine are lipid subclasses that can be favored depending on the extraction time in the MS analyses using positive ESI mode.","INSTITUTE":"University of Campinas","DEPARTMENT":"Chemistry's Institute","LABORATORY":"Laboratory of Bioanalytics and Integrated Omics","LAST_NAME":"Matos","FIRST_NAME":"Taynara","ADDRESS":"Rua Josué de Castro, s/n – Cidade Universitária, 13083-970, Campinas – SP, Brazil","EMAIL":"t262827@dac.unicamp.br","PHONE":"(85)996154192"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Plant","SUBJECT_SPECIES":"Pitcairnia flammea"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"A2_1-POS",
+"Factors":{"Time":"10 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"A2_1-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"A2_2-POS",
+"Factors":{"Time":"10 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"A2_2-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"A2_3-POS",
+"Factors":{"Time":"10 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"A2_3-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"A3_1-POS",
+"Factors":{"Time":"10 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"A3_1-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"A3_2-POS",
+"Factors":{"Time":"10 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"A3_2-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"A3_3-POS",
+"Factors":{"Time":"10 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"A3_3-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B2_1-POS",
+"Factors":{"Time":"20 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"B2_1-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B2_2-POS",
+"Factors":{"Time":"20 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"B2_2-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B2_3-POS",
+"Factors":{"Time":"20 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"B2_3-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B3_1-POS",
+"Factors":{"Time":"20 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"B3_1-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B3_2-POS",
+"Factors":{"Time":"20 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"B3_2-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B3_3-POS",
+"Factors":{"Time":"20 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"B3_3-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C1_1-POS",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;2 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C1_1-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C1_2-POS",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;2 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C1_2-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C1_3-POS",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;2 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C1_3-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C2_1-POS",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C2_1-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C2_2-POS",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C2_2-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C2_3-POS",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C2_3-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C3_1-POS",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C3_1-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C3_2-POS",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C3_2-POS_.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C3_3-POS",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C3_3-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC01-POS",
+"Factors":{"Time":"Pooled QC","Solvent":"Pooled QC","Sample_type":"Quality Control (QC)"},
+"Additional sample data":{"RAW_FILE_NAME":"QC01-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC02-POS",
+"Factors":{"Time":"Pooled QC","Solvent":"Pooled QC","Sample_type":"Quality Control (QC)"},
+"Additional sample data":{"RAW_FILE_NAME":"QC02-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC4-POS",
+"Factors":{"Time":"Pooled QC","Solvent":"Pooled QC","Sample_type":"Quality Control (QC)"},
+"Additional sample data":{"RAW_FILE_NAME":"QC4-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC5-POS",
+"Factors":{"Time":"Pooled QC","Solvent":"Pooled QC","Sample_type":"Quality Control (QC)"},
+"Additional sample data":{"RAW_FILE_NAME":"QC5-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC6-POS",
+"Factors":{"Time":"Pooled QC","Solvent":"Pooled QC","Sample_type":"Quality Control (QC)"},
+"Additional sample data":{"RAW_FILE_NAME":"QC6-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC7-POS",
+"Factors":{"Time":"Pooled QC","Solvent":"Pooled QC","Sample_type":"Quality Control (QC)"},
+"Additional sample data":{"RAW_FILE_NAME":"QC7-POS.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"A2_1-NEG",
+"Factors":{"Time":"10 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"A2_1-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"A2_2-NEG",
+"Factors":{"Time":"10 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"A2_2-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"A2_3-NEG",
+"Factors":{"Time":"10 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"A2_3-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"A3_1-NEG",
+"Factors":{"Time":"10 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"A3_1-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"A3_2-NEG",
+"Factors":{"Time":"10 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"A3_2-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"A3_3-NEG",
+"Factors":{"Time":"10 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"A3_3-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B2_1-NEG",
+"Factors":{"Time":"20 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"B2_1-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B2_2-NEG",
+"Factors":{"Time":"20 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"B2_2-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B2_3-NEG",
+"Factors":{"Time":"20 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"B2_3-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B3_1-NEG",
+"Factors":{"Time":"20 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"B3_1-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B3_2-NEG",
+"Factors":{"Time":"20 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"B3_2-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"B3_3-NEG",
+"Factors":{"Time":"20 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"B3_3-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C1_1-NEG",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;2 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C1_1-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C1_2-NEG",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;2 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C1_2-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C1_3-NEG",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;2 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C1_3-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C2_1-NEG",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C2_1-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C2_2-NEG",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C2_2-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C2_3-NEG",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;3 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C2_3-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C3_1-NEG",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C3_1-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C3_2-NEG",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C3_2-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"C3_3-NEG",
+"Factors":{"Time":"30 min","Solvent":"MeOH;MTBE (1;4 v/v)","Sample_type":"Sample"},
+"Additional sample data":{"RAW_FILE_NAME":"C3_3-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC01-NEG",
+"Factors":{"Time":"Pooled QC","Solvent":"Pooled QC","Sample_type":"Quality Control (QC)"},
+"Additional sample data":{"RAW_FILE_NAME":"QC01-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC02-NEG",
+"Factors":{"Time":"Pooled QC","Solvent":"Pooled QC","Sample_type":"Quality Control (QC)"},
+"Additional sample data":{"RAW_FILE_NAME":"QC02-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC4-NEG",
+"Factors":{"Time":"Pooled QC","Solvent":"Pooled QC","Sample_type":"Quality Control (QC)"},
+"Additional sample data":{"RAW_FILE_NAME":"QC4-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC5-NEG",
+"Factors":{"Time":"Pooled QC","Solvent":"Pooled QC","Sample_type":"Quality Control (QC)"},
+"Additional sample data":{"RAW_FILE_NAME":"QC5-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC6-NEG",
+"Factors":{"Time":"Pooled QC","Solvent":"Pooled QC","Sample_type":"Quality Control (QC)"},
+"Additional sample data":{"RAW_FILE_NAME":"QC6-NEG.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC7-NEG",
+"Factors":{"Time":"Pooled QC","Solvent":"Pooled QC","Sample_type":"Quality Control (QC)"},
+"Additional sample data":{"RAW_FILE_NAME":"QC7-NEG.raw"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Leaves of cultivated Pitcairnia flammea were harvested, and immediately frozen in liquid nitrogen, followed the -80ºC storage until sample preparation.","SAMPLE_TYPE":"Leaves","COLLECTION_LOCATION":"Institute of Biology (UNICAMP, Brazil)"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Leaves were macerated to fine powder using a mortar and pestle in liquid nitrogen condition."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Lipid extraction was based on Hummel et al. Method. 10 mL of solvent mixture were prepared in 3 different proportions - 1:2, 1:3 or 1:4 (v/v) -, pre-cooled at 20 ºC methanol (MeOH) and methyl tert-butyl ether (MTBE). In 2 mL tubes, 50 mg of macerated sample were added and 1 mL of the solvent mixture. The samples were incubated for 5 min under agitation at 500 rpm at 4 ºC, followed by an ultrasonication in ice-cold bath in different times (10, 20, 30 minutes). Each condition was performed in technical triplicate, totalizing 27 samples. After adding 500 µL mixture of water type I:MeOH (3:1 v/v), the samples were vortexed and centrifuged for 5 min at 4 ºC, 10000 rpm. The three phases were separated and dried in a vacuum concentrator, at ambient temperature under vacuum - alcoholic mode, and stored at -80 ºC until the chromatographic analysis."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Thermo Scientific UltiMate™ 3000 UHPLC RSLCnano system","COLUMN_NAME":"Supelco Sigma-Aldrich Titan C18 column (100 mm x 2.1 mm x 1.9 µm)","SOLVENT_A":"40% acetonitrile/60% water; 10 mM ammonium acetate","SOLVENT_B":"10% acetonitrile/90% isopropanol; 10 mM ammonium acetate","FLOW_GRADIENT":"250 µL/min: 0-2 min: 40% B, 2-3 min: 50% B, 3-6 min: 50% B, 6.1-8 min: 70% B, 8-9 min: 100% B, 9-11 min: 100% B, 11-12 min: 40% B, 12-14 min: 40% B.","FLOW_RATE":"250 µL/min","COLUMN_TEMPERATURE":"40"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"-","MS_RESULTS_FILE":"ST002570_AN004235_Results.txt UNITS:Peak area Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+

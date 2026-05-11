@@ -1,0 +1,54 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST001857","ANALYSIS_ID":"AN003010","VERSION":"1","CREATED_ON":"July 12, 2021, 9:24 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"msiPL: Peak Learning of Mass Spectrometry Imaging Data Using Artificial Neural Networks","PROJECT_TYPE":"Deep Learning for MSI data analysis","PROJECT_SUMMARY":"The attached MSI datasets of GBM and prostate cancer tissues were analyzed in the manuscript by Abdelmoula et al. (bioRxiv 2020.08.13.250142). The below is taken from the abstract: Mass spectrometry imaging (MSI) is an emerging technology that holds potential for improving clinical diagnosis, biomarker discovery, metabolomics research and pharmaceutical applications. The large data size and high dimensional nature of MSI pose computational and memory complexities that hinder accurate identification of biologically-relevant molecular patterns. We propose msiPL, a robust and generic probabilistic generative model based on a fully-connected variational autoencoder for unsupervised analysis and peak learning of MSI data. The method can efficiently learn and visualize the underlying non-linear spectral manifold, reveal biologically-relevant clusters of tumor heterogeneity and identify underlying informative m/z peaks. The method provides a probabilistic parametric mapping to allow a trained model to rapidly analyze a new unseen MSI dataset in a few seconds. The computational model features a memory-efficient implementation using a minibatch processing strategy to enable the analyses of big MSI data (encompassing more than 1 million high-dimensional datapoints) with significantly less memory. We demonstrate the robustness and generic applicability of the application on MSI data of large size from different biological systems and acquired using different mass spectrometers at different centers, namely: 2D Matrix-Assisted Laser Desorption Ionization (MALDI) Fourier Transform Ion Cyclotron Resonance (FT ICR) MSI data of human prostate cancer, 3D MALDI Time-of-Flight (TOF) MSI data of human oral squamous cell carcinoma, 3D Desorption Electrospray Ionization (DESI) Orbitrap MSI data of human colorectal adenocarcinoma, 3D MALDI TOF MSI data of mouse kidney, and 3D MALDI FT ICR MSI data of a patient-derived xenograft (PDX) mouse brain model of glioblastoma.","INSTITUTE":"Brigham and Women's Hospital","DEPARTMENT":"Neurosurgery","LABORATORY":"Surgical Molecular Imaging Laboratory","LAST_NAME":"Abdelmoula","FIRST_NAME":"Walid","ADDRESS":"60 Fenwood RD, Boston, Massachusetts, 02115, USA","EMAIL":"wahassan@bwh.harvard.edu","PHONE":"617-525-7374"},
+
+"STUDY":{"STUDY_TITLE":"Peak Learning of Mass Spectrometry Imaging Data Using Artificial Neural Networks (Prostate tissue)","STUDY_SUMMARY":"The human prostate tissue sample was analyzed by 2D MALDI FT ICR MSI. For detailed information we refer to the msiPL manuscript by Abdelmoula et al.","INSTITUTE":"Brigham and Women’s Hospital","LAST_NAME":"Abdelmoula","FIRST_NAME":"Walid","ADDRESS":"60 Fenwood RD, Boston, MA","EMAIL":"wahassan@bwh.harvard.edu","PHONE":"8572149765"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human;Mouse","SUBJECT_SPECIES":"Homo sapiens; Mus musculus","TAXONOMY_ID":"9606;10090"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"P_1900",
+"Factors":{"Tissue Type":"Human Prostate"},
+"Additional sample data":{"RAW_FILE_NAME":"2D MALDI FT ICR MSI dataset"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Dataset_S1",
+"Factors":{"Tissue Type":"PDX GBM - mouse brain tumor section"},
+"Additional sample data":{"RAW_FILE_NAME":"Dataset_S1.h5"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Dataset_S2",
+"Factors":{"Tissue Type":"PDX GBM - mouse brain tumor section"},
+"Additional sample data":{"RAW_FILE_NAME":"Dataset_S2.h5"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Dataset_S3",
+"Factors":{"Tissue Type":"PDX GBM - mouse brain tumor section"},
+"Additional sample data":{"RAW_FILE_NAME":"Dataset_S3.h5"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Dataset_S4",
+"Factors":{"Tissue Type":"PDX GBM - mouse brain tumor section"},
+"Additional sample data":{"RAW_FILE_NAME":"Dataset_S4.h5"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"As stated in the msiPL paper: Briefly, 12 µm thickness prostate sample diagnosed with a Gleason score of (3+4)=7 were mounted on a microscopy glass slide and coated with CHCA (5 mg/mL in 70/30 methanol/water with 0.1% trifluoroacetic acid V/V) using an automated sprayer (TM-Sprayer, HTX Imaging, Carrboro, NC). The analysis of the samples was performed on a 9.4 Tesla SolariX XR FT ICR mass spectrometer (Bruker Daltonics, Billerica, MA) using the MALDI source in positive ion mode in the mass range between 250-1000 m/z, with a spatial resolution of 120 µm.","SAMPLE_TYPE":"Prostate"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"N/A"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"As stated in the msiPL paper: For the Prostate tissue: Briefly, 12 µm thickness prostate sample diagnosed with a Gleason score of (3+4)=7 were mounted on a microscopy glass slide and coated with CHCA (5 mg/mL in 70/30 methanol/water with 0.1% trifluoroacetic acid V/V) using an automated sprayer (TM-Sprayer, HTX Imaging, Carrboro, NC). The analysis of the samples was performed on a 9.4 Tesla SolariX XR FT ICR mass spectrometer (Bruker Daltonics, Billerica, MA) using the MALDI source in positive ion mode in the mass range between 250-1000 m/z, with a spatial resolution of 120 µm. For the PDX GBM mouse brain dataset: The intracranial tumor belonging to a PDX model of GBM12 (PDX National Resource, Mayo Clinic), was analyzed by MALDI FT ICR MSI using a 9.4 Tesla SolariX mass spectrometer (Bruker Daltonics, Billerica, MA), using continuous accumulation of selected ions in the mass range between 380-620 m/z. The indium tin oxide (ITO)-coated slide with 12 µm thickness tissue sections , was coated with DHB (160 mg/mL in a 70/30 v/v solution of methanol/0.2% TFA), according to Randall et al2. The 3D MSI dataset was collected from 4 tissue sections with an inter-slice distance of 160 µm. Internal online calibration was performed using heme m/z 616.1776 during data acquisition."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Other","INSTRUMENT_NAME":"none","COLUMN_NAME":"none"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Bruker Solarix FT-ICR-MS","INSTRUMENT_TYPE":"FT-ICR","MS_TYPE":"MALDI","ION_MODE":"POSITIVE","MS_COMMENTS":"Bruker software","MS_RESULTS_FILE":"ST001857_AN003010_Results.txt UNITS:Da Has m/z:Yes Has RT:No RT units:No RT data"}
+
+}
+

@@ -1,0 +1,104 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003502","ANALYSIS_ID":"AN005750","PROJECT_ID":"PR002148","VERSION":"1","CREATED_ON":"September 23, 2024, 2:15 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Quantifying acyl-chain diversity in isobaric compound lipids containing monomethyl branched-chain fatty acids","PROJECT_SUMMARY":"To evaluate whether branched-chain fatty acids (BCFAs) could be effectively separated and quantified using a C30 liquid chromatography column, we treated 3T3-L1 cells with various lipid substrates, including odd-chain, even-chain, and branched-chain fatty acids. We then targeted the incorporation of these lipids into compound lipids and aimed to determine if these isobaric compounds could be separated. Additionally, we engineered 3T3-L1 cells lacking branched-keto acid dehydrogenase A (Bckdha) and validated our approach using a deuterated BCFA. Compound lipids were analyzed via UHPLC-MS, demonstrating that the C30 column successfully separated lipid species containing monomethyl BCFAs from their straight-chain counterparts.","INSTITUTE":"Salk Institute","LAST_NAME":"Kolar","FIRST_NAME":"Matthew","ADDRESS":"10010 N Torrey Pines Rd, La Jolla, CA, 92037, USA","EMAIL":"mkolar@salk.edu","PHONE":"8584534100"},
+
+"STUDY":{"STUDY_TITLE":"Quantifying acyl-chain diversity in isobaric compound lipids containing monomethyl branched-chain fatty acids","STUDY_SUMMARY":"Compound lipids comprise a diverse group of metabolites present in living systems, and metabolic- and environmentally-driven structural distinctions across this family is increasingly linked to biological function. However, methods for deconvoluting these often isobaric lipid species are lacking or require specialized instrumentation. Notably, acyl-chain diversity within cells may be influenced by nutritional states, metabolic dysregulation, or genetic alterations. Therefore, a reliable, validated method of quantifying structurally similar even-, odd-, and branched-chain acyl groups within intact compound lipids will be invaluable for gaining molecular insights into their biological functions. Here we demonstrate the chromatographic resolution of isobaric lipids containing distinct combinations of straight-chain and branched-chain acyl groups via ultra-high-pressure liquid chromatography (UHPLC)-mass spectrometry (MS) using a C30 liquid chromatography column. Using metabolically-engineered adipocytes lacking branched-keto acid dehydrogenase A (Bckdha), we validate this approach through a combination of fatty acid supplementation and metabolic tracing using monomethyl branched-chain fatty acids and valine. We observe resolution of numerous isobaric triacylglycerols and other compound lipids, demonstrating the resolving utility of this method. This approach strengthens the ability to quantify and characterize the inherent diversity of acyl chains across the lipidome.","INSTITUTE":"Salk Institute for Biological Studies","DEPARTMENT":"Molecular and Cell Biology","LABORATORY":"Metallo Lab","LAST_NAME":"Kolar","FIRST_NAME":"Matthew","ADDRESS":"10010 N Torrey Pines Rd","EMAIL":"mkolar@salk.edu","PHONE":"2524534100"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Cultured cells","SUBJECT_SPECIES":"Mus musculus","TAXONOMY_ID":"10090","CELL_STRAIN_DETAILS":"3T3-L1"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"3T3L1_OCFA_1",
+"Factors":{"Sample source":"3T3-L1 cells","Genotype":"WT","Treatment":"FA 15 0  FA 17 0"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"3T3L1_ControlKO_OCFA_noB12_C30_1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"3T3L1_OCFA_2",
+"Factors":{"Sample source":"3T3-L1 cells","Genotype":"WT","Treatment":"FA 15 0  FA 17 0"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"3T3L1_ControlKO_OCFA_noB12_C30_2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"3T3L1_OCFA_3",
+"Factors":{"Sample source":"3T3-L1 cells","Genotype":"WT","Treatment":"FA 15 0  FA 17 0"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"3T3L1_ControlKO_OCFA_noB12_C30_3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"3T3L1_BCFA_1",
+"Factors":{"Sample source":"3T3-L1 cells","Genotype":"WT","Treatment":"iso-FA 16 0  Iso-FA 17 0  anteiso-FA 17 0"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"3T3L1_ControlKO_BCFA_noB12_C30_1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"3T3L1_BCFA_2",
+"Factors":{"Sample source":"3T3-L1 cells","Genotype":"WT","Treatment":"iso-FA 16 0  Iso-FA 17 0  anteiso-FA 17 0"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"3T3L1_ControlKO_BCFA_noB12_C30_2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"3T3L1_BCFA_3",
+"Factors":{"Sample source":"3T3-L1 cells","Genotype":"WT","Treatment":"iso-FA 16 0  Iso-FA 17 0  anteiso-FA 17 0"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"3T3L1_ControlKO_BCFA_noB12_C30_3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"3T3L1_ECFA_1",
+"Factors":{"Sample source":"3T3-L1 cells","Genotype":"WT","Treatment":"FA 16 0  FA16 1(9Z)"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"3T3L1_ControlKO_ECFA_noB12_C30_1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"3T3L1_ECFA_2",
+"Factors":{"Sample source":"3T3-L1 cells","Genotype":"WT","Treatment":"FA 16 0  FA16 1(9Z)"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"3T3L1_ControlKO_ECFA_noB12_C30_2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"3T3L1_ECFA_3",
+"Factors":{"Sample source":"3T3-L1 cells","Genotype":"WT","Treatment":"FA 16 0  FA16 1(9Z)"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"3T3L1_ControlKO_ECFA_noB12_C30_3.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"3T3L1_2HBCFA_BckdhaKO_1",
+"Factors":{"Sample source":"3T3-L1 cells","Genotype":"BckdhaKO","Treatment":"iso-FA 16 0[D7]"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"3T3L1_BckdhaKO_2HBCFA_withB12_C30_1.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"3T3L1_2HBCFA_BckdhaKO_2",
+"Factors":{"Sample source":"3T3-L1 cells","Genotype":"BckdhaKO","Treatment":"iso-FA 16 0[D7]"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"3T3L1_BckdhaKO_2HBCFA_withB12_C30_2.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"3T3L1_2HBCFA_BckdhaKO_3",
+"Factors":{"Sample source":"3T3-L1 cells","Genotype":"BckdhaKO","Treatment":"iso-FA 16 0[D7]"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"3T3L1_BckdhaKO_2HBCFA_withB12_C30_3.mzML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Cells were washed with cold PBS and afterwards subjected to lipid extraction.","SAMPLE_TYPE":"Cultured cells"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"WT 3T3-L1 cells were treated with 100 uM of the respective fatty acid mixture of ECFAs vs BCFAs or OCFAs for 96 hours prior to lipid extraction. The bckdhaKO 3T3-L1 cells were treated with 100 uM of iso-FA 16:0[D7]-BSA complex for 96 hours prior to lipid extraction. These cells with the iso-FA 16:0[D7] were also treated with cobalamin 500 nM."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Lipid extraction was carried out using a modified Folch methanol/chloroform/water extraction at a ratio of 5:5:2 with the inclusion of 10nmol FA 12:0 dodecylglycerol, 10nmol palmitate[D31], 10ng of each lipid in the Avanti EquiSPLASH mix. The methanol phase was washed a second time with chloroform after addition of 2μL formic acid. The chloroform phase (bottom layer) was transferred and dried under nitrogen gas at room temperature. Samples were stored at -20 °C before analysis by LC-MS/MS."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"The LC gradient ran from 30% to 43% B from 3-8 min, then from 43% to 50% B from 8-9 min, then 50 to 90% B from 9-18 min, then 90 to 99% B from 18-26 min, then held at 99% B from 26-30 min, before returning to 30% B in 6 min and held for a further 4 min","CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Thermo Vanquish","COLUMN_NAME":"Accucore C30 coulmn (2.6 µm, 250 x 2.1 mm)","SOLVENT_A":"40:60 v/v water:acetonitrile with 10 mM ammonium formate and 0.1% formic acid","SOLVENT_B":"10:90:0.1 v/v/v acetonitrile:2-propanol:water with 10 mM ammonium formate and 0.1% formic acid","FLOW_GRADIENT":"0 min, 30%B; 3-8 min, 30-43%B; 8-9 min, 43-50%B; 9-18 min, 50-90%B, 18-26 min 90-99%B, 26-30 min, 99%B, 30-40 min, 30% B","FLOW_RATE":"0.2 ml/min","COLUMN_TEMPERATURE":"40"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"El-MAVEN"},
+
+"MS_METABOLITE_DATA":{
+"Units":"AUC",
+
+"Data":[{"Metabolite":"TG 47:0","3T3L1_OCFA_1":"5418430464","3T3L1_OCFA_2":"5835490304","3T3L1_OCFA_3":"4005431552","3T3L1_BCFA_1":"1934597248","3T3L1_BCFA_2":"4264292608","3T3L1_BCFA_3":"4583374336","3T3L1_ECFA_1":"3659693312","3T3L1_ECFA_2":"5345233920","3T3L1_ECFA_3":"5528838656","3T3L1_2HBCFA_BckdhaKO_1":"401486432","3T3L1_2HBCFA_BckdhaKO_2":"250523840","3T3L1_2HBCFA_BckdhaKO_3":"353902592"},{"Metabolite":"TG 48:0","3T3L1_OCFA_1":"7707893248","3T3L1_OCFA_2":"8314024448","3T3L1_OCFA_3":"5608640000","3T3L1_BCFA_1":"3919606272","3T3L1_BCFA_2":"8116362752","3T3L1_BCFA_3":"8999619584","3T3L1_ECFA_1":"7362956800","3T3L1_ECFA_2":"11286762496","3T3L1_ECFA_3":"11656099840","3T3L1_2HBCFA_BckdhaKO_1":"9553313792","3T3L1_2HBCFA_BckdhaKO_2":"6857595904","3T3L1_2HBCFA_BckdhaKO_3":"8635877376"},{"Metabolite":"DG 31:0","3T3L1_OCFA_1":"7249204","3T3L1_OCFA_2":"7018597","3T3L1_OCFA_3":"4147741","3T3L1_BCFA_1":"1738016","3T3L1_BCFA_2":"5843641","3T3L1_BCFA_3":"5579079","3T3L1_ECFA_1":"3033817","3T3L1_ECFA_2":"4819800","3T3L1_ECFA_3":"5900321","3T3L1_2HBCFA_BckdhaKO_1":"376314","3T3L1_2HBCFA_BckdhaKO_2":"276629","3T3L1_2HBCFA_BckdhaKO_3":"342535"},{"Metabolite":"TG 48:0[D7]","3T3L1_OCFA_1":"0","3T3L1_OCFA_2":"0","3T3L1_OCFA_3":"0","3T3L1_BCFA_1":"0","3T3L1_BCFA_2":"0","3T3L1_BCFA_3":"0","3T3L1_ECFA_1":"0","3T3L1_ECFA_2":"0","3T3L1_ECFA_3":"0","3T3L1_2HBCFA_BckdhaKO_1":"5124629504","3T3L1_2HBCFA_BckdhaKO_2":"4166782720","3T3L1_2HBCFA_BckdhaKO_3":"4872848384"},{"Metabolite":"TG48:0[D14]","3T3L1_OCFA_1":"0","3T3L1_OCFA_2":"0","3T3L1_OCFA_3":"0","3T3L1_BCFA_1":"0","3T3L1_BCFA_2":"0","3T3L1_BCFA_3":"0","3T3L1_ECFA_1":"0","3T3L1_ECFA_2":"0","3T3L1_ECFA_3":"0","3T3L1_2HBCFA_BckdhaKO_1":"3055317760","3T3L1_2HBCFA_BckdhaKO_2":"2894462720","3T3L1_2HBCFA_BckdhaKO_3":"3118973440"},{"Metabolite":"TG48:0[D21]","3T3L1_OCFA_1":"0","3T3L1_OCFA_2":"0","3T3L1_OCFA_3":"0","3T3L1_BCFA_1":"0","3T3L1_BCFA_2":"0","3T3L1_BCFA_3":"0","3T3L1_ECFA_1":"0","3T3L1_ECFA_2":"0","3T3L1_ECFA_3":"0","3T3L1_2HBCFA_BckdhaKO_1":"761830336","3T3L1_2HBCFA_BckdhaKO_2":"812348480","3T3L1_2HBCFA_BckdhaKO_3":"827714304"},{"Metabolite":"TG 48:1","3T3L1_OCFA_1":"20071106560","3T3L1_OCFA_2":"20454535168","3T3L1_OCFA_3":"14610538496","3T3L1_BCFA_1":"9324103680","3T3L1_BCFA_2":"19999113216","3T3L1_BCFA_3":"21150238720","3T3L1_ECFA_1":"18853081088","3T3L1_ECFA_2":"25356490752","3T3L1_ECFA_3":"26306648064","3T3L1_2HBCFA_BckdhaKO_1":"21459685376","3T3L1_2HBCFA_BckdhaKO_2":"15297381376","3T3L1_2HBCFA_BckdhaKO_3":"19644293120"},{"Metabolite":"TG 48:1 [D7]","3T3L1_OCFA_1":"0","3T3L1_OCFA_2":"0","3T3L1_OCFA_3":"0","3T3L1_BCFA_1":"0","3T3L1_BCFA_2":"0","3T3L1_BCFA_3":"0","3T3L1_ECFA_1":"0","3T3L1_ECFA_2":"0","3T3L1_ECFA_3":"0","3T3L1_2HBCFA_BckdhaKO_1":"13576557568","3T3L1_2HBCFA_BckdhaKO_2":"11454684160","3T3L1_2HBCFA_BckdhaKO_3":"13766806528"},{"Metabolite":"TG 48:1[D14]","3T3L1_OCFA_1":"0","3T3L1_OCFA_2":"0","3T3L1_OCFA_3":"0","3T3L1_BCFA_1":"0","3T3L1_BCFA_2":"0","3T3L1_BCFA_3":"0","3T3L1_ECFA_1":"0","3T3L1_ECFA_2":"0","3T3L1_ECFA_3":"0","3T3L1_2HBCFA_BckdhaKO_1":"5053838848","3T3L1_2HBCFA_BckdhaKO_2":"4951851520","3T3L1_2HBCFA_BckdhaKO_3":"5191706624"},{"Metabolite":"PC 32:0","3T3L1_OCFA_1":"1223379712","3T3L1_OCFA_2":"1355554688","3T3L1_OCFA_3":"731506304","3T3L1_BCFA_1":"339591200","3T3L1_BCFA_2":"1222728576","3T3L1_BCFA_3":"1350010240","3T3L1_ECFA_1":"819142080","3T3L1_ECFA_2":"1858336640","3T3L1_ECFA_3":"2001339776","3T3L1_2HBCFA_BckdhaKO_1":"1581349120","3T3L1_2HBCFA_BckdhaKO_2":"1336824320","3T3L1_2HBCFA_BckdhaKO_3":"1695342080"},{"Metabolite":"PC 32:0[D7]","3T3L1_OCFA_1":"0","3T3L1_OCFA_2":"0","3T3L1_OCFA_3":"0","3T3L1_BCFA_1":"0","3T3L1_BCFA_2":"0","3T3L1_BCFA_3":"0","3T3L1_ECFA_1":"0","3T3L1_ECFA_2":"0","3T3L1_ECFA_3":"0","3T3L1_2HBCFA_BckdhaKO_1":"3349406976","3T3L1_2HBCFA_BckdhaKO_2":"3492854016","3T3L1_2HBCFA_BckdhaKO_3":"3812318720"},{"Metabolite":"PC 32:0[D14]","3T3L1_OCFA_1":"0","3T3L1_OCFA_2":"0","3T3L1_OCFA_3":"0","3T3L1_BCFA_1":"0","3T3L1_BCFA_2":"0","3T3L1_BCFA_3":"0","3T3L1_ECFA_1":"0","3T3L1_ECFA_2":"0","3T3L1_ECFA_3":"0","3T3L1_2HBCFA_BckdhaKO_1":"766249856","3T3L1_2HBCFA_BckdhaKO_2":"916881472","3T3L1_2HBCFA_BckdhaKO_3":"889947072"},{"Metabolite":"PC 34:0","3T3L1_OCFA_1":"250515792","3T3L1_OCFA_2":"272292256","3T3L1_OCFA_3":"142976224","3T3L1_BCFA_1":"52850848","3T3L1_BCFA_2":"216793504","3T3L1_BCFA_3":"219960464","3T3L1_ECFA_1":"123018392","3T3L1_ECFA_2":"343170336","3T3L1_ECFA_3":"372737984","3T3L1_2HBCFA_BckdhaKO_1":"216279824","3T3L1_2HBCFA_BckdhaKO_2":"197321840","3T3L1_2HBCFA_BckdhaKO_3":"225402384"},{"Metabolite":"PC 34:0[D7]","3T3L1_OCFA_1":"0","3T3L1_OCFA_2":"0","3T3L1_OCFA_3":"0","3T3L1_BCFA_1":"0","3T3L1_BCFA_2":"0","3T3L1_BCFA_3":"0","3T3L1_ECFA_1":"0","3T3L1_ECFA_2":"0","3T3L1_ECFA_3":"0","3T3L1_2HBCFA_BckdhaKO_1":"273044480","3T3L1_2HBCFA_BckdhaKO_2":"285069664","3T3L1_2HBCFA_BckdhaKO_3":"333329216"},{"Metabolite":"PC 34:0[D14]","3T3L1_OCFA_1":"0","3T3L1_OCFA_2":"0","3T3L1_OCFA_3":"0","3T3L1_BCFA_1":"0","3T3L1_BCFA_2":"0","3T3L1_BCFA_3":"0","3T3L1_ECFA_1":"0","3T3L1_ECFA_2":"0","3T3L1_ECFA_3":"0","3T3L1_2HBCFA_BckdhaKO_1":"22418544","3T3L1_2HBCFA_BckdhaKO_2":"26907786","3T3L1_2HBCFA_BckdhaKO_3":"29124420"},{"Metabolite":"PC 34:1","3T3L1_OCFA_1":"11445960704","3T3L1_OCFA_2":"12132649984","3T3L1_OCFA_3":"6943326208","3T3L1_BCFA_1":"2240319232","3T3L1_BCFA_2":"8024037376","3T3L1_BCFA_3":"7882993664","3T3L1_ECFA_1":"5098124288","3T3L1_ECFA_2":"10071073792","3T3L1_ECFA_3":"10567833600","3T3L1_2HBCFA_BckdhaKO_1":"6879485440","3T3L1_2HBCFA_BckdhaKO_2":"5222950912","3T3L1_2HBCFA_BckdhaKO_3":"6731740160"},{"Metabolite":"PC 34:1[D7]","3T3L1_OCFA_1":"0","3T3L1_OCFA_2":"0","3T3L1_OCFA_3":"0","3T3L1_BCFA_1":"0","3T3L1_BCFA_2":"0","3T3L1_BCFA_3":"0","3T3L1_ECFA_1":"0","3T3L1_ECFA_2":"0","3T3L1_ECFA_3":"0","3T3L1_2HBCFA_BckdhaKO_1":"1933054336","3T3L1_2HBCFA_BckdhaKO_2":"1896840704","3T3L1_2HBCFA_BckdhaKO_3":"2104757888"},{"Metabolite":"PC O-32:0","3T3L1_OCFA_1":"67748584","3T3L1_OCFA_2":"75943856","3T3L1_OCFA_3":"37270676","3T3L1_BCFA_1":"11255790","3T3L1_BCFA_2":"61403440","3T3L1_BCFA_3":"61370372","3T3L1_ECFA_1":"31002566","3T3L1_ECFA_2":"97629656","3T3L1_ECFA_3":"114925448","3T3L1_2HBCFA_BckdhaKO_1":"64391304","3T3L1_2HBCFA_BckdhaKO_2":"48355900","3T3L1_2HBCFA_BckdhaKO_3":"71379680"},{"Metabolite":"PC O-32:0[D7]","3T3L1_OCFA_1":"0","3T3L1_OCFA_2":"0","3T3L1_OCFA_3":"0","3T3L1_BCFA_1":"0","3T3L1_BCFA_2":"0","3T3L1_BCFA_3":"0","3T3L1_ECFA_1":"0","3T3L1_ECFA_2":"0","3T3L1_ECFA_3":"0","3T3L1_2HBCFA_BckdhaKO_1":"91829168","3T3L1_2HBCFA_BckdhaKO_2":"87102504","3T3L1_2HBCFA_BckdhaKO_3":"107918152"},{"Metabolite":"PE 34:0","3T3L1_OCFA_1":"1518356736","3T3L1_OCFA_2":"1737688704","3T3L1_OCFA_3":"917958400","3T3L1_BCFA_1":"215655264","3T3L1_BCFA_2":"882414656","3T3L1_BCFA_3":"921989824","3T3L1_ECFA_1":"439455968","3T3L1_ECFA_2":"948769216","3T3L1_ECFA_3":"1156768896","3T3L1_2HBCFA_BckdhaKO_1":"88993040","3T3L1_2HBCFA_BckdhaKO_2":"58033784","3T3L1_2HBCFA_BckdhaKO_3":"90135976"},{"Metabolite":"PE 34:0[D7]","3T3L1_OCFA_1":"0","3T3L1_OCFA_2":"0","3T3L1_OCFA_3":"0","3T3L1_BCFA_1":"0","3T3L1_BCFA_2":"0","3T3L1_BCFA_3":"0","3T3L1_ECFA_1":"0","3T3L1_ECFA_2":"0","3T3L1_ECFA_3":"0","3T3L1_2HBCFA_BckdhaKO_1":"51774800","3T3L1_2HBCFA_BckdhaKO_2":"47683056","3T3L1_2HBCFA_BckdhaKO_3":"53959180"},{"Metabolite":"Cer 18:1;O2/16:0","3T3L1_OCFA_1":"39206276","3T3L1_OCFA_2":"40562416","3T3L1_OCFA_3":"29187608","3T3L1_BCFA_1":"22372126","3T3L1_BCFA_2":"62318908","3T3L1_BCFA_3":"49739748","3T3L1_ECFA_1":"36891148","3T3L1_ECFA_2":"54282244","3T3L1_ECFA_3":"63218556","3T3L1_2HBCFA_BckdhaKO_1":"60687944","3T3L1_2HBCFA_BckdhaKO_2":"53600164","3T3L1_2HBCFA_BckdhaKO_3":"60035332"},{"Metabolite":"Cer 34:1;O2[D7]","3T3L1_OCFA_1":"0","3T3L1_OCFA_2":"0","3T3L1_OCFA_3":"0","3T3L1_BCFA_1":"0","3T3L1_BCFA_2":"0","3T3L1_BCFA_3":"0","3T3L1_ECFA_1":"0","3T3L1_ECFA_2":"0","3T3L1_ECFA_3":"0","3T3L1_2HBCFA_BckdhaKO_1":"1342818.62","3T3L1_2HBCFA_BckdhaKO_2":"1427882","3T3L1_2HBCFA_BckdhaKO_3":"1254681.38"},{"Metabolite":"SM 34:1;O2","3T3L1_OCFA_1":"1763653632","3T3L1_OCFA_2":"1922340480","3T3L1_OCFA_3":"1107199616","3T3L1_BCFA_1":"637715328","3T3L1_BCFA_2":"2226674944","3T3L1_BCFA_3":"2160127232","3T3L1_ECFA_1":"1078895488","3T3L1_ECFA_2":"2337356032","3T3L1_ECFA_3":"2448612864","3T3L1_2HBCFA_BckdhaKO_1":"2146912768","3T3L1_2HBCFA_BckdhaKO_2":"1635727232","3T3L1_2HBCFA_BckdhaKO_3":"2304371200"},{"Metabolite":"SM 34:1;O2[D7]","3T3L1_OCFA_1":"0","3T3L1_OCFA_2":"0","3T3L1_OCFA_3":"0","3T3L1_BCFA_1":"0","3T3L1_BCFA_2":"0","3T3L1_BCFA_3":"0","3T3L1_ECFA_1":"0","3T3L1_ECFA_2":"0","3T3L1_ECFA_3":"0","3T3L1_2HBCFA_BckdhaKO_1":"64200856","3T3L1_2HBCFA_BckdhaKO_2":"56627816","3T3L1_2HBCFA_BckdhaKO_3":"68559240"}],
+
+"Metabolites":[{"Metabolite":"TG 47:0","quanitated m/z":"810.7545","RT (min)":"26.02"},{"Metabolite":"TG 48:0","quanitated m/z":"824.7702","RT (min)":"26.32"},{"Metabolite":"DG 31:0","quanitated m/z":"572.5249","RT (min)":"21.21"},{"Metabolite":"TG 48:0[D7]","quanitated m/z":"831.8141","RT (min)":"26.02"},{"Metabolite":"TG48:0[D14]","quanitated m/z":"838.856","RT (min)":"25.89"},{"Metabolite":"TG48:0[D21]","quanitated m/z":"845.902","RT (min)":"25.66"},{"Metabolite":"TG 48:1","quanitated m/z":"822.7545","RT (min)":"25.53"},{"Metabolite":"TG 48:1 [D7]","quanitated m/z":"829.7982","RT (min)":"25.32"},{"Metabolite":"TG 48:1[D14]","quanitated m/z":"836.8414","RT (min)":"25.12"},{"Metabolite":"PC 32:0","quanitated m/z":"734.5694","RT (min)":"19.97"},{"Metabolite":"PC 32:0[D7]","quanitated m/z":"741.6134","RT (min)":"19.81"},{"Metabolite":"PC 32:0[D14]","quanitated m/z":"748.6573","RT (min)":"19.61"},{"Metabolite":"PC 34:0","quanitated m/z":"762.6007","RT (min)":"20.78"},{"Metabolite":"PC 34:0[D7]","quanitated m/z":"769.6447","RT (min)":"20.63"},{"Metabolite":"PC 34:0[D14]","quanitated m/z":"776.6886","RT (min)":"20.44"},{"Metabolite":"PC 34:1","quanitated m/z":"760.5851","RT (min)":"20.07"},{"Metabolite":"PC 34:1[D7]","quanitated m/z":"767.629","RT (min)":"19.84"},{"Metabolite":"PC O-32:0","quanitated m/z":"720.5902","RT (min)":"20.53"},{"Metabolite":"PC O-32:0[D7]","quanitated m/z":"727.6341","RT (min)":"20.36"},{"Metabolite":"PE 34:0","quanitated m/z":"720.5538","RT (min)":"19.55"},{"Metabolite":"PE 34:0[D7]","quanitated m/z":"727.5977","RT (min)":"19.36"},{"Metabolite":"Cer 18:1;O2/16:0","quanitated m/z":"538.5194","RT (min)":"20.18"},{"Metabolite":"Cer 34:1;O2[D7]","quanitated m/z":"545.5633","RT (min)":"19.99"},{"Metabolite":"SM 34:1;O2","quanitated m/z":"703.5748","RT (min)":"19.13"},{"Metabolite":"SM 34:1;O2[D7]","quanitated m/z":"710.6188","RT (min)":"18.93"}]
+}
+
+}
+

@@ -1,0 +1,92 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000162","ANALYSIS_ID":"AN000254","VERSION":"1","CREATED_ON":"2016-09-17"},
+
+"PROJECT":{"PROJECT_TITLE":"pfk2","PROJECT_SUMMARY":"Yeast glycolysis in normoxia and hypoxia","INSTITUTE":"University of Michigan","DEPARTMENT":"LSI & Human Genetics","LABORATORY":"Kim Lab","LAST_NAME":"Kim","FIRST_NAME":"John","ADDRESS":"Ann Arbor, MI","EMAIL":"jnkim@umich.edu","PHONE":"734-615-9915"},
+
+"STUDY":{"STUDY_TITLE":"Yeast glycolysis in normoxia and hypoxia (150121_pkf2)","STUDY_TYPE":"Yeast glycolysis","STUDY_SUMMARY":"Analyze yeast glycolysis","INSTITUTE":"University of Michigan","DEPARTMENT":"Biomedical Research Core Facilities","LABORATORY":"Metabolomics core","LAST_NAME":"Kachman","FIRST_NAME":"Maureen","ADDRESS":"6300 Brehm Tower, 1000 Wall Street, Ann Arbor, MI 48105-5714","EMAIL":"mkachman@umich.edu","PHONE":"-","NUM_GROUPS":"12","TOTAL_SUBJECTS":"12"},
+
+"SUBJECT":{"SUBJECT_TYPE":"-","SUBJECT_SPECIES":"Saccharomyces cerevisiae","TAXONOMY_ID":"4932"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"SU0011634",
+"Sample ID":"S00017179",
+"Factors":{"strain":"aro1D","experiment":"1","O2":"-"}
+},
+{
+"Subject ID":"SU0011631",
+"Sample ID":"S00017176",
+"Factors":{"strain":"aro1D","experiment":"1","O2":"+"}
+},
+{
+"Subject ID":"SU0011640",
+"Sample ID":"S00017185",
+"Factors":{"strain":"aro1D","experiment":"2","O2":"-"}
+},
+{
+"Subject ID":"SU0011637",
+"Sample ID":"S00017182",
+"Factors":{"strain":"aro1D","experiment":"2","O2":"+"}
+},
+{
+"Subject ID":"SU0011635",
+"Sample ID":"S00017180",
+"Factors":{"strain":"atp1D","experiment":"1","O2":"-"}
+},
+{
+"Subject ID":"SU0011632",
+"Sample ID":"S00017177",
+"Factors":{"strain":"atp1D","experiment":"1","O2":"+"}
+},
+{
+"Subject ID":"SU0011641",
+"Sample ID":"S00017186",
+"Factors":{"strain":"atp1D","experiment":"2","O2":"-"}
+},
+{
+"Subject ID":"SU0011638",
+"Sample ID":"S00017183",
+"Factors":{"strain":"atp1D","experiment":"2","O2":"+"}
+},
+{
+"Subject ID":"SU0011633",
+"Sample ID":"S00017178",
+"Factors":{"strain":"WT","experiment":"1","O2":"-"}
+},
+{
+"Subject ID":"SU0011630",
+"Sample ID":"S00017175",
+"Factors":{"strain":"WT","experiment":"1","O2":"+"}
+},
+{
+"Subject ID":"SU0011639",
+"Sample ID":"S00017184",
+"Factors":{"strain":"WT","experiment":"2","O2":"-"}
+},
+{
+"Subject ID":"SU0011636",
+"Sample ID":"S00017181",
+"Factors":{"strain":"WT","experiment":"2","O2":"+"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"-","SAMPLE_TYPE":"Saccharomyces cerevisiae"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"-"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"-","SAMPLEPREP_PROTOCOL_FILENAME":"Gly-TCA-nucleotides_analysis_protocol-2015-03-09.docx"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"HILIC","INSTRUMENT_NAME":"Agilent 1260","COLUMN_NAME":"Phenomenex Luna NH2 (150 x 1mm, 3um)","METHODS_ID":"AQM020","METHODS_FILENAME":"QTOF-002-HILIC-35min-1mm.m"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","LABORATORY_NAME":"MRC2 (University of Michigan)","ACQUISITION_PARAMETERS_FILE":"QTOF-002-HILIC-35min-1mm.m","PROCESSING_PARAMETERS_FILE":"EX00391-Quant-method.m"},
+
+"MS":{"MS_COMMENTS":"-","INSTRUMENT_NAME":"Agilent 6520 QTOF","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"NEGATIVE"},
+
+"MS_METABOLITE_DATA":{
+"Units":"mM",
+
+"Data":[{"Metabolite":"2 or 3-phosphoglycerate_2PG/3PG","S00017179":"0.1544","S00017176":"1.7477","S00017185":"2.8034","S00017182":"1.2364","S00017180":"4.0694","S00017177":"1.5487","S00017186":"5.2699","S00017183":"0.6435","S00017178":"7.4499","S00017175":"2.5540","S00017184":"0.9421","S00017181":"2.6120"},{"Metabolite":"6-Phosphogluconate","S00017179":"0.6246","S00017176":"0.1619","S00017185":"1.2463","S00017182":"0.2053","S00017180":"1.9981","S00017177":"0.2224","S00017186":"2.2449","S00017183":"0.1798","S00017178":"5.6814","S00017175":"0.0985","S00017184":"0.5578","S00017181":"0.1760"},{"Metabolite":"Acetyl-CoA","S00017179":"0.7686","S00017176":"0.4353","S00017185":"2.2487","S00017182":"0.6147","S00017180":"2.4652","S00017177":"0.4786","S00017186":"3.0821","S00017183":"0.4858","S00017178":"1.5324","S00017175":"0.6832","S00017184":"1.0557","S00017181":"1.1734"},{"Metabolite":"ADP","S00017179":"6.3859","S00017176":"7.6427","S00017185":"8.1381","S00017182":"11.7500","S00017180":"6.5128","S00017177":"9.1975","S00017186":"2.2725","S00017183":"9.6386","S00017178":"6.4954","S00017175":"8.9502","S00017184":"6.6619","S00017181":"12.8729"},{"Metabolite":"AMP","S00017179":"112.7884","S00017176":"93.0152","S00017185":"123.7470","S00017182":"126.4985","S00017180":"144.5240","S00017177":"262.9099","S00017186":"90.2970","S00017183":"95.7883","S00017178":"120.5452","S00017175":"98.8821","S00017184":"106.0650","S00017181":"100.6215"},{"Metabolite":"ATP","S00017179":"15.9979","S00017176":"22.4267","S00017185":"39.3829","S00017182":"19.5973","S00017180":"44.2646","S00017177":"3.7158","S00017186":"29.7515","S00017183":"9.7227","S00017178":"80.9195","S00017175":"13.4050","S00017184":"28.0752","S00017181":"19.5290"},{"Metabolite":"Citrate or Isocitrate","S00017179":"101.9188","S00017176":"50.8878","S00017185":"140.3746","S00017182":"30.1478","S00017180":"565.1276","S00017177":"78.1994","S00017186":"500.2815","S00017183":"103.9081","S00017178":"184.1240","S00017175":"48.5644","S00017184":"160.2683","S00017181":"35.6104"},{"Metabolite":"Erythrose 4-phosphate","S00017179":"11.4012","S00017176":"5.8098","S00017185":"24.6243","S00017182":"8.0994","S00017180":"19.3597","S00017177":"3.8407","S00017186":"15.5355","S00017183":"5.7633","S00017178":"14.3200","S00017175":"5.8697","S00017184":"15.7112","S00017181":"12.6047"},{"Metabolite":"Fructose 1_6-bisphosphate","S00017179":"22.1510","S00017176":"5.5354","S00017185":"44.8482","S00017182":"2.7652","S00017180":"73.8825","S00017177":"14.0902","S00017186":"66.2748","S00017183":"13.7571","S00017178":"122.6726","S00017175":"3.6431","S00017184":"48.2933","S00017181":"2.4823"},{"Metabolite":"Malate","S00017179":"65.0324","S00017176":"128.4433","S00017185":"92.2348","S00017182":"49.7296","S00017180":"269.2597","S00017177":"237.3845","S00017186":"232.4966","S00017183":"230.9256","S00017178":"61.1336","S00017175":"93.4489","S00017184":"40.9488","S00017181":"53.7743"},{"Metabolite":"Nicotinamide Adenine Dinucleotide oxidized","S00017179":"3.5909","S00017176":"0.7981","S00017185":"10.0308","S00017182":"14.9263","S00017180":"6.1942","S00017177":"11.2955","S00017186":"3.6267","S00017183":"14.6562","S00017178":"2.8506","S00017175":"12.3633","S00017184":"10.3468","S00017181":"18.5041"},{"Metabolite":"Nicotinamide Adenine Dinucleotide reduced","S00017179":"0.1673","S00017176":"0.1444","S00017185":"0.2165","S00017182":"0.0401","S00017180":"0.1948","S00017177":"0.3098","S00017186":"0.1572","S00017183":"0.8439","S00017178":"0.7296","S00017175":"0.0921","S00017184":"0.9768","S00017181":"0.0632"},{"Metabolite":"Phosphoenolpyruvate","S00017179":"0.3246","S00017176":"0.7135","S00017185":"","S00017182":"","S00017180":"0.3771","S00017177":"0.4510","S00017186":"","S00017183":"","S00017178":"0.3412","S00017175":"1.0488","S00017184":"","S00017181":""},{"Metabolite":"Ribose-5-phosphate or xylulose 5-phosphate","S00017179":"0.7022","S00017176":"0.2535","S00017185":"","S00017182":"","S00017180":"2.6518","S00017177":"0.4066","S00017186":"","S00017183":"","S00017178":"3.0553","S00017175":"0.2306","S00017184":"","S00017181":""},{"Metabolite":"Sedoheptulose 7-phosphate","S00017179":"4.0835","S00017176":"2.3267","S00017185":"0.7532","S00017182":"0.5937","S00017180":"8.1575","S00017177":"1.9068","S00017186":"0.6758","S00017183":"0.9001","S00017178":"6.5814","S00017175":"1.8265","S00017184":"0.0000","S00017181":"1.2442"},{"Metabolite":"Sucrose","S00017179":"277.3819","S00017176":"281.4627","S00017185":"2.7178","S00017182":"0.2716","S00017180":"266.1213","S00017177":"323.3222","S00017186":"2.1028","S00017183":"0.9321","S00017178":"286.0324","S00017175":"190.0721","S00017184":"2.8258","S00017181":"0.2774"}],
+
+"Metabolites":[{"Metabolite":"2 or 3-phosphoglycerate_2PG/3PG","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"724","inchi_key":"","kegg_id":"","other_id":"2PG/3PG","other_id_type":"UM_Target_ID"},{"Metabolite":"6-Phosphogluconate","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"91493","inchi_key":"","kegg_id":"","other_id":"6PG","other_id_type":"UM_Target_ID"},{"Metabolite":"Acetyl-CoA","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"444493","inchi_key":"","kegg_id":"","other_id":"aCoA","other_id_type":"UM_Target_ID"},{"Metabolite":"ADP","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"6022","inchi_key":"","kegg_id":"","other_id":"ADP","other_id_type":"UM_Target_ID"},{"Metabolite":"AMP","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"6083","inchi_key":"","kegg_id":"","other_id":"AMP","other_id_type":"UM_Target_ID"},{"Metabolite":"ATP","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5957","inchi_key":"","kegg_id":"","other_id":"ATP","other_id_type":"UM_Target_ID"},{"Metabolite":"Citrate or Isocitrate","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"311","inchi_key":"","kegg_id":"","other_id":"CIT/ICIT","other_id_type":"UM_Target_ID"},{"Metabolite":"Erythrose 4-phosphate","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"122357","inchi_key":"","kegg_id":"","other_id":"E4P","other_id_type":"UM_Target_ID"},{"Metabolite":"Fructose 1,6-bisphosphate","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"21125049","inchi_key":"","kegg_id":"","other_id":"FBP","other_id_type":"UM_Target_ID"},{"Metabolite":"Malate","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"525","inchi_key":"","kegg_id":"","other_id":"MAL","other_id_type":"UM_Target_ID"},{"Metabolite":"Nicotinamide Adenine Dinucleotide oxidized","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"15938971","inchi_key":"","kegg_id":"","other_id":"NAD","other_id_type":"UM_Target_ID"},{"Metabolite":"Nicotinamide Adenine Dinucleotide reduced","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"439153","inchi_key":"","kegg_id":"","other_id":"NADH","other_id_type":"UM_Target_ID"},{"Metabolite":"Phosphoenolpyruvate","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"1005","inchi_key":"","kegg_id":"","other_id":"PEP","other_id_type":"UM_Target_ID"},{"Metabolite":"Ribose-5-phosphate or xylulose 5-phosphate","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"77982","inchi_key":"","kegg_id":"","other_id":"R5P/X5P","other_id_type":"UM_Target_ID"},{"Metabolite":"Sedoheptulose 7-phosphate","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"165007","inchi_key":"","kegg_id":"","other_id":"S7P","other_id_type":"UM_Target_ID"},{"Metabolite":"Sucrose","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5988","inchi_key":"","kegg_id":"","other_id":"SUC","other_id_type":"UM_Target_ID"}]
+}
+
+}
+

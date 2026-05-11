@@ -1,0 +1,4024 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000948","ANALYSIS_ID":"AN001556","VERSION":"1","CREATED_ON":"April 10, 2018, 3:05 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Mayo Pilot and Feasibility: Mechanisms for Insulin Resistance in Polycystic Ovary Syndrome","PROJECT_SUMMARY":"Polycystic Ovary Syndrome (PCOS), a condition of androgen excess, infrequent ovulation, and insulin resistance is the most common endocrine disorder among premenopausal women. Little is known about the exact mechanisms of insulin resistance in PCOS and how metformin can improve insulin sensitivity, increase the frequency of ovulation and lower androgens in PCOS. Preliminary data from metabolomic analyses of amino acids demonstrate increased concentrations of lysine and its metabolite, α-aminoadipic acid (AAA), in PCOS versus obese controls. Interestingly, greater AAA concentrations predicted the development of type 2 diabetes in the Framingham epidemiologic cohort, experimentally lowers glucose in animal models and increases insulin secretion in vitro. To date, the mechanism for increased circulating concentrations of lysine and AAA in insulin-resistant individuals is not known. Building upon these findings, we have initiated a project to simultaneously study lysine and AAA kinetics for the first time in insulin-resistant individuals using stable isotope tracer methodology. We will evaluate: 1) whether lysine and AAA kinetics are altered in PCOS versus healthy controls; 2) the effect of hyperinsulinemia on lysine and AAA kinetics in PCOS versus controls; 3) whether treatment to improve insulin sensitivity changes lysine and AAA kinetics in PCOS. The long-term goal is to target pathways for the treatment of PCOS and the prevention of type 2 diabetes in PCOS and other insulin-resistant individuals at greater risk for type 2 diabetes.","INSTITUTE":"Mayo Clinic","LAST_NAME":"Chang","FIRST_NAME":"Alice","ADDRESS":"200 First St. SW, Rochester, Minnesota, 55905, USA","EMAIL":"Chang.Alice1@mayo.edu","PHONE":"507-286-0505"},
+
+"STUDY":{"STUDY_TITLE":"Mechanisms for Insulin Resistance in Polycystic Ovary Syndrome: aminoadipic acid, lysine concentrations, and enrichment (part II)","STUDY_SUMMARY":"To determine how metformin therapy changes lysine and AAA kinetics in PCOS and whether this is associated with improvements in insulin sensitivity. Changes in lysine and AAA flux before and after three months of metformin therapy will be compared to women with PCOS randomized to no treatment for three months.","INSTITUTE":"Mayo Clinic","LAST_NAME":"Chang","FIRST_NAME":"Alice","ADDRESS":"200 First St. SW, Rochester, Minnesota, 55905, USA","EMAIL":"Chang.Alice1@mayo.edu","PHONE":"507-286-0505"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/12/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/13/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/13/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/13/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/13/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/13/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/13/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/13/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/13/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/13/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/13/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/9/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/10/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/10/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/10/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/10/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/10/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/10/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/10/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/10/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/10/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/10/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/5/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/6/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/6/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/6/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/6/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/6/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/6/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/6/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/6/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/6/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/6/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/4/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/5/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/5/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/5/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/5/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/5/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/5/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/5/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/5/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/5/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/5/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"9/8/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"9/8/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"9/8/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"9/8/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"9/8/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"9/8/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"9/8/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"9/8/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"9/8/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"9/8/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"9/8/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/22/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/22/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/22/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/22/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/22/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/22/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/22/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/22/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/22/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/22/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/22/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/13/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/13/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/13/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/13/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/13/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/13/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/13/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/13/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/13/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/13/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/13/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/4/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/4/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/4/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/4/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/4/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/4/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/4/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/4/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/4/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/4/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/4/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/3/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/4/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/4/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/4/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/4/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/4/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/4/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/4/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/4/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/4/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/4/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/10/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/11/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/11/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/11/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/11/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/11/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/11/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/11/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/11/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/11/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/11/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/21/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/22/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/22/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/22/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/22/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/22/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/22/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/22/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/22/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/22/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/22/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/29/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/30/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/30/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/30/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/30/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/30/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/30/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/30/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/30/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/30/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/30/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/18/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/18/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/18/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/18/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/18/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/18/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/18/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/18/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/18/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/18/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/18/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/12/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/12/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/12/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/12/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/12/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/12/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/12/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/12/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/12/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/12/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/12/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/12/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/12/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/12/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/12/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/12/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/12/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/12/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/12/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/12/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/12/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/12/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/11/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/11/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/11/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/11/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/11/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/11/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/11/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/11/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/11/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/11/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/11/2016"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/2/2015"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/2/2015"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/2/2015"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/2/2015"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/2/2015"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/2/2015"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/2/2015"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/2/2015"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/2/2015"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/2/2015"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/2/2015"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/16/2016"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/16/2016"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/16/2016"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/16/2016"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/16/2016"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/16/2016"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/16/2016"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/16/2016"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/16/2016"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/16/2016"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/16/2016"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/19/2015"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/19/2015"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/19/2015"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/19/2015"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/19/2015"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/19/2015"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/19/2015"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/19/2015"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/19/2015"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/19/2015"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/19/2015"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/9/2016"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/9/2016"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/9/2016"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/9/2016"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/9/2016"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/9/2016"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/9/2016"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/9/2016"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/9/2016"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/9/2016"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/9/2016"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/16/2015"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/16/2015"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/16/2015"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/16/2015"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/16/2015"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/16/2015"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/16/2015"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/16/2015"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/16/2015"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/16/2015"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/16/2015"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/25/2016"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/25/2016"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/25/2016"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/25/2016"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/25/2016"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/25/2016"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/25/2016"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/25/2016"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/25/2016"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/25/2016"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/25/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/14/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/14/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/14/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/14/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/14/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/14/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/14/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/14/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/14/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/14/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/14/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"10/21/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"10/21/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"10/21/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"10/21/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"10/21/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"10/21/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"10/21/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"10/21/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"10/21/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"10/21/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"10/21/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"1/13/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"1/13/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"1/13/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"1/13/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"1/13/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"1/13/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"1/13/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"1/13/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"1/13/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"1/13/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"1/13/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/30/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/30/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/30/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/30/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/30/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/30/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/30/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/30/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/30/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/30/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/30/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"8/1/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"8/1/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"8/1/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"8/1/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"8/1/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"8/1/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"8/1/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"8/1/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"8/1/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"8/1/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"8/1/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"11/14/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"11/14/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"11/14/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"11/14/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"11/14/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"11/14/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"11/14/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"11/14/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"11/14/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"11/14/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"11/14/2016"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/28/2016"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/28/2016"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/28/2016"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/28/2016"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/28/2016"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/28/2016"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/28/2016"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/28/2016"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/28/2016"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/28/2016"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"42579"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"42677"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"42677"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"42677"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"42677"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"42677"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"42677"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"42677"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"42677"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"42677"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"42677"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"42677"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"We will perform a hyperinsulinemic-euglycemic clamp as previously described except that in this current proposal we will perform the study for 3 hours.(36) The goal for this infusion is to assess the effect of hyperinsulinemia on lysine and AAA kinetics and whether metformin changes the effect of hyperinsulinemia. We will collect samples every 10 min for glucose. 40% dextrose will be infused at a variable rate during the clamp to maintain euglycemia.(36) During the last hour of the clamp, 5 blood samples will be drawn for measurement of stable isotope tracer enrichment and amino acid concentrations. Previous studies have established that the combination of metformin and pioglitazone decrease lysine and AAA concentrations in overweight and obese adults with impaired fasting glucose or untreated diabetes.(7) Aim 3 is designed to establish whether changes in lysine and AAA flux are associated with changes in insulin sensitivity. Measurement of lysine and AAA flux will be repeated in 10 women with PCOS after three months of metformin and 10 women with PCOS randomized to receive no treatment for three months. Insulin sensitivity and other measures of glucose metabolism will be calculated from an oral glucose tolerance test using the oral minimal model as described below.","SAMPLE_TYPE":"Blood (plasma)"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Ten women with PCOS will receive metformin therapy, and ten women will be randomized to receive no therapy and undergo the same repeat visits after 3 months. Ten age-matched women without PCOS with a BMI < 25 will be recruited as the control group for the baseline visit. Aside from criteria that they do not have PCOS and have a BMI < 25, this control group will have the same inclusion and exclusion criteria below. They will not receive metformin and will not return for repeat visits after 3 months. Metformin therapy: Previous studies with metformin demonstrated improvement in insulin sensitivity as early as 3 months with 1000 mg daily.(5, 33, 34) Metformin will be initiated with 500 mg extended-release tablet daily for one week, 1000 mg daily for one week and then 1500 mg daily. Visits 4 and 5 will be conducted three months after full dose is achieved. Oral glucose tolerance test: After 2 baseline fasting samples, 75 g of oral dextrose will be ingested with blood samples will be drawn at 10’, 20’, 30’, 60’, 90’, 120’, 150’and 180’ for measurement of glucose, insulin, c-peptide. Insulin sensitivity will be calculated using the oral glucose minimal model. Stable isotope tracer infusions (Figure 5): Three days prior to the tracer study, the participants will be placed on a weight-maintaining diet consisting of 50% carbohydrates, 20% protein, and 30% fats. Fat free mass (FFM) measured by dual-energy x-ray absorptiometry will be used for dose calculations of the stable isotope tracers and insulin infusions for the hyperinsulinemic-euglycemic clamp. A priming bolus dose of L-[α-15N]-lysine, 3 to 5 μmol/kg FFM, will be given at the start of a 3 hour infusion of 3 to 5 μmol/kg FFM/hr to achieve a plateau as previously described.(29) At the same time, a priming bolus of 1 to 2 μmol/kg FFM L-[1-13C]-2-aminoadipic acid will be given followed by infusion of 1 to 2 μmol/kg/hr based on prior study.(30) A retrograde hand intravenous line will be placed with the hand placed in a warm box maintained at 140°F to obtain arterialized venous blood samples for measurement of lysine and AAA concentrations and stable isotopic enrichment at steady state and during the clamp. Hyperinsulinemic-euglycemic clamp: We will perform a hyperinsulinemic-euglycemic clamp as previously described except that in this current proposal we will perform the study for 3 hours.(36) The goal for this infusion is to assess the effect of hyperinsulinemia on lysine and AAA kinetics and whether metformin changes the effect of hyperinsulinemia. We will collect samples every 10 min for glucose. 40% dextrose will be infused at a variable rate during the clamp to maintain euglycemia.(36) During the last hour of the clamp, 5 blood samples will be drawn for measurement of stable isotope tracer enrichment and amino acid concentrations."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Plasma lysine and AAA concentrations and isotopic enrichment will be analyzed as previous described via a Thermo Fisher Q Exactive plus mass spectrometer coupled with a Dionex UltiMate 3000 Binary RSLC liquid chromatograph."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Thermo Dionex Ultimate 3000","COLUMN_NAME":"Unspecified"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive Plus Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"uM"},
+
+"MS_METABOLITE_DATA":{
+"Units":"uM",
+
+"Data":[{"Metabolite":"aminoadipic","ms6436-12":"1.165605023","ms6436-13":"0.960399004","ms6436-14":"0.957366386","ms6436-15":"0.935123831","ms6436-16":"0.789500425","ms6436-17":"0.689340973","ms6436-18":"0.520374439","ms6436-19":"0.654354673","ms6436-20":"0.598773698","ms6436-21":"0.723580862","ms6436-22":"0.647846515","ms6437-12":"1.397621633","ms6437-13":"0.668405583","ms6437-14":"0.633304836","ms6437-15":"0.608809724","ms6437-16":"0.620805912","ms6437-17":"0.470184945","ms6437-18":"0.479470363","ms6437-19":"0.551693149","ms6437-20":"0.618034409","ms6437-21":"0.569324058","ms6437-22":"0.510231458","ms6438-12":"1.459662029","ms6438-13":"1.087925608","ms6438-14":"1.124455","ms6438-15":"1.306361189","ms6438-16":"1.230513314","ms6438-17":"1.005061876","ms6438-18":"0.814505341","ms6438-19":"1.042006689","ms6438-20":"1.025575085","ms6438-21":"0.977779846","ms6438-22":"1.04283407","ms6439-12":"1.456292372","ms6439-13":"1.124608299","ms6439-14":"0.962185149","ms6439-15":"1.202013609","ms6439-16":"1.368985956","ms6439-17":"1.259130112","ms6439-18":"1.024536056","ms6439-19":"1.138101735","ms6439-20":"1.036574056","ms6439-21":"1.186907217","ms6439-22":"1.033213294","ms6436-1":"1.047156915","ms6436-2":"0.787492134","ms6436-3":"0.761325252","ms6436-4":"0.90963562","ms6436-5":"0.775581265","ms6436-6":"0.690722624","ms6436-7":"0.642132256","ms6436-8":"0.664363593","ms6436-9":"0.645262499","ms6436-10":"0.611606511","ms6436-11":"0.633949119","ms6437-1":"1.444804327","ms6437-2":"0.51058234","ms6437-3":"0.534725864","ms6437-4":"0.551662942","ms6437-5":"0.593066762","ms6437-6":"0.526337349","ms6437-7":"0.477124499","ms6437-8":"0.723012715","ms6437-9":"0.54996738","ms6437-10":"0.555381828","ms6437-11":"0.639195908","ms6438-1":"1.900166792","ms6438-2":"1.161349674","ms6438-3":"1.162606878","ms6438-4":"1.126740713","ms6438-5":"1.48478205","ms6438-6":"1.304800904","ms6438-7":"0.974396374","ms6438-8":"0.910465783","ms6438-9":"0.85656035","ms6438-10":"0.985345602","ms6438-11":"0.909058188","ms6439-1":"1.417891756","ms6439-2":"1.051037272","ms6439-3":"1.239165669","ms6439-4":"1.203856163","ms6439-5":"1.130863097","ms6439-6":"1.337877789","ms6439-7":"0.997476125","ms6439-8":"1.162335513","ms6439-9":"0.992083149","ms6439-10":"0.977833541","ms6439-11":"1.109194416","ms6440-12":"0.845355235","ms6440-13":"0.982350664","ms6440-14":"1.320307849","ms6440-15":"1.130643504","ms6440-16":"1.041831381","ms6440-17":"0.937630688","ms6440-18":"0.696498829","ms6440-19":"0.858578323","ms6440-20":"0.773483702","ms6440-21":"0.901068389","ms6440-22":"0.551122692","ms6441-12":"1.751506252","ms6441-13":"0.837075056","ms6441-14":"0.782376623","ms6441-15":"0.862418128","ms6441-16":"0.759029157","ms6441-17":"0.794523326","ms6441-18":"0.804241201","ms6441-19":"0.687191099","ms6441-20":"0.589299211","ms6441-21":"0.734562594","ms6441-22":"0.700808352","ms6442-12":"1.509419961","ms6442-13":"0.88420231","ms6442-14":"0.834254569","ms6442-15":"0.860894159","ms6442-16":"0.887332957","ms6442-17":"0.690077444","ms6442-18":"0.558827105","ms6442-19":"0.58764375","ms6442-20":"0.588848178","ms6442-21":"0.579470859","ms6442-22":"0.672504613","ms6443-12":"1.259297082","ms6443-13":"0.988582303","ms6443-14":"0.760841569","ms6443-15":"1.000165715","ms6443-16":"1.165396547","ms6443-17":"0.669501524","ms6443-18":"0.610090995","ms6443-19":"0.613318851","ms6443-20":"0.833968531","ms6443-21":"0.844755058","ms6443-22":"0.958248961","ms6440-1":"1.770796374","ms6440-2":"1.094134123","ms6440-3":"1.206760047","ms6440-4":"1.140627424","ms6440-5":"0.94","ms6440-6":"1.016657566","ms6440-7":"0.660485256","ms6440-8":"0.953093132","ms6440-9":"0.801038245","ms6440-10":"0.889219771","ms6440-11":"0.747142525","ms6441-1":"0.971086583","ms6441-2":"0.850830506","ms6441-3":"0.96531954","ms6441-4":"0.926354395","ms6441-5":"0.947041282","ms6441-6":"0.95323872","ms6441-7":"0.742363249","ms6441-8":"0.911694303","ms6441-9":"0.761940989","ms6441-10":"0.776049492","ms6441-11":"0.863158009","ms6442-1":"1.340592285","ms6442-2":"0.77529796","ms6442-3":"0.702518833","ms6442-4":"0.708583546","ms6442-5":"0.601131146","ms6442-6":"0.593147748","ms6442-7":"0.544406483","ms6442-8":"0.560003507","ms6442-9":"0.512443691","ms6442-10":"0.505457833","ms6442-11":"0.562602741","ms6443-1":"1.250942998","ms6443-2":"0.932516019","ms6443-3":"0.982833377","ms6443-4":"1.093066151","ms6443-5":"0.9699594","ms6443-6":"0.788451549","ms6443-7":"0.600866499","ms6443-8":"0.794224812","ms6443-9":"1.024473461","ms6443-10":"0.541638565","ms6443-11":"0.686488646","ms6712-1":"1.056500863","ms6712-2":"1.009422564","ms6712-3":"0.966756069","ms6712-4":"0.805314322","ms6712-5":"0.820671201","ms6712-6":"0.695058565","ms6712-7":"0.674013447","ms6712-8":"0.578565026","ms6712-9":"0.591149477","ms6712-10":"0.591402437","ms6712-11":"0.665378102","ms6712-12":"1.034352974","ms6712-13":"1.008536619","ms6712-14":"0.815357003","ms6712-15":"0.7616398","ms6712-16":"0.833293511","ms6712-17":"0.822442651","ms6712-18":"0.608896186","ms6712-19":"0.586299896","ms6712-20":"0.635694529","ms6712-21":"0.65577687","ms6712-22":"0.790360214","ms6713-1":"0.595933929","ms6713-2":"0.706016766","ms6713-3":"0.793808877","ms6713-4":"0.820521916","ms6713-5":"0.837881713","ms6713-6":"0.564362819","ms6713-7":"0.487216325","ms6713-8":"0.733833567","ms6713-9":"0.691947748","ms6713-10":"0.571733588","ms6713-11":"0.570513688","ms6713-12":"0.853340229","ms6713-13":"0.748156429","ms6713-14":"0.72079718","ms6713-15":"0.815051682","ms6713-16":"0.699558825","ms6713-17":"0.969562268","ms6713-18":"0.562553758","ms6713-19":"0.80039102","ms6713-20":"0.533553859","ms6713-21":"0.734933335","ms6713-22":"0.387557915","ms6714-1":"1.167728858","ms6714-2":"0.904407609","ms6714-3":"0.868908969","ms6714-4":"0.963017354","ms6714-5":"0.834523285","ms6714-6":"0.76578535","ms6714-7":"0.606522176","ms6714-8":"0.692658262","ms6714-9":"0.684165438","ms6714-10":"0.545059639","ms6714-11":"0.622676074","ms6714-12":"1.058035723","ms6714-13":"0.907507068","ms6714-14":"0.848783894","ms6714-15":"0.803315723","ms6714-16":"0.669557858","ms6714-17":"0.681433613","ms6714-18":"0.512349461","ms6714-19":"0.626767621","ms6714-20":"0.494742621","ms6714-21":"0.642895173","ms6714-22":"0.622621844","ms6715-1":"1.753863291","ms6715-2":"1.345975298","ms6715-3":"1.329462093","ms6715-4":"1.312362809","ms6715-5":"1.254870733","ms6715-6":"1.190890379","ms6715-7":"0.986437845","ms6715-8":"1.144366793","ms6715-9":"1.127404941","ms6715-10":"1.090865175","ms6715-11":"0.997784736","ms6715-12":"1.69117582","ms6715-13":"1.074708784","ms6715-14":"0.995367997","ms6715-15":"1.124872803","ms6715-16":"0.94860888","ms6715-17":"0.95219874","ms6715-18":"0.588148913","ms6715-19":"0.902938747","ms6715-20":"0.964182299","ms6715-21":"1.180781778","ms6715-22":"0.837793473","ms6716-1":"0.582996857","ms6716-2":"0.391950594","ms6716-3":"0.429895992","ms6716-4":"0.476721233","ms6716-5":"0.464303407","ms6716-6":"0.386260075","ms6716-7":"0.3262776","ms6716-8":"0.370698606","ms6716-9":"0.346062271","ms6716-10":"0.403505853","ms6716-11":"0.356436687","ms6716-12":"0.412014039","ms6716-13":"0.33547514","ms6716-14":"0.393335781","ms6716-15":"0.338487153","ms6716-16":"0.409661368","ms6716-17":"0.410740771","ms6716-18":"0.33047343","ms6716-19":"0.366787165","ms6716-20":"0.351751185","ms6716-21":"0.391393937","ms6716-22":"0.374115897","ms6717-1":"1.519477815","ms6717-2":"0.848782018","ms6717-3":"0.921254486","ms6717-4":"0.925073928","ms6717-5":"0.918632688","ms6717-6":"0.676172188","ms6717-7":"0.561613325","ms6717-8":"0.597380612","ms6717-9":"0.664794352","ms6717-10":"0.697550401","ms6717-11":"0.712790637","ms6717-12":"1.166628859","ms6717-13":"0.590878289","ms6717-14":"0.510871609","ms6717-15":"0.62484124","ms6717-16":"","ms6717-17":"0.483348329","ms6717-18":"0.388104327","ms6717-19":"0.435842135","ms6717-20":"0.469448265","ms6717-21":"0.378941281","ms6717-22":"0.531293763","ms6718-1":"2.314155767","ms6718-2":"1.000821586","ms6718-3":"1.0831644","ms6718-4":"0.976585387","ms6718-5":"0.98358207","ms6718-6":"0.858127446","ms6718-7":"0.721035965","ms6718-8":"0.817812479","ms6718-9":"0.758030693","ms6718-10":"1.034495585","ms6718-11":"0.589782324","ms6718-12":"1.826174873","ms6718-13":"1.040569551","ms6718-14":"1.147663995","ms6718-15":"1.020502801","ms6718-16":"0.93275654","ms6718-17":"0.889707039","ms6718-18":"0.757693918","ms6718-19":"0.925297353","ms6718-20":"0.983414191","ms6718-21":"0.833523808","ms6718-22":"0.824989251"},{"Metabolite":"Lysine","ms6436-12":"198.6328475","ms6436-13":"168.5092306","ms6436-14":"162.6808553","ms6436-15":"165.2957778","ms6436-16":"148.252891","ms6436-17":"164.3198726","ms6436-18":"147.0176239","ms6436-19":"154.6236175","ms6436-20":"157.7335335","ms6436-21":"160.6053623","ms6436-22":"157.1740848","ms6437-12":"261.6634987","ms6437-13":"181.3724291","ms6437-14":"201.4773171","ms6437-15":"175.6544568","ms6437-16":"186.5811251","ms6437-17":"167.5651645","ms6437-18":"169.4490412","ms6437-19":"181.4992784","ms6437-20":"185.8383756","ms6437-21":"174.822679","ms6437-22":"192.1222181","ms6438-12":"203.5715281","ms6438-13":"214.9079188","ms6438-14":"200.6150984","ms6438-15":"226.4399697","ms6438-16":"219.2399372","ms6438-17":"195.2775979","ms6438-18":"188.7185062","ms6438-19":"197.3630329","ms6438-20":"195.0558856","ms6438-21":"197.5147314","ms6438-22":"203.4330811","ms6439-12":"273.0689428","ms6439-13":"269.8362317","ms6439-14":"261.6429019","ms6439-15":"272.9457953","ms6439-16":"277.1949968","ms6439-17":"258.4057633","ms6439-18":"244.2489258","ms6439-19":"239.719016","ms6439-20":"221.5638761","ms6439-21":"259.2019287","ms6439-22":"231.3864836","ms6436-1":"187.6654065","ms6436-2":"176.2149409","ms6436-3":"168.2490842","ms6436-4":"175.2588701","ms6436-5":"168.4893686","ms6436-6":"154.1250731","ms6436-7":"156.6818584","ms6436-8":"167.9669694","ms6436-9":"166.0168305","ms6436-10":"163.47154","ms6436-11":"182.856651","ms6437-1":"232.0254509","ms6437-2":"179.8636143","ms6437-3":"174.5103995","ms6437-4":"191.0778481","ms6437-5":"170.07104","ms6437-6":"167.6774116","ms6437-7":"187.2887258","ms6437-8":"180.4972166","ms6437-9":"185.549896","ms6437-10":"198.7872605","ms6437-11":"160.9677046","ms6438-1":"201.2482594","ms6438-2":"184.3894752","ms6438-3":"192.8314975","ms6438-4":"187.7191592","ms6438-5":"186.7741603","ms6438-6":"170.5669017","ms6438-7":"175.8878758","ms6438-8":"150.6566876","ms6438-9":"152.8057445","ms6438-10":"148.2786177","ms6438-11":"150.0857824","ms6439-1":"266.9243154","ms6439-2":"252.8383765","ms6439-3":"266.5582549","ms6439-4":"256.4637915","ms6439-5":"236.2969358","ms6439-6":"255.8839377","ms6439-7":"246.6401794","ms6439-8":"224.6543648","ms6439-9":"244.7338804","ms6439-10":"234.265299","ms6439-11":"256.5271036","ms6440-12":"184.0846169","ms6440-13":"177.8587513","ms6440-14":"214.5115353","ms6440-15":"191.9241192","ms6440-16":"192.0084971","ms6440-17":"176.7921423","ms6440-18":"182.8002005","ms6440-19":"179.9368389","ms6440-20":"162.8331503","ms6440-21":"192.553501","ms6440-22":"198.5198418","ms6441-12":"264.6012446","ms6441-13":"212.3244968","ms6441-14":"199.8149747","ms6441-15":"210.0114846","ms6441-16":"210.9630903","ms6441-17":"194.6425917","ms6441-18":"198.1395057","ms6441-19":"175.5946265","ms6441-20":"178.1221045","ms6441-21":"195.5528217","ms6441-22":"173.4623378","ms6442-12":"293.2588919","ms6442-13":"227.9716517","ms6442-14":"220.5443198","ms6442-15":"213.5753073","ms6442-16":"210.165443","ms6442-17":"185.9331264","ms6442-18":"159.1877112","ms6442-19":"143.2666889","ms6442-20":"145.8154004","ms6442-21":"143.2895038","ms6442-22":"156.9514997","ms6443-12":"275.8870653","ms6443-13":"237.2127302","ms6443-14":"210.9854011","ms6443-15":"210.0127319","ms6443-16":"240.4200504","ms6443-17":"169.7981649","ms6443-18":"190.2192003","ms6443-19":"175.4219512","ms6443-20":"204.4761506","ms6443-21":"217.1109668","ms6443-22":"227.1012122","ms6440-1":"220.4798067","ms6440-2":"212.8323653","ms6440-3":"195.9497021","ms6440-4":"189.9310115","ms6440-5":"204.0284364","ms6440-6":"180.7579912","ms6440-7":"177.8594355","ms6440-8":"193.9542589","ms6440-9":"204.2722588","ms6440-10":"182.8734696","ms6440-11":"202.2965623","ms6441-1":"210.1880682","ms6441-2":"216.955188","ms6441-3":"207.2177177","ms6441-4":"210.2265518","ms6441-5":"186.0901442","ms6441-6":"203.4412234","ms6441-7":"170.0936059","ms6441-8":"184.3787458","ms6441-9":"161.3171707","ms6441-10":"179.5344824","ms6441-11":"177.3005328","ms6442-1":"269.8215496","ms6442-2":"218.0740888","ms6442-3":"188.3533539","ms6442-4":"194.8265518","ms6442-5":"243.3021867","ms6442-6":"185.8416335","ms6442-7":"144.73314","ms6442-8":"166.1327357","ms6442-9":"167.9445538","ms6442-10":"163.9876778","ms6442-11":"161.5164559","ms6443-1":"270.7488342","ms6443-2":"214.5124214","ms6443-3":"221.4300115","ms6443-4":"216.969598","ms6443-5":"222.9534166","ms6443-6":"201.0732165","ms6443-7":"198.2864529","ms6443-8":"198.1112153","ms6443-9":"191.4451824","ms6443-10":"173.9042273","ms6443-11":"181.0928553","ms6712-1":"242.5303166","ms6712-2":"198.9700811","ms6712-3":"199.7649099","ms6712-4":"191.6046645","ms6712-5":"191.7115587","ms6712-6":"204.2085382","ms6712-7":"185.5936386","ms6712-8":"193.401836","ms6712-9":"188.9479045","ms6712-10":"175.6015809","ms6712-11":"192.6880827","ms6712-12":"229.3111408","ms6712-13":"222.9933044","ms6712-14":"208.5522948","ms6712-15":"195.2703304","ms6712-16":"198.7705606","ms6712-17":"196.0162178","ms6712-18":"176.7682822","ms6712-19":"184.3233647","ms6712-20":"182.5215337","ms6712-21":"175.3073622","ms6712-22":"673.6588748","ms6713-1":"296.554553","ms6713-2":"198.3667105","ms6713-3":"200.884512","ms6713-4":"202.4881515","ms6713-5":"187.0868373","ms6713-6":"192.3966334","ms6713-7":"165.2785575","ms6713-8":"186.1801324","ms6713-9":"198.6385708","ms6713-10":"177.6163471","ms6713-11":"182.1041818","ms6713-12":"198.6234078","ms6713-13":"198.8229917","ms6713-14":"178.5627801","ms6713-15":"167.7596824","ms6713-16":"171.9797033","ms6713-17":"190.4385869","ms6713-18":"150.5787766","ms6713-19":"162.3645015","ms6713-20":"162.4965996","ms6713-21":"147.3832551","ms6713-22":"162.8217935","ms6714-1":"296.934312","ms6714-2":"248.5836179","ms6714-3":"236.3172251","ms6714-4":"251.4755196","ms6714-5":"223.9024176","ms6714-6":"217.1607825","ms6714-7":"218.792354","ms6714-8":"230.3198769","ms6714-9":"231.3411962","ms6714-10":"195.8363015","ms6714-11":"219.9135411","ms6714-12":"243.6035044","ms6714-13":"221.5224077","ms6714-14":"217.2837348","ms6714-15":"203.5767349","ms6714-16":"182.2240091","ms6714-17":"204.9816647","ms6714-18":"180.236018","ms6714-19":"205.0864045","ms6714-20":"175.1468053","ms6714-21":"229.0052593","ms6714-22":"213.7500155","ms6715-1":"254.3884352","ms6715-2":"219.2332242","ms6715-3":"229.5169258","ms6715-4":"220.2459087","ms6715-5":"223.5137797","ms6715-6":"191.7322836","ms6715-7":"205.4374352","ms6715-8":"214.7050101","ms6715-9":"226.0680866","ms6715-10":"224.4379882","ms6715-11":"217.2735177","ms6715-12":"263.2836563","ms6715-13":"219.9105867","ms6715-14":"218.0813591","ms6715-15":"214.4290588","ms6715-16":"218.0604538","ms6715-17":"220.7787004","ms6715-18":"179.8172159","ms6715-19":"209.0354888","ms6715-20":"202.9422293","ms6715-21":"211.0081679","ms6715-22":"193.0840993","ms6716-1":"156.4708245","ms6716-2":"154.0376875","ms6716-3":"156.7922629","ms6716-4":"160.2555878","ms6716-5":"154.3273246","ms6716-6":"148.9013064","ms6716-7":"139.9520584","ms6716-8":"139.0326762","ms6716-9":"145.2135408","ms6716-10":"134.3077335","ms6716-11":"122.5173466","ms6716-12":"149.9100771","ms6716-13":"161.1344217","ms6716-14":"154.3490363","ms6716-15":"163.7157939","ms6716-16":"160.6240239","ms6716-17":"147.2732179","ms6716-18":"148.4127876","ms6716-19":"145.1414071","ms6716-20":"140.8040743","ms6716-21":"135.2065566","ms6716-22":"143.2268648","ms6717-1":"258.5914376","ms6717-2":"173.2843505","ms6717-3":"171.4141971","ms6717-4":"174.4456352","ms6717-5":"169.5535371","ms6717-6":"158.561894","ms6717-7":"140.0886214","ms6717-8":"147.2474305","ms6717-9":"153.5029889","ms6717-10":"156.2225706","ms6717-11":"159.989798","ms6717-12":"252.4799803","ms6717-13":"164.8486723","ms6717-14":"140.3217665","ms6717-15":"161.922524","ms6717-16":"","ms6717-17":"162.6675856","ms6717-18":"146.907505","ms6717-19":"143.0426701","ms6717-20":"145.2857793","ms6717-21":"121.5535992","ms6717-22":"169.4650075","ms6718-1":"259.5872107","ms6718-2":"248.6025456","ms6718-3":"244.5266088","ms6718-4":"257.3391526","ms6718-5":"222.6724669","ms6718-6":"243.100957","ms6718-7":"231.583832","ms6718-8":"204.4380392","ms6718-9":"219.7777986","ms6718-10":"229.2208562","ms6718-11":"165.430132","ms6718-12":"242.1244631","ms6718-13":"259.747835","ms6718-14":"254.0923752","ms6718-15":"262.2296203","ms6718-16":"252.6203645","ms6718-17":"261.3378792","ms6718-18":"229.3760178","ms6718-19":"232.3177393","ms6718-20":"234.0024658","ms6718-21":"223.8913708","ms6718-22":"232.9877109"}],
+
+"Metabolites":[{"metabolite_name":"aminoadipic"},{"metabolite_name":"Lysine"}]
+}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000948","ANALYSIS_ID":"AN001557","VERSION":"1","CREATED_ON":"April 10, 2018, 3:05 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Mayo Pilot and Feasibility: Mechanisms for Insulin Resistance in Polycystic Ovary Syndrome","PROJECT_SUMMARY":"Polycystic Ovary Syndrome (PCOS), a condition of androgen excess, infrequent ovulation, and insulin resistance is the most common endocrine disorder among premenopausal women. Little is known about the exact mechanisms of insulin resistance in PCOS and how metformin can improve insulin sensitivity, increase the frequency of ovulation and lower androgens in PCOS. Preliminary data from metabolomic analyses of amino acids demonstrate increased concentrations of lysine and its metabolite, α-aminoadipic acid (AAA), in PCOS versus obese controls. Interestingly, greater AAA concentrations predicted the development of type 2 diabetes in the Framingham epidemiologic cohort, experimentally lowers glucose in animal models and increases insulin secretion in vitro. To date, the mechanism for increased circulating concentrations of lysine and AAA in insulin-resistant individuals is not known. Building upon these findings, we have initiated a project to simultaneously study lysine and AAA kinetics for the first time in insulin-resistant individuals using stable isotope tracer methodology. We will evaluate: 1) whether lysine and AAA kinetics are altered in PCOS versus healthy controls; 2) the effect of hyperinsulinemia on lysine and AAA kinetics in PCOS versus controls; 3) whether treatment to improve insulin sensitivity changes lysine and AAA kinetics in PCOS. The long-term goal is to target pathways for the treatment of PCOS and the prevention of type 2 diabetes in PCOS and other insulin-resistant individuals at greater risk for type 2 diabetes.","INSTITUTE":"Mayo Clinic","LAST_NAME":"Chang","FIRST_NAME":"Alice","ADDRESS":"200 First St. SW, Rochester, Minnesota, 55905, USA","EMAIL":"Chang.Alice1@mayo.edu","PHONE":"507-286-0505"},
+
+"STUDY":{"STUDY_TITLE":"Mechanisms for Insulin Resistance in Polycystic Ovary Syndrome: aminoadipic acid, lysine concentrations, and enrichment (part II)","STUDY_SUMMARY":"To determine how metformin therapy changes lysine and AAA kinetics in PCOS and whether this is associated with improvements in insulin sensitivity. Changes in lysine and AAA flux before and after three months of metformin therapy will be compared to women with PCOS randomized to no treatment for three months.","INSTITUTE":"Mayo Clinic","LAST_NAME":"Chang","FIRST_NAME":"Alice","ADDRESS":"200 First St. SW, Rochester, Minnesota, 55905, USA","EMAIL":"Chang.Alice1@mayo.edu","PHONE":"507-286-0505"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/12/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/13/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/13/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/13/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/13/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/13/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/13/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/13/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/13/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/13/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/13/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/9/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/10/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/10/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/10/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/10/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/10/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/10/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/10/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/10/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/10/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/10/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/5/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/6/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/6/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/6/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/6/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/6/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/6/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/6/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/6/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/6/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/6/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/4/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/5/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/5/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/5/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/5/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/5/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/5/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/5/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/5/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/5/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/5/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"9/8/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"9/8/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"9/8/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"9/8/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"9/8/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"9/8/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"9/8/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"9/8/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"9/8/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"9/8/2016"}
+},
+{
+"Subject ID":"9980",
+"Sample ID":"ms6436-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"9/8/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/22/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/22/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/22/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/22/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/22/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/22/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/22/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/22/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/22/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/22/2016"}
+},
+{
+"Subject ID":"2218",
+"Sample ID":"ms6437-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/22/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/13/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/13/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/13/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/13/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/13/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/13/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/13/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/13/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/13/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/13/2016"}
+},
+{
+"Subject ID":"1228",
+"Sample ID":"ms6438-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/13/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/4/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/4/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/4/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/4/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/4/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/4/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/4/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/4/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/4/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/4/2016"}
+},
+{
+"Subject ID":"4434",
+"Sample ID":"ms6439-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/4/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/3/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/4/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/4/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/4/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/4/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/4/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/4/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/4/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/4/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/4/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"5/4/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/10/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/11/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/11/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/11/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/11/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/11/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/11/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/11/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/11/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/11/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/11/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/21/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/22/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/22/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/22/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/22/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/22/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/22/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/22/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/22/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/22/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"4/22/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/29/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/30/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/30/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/30/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/30/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/30/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/30/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/30/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/30/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/30/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"3/30/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/18/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/18/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/18/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/18/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/18/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/18/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/18/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/18/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/18/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/18/2016"}
+},
+{
+"Subject ID":"5908",
+"Sample ID":"ms6440-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/18/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/12/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/12/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/12/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/12/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/12/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/12/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/12/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/12/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/12/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/12/2016"}
+},
+{
+"Subject ID":"9931",
+"Sample ID":"ms6441-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/12/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/12/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/12/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/12/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/12/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/12/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/12/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/12/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/12/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/12/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/12/2016"}
+},
+{
+"Subject ID":"4620",
+"Sample ID":"ms6442-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"8/12/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/11/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/11/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/11/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/11/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/11/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/11/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/11/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/11/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/11/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/11/2016"}
+},
+{
+"Subject ID":"8404",
+"Sample ID":"ms6443-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"7/11/2016"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/2/2015"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/2/2015"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/2/2015"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/2/2015"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/2/2015"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/2/2015"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/2/2015"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/2/2015"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/2/2015"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/2/2015"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/2/2015"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/16/2016"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/16/2016"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/16/2016"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/16/2016"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/16/2016"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/16/2016"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/16/2016"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/16/2016"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/16/2016"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/16/2016"}
+},
+{
+"Subject ID":"3463",
+"Sample ID":"ms6712-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/16/2016"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/19/2015"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/19/2015"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/19/2015"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/19/2015"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/19/2015"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/19/2015"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/19/2015"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/19/2015"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/19/2015"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/19/2015"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/19/2015"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/9/2016"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/9/2016"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/9/2016"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/9/2016"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/9/2016"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/9/2016"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/9/2016"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/9/2016"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/9/2016"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/9/2016"}
+},
+{
+"Subject ID":"7182",
+"Sample ID":"ms6713-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/9/2016"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/16/2015"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/16/2015"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/16/2015"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/16/2015"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/16/2015"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/16/2015"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/16/2015"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/16/2015"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/16/2015"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/16/2015"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"12/16/2015"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/25/2016"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/25/2016"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/25/2016"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/25/2016"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/25/2016"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/25/2016"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/25/2016"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/25/2016"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/25/2016"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/25/2016"}
+},
+{
+"Subject ID":"8999",
+"Sample ID":"ms6714-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"3/25/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/14/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/14/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/14/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/14/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/14/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/14/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/14/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/14/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/14/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/14/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/14/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"10/21/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"10/21/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"10/21/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"10/21/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"10/21/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"10/21/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"10/21/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"10/21/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"10/21/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"10/21/2016"}
+},
+{
+"Subject ID":"7725",
+"Sample ID":"ms6715-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"10/21/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"1/13/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"1/13/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"1/13/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"1/13/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"1/13/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"1/13/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"1/13/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"1/13/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"1/13/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"1/13/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"1/13/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/30/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/30/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/30/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/30/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/30/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/30/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/30/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/30/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/30/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/30/2016"}
+},
+{
+"Subject ID":"3635",
+"Sample ID":"ms6716-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"4/30/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"8/1/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"8/1/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"8/1/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"8/1/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"8/1/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"8/1/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"8/1/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"8/1/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"8/1/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"8/1/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"8/1/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"11/14/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"11/14/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"11/14/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"11/14/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"11/14/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"11/14/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"11/14/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"11/14/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"11/14/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"11/14/2016"}
+},
+{
+"Subject ID":"9103",
+"Sample ID":"ms6717-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"11/14/2016"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-1",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/28/2016"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-2",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/28/2016"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-3",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/28/2016"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-4",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/28/2016"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-5",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/28/2016"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-6",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/28/2016"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-7",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/28/2016"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-8",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/28/2016"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-9",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/28/2016"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-10",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"7/28/2016"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-11",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"1","Date of study":"42579"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-12",
+"Factors":{"Time point":"baseline","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"42677"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-13",
+"Factors":{"Time point":"-60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"42677"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-14",
+"Factors":{"Time point":"-45","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"42677"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-15",
+"Factors":{"Time point":"-30","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"42677"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-16",
+"Factors":{"Time point":"-15","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"42677"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-17",
+"Factors":{"Time point":"60","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"42677"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-18",
+"Factors":{"Time point":"120","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"42677"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-19",
+"Factors":{"Time point":"135","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"42677"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-20",
+"Factors":{"Time point":"150","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"42677"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-21",
+"Factors":{"Time point":"165","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"42677"}
+},
+{
+"Subject ID":"6936",
+"Sample ID":"ms6718-22",
+"Factors":{"Time point":"180","group":"PCOS"},
+"Additional sample data":{"visit":"2","Date of study":"42677"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"We will perform a hyperinsulinemic-euglycemic clamp as previously described except that in this current proposal we will perform the study for 3 hours.(36) The goal for this infusion is to assess the effect of hyperinsulinemia on lysine and AAA kinetics and whether metformin changes the effect of hyperinsulinemia. We will collect samples every 10 min for glucose. 40% dextrose will be infused at a variable rate during the clamp to maintain euglycemia.(36) During the last hour of the clamp, 5 blood samples will be drawn for measurement of stable isotope tracer enrichment and amino acid concentrations. Previous studies have established that the combination of metformin and pioglitazone decrease lysine and AAA concentrations in overweight and obese adults with impaired fasting glucose or untreated diabetes.(7) Aim 3 is designed to establish whether changes in lysine and AAA flux are associated with changes in insulin sensitivity. Measurement of lysine and AAA flux will be repeated in 10 women with PCOS after three months of metformin and 10 women with PCOS randomized to receive no treatment for three months. Insulin sensitivity and other measures of glucose metabolism will be calculated from an oral glucose tolerance test using the oral minimal model as described below.","SAMPLE_TYPE":"Blood (plasma)"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Ten women with PCOS will receive metformin therapy, and ten women will be randomized to receive no therapy and undergo the same repeat visits after 3 months. Ten age-matched women without PCOS with a BMI < 25 will be recruited as the control group for the baseline visit. Aside from criteria that they do not have PCOS and have a BMI < 25, this control group will have the same inclusion and exclusion criteria below. They will not receive metformin and will not return for repeat visits after 3 months. Metformin therapy: Previous studies with metformin demonstrated improvement in insulin sensitivity as early as 3 months with 1000 mg daily.(5, 33, 34) Metformin will be initiated with 500 mg extended-release tablet daily for one week, 1000 mg daily for one week and then 1500 mg daily. Visits 4 and 5 will be conducted three months after full dose is achieved. Oral glucose tolerance test: After 2 baseline fasting samples, 75 g of oral dextrose will be ingested with blood samples will be drawn at 10’, 20’, 30’, 60’, 90’, 120’, 150’and 180’ for measurement of glucose, insulin, c-peptide. Insulin sensitivity will be calculated using the oral glucose minimal model. Stable isotope tracer infusions (Figure 5): Three days prior to the tracer study, the participants will be placed on a weight-maintaining diet consisting of 50% carbohydrates, 20% protein, and 30% fats. Fat free mass (FFM) measured by dual-energy x-ray absorptiometry will be used for dose calculations of the stable isotope tracers and insulin infusions for the hyperinsulinemic-euglycemic clamp. A priming bolus dose of L-[α-15N]-lysine, 3 to 5 μmol/kg FFM, will be given at the start of a 3 hour infusion of 3 to 5 μmol/kg FFM/hr to achieve a plateau as previously described.(29) At the same time, a priming bolus of 1 to 2 μmol/kg FFM L-[1-13C]-2-aminoadipic acid will be given followed by infusion of 1 to 2 μmol/kg/hr based on prior study.(30) A retrograde hand intravenous line will be placed with the hand placed in a warm box maintained at 140°F to obtain arterialized venous blood samples for measurement of lysine and AAA concentrations and stable isotopic enrichment at steady state and during the clamp. Hyperinsulinemic-euglycemic clamp: We will perform a hyperinsulinemic-euglycemic clamp as previously described except that in this current proposal we will perform the study for 3 hours.(36) The goal for this infusion is to assess the effect of hyperinsulinemia on lysine and AAA kinetics and whether metformin changes the effect of hyperinsulinemia. We will collect samples every 10 min for glucose. 40% dextrose will be infused at a variable rate during the clamp to maintain euglycemia.(36) During the last hour of the clamp, 5 blood samples will be drawn for measurement of stable isotope tracer enrichment and amino acid concentrations."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Plasma lysine and AAA concentrations and isotopic enrichment will be analyzed as previous described via a Thermo Fisher Q Exactive plus mass spectrometer coupled with a Dionex UltiMate 3000 Binary RSLC liquid chromatograph."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Thermo Dionex Ultimate 3000","COLUMN_NAME":"Unspecified"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive Plus Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"MPE (molar percent excess )"},
+
+"MS_METABOLITE_DATA":{
+"Units":"MPE",
+
+"Data":[{"Metabolite":"15N-aminoadipic","ms6436-12":"0","ms6436-13":"1.419436871","ms6436-14":"1.651575973","ms6436-15":"1.516551432","ms6436-16":"1.925875442","ms6436-17":"2.440514346","ms6436-18":"2.954767841","ms6436-19":"2.924705598","ms6436-20":"3.565144116","ms6436-21":"3.159729595","ms6436-22":"3.58242166","ms6437-12":"0","ms6437-13":"1.854837007","ms6437-14":"2.365833622","ms6437-15":"2.602638805","ms6437-16":"2.404944742","ms6437-17":"3.284354622","ms6437-18":"3.457952457","ms6437-19":"4.061364168","ms6437-20":"4.264112908","ms6437-21":"3.565900565","ms6437-22":"4.418813066","ms6438-12":"0","ms6438-13":"1.62106986","ms6438-14":"1.682681187","ms6438-15":"1.580491348","ms6438-16":"1.677853414","ms6438-17":"2.002944831","ms6438-18":"2.489176274","ms6438-19":"2.289774813","ms6438-20":"2.575414703","ms6438-21":"2.629486099","ms6438-22":"2.588097667","ms6439-12":"0","ms6439-13":"1.677354557","ms6439-14":"1.978536259","ms6439-15":"1.762027607","ms6439-16":"1.864920703","ms6439-17":"2.013051859","ms6439-18":"2.006981192","ms6439-19":"2.445945529","ms6439-20":"2.459083259","ms6439-21":"2.666545034","ms6439-22":"2.997049923","ms6436-1":"0","ms6436-2":"1.728769225","ms6436-3":"2.076277822","ms6436-4":"1.915960337","ms6436-5":"2.167952546","ms6436-6":"2.344018149","ms6436-7":"2.852380612","ms6436-8":"2.872293949","ms6436-9":"3.052522996","ms6436-10":"3.320910561","ms6436-11":"3.269550983","ms6437-1":"0","ms6437-2":"1.656368735","ms6437-3":"2.101297986","ms6437-4":"2.572511625","ms6437-5":"2.620360634","ms6437-6":"2.807166125","ms6437-7":"3.156901614","ms6437-8":"3.080737812","ms6437-9":"3.424149742","ms6437-10":"3.456776507","ms6437-11":"2.625631711","ms6438-1":"0","ms6438-2":"1.42756818","ms6438-3":"1.595499785","ms6438-4":"1.585737045","ms6438-5":"1.237123027","ms6438-6":"1.200148622","ms6438-7":"1.896327499","ms6438-8":"2.303554981","ms6438-9":"2.518782498","ms6438-10":"2.508427964","ms6438-11":"3.133943146","ms6439-1":"0","ms6439-2":"1.199092502","ms6439-3":"1.356698771","ms6439-4":"1.661946823","ms6439-5":"1.615429884","ms6439-6":"1.835186669","ms6439-7":"1.975903537","ms6439-8":"2.226331475","ms6439-9":"2.340877619","ms6439-10":"2.556079065","ms6439-11":"2.066047986","ms6440-12":"0","ms6440-13":"1.826793466","ms6440-14":"1.6779617","ms6440-15":"1.900828102","ms6440-16":"2.220204306","ms6440-17":"2.507583133","ms6440-18":"3.454262416","ms6440-19":"3.014373974","ms6440-20":"3.008258862","ms6440-21":"3.371208076","ms6440-22":"3.411371284","ms6441-12":"0","ms6441-13":"2.022673263","ms6441-14":"1.758577852","ms6441-15":"1.875163169","ms6441-16":"2.027034795","ms6441-17":"2.604111317","ms6441-18":"2.932368585","ms6441-19":"3.719054819","ms6441-20":"3.313392624","ms6441-21":"3.299072069","ms6441-22":"3.514938027","ms6442-12":"0","ms6442-13":"2.12278341","ms6442-14":"2.491098632","ms6442-15":"2.649605842","ms6442-16":"2.533702314","ms6442-17":"3.55886236","ms6442-18":"4.034807633","ms6442-19":"4.462365271","ms6442-20":"4.968518762","ms6442-21":"4.441674422","ms6442-22":"4.765881548","ms6443-12":"0","ms6443-13":"1.319350407","ms6443-14":"2.2816102","ms6443-15":"2.735761438","ms6443-16":"3.165976484","ms6443-17":"2.689473194","ms6443-18":"2.951393075","ms6443-19":"3.29612396","ms6443-20":"3.528504393","ms6443-21":"3.69899286","ms6443-22":"4.188390362","ms6440-1":"0","ms6440-2":"1.22302872","ms6440-3":"1.661299899","ms6440-4":"2.015674999","ms6440-5":"1.675","ms6440-6":"2.478392084","ms6440-7":"2.692045325","ms6440-8":"2.75241358","ms6440-9":"2.715741901","ms6440-10":"3.265614126","ms6440-11":"2.91162279","ms6441-1":"0","ms6441-2":"2.171788535","ms6441-3":"2.207890692","ms6441-4":"2.616952687","ms6441-5":"2.520740174","ms6441-6":"3.228583253","ms6441-7":"3.736756839","ms6441-8":"4.698097767","ms6441-9":"5.43583748","ms6441-10":"4.111979675","ms6441-11":"4.515780521","ms6442-1":"0","ms6442-2":"2.603242491","ms6442-3":"2.114775383","ms6442-4":"2.445030007","ms6442-5":"0","ms6442-6":"3.355860012","ms6442-7":"3.818067354","ms6442-8":"4.307163651","ms6442-9":"4.563517542","ms6442-10":"4.846540819","ms6442-11":"4.171610859","ms6443-1":"0","ms6443-2":"1.759738936","ms6443-3":"2.013156077","ms6443-4":"2.085401384","ms6443-5":"2.428796282","ms6443-6":"2.803218411","ms6443-7":"2.570622704","ms6443-8":"2.5239703","ms6443-9":"1.187241453","ms6443-10":"2.77033411","ms6443-11":"2.879591563","ms6712-1":"0","ms6712-2":"1.492341812","ms6712-3":"1.440722425","ms6712-4":"1.578452897","ms6712-5":"1.694691359","ms6712-6":"2.785296293","ms6712-7":"2.810898101","ms6712-8":"2.880190071","ms6712-9":"3.139928885","ms6712-10":"2.857108605","ms6712-11":"3.303394238","ms6712-12":"0","ms6712-13":"-0.061107498","ms6712-14":"1.456240541","ms6712-15":"1.414816362","ms6712-16":"1.510678433","ms6712-17":"2.171632561","ms6712-18":"2.761606474","ms6712-19":"2.888794327","ms6712-20":"3.232406628","ms6712-21":"3.154015647","ms6712-22":"3.035959611","ms6713-1":"0","ms6713-2":"2.179527252","ms6713-3":"2.236272606","ms6713-4":"2.594463114","ms6713-5":"2.558413958","ms6713-6":"3.401529522","ms6713-7":"3.757911471","ms6713-8":"4.508671714","ms6713-9":"4.555062701","ms6713-10":"4.581573421","ms6713-11":"4.920226609","ms6713-12":"0","ms6713-13":"2.569214444","ms6713-14":"2.631498967","ms6713-15":"2.779078803","ms6713-16":"3.323902207","ms6713-17":"3.81193314","ms6713-18":"4.975812445","ms6713-19":"4.87010249","ms6713-20":"5.119194834","ms6713-21":"4.900039013","ms6713-22":"4.685050029","ms6714-1":"0","ms6714-2":"1.7952151","ms6714-3":"1.930303572","ms6714-4":"1.981577159","ms6714-5":"2.035936428","ms6714-6":"2.282866432","ms6714-7":"3.410007799","ms6714-8":"3.069358423","ms6714-9":"3.045024625","ms6714-10":"3.115359109","ms6714-11":"3.328321466","ms6714-12":"0","ms6714-13":"1.664948411","ms6714-14":"2.052504324","ms6714-15":"2.233783098","ms6714-16":"2.244190796","ms6714-17":"2.795932992","ms6714-18":"3.249376413","ms6714-19":"3.758556244","ms6714-20":"3.330850953","ms6714-21":"3.911318481","ms6714-22":"3.85404564","ms6715-1":"0","ms6715-2":"1.556765401","ms6715-3":"1.42878909","ms6715-4":"1.575309378","ms6715-5":"1.607729961","ms6715-6":"2.060857401","ms6715-7":"2.41636709","ms6715-8":"2.337460538","ms6715-9":"2.607804411","ms6715-10":"2.676200161","ms6715-11":"2.96353117","ms6715-12":"0","ms6715-13":"1.328232593","ms6715-14":"1.51542218","ms6715-15":"1.52997878","ms6715-16":"1.691298256","ms6715-17":"2.063919655","ms6715-18":"2.798316825","ms6715-19":"2.516513447","ms6715-20":"2.516314708","ms6715-21":"2.653106589","ms6715-22":"2.849190541","ms6716-1":"0","ms6716-2":"2.19210621","ms6716-3":"2.640397623","ms6716-4":"2.398682305","ms6716-5":"2.566539792","ms6716-6":"3.303378069","ms6716-7":"4.060852164","ms6716-8":"4.459493734","ms6716-9":"4.645068465","ms6716-10":"4.30821293","ms6716-11":"5.026542651","ms6716-12":"0","ms6716-13":"2.409539076","ms6716-14":"2.526720301","ms6716-15":"2.808342537","ms6716-16":"2.78888365","ms6716-17":"3.816782336","ms6716-18":"4.42139144","ms6716-19":"4.562549757","ms6716-20":"4.673426812","ms6716-21":"4.882844374","ms6716-22":"4.729838747","ms6717-1":"0","ms6717-2":"1.77776146","ms6717-3":"1.500844551","ms6717-4":"1.354377933","ms6717-5":"1.746810979","ms6717-6":"2.064964603","ms6717-7":"2.934208305","ms6717-8":"2.554879914","ms6717-9":"2.545528734","ms6717-10":"2.993669441","ms6717-11":"2.701444318","ms6717-12":"0","ms6717-13":"1.691293468","ms6717-14":"1.698712184","ms6717-15":"1.783340876","ms6717-16":"","ms6717-17":"2.821711134","ms6717-18":"3.2826759","ms6717-19":"3.282308418","ms6717-20":"3.154184869","ms6717-21":"3.677790599","ms6717-22":"3.884881103","ms6718-1":"0","ms6718-2":"1.812721461","ms6718-3":"1.847983627","ms6718-4":"2.183334747","ms6718-5":"1.894004847","ms6718-6":"2.64989941","ms6718-7":"2.929068604","ms6718-8":"3.410885957","ms6718-9":"3.444247826","ms6718-10":"3.270906332","ms6718-11":"3.189832627","ms6718-12":"0","ms6718-13":"2.00104263","ms6718-14":"2.343247982","ms6718-15":"2.431084395","ms6718-16":"2.29789577","ms6718-17":"2.749122925","ms6718-18":"3.063773264","ms6718-19":"3.752742208","ms6718-20":"3.446128169","ms6718-21":"3.985933775","ms6718-22":"3.468398923"},{"Metabolite":"13C-aminoadipic","ms6436-12":"0","ms6436-13":"8.439428675","ms6436-14":"9.348360168","ms6436-15":"8.495687194","ms6436-16":"10.34508512","ms6436-17":"13.05603872","ms6436-18":"13.0644151","ms6436-19":"11.38108745","ms6436-20":"16.75076902","ms6436-21":"10.98401322","ms6436-22":"12.55609396","ms6437-12":"0","ms6437-13":"15.461869","ms6437-14":"17.78100951","ms6437-15":"18.14421406","ms6437-16":"15.96409044","ms6437-17":"18.97299739","ms6437-18":"16.37590734","ms6437-19":"19.57285373","ms6437-20":"19.41206566","ms6437-21":"17.2107602","ms6437-22":"19.80051132","ms6438-12":"0","ms6438-13":"7.996805808","ms6438-14":"8.466232407","ms6438-15":"7.757959285","ms6438-16":"8.268066261","ms6438-17":"9.819515762","ms6438-18":"9.286896079","ms6438-19":"9.619515176","ms6438-20":"9.831663103","ms6438-21":"9.95677832","ms6438-22":"10.47111603","ms6439-12":"0","ms6439-13":"7.081492671","ms6439-14":"7.349935825","ms6439-15":"8.68490396","ms6439-16":"7.568167968","ms6439-17":"7.804504947","ms6439-18":"8.532722716","ms6439-19":"9.250784999","ms6439-20":"9.036211923","ms6439-21":"8.684181695","ms6439-22":"8.06313244","ms6436-1":"0","ms6436-2":"12.02029917","ms6436-3":"12.52697042","ms6436-4":"10.35550182","ms6436-5":"12.51167386","ms6436-6":"11.71337241","ms6436-7":"13.20102706","ms6436-8":"13.96823118","ms6436-9":"15.42875504","ms6436-10":"14.2794118","ms6436-11":"13.63900409","ms6437-1":"0","ms6437-2":"15.87970088","ms6437-3":"16.67526895","ms6437-4":"16.66078925","ms6437-5":"15.64122307","ms6437-6":"14.22159903","ms6437-7":"15.04390028","ms6437-8":"11.78946308","ms6437-9":"14.85832427","ms6437-10":"16.13419152","ms6437-11":"9.394640889","ms6438-1":"0","ms6438-2":"9.916968228","ms6438-3":"9.485014527","ms6438-4":"8.389504251","ms6438-5":"4.264193018","ms6438-6":"4.018991183","ms6438-7":"9.521924955","ms6438-8":"10.79635077","ms6438-9":"12.1154193","ms6438-10":"10.70619056","ms6438-11":"10.95703426","ms6439-1":"0","ms6439-2":"7.266168793","ms6439-3":"7.463153861","ms6439-4":"7.24226486","ms6439-5":"8.994960516","ms6439-6":"7.24352844","ms6439-7":"8.319936643","ms6439-8":"7.802770664","ms6439-9":"9.345815868","ms6439-10":"10.12585071","ms6439-11":"7.872668425","ms6440-12":"0","ms6440-13":"9.773250683","ms6440-14":"8.843898195","ms6440-15":"7.911851222","ms6440-16":"8.9224448","ms6440-17":"11.38316375","ms6440-18":"11.35973183","ms6440-19":"11.54215689","ms6440-20":"11.96169288","ms6440-21":"11.24325448","ms6440-22":"11.81066893","ms6441-12":"0","ms6441-13":"13.00600004","ms6441-14":"12.1402721","ms6441-15":"10.62420099","ms6441-16":"12.30697945","ms6441-17":"11.52213364","ms6441-18":"11.56276462","ms6441-19":"14.59727261","ms6441-20":"13.73978521","ms6441-21":"11.43078412","ms6441-22":"13.85844466","ms6442-12":"0","ms6442-13":"11.33173147","ms6442-14":"10.41071262","ms6442-15":"10.56854067","ms6442-16":"11.22065499","ms6442-17":"10.88856885","ms6442-18":"13.10489917","ms6442-19":"14.22470444","ms6442-20":"14.1395262","ms6442-21":"14.93516758","ms6442-22":"12.68634519","ms6443-12":"0","ms6443-13":"11.91792325","ms6443-14":"12.19315435","ms6443-15":"10.62355011","ms6443-16":"9.842093076","ms6443-17":"12.89917172","ms6443-18":"13.83598865","ms6443-19":"12.91513013","ms6443-20":"12.9424747","ms6443-21":"9.109924465","ms6443-22":"7.986454396","ms6440-1":"0","ms6440-2":"7.906283302","ms6440-3":"8.935123436","ms6440-4":"9.385430274","ms6440-5":"8.828","ms6440-6":"10.30568111","ms6440-7":"12.83672518","ms6440-8":"10.82325284","ms6440-9":"13.27454075","ms6440-10":"12.48245573","ms6440-11":"11.90821086","ms6441-1":"0","ms6441-2":"12.56109784","ms6441-3":"11.38971839","ms6441-4":"13.97102736","ms6441-5":"13.6975812","ms6441-6":"15.18239004","ms6441-7":"12.53059766","ms6441-8":"14.76945489","ms6441-9":"18.07737292","ms6441-10":"12.39783682","ms6441-11":"12.43336435","ms6442-1":"0","ms6442-2":"13.7264744","ms6442-3":"14.49013024","ms6442-4":"15.59360558","ms6442-5":"364.6197489","ms6442-6":"17.59596226","ms6442-7":"18.37273175","ms6442-8":"21.5870295","ms6442-9":"21.83042001","ms6442-10":"23.48770435","ms6442-11":"19.09139148","ms6443-1":"0","ms6443-2":"10.53437359","ms6443-3":"11.3477045","ms6443-4":"9.369392151","ms6443-5":"11.09028128","ms6443-6":"12.8901957","ms6443-7":"13.42885149","ms6443-8":"11.62387675","ms6443-9":"12.508298","ms6443-10":"11.68503645","ms6443-11":"12.96287291","ms6712-1":"0","ms6712-2":"8.492755079","ms6712-3":"9.033000107","ms6712-4":"9.624484205","ms6712-5":"8.018849324","ms6712-6":"11.61088991","ms6712-7":"12.65579113","ms6712-8":"12.98436139","ms6712-9":"13.51619076","ms6712-10":"13.06329921","ms6712-11":"12.07141851","ms6712-12":"0","ms6712-13":"0","ms6712-14":"5.732104481","ms6712-15":"5.130080773","ms6712-16":"5.933587957","ms6712-17":"6.384615685","ms6712-18":"7.570719373","ms6712-19":"8.352588522","ms6712-20":"7.55007082","ms6712-21":"6.719245123","ms6712-22":"7.342915726","ms6713-1":"0","ms6713-2":"13.47036486","ms6713-3":"14.27566538","ms6713-4":"13.09667488","ms6713-5":"14.11616302","ms6713-6":"13.12371737","ms6713-7":"14.13656871","ms6713-8":"15.11846869","ms6713-9":"13.45026015","ms6713-10":"14.67983733","ms6713-11":"14.66512298","ms6713-12":"0","ms6713-13":"17.189365","ms6713-14":"15.40887094","ms6713-15":"14.93097801","ms6713-16":"15.73486063","ms6713-17":"14.35651864","ms6713-18":"15.50940693","ms6713-19":"15.55146094","ms6713-20":"16.11580476","ms6713-21":"15.52699248","ms6713-22":"16.4996068","ms6714-1":"0","ms6714-2":"10.29456174","ms6714-3":"11.89789321","ms6714-4":"10.81494189","ms6714-5":"11.50924683","ms6714-6":"10.65095752","ms6714-7":"13.00086962","ms6714-8":"12.56776227","ms6714-9":"11.81939765","ms6714-10":"13.23963146","ms6714-11":"14.8045027","ms6714-12":"0","ms6714-13":"9.868824801","ms6714-14":"9.832611003","ms6714-15":"10.27124803","ms6714-16":"10.94967756","ms6714-17":"13.50903187","ms6714-18":"12.15437669","ms6714-19":"14.29713399","ms6714-20":"11.64659","ms6714-21":"12.6823176","ms6714-22":"13.90565465","ms6715-1":"0","ms6715-2":"8.269857769","ms6715-3":"7.960881493","ms6715-4":"7.701564253","ms6715-5":"9.142063637","ms6715-6":"8.893619397","ms6715-7":"10.50275226","ms6715-8":"9.673255907","ms6715-9":"10.00332625","ms6715-10":"10.57953137","ms6715-11":"11.31526456","ms6715-12":"0","ms6715-13":"9.643747489","ms6715-14":"10.28954656","ms6715-15":"9.851247574","ms6715-16":"11.1484682","ms6715-17":"10.8641617","ms6715-18":"12.77828831","ms6715-19":"11.83846505","ms6715-20":"11.73014397","ms6715-21":"11.45932056","ms6715-22":"12.22807729","ms6716-1":"0","ms6716-2":"17.91185341","ms6716-3":"16.85384749","ms6716-4":"15.75862165","ms6716-5":"15.31990156","ms6716-6":"16.94738554","ms6716-7":"16.60397412","ms6716-8":"17.42241021","ms6716-9":"16.78292215","ms6716-10":"16.1585128","ms6716-11":"18.36870436","ms6716-12":"0","ms6716-13":"21.91527764","ms6716-14":"20.65307871","ms6716-15":"22.00816014","ms6716-16":"20.11323392","ms6716-17":"21.42547028","ms6716-18":"23.15410165","ms6716-19":"21.50314638","ms6716-20":"22.81439463","ms6716-21":"19.9778791","ms6716-22":"21.11845643","ms6717-1":"0","ms6717-2":"10.38184797","ms6717-3":"9.232902012","ms6717-4":"8.304360755","ms6717-5":"9.321299696","ms6717-6":"11.79518891","ms6717-7":"12.46959737","ms6717-8":"12.49994087","ms6717-9":"12.08936881","ms6717-10":"12.85298749","ms6717-11":"10.55434531","ms6717-12":"0","ms6717-13":"12.99632407","ms6717-14":"11.85143384","ms6717-15":"12.54871467","ms6717-16":"","ms6717-17":"17.31754895","ms6717-18":"17.11497684","ms6717-19":"15.59300987","ms6717-20":"16.0158713","ms6717-21":"16.67567138","ms6717-22":"14.35993762","ms6718-1":"0","ms6718-2":"11.37050415","ms6718-3":"10.55339658","ms6718-4":"12.75171376","ms6718-5":"10.35940583","ms6718-6":"13.0682553","ms6718-7":"12.06466158","ms6718-8":"12.99465322","ms6718-9":"12.99599625","ms6718-10":"11.83906367","ms6718-11":"11.23738275","ms6718-12":"0","ms6718-13":"11.501612","ms6718-14":"9.827469466","ms6718-15":"10.94253777","ms6718-16":"10.52570945","ms6718-17":"12.12073318","ms6718-18":"12.80991882","ms6718-19":"13.35871826","ms6718-20":"13.63930481","ms6718-21":"13.11946807","ms6718-22":"12.54769192"},{"Metabolite":"15N-Lysine","ms6436-12":"0","ms6436-13":"7.362374948","ms6436-14":"7.592793212","ms6436-15":"6.89623434","ms6436-16":"7.992661018","ms6436-17":"7.683198267","ms6436-18":"7.937965965","ms6436-19":"8.078362384","ms6436-20":"8.136317094","ms6436-21":"7.912928234","ms6436-22":"7.835071184","ms6437-12":"0","ms6437-13":"7.63473941","ms6437-14":"7.136280679","ms6437-15":"8.121458566","ms6437-16":"8.00362972","ms6437-17":"9.325491894","ms6437-18":"8.619465126","ms6437-19":"9.307610235","ms6437-20":"9.447260452","ms6437-21":"9.557171274","ms6437-22":"9.103978951","ms6438-12":"0","ms6438-13":"7.369027205","ms6438-14":"6.878183228","ms6438-15":"7.025942249","ms6438-16":"6.175856324","ms6438-17":"8.132781156","ms6438-18":"7.978622136","ms6438-19":"8.685113979","ms6438-20":"7.901630822","ms6438-21":"8.147110946","ms6438-22":"8.25404362","ms6439-12":"0","ms6439-13":"5.72595797","ms6439-14":"5.74508738","ms6439-15":"6.56833485","ms6439-16":"6.227725534","ms6439-17":"7.838193519","ms6439-18":"7.502596468","ms6439-19":"7.341887555","ms6439-20":"7.581063691","ms6439-21":"7.994690412","ms6439-22":"7.873503865","ms6436-1":"0","ms6436-2":"7.377554375","ms6436-3":"7.56331685","ms6436-4":"7.525262023","ms6436-5":"7.749096056","ms6436-6":"8.087884497","ms6436-7":"8.627785279","ms6436-8":"8.792068838","ms6436-9":"9.925093035","ms6436-10":"8.641197488","ms6436-11":"8.599294626","ms6437-1":"0","ms6437-2":"7.320631986","ms6437-3":"8.110503668","ms6437-4":"8.122123143","ms6437-5":"8.633882973","ms6437-6":"8.884625171","ms6437-7":"8.21146413","ms6437-8":"9.149831425","ms6437-9":"8.612784913","ms6437-10":"9.25719442","ms6437-11":"10.04100895","ms6438-1":"0","ms6438-2":"7.446349169","ms6438-3":"6.728108304","ms6438-4":"7.636097022","ms6438-5":"7.001705654","ms6438-6":"7.342170501","ms6438-7":"8.13438194","ms6438-8":"8.74774809","ms6438-9":"7.642190749","ms6438-10":"9.482560874","ms6438-11":"8.290938389","ms6439-1":"0","ms6439-2":"6.738561073","ms6439-3":"6.525564008","ms6439-4":"6.371279559","ms6439-5":"7.565881617","ms6439-6":"7.306598101","ms6439-7":"7.741176419","ms6439-8":"7.924634429","ms6439-9":"9.299643982","ms6439-10":"8.11447592","ms6439-11":"7.992674688","ms6440-12":"0","ms6440-13":"6.657722911","ms6440-14":"4.568780747","ms6440-15":"5.95508191","ms6440-16":"6.3417871","ms6440-17":"7.095972472","ms6440-18":"6.743704054","ms6440-19":"7.542313714","ms6440-20":"8.176528904","ms6440-21":"7.01131565","ms6440-22":"7.312646858","ms6441-12":"0","ms6441-13":"4.371524496","ms6441-14":"5.422867818","ms6441-15":"5.013026379","ms6441-16":"4.861625965","ms6441-17":"6.061537053","ms6441-18":"6.007554735","ms6441-19":"6.367180598","ms6441-20":"5.86241897","ms6441-21":"5.895116406","ms6441-22":"5.633323348","ms6442-12":"0","ms6442-13":"6.482216011","ms6442-14":"6.115414276","ms6442-15":"6.384763345","ms6442-16":"6.112055589","ms6442-17":"6.55094369","ms6442-18":"7.577479465","ms6442-19":"8.823230493","ms6442-20":"7.817699155","ms6442-21":"8.059480465","ms6442-22":"8.116718961","ms6443-12":"0","ms6443-13":"6.623563677","ms6443-14":"6.774902076","ms6443-15":"6.046429789","ms6443-16":"6.084182455","ms6443-17":"7.319924294","ms6443-18":"7.143344364","ms6443-19":"7.863237227","ms6443-20":"7.757819506","ms6443-21":"5.862508569","ms6443-22":"5.050685314","ms6440-1":"0","ms6440-2":"5.190149779","ms6440-3":"7.313995465","ms6440-4":"6.429875208","ms6440-5":"6.138963239","ms6440-6":"8.021404283","ms6440-7":"8.197078789","ms6440-8":"8.696746991","ms6440-9":"8.109530373","ms6440-10":"8.447934589","ms6440-11":"7.226596563","ms6441-1":"0","ms6441-2":"7.673184668","ms6441-3":"8.136942604","ms6441-4":"8.177642455","ms6441-5":"8.419011631","ms6441-6":"7.180441192","ms6441-7":"8.231485042","ms6441-8":"9.574841558","ms6441-9":"7.937078987","ms6441-10":"8.333482148","ms6441-11":"9.088528714","ms6442-1":"0","ms6442-2":"6.825831284","ms6442-3":"6.855608005","ms6442-4":"9.306214544","ms6442-5":"477.2303044","ms6442-6":"8.94638512","ms6442-7":"10.24686894","ms6442-8":"9.390525792","ms6442-9":"8.727828124","ms6442-10":"9.178078093","ms6442-11":"9.684290773","ms6443-1":"0","ms6443-2":"7.543179981","ms6443-3":"6.917224404","ms6443-4":"6.584463479","ms6443-5":"6.345369142","ms6443-6":"8.321570954","ms6443-7":"8.949000224","ms6443-8":"9.143433756","ms6443-9":"8.240086211","ms6443-10":"7.785714674","ms6443-11":"8.87354094","ms6712-1":"0","ms6712-2":"5.731664049","ms6712-3":"6.727354299","ms6712-4":"6.624356173","ms6712-5":"5.933729262","ms6712-6":"6.287640178","ms6712-7":"7.835197649","ms6712-8":"7.296592273","ms6712-9":"7.851026924","ms6712-10":"8.248676289","ms6712-11":"8.021760544","ms6712-12":"0","ms6712-13":"0.624167702","ms6712-14":"5.201267524","ms6712-15":"3.884580023","ms6712-16":"5.552752972","ms6712-17":"5.463535115","ms6712-18":"4.300809186","ms6712-19":"4.350014211","ms6712-20":"5.796943663","ms6712-21":"5.922286468","ms6712-22":"-6.351436654","ms6713-1":"0","ms6713-2":"7.243051069","ms6713-3":"7.640244825","ms6713-4":"6.263870427","ms6713-5":"7.682123693","ms6713-6":"7.345353356","ms6713-7":"8.63467635","ms6713-8":"7.664394665","ms6713-9":"7.540815362","ms6713-10":"8.183971802","ms6713-11":"7.567231036","ms6713-12":"0","ms6713-13":"6.743516672","ms6713-14":"7.941262295","ms6713-15":"7.563559928","ms6713-16":"8.089799219","ms6713-17":"7.899023585","ms6713-18":"8.307012739","ms6713-19":"8.591015379","ms6713-20":"9.024563468","ms6713-21":"8.789796812","ms6713-22":"8.831657749","ms6714-1":"0","ms6714-2":"5.848254925","ms6714-3":"6.840675649","ms6714-4":"6.556959755","ms6714-5":"6.526657552","ms6714-6":"6.931712775","ms6714-7":"6.674619737","ms6714-8":"8.097586256","ms6714-9":"7.383318912","ms6714-10":"8.498021654","ms6714-11":"8.221773498","ms6714-12":"0","ms6714-13":"7.506220009","ms6714-14":"5.749040349","ms6714-15":"6.137910943","ms6714-16":"7.04883267","ms6714-17":"6.911209643","ms6714-18":"7.701476056","ms6714-19":"8.628377818","ms6714-20":"8.01269234","ms6714-21":"7.801956637","ms6714-22":"7.350053888","ms6715-1":"0","ms6715-2":"6.253804514","ms6715-3":"5.928585495","ms6715-4":"5.531512557","ms6715-5":"6.3874971","ms6715-6":"7.776946743","ms6715-7":"7.542968169","ms6715-8":"7.543665309","ms6715-9":"6.532994181","ms6715-10":"6.973544749","ms6715-11":"7.039029431","ms6715-12":"0","ms6715-13":"6.219512407","ms6715-14":"6.12530219","ms6715-15":"6.245166833","ms6715-16":"7.078289308","ms6715-17":"7.312043313","ms6715-18":"6.744052248","ms6715-19":"7.890256592","ms6715-20":"8.038511437","ms6715-21":"7.952859962","ms6715-22":"7.04965785","ms6716-1":"0","ms6716-2":"7.324471455","ms6716-3":"7.557302395","ms6716-4":"8.479085714","ms6716-5":"8.356431556","ms6716-6":"8.028333679","ms6716-7":"8.194083275","ms6716-8":"9.188144842","ms6716-9":"8.272782478","ms6716-10":"9.240812303","ms6716-11":"9.229507542","ms6716-12":"0","ms6716-13":"7.527333938","ms6716-14":"8.103767447","ms6716-15":"8.534231663","ms6716-16":"8.373318251","ms6716-17":"8.211297217","ms6716-18":"8.67014962","ms6716-19":"9.748695812","ms6716-20":"8.87935001","ms6716-21":"9.274813389","ms6716-22":"9.096252623","ms6717-1":"0","ms6717-2":"6.899590169","ms6717-3":"8.183823569","ms6717-4":"8.525116915","ms6717-5":"8.075934763","ms6717-6":"7.354932971","ms6717-7":"8.053042353","ms6717-8":"7.798625987","ms6717-9":"8.276567854","ms6717-10":"8.318398584","ms6717-11":"7.924532766","ms6717-12":"0","ms6717-13":"6.807780466","ms6717-14":"7.112156451","ms6717-15":"7.085430489","ms6717-16":"","ms6717-17":"8.490878523","ms6717-18":"8.622697138","ms6717-19":"8.603222408","ms6717-20":"8.489884401","ms6717-21":"7.876505914","ms6717-22":"7.732054991","ms6718-1":"0","ms6718-2":"6.418580225","ms6718-3":"6.007648684","ms6718-4":"6.045456808","ms6718-5":"6.391711151","ms6718-6":"7.472082236","ms6718-7":"7.491513466","ms6718-8":"6.820021795","ms6718-9":"7.14608026","ms6718-10":"6.342498491","ms6718-11":"7.542698817","ms6718-12":"0","ms6718-13":"6.732327034","ms6718-14":"6.459310344","ms6718-15":"6.44588974","ms6718-16":"6.321202492","ms6718-17":"7.186737967","ms6718-18":"8.376912297","ms6718-19":"7.820687855","ms6718-20":"8.248757571","ms6718-21":"7.380657515","ms6718-22":"7.73960769"}],
+
+"Metabolites":[{"metabolite_name":"15N-aminoadipic"},{"metabolite_name":"13C-aminoadipic"},{"metabolite_name":"15N-Lysine"}]
+}
+
+}
+

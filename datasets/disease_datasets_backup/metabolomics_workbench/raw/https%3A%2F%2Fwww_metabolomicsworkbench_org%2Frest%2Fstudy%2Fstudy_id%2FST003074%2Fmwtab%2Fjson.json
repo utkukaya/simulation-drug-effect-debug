@@ -1,0 +1,36 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003074","ANALYSIS_ID":"AN005032","VERSION":"1","CREATED_ON":"February 9, 2024, 9:46 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Optimized Mass Spectrometry Detection of Thyroid Hormones and Polar Metabolites in Rodent Cerebrospinal Fluid","PROJECT_SUMMARY":"Thyroid hormones (TH) are required for brain development and function. Cerebrospinal fluid (CSF), which bathes the brain and spinal cord, contains TH as free hormone, or as bound to transthyretin (TTR). Tight TH level regulation in the central nervous system is essential for de-velopmental gene expression that governs neurogenesis, myelination, and synaptogenesis. This integrated function of TH highlights the importance of developing precise and reliable methods for assessing TH levels in CSF. We report an optimized liquid chromatography-mass spectrome-try (LC-MS) based method to measure TH in rodent CSF and serum, applicable to both fresh and frozen samples. Using this new method, we find distinct differences in CSF TH in pregnant dams vs. non-pregnant adults and in embryonic vs. adult CSF. Further, targeted LC-MS metabolic pro-filing uncovers distinct central carbon metabolism in the CSF of these populations. TH detection and metabolite profiling of related metabolic pathways open new avenues of rigorous research into CSF TH and will inform future studies on metabolic alterations in CSF during normal de-velopment.","INSTITUTE":"Boston Childrens Hospital","DEPARTMENT":"Pathology","LABORATORY":"Kanarek Lab","LAST_NAME":"Petrova","FIRST_NAME":"Boryana","ADDRESS":"300 Longwood Av","EMAIL":"boryana.petrova@childrens.harvard.edu","PHONE":"617"},
+
+"STUDY":{"STUDY_TITLE":"Spectral information for 3,5,3’-L-triiodothyronine (T3) and 3,5,3’5’-L-tetraiodothyronine (T4) from synthetic standards","STUDY_SUMMARY":"We utilized synthetic standards for 3,5,3’-L-triiodothyronine (T3) and 3,5,3’5’-L-tetraiodothyronine (T4) to obtain high-quality MS2-level information that would aid compound identification from biological matrixes","INSTITUTE":"Boston Childrens Hospital","DEPARTMENT":"Patholody","LABORATORY":"Kanarek Lab","LAST_NAME":"Petrova","FIRST_NAME":"Boryana","ADDRESS":"300 Longwood Av","EMAIL":"boryana.petrova@childrens.harvard.edu","PHONE":"6173557433"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Synthetic sample"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"T3_6",
+"Factors":{"Standard":"2nM 3,5,3’-L-triiodothyronine"},
+"Additional sample data":{"HCD (NCE units)":"20, 40, 60, 80","RAW_FILE_NAME":"20220728_QEF2_C18_T3T4Dilutions_T3_6_PRM_pos"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"T4_6",
+"Factors":{"Standard":"2nM 3,5,3’5’-L-tetraiodothyronine"},
+"Additional sample data":{"HCD (NCE units)":"20, 40, 60, 80","RAW_FILE_NAME":"20220728_QEF2_C18_T3T4Dilutions_T4_6_PRM_pos"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"The presented study is on chemical standards","SAMPLE_TYPE":"synthetic"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"no treatments were performed"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"standards were solubilized in 50/50 methanol/water with 10uM ammonium hydroxide"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Thermo Vanquish","COLUMN_NAME":"Merck Supelco Ascentis Express C18 (150 x 2.1mm,2.7um)","SOLVENT_A":"100% water; 0.1% formic acid","SOLVENT_B":"100% acetonitrile; 0.1% formic acid","FLOW_GRADIENT":"0–5 min: gradient was held at 5% B; 2–12.1 min: linear gradient of 5% to 95% B; 12.1–17.0 min: 95% B; 17.1–21.0 min: gradient was returned to 5% B","FLOW_RATE":"0.25 ml/min","COLUMN_TEMPERATURE":"30","METHODS_FILENAME":"C18_LC_Conditions.pdf"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"MS data acquisition was performed using a Q Exactive Orbitrap benchtop orbitrap mass spectrometer equipped with an Ion Max source and a HESI II probe (Thermo Fisher Scientific, San Jose, CA, USA)in positive ionization mode and a PRM acquisition with the resolution set at 17,500, the AGC target at 2 × 10^5, and the maximum injection time (Max IT) at 40 msec. Collision energies were set at 20,40,60 and 80 NCE. Inclusion list was 651.7973 m/z for T3 and 777.6940 m/z for T4. HESI conditions were as follows: sheath gas flow rate: 40 units; Aug gas flow rate: 10 units; sweet gas flow rate: 0; spray voltage: 3.5 kV (pos), 2.8 kV (neg); capillary temperature: 380 °C; S-lens RF: 60; Aux gas heater temperature: 420 °C. MS spectra were consolidated using the mzVault software, automatically thresholded for noise and recalibrated for mass error.","MS_RESULTS_FILE":"ST003074_AN005032_Results.txt UNITS:NA Has m/z:No Has RT:No RT units:No RT data"}
+
+}
+

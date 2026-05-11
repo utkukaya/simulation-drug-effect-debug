@@ -1,0 +1,1661 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000578","ANALYSIS_ID":"AN000889","VERSION":"1","CREATED_ON":"April 5, 2017, 12:51 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"The Malaria Host-Pathogen Interaction Center (MaHPIC)","PROJECT_TYPE":"Systems Biology","PROJECT_SUMMARY":"The Malaria Host-Pathogen Interaction Center (MaHPIC) is a transdisciplinary malaria systems biology research program supported by an NIH/NIAID contract (# HHSN272201200031C; see http://www.systemsbiology.emory.edu). The MaHPIC generates many data types (e.g., clinical, parasitological, metabolomics, functional genomics, lipidomics, proteomics, immune response) and mathematical models, to iteratively test and develop hypotheses related to the complex host-parasite dynamics in the course of malaria in non-human primates, and metabolomics data via collaborations with investigators conducting clinical studies in malaria endemic countries, with the overarching goal of better understanding human disease, pathogenesis, and immunity. Curation and maintenance of all data and metadata are the responsibility of the MaHPIC.","INSTITUTE":"Emory University","DEPARTMENT":"School of Medicine, Vaccine Center at Yerkes","LAST_NAME":"Galinski","FIRST_NAME":"Mary","ADDRESS":"Emory University, 954 Gatewood Rd, Room 208, Atlanta, GA 30329","EMAIL":"mgalins@emory.edu","PHONE":"None","FUNDING_SOURCE":"NIAID Contract: # HHSN272201200031C"},
+
+"STUDY":{"STUDY_TITLE":"Experiment HuA: Metabolomics of plasma samples from humans infected with Plasmodium vivax strain.","STUDY_TYPE":"Longitudinal study and treatment of multiple individuals with Chloroquine","STUDY_SUMMARY":"Patients with vivax malaria were enrolled in this study from June 2011 to December 2012 at the Fundacão de Medicina Tropical Doutor Heitor Vieira Dourado (FMT-HVD), an infectious disease referral center located in Manaus, Western Brazilian Amazon. This study, which required a 42-day follow-up period, was approved by the FMT-HVD Institutional Review Board and the Brazilian National Ethics Committee (CONEP) (IRB approval #: CAAE: 12516713.8.0000.0005). All protocols and documentation were reviewed and sample shipments approved by the Emory IRB. Male and female patients were eligible for inclusion if aged 6 months to 60 years, bodyweight ?5 kg, presenting a blood parasite density from 250 to 100,000 parasites/microliter and axillary temperature ?37.5°C or history of fever in the last 48 hours. Exclusion criteria were: use of antimalarials in the previous 30 days, refusal to be followed up for 42 days and any clinical complication. Patients received supervised treatment with 25 mg/kg of chloroquine (CQ) phosphate over a 3-day period (10 mg/kg on day 0 and 7.5 mg/kg on days 1 and 2). Primaquine (0.5 mg/kg per day for 7 days) was prescribed at the end of the 42-day follow-up period. Patients who vomited the first dose within 30 minutes after drug ingestion were re-treated with the same dose. Patients were evaluated on days 0, 1, 2, 3, 7, 14, 28 and 42 and, if they felt ill, at any time during the study period. Blood smear readings, complete blood counts, and diagnostic polymerase chain reaction (PCR) amplifications were performed at all time points. Three aliquots of 100 µL of whole blood from the day of a recurrence were spotted onto filter paper for later analysis by high performance liquid chromatography (HPLC) to estimate the levels of CQ and desethylchloroquine (DCQ) as previously described. In this study, CQ-resistance with parasitological failure was defined as parasite recurrence in the presence of plasma concentrations of CQ and DSQ higher than 100 ng/mL and microsatellite analysis revealing the presence of the same clonal nature at diagnosis and recurrence. The CQ-sensitive control group consisted of patients with no parasitemia recurring during follow-up period. A group of 20 healthy individuals from Brazil was used as non-malarial control group. Within the MaHPIC, this project is known as ‘Experiment HuA’. This dataset was produced by Dean Jones at Emory University.","INSTITUTE":"Emory University","DEPARTMENT":"School of Medicine, Vaccine Center at Yerkes","LAST_NAME":"Galinksi","FIRST_NAME":"Mary","ADDRESS":"Emory University, Yerkes National Primate Research Center, 954 Gatewood Rd, Room 003, Atlanta, GA 30329","EMAIL":"mahpic@emory.edu","PHONE":"None","NUM_GROUPS":"273","TOTAL_SUBJECTS":"220"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","SUBJECT_COMMENTS":"220 subjects"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"92187",
+"Sample ID":"2008235",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"<10","Gender":"Male","wbc(cells/uL)":"12200","hgb(g/dL)":"11.7","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92187",
+"Sample ID":"2007260",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"<10","Gender":"Male","wbc(cells/uL)":"7600","hgb(g/dL)":"10.7","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92196",
+"Sample ID":"2007278",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"46","Gender":"Female","wbc(cells/uL)":"6200","hgb(g/dL)":"11.4","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92261",
+"Sample ID":"2008603",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"39","Gender":"Male","wbc(cells/uL)":"7500","hgb(g/dL)":"14","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92262",
+"Sample ID":"2008614",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"35","Gender":"Male","wbc(cells/uL)":"5800","hgb(g/dL)":"14.5","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92262",
+"Sample ID":"2008613",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"35","Gender":"Male","wbc(cells/uL)":"5600","hgb(g/dL)":"14.7","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92263",
+"Sample ID":"2008618",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"<10","Gender":"Male","wbc(cells/uL)":"6600","hgb(g/dL)":"11.3","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92264",
+"Sample ID":"2008621",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"36","Gender":"Male","wbc(cells/uL)":"6230","hgb(g/dL)":"15.47","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92265",
+"Sample ID":"2008622",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"21","Gender":"Male","wbc(cells/uL)":"4070","hgb(g/dL)":"13.42","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92266",
+"Sample ID":"2008623",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"59","Gender":"Female","wbc(cells/uL)":"6800","hgb(g/dL)":"11.8","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92267",
+"Sample ID":"2008624",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"10","Gender":"Female","wbc(cells/uL)":"5100","hgb(g/dL)":"11.4","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92268",
+"Sample ID":"2008625",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"46","Gender":"Male","wbc(cells/uL)":"5100","hgb(g/dL)":"12.9","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92268",
+"Sample ID":"2008626",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"46","Gender":"Male","wbc(cells/uL)":"8000","hgb(g/dL)":"12","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92269",
+"Sample ID":"2008627",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"38","Gender":"Female","wbc(cells/uL)":"9100","hgb(g/dL)":"14.3","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92270",
+"Sample ID":"2008628",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"43","Gender":"Female","wbc(cells/uL)":"7600","hgb(g/dL)":"14.5","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92271",
+"Sample ID":"2008629",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"21","Gender":"Female","wbc(cells/uL)":"5800","hgb(g/dL)":"13.9","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92271",
+"Sample ID":"2008630",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"21","Gender":"Female","wbc(cells/uL)":"8300","hgb(g/dL)":"12.1","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92275",
+"Sample ID":"2008631",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"28","Gender":"Male","wbc(cells/uL)":"7000","hgb(g/dL)":"13.1","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92278",
+"Sample ID":"2008651",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"35","Gender":"Female","wbc(cells/uL)":"6000","hgb(g/dL)":"12.6","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92280",
+"Sample ID":"2008652",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"22","Gender":"Female","wbc(cells/uL)":"6200","hgb(g/dL)":"12.4","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92280",
+"Sample ID":"2008653",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"22","Gender":"Female","wbc(cells/uL)":"6000","hgb(g/dL)":"12.3","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92281",
+"Sample ID":"2008654",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"64","Gender":"Male","wbc(cells/uL)":"8400","hgb(g/dL)":"14.8","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92282",
+"Sample ID":"2008660",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"38","Gender":"Male","wbc(cells/uL)":"2600","hgb(g/dL)":"13.7","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92284",
+"Sample ID":"2008674",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"41","Gender":"Female","wbc(cells/uL)":"4700","hgb(g/dL)":"13.6","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92284",
+"Sample ID":"2008675",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"41","Gender":"Female","wbc(cells/uL)":"9400","hgb(g/dL)":"13.1","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92285",
+"Sample ID":"2008676",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"50","Gender":"Male","wbc(cells/uL)":"2400","hgb(g/dL)":"14.6","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92285",
+"Sample ID":"2008677",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"11","Gender":"Female","wbc(cells/uL)":"4700","hgb(g/dL)":"14.7","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92286",
+"Sample ID":"2008678",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"15","Gender":"Male","wbc(cells/uL)":"1900","hgb(g/dL)":"13.6","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92287",
+"Sample ID":"2008679",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"15","Gender":"Male","wbc(cells/uL)":"4700","hgb(g/dL)":"12.5","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92288",
+"Sample ID":"2008680",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"36","Gender":"Male","wbc(cells/uL)":"6800","hgb(g/dL)":"14.6","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92290",
+"Sample ID":"2008700",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"48","Gender":"Male","wbc(cells/uL)":"7740","hgb(g/dL)":"14.67","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92290",
+"Sample ID":"2008699",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"45","Gender":"Male","wbc(cells/uL)":"4900","hgb(g/dL)":"14.9","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92291",
+"Sample ID":"2008702",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"48","Gender":"Male","wbc(cells/uL)":"4400","hgb(g/dL)":"14.5","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92293",
+"Sample ID":"2008709",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"33","Gender":"Male","wbc(cells/uL)":"5700","hgb(g/dL)":"16.5","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92294",
+"Sample ID":"2008710",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"22","Gender":"Male","wbc(cells/uL)":"2500","hgb(g/dL)":"15.7","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92296",
+"Sample ID":"2008712",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"54","Gender":"Male","wbc(cells/uL)":"4600","hgb(g/dL)":"14","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92296",
+"Sample ID":"2008715",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"54","Gender":"Male","wbc(cells/uL)":"6700","hgb(g/dL)":"15.1","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92297",
+"Sample ID":"2008721",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"12","Gender":"Male","wbc(cells/uL)":"4600","hgb(g/dL)":"12.1","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92298",
+"Sample ID":"2008722",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"23","Gender":"Male","wbc(cells/uL)":"6400","hgb(g/dL)":"13.8","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92299",
+"Sample ID":"2008791",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"42","Gender":"Male","wbc(cells/uL)":"7800","hgb(g/dL)":"13.5","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92299",
+"Sample ID":"2008727",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"42","Gender":"Male","wbc(cells/uL)":"7000","hgb(g/dL)":"14.2","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92300",
+"Sample ID":"2009109",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"32","Gender":"Male","wbc(cells/uL)":"2300","hgb(g/dL)":"9.9","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92301",
+"Sample ID":"2009110",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"41","Gender":"Male","wbc(cells/uL)":"6700","hgb(g/dL)":"14","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92302",
+"Sample ID":"2009204",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"13","Gender":"Male","wbc(cells/uL)":"4700","hgb(g/dL)":"12","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92302",
+"Sample ID":"2009203",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"13","Gender":"Male","wbc(cells/uL)":"4530","hgb(g/dL)":"12.42","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92303",
+"Sample ID":"2009212",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"42","Gender":"Male","wbc(cells/uL)":"6400","hgb(g/dL)":"13.9","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92305",
+"Sample ID":"2009225",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"59","Gender":"Male","wbc(cells/uL)":"6700","hgb(g/dL)":"14.8","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92306",
+"Sample ID":"2009227",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"16","Gender":"Male","wbc(cells/uL)":"8300","hgb(g/dL)":"12.9","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92306",
+"Sample ID":"2009226",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"16","Gender":"Male","wbc(cells/uL)":"2600","hgb(g/dL)":"13.5","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92307",
+"Sample ID":"2009228",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"63","Gender":"Male","wbc(cells/uL)":"7400","hgb(g/dL)":"13.8","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92309",
+"Sample ID":"2009233",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"22","Gender":"Male","wbc(cells/uL)":"4600","hgb(g/dL)":"12.7","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92310",
+"Sample ID":"2009249",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"43","Gender":"Male","wbc(cells/uL)":"4700","hgb(g/dL)":"12.2","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92310",
+"Sample ID":"2009250",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"43","Gender":"Male","wbc(cells/uL)":"6200","hgb(g/dL)":"14","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92311",
+"Sample ID":"2009253",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"32","Gender":"Male","wbc(cells/uL)":"7480","hgb(g/dL)":"13.89","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92312",
+"Sample ID":"2009254",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"27","Gender":"Male","wbc(cells/uL)":"6400","hgb(g/dL)":"13.9","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92313",
+"Sample ID":"2009256",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"25","Gender":"Male","wbc(cells/uL)":"7200","hgb(g/dL)":"15.6","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92313",
+"Sample ID":"2009255",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"25","Gender":"Male","wbc(cells/uL)":"7480","hgb(g/dL)":"15.13","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92314",
+"Sample ID":"2009261",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"62","Gender":"Male","wbc(cells/uL)":"7800","hgb(g/dL)":"14.5","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92315",
+"Sample ID":"2009262",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"<10","Gender":"Male","wbc(cells/uL)":"9400","hgb(g/dL)":"10.2","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92316",
+"Sample ID":"2009264",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"37","Gender":"Male","wbc(cells/uL)":"5000","hgb(g/dL)":"14.4","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92316",
+"Sample ID":"2009263",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"37","Gender":"Male","wbc(cells/uL)":"4900","hgb(g/dL)":"14","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92317",
+"Sample ID":"2009265",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"57","Gender":"Male","wbc(cells/uL)":"43220","hgb(g/dL)":"12.78","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92318",
+"Sample ID":"2009266",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Susceptible"},
+"Additional sample data":{"Age":"25","Gender":"Female","wbc(cells/uL)":"5400","hgb(g/dL)":"11.5","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92319",
+"Sample ID":"2009267",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"N/A","Chloroquine Resistance":"Resistant"},
+"Additional sample data":{"Age":"10","Gender":"Male","wbc(cells/uL)":"4900","hgb(g/dL)":"9.4","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92430",
+"Sample ID":"2015542",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"75.1","Gender":"Male","wbc(cells/uL)":"6500","hgb(g/dL)":"10.7","rbc(cells/uL)":"3740000"}
+},
+{
+"Subject ID":"92431",
+"Sample ID":"2015543",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"59.8","Gender":"Male","wbc(cells/uL)":"13700","hgb(g/dL)":"16.9","rbc(cells/uL)":"4920000"}
+},
+{
+"Subject ID":"92432",
+"Sample ID":"2015544",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"22.4","Gender":"Female","wbc(cells/uL)":"6900","hgb(g/dL)":"10","rbc(cells/uL)":"3510000"}
+},
+{
+"Subject ID":"92433",
+"Sample ID":"2015545",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"15.9","Gender":"Female","wbc(cells/uL)":"8500","hgb(g/dL)":"10","rbc(cells/uL)":"3930000"}
+},
+{
+"Subject ID":"92434",
+"Sample ID":"2015546",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"37.2","Gender":"Female","wbc(cells/uL)":"3600","hgb(g/dL)":"8.9","rbc(cells/uL)":"3960000"}
+},
+{
+"Subject ID":"92435",
+"Sample ID":"2015547",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"19.8","Gender":"Male","wbc(cells/uL)":"4700","hgb(g/dL)":"13.5","rbc(cells/uL)":"4340000"}
+},
+{
+"Subject ID":"92436",
+"Sample ID":"2015548",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"45.6","Gender":"Male","wbc(cells/uL)":"7600","hgb(g/dL)":"6.5","rbc(cells/uL)":"2120000"}
+},
+{
+"Subject ID":"92437",
+"Sample ID":"2015549",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"33.2","Gender":"Female","wbc(cells/uL)":"5900","hgb(g/dL)":"9","rbc(cells/uL)":"3300000"}
+},
+{
+"Subject ID":"92438",
+"Sample ID":"2015550",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"13.3","Gender":"Male","wbc(cells/uL)":"2600","hgb(g/dL)":"9.8","rbc(cells/uL)":"3740000"}
+},
+{
+"Subject ID":"92439",
+"Sample ID":"2015551",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"30.3","Gender":"Male","wbc(cells/uL)":"5800","hgb(g/dL)":"8.6","rbc(cells/uL)":"2910000"}
+},
+{
+"Subject ID":"92440",
+"Sample ID":"2015552",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"53","Gender":"Male","wbc(cells/uL)":"4900","hgb(g/dL)":"13","rbc(cells/uL)":"4200000"}
+},
+{
+"Subject ID":"92441",
+"Sample ID":"2015553",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"50.3","Gender":"Female","wbc(cells/uL)":"3300","hgb(g/dL)":"10.7","rbc(cells/uL)":"4190000"}
+},
+{
+"Subject ID":"92442",
+"Sample ID":"2015554",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"<10","Gender":"Male","wbc(cells/uL)":"3600","hgb(g/dL)":"7.9","rbc(cells/uL)":"2750000"}
+},
+{
+"Subject ID":"92443",
+"Sample ID":"2015639",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"40.7","Gender":"Female","wbc(cells/uL)":"5100","hgb(g/dL)":"7","rbc(cells/uL)":"2490000"}
+},
+{
+"Subject ID":"92444",
+"Sample ID":"2015640",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"66","Gender":"Female","wbc(cells/uL)":"2900","hgb(g/dL)":"13","rbc(cells/uL)":"4890000"}
+},
+{
+"Subject ID":"92445",
+"Sample ID":"2015641",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"32.3","Gender":"Female","wbc(cells/uL)":"6100","hgb(g/dL)":"9","rbc(cells/uL)":"3060000"}
+},
+{
+"Subject ID":"92446",
+"Sample ID":"2016027",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"23.4","Gender":"Male","wbc(cells/uL)":"3200","hgb(g/dL)":"15.1","rbc(cells/uL)":"5420000"}
+},
+{
+"Subject ID":"92447",
+"Sample ID":"2015643",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"22.7","Gender":"Female","wbc(cells/uL)":"6900","hgb(g/dL)":"8.9","rbc(cells/uL)":"3120000"}
+},
+{
+"Subject ID":"92448",
+"Sample ID":"2015644",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"<10","Gender":"Male","wbc(cells/uL)":"6","hgb(g/dL)":"8","rbc(cells/uL)":"3220000"}
+},
+{
+"Subject ID":"92449",
+"Sample ID":"2015645",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"35.2","Gender":"Male","wbc(cells/uL)":"1800","hgb(g/dL)":"14","rbc(cells/uL)":"4370000"}
+},
+{
+"Subject ID":"92450",
+"Sample ID":"2015646",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"23.4","Gender":"Female","wbc(cells/uL)":"4500","hgb(g/dL)":"13.6","rbc(cells/uL)":"4660000"}
+},
+{
+"Subject ID":"92451",
+"Sample ID":"2015647",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"22.6","Gender":"Female","wbc(cells/uL)":"6600","hgb(g/dL)":"10.5","rbc(cells/uL)":"3900000"}
+},
+{
+"Subject ID":"92452",
+"Sample ID":"2015648",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"31.3","Gender":"Male","wbc(cells/uL)":"5700","hgb(g/dL)":"13.5","rbc(cells/uL)":"4670000"}
+},
+{
+"Subject ID":"92453",
+"Sample ID":"2015649",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"34.3","Gender":"Male","wbc(cells/uL)":"4200","hgb(g/dL)":"15.6","rbc(cells/uL)":"5000000"}
+},
+{
+"Subject ID":"92454",
+"Sample ID":"2015650",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"26.1","Gender":"Male","wbc(cells/uL)":"6100","hgb(g/dL)":"13.9","rbc(cells/uL)":"4850000"}
+},
+{
+"Subject ID":"92455",
+"Sample ID":"2015651",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"<10","Gender":"Male","wbc(cells/uL)":"5000","hgb(g/dL)":"5.2","rbc(cells/uL)":"1900000"}
+},
+{
+"Subject ID":"92456",
+"Sample ID":"2015652",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"26.3","Gender":"Male","wbc(cells/uL)":"10700","hgb(g/dL)":"10.6","rbc(cells/uL)":"2330000"}
+},
+{
+"Subject ID":"92457",
+"Sample ID":"2015653",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"34","Gender":"Male","wbc(cells/uL)":"6000","hgb(g/dL)":"15.8","rbc(cells/uL)":"5520000"}
+},
+{
+"Subject ID":"92458",
+"Sample ID":"2015654",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"<10","Gender":"Female","wbc(cells/uL)":"2400","hgb(g/dL)":"10.2","rbc(cells/uL)":"3700000"}
+},
+{
+"Subject ID":"92459",
+"Sample ID":"2015655",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"50.4","Gender":"Male","wbc(cells/uL)":"5800","hgb(g/dL)":"10.1","rbc(cells/uL)":"3610000"}
+},
+{
+"Subject ID":"92460",
+"Sample ID":"2015656",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"47.3","Gender":"Male","wbc(cells/uL)":"4500","hgb(g/dL)":"10.7","rbc(cells/uL)":"3920000"}
+},
+{
+"Subject ID":"92461",
+"Sample ID":"2015657",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"28.5","Gender":"Male","wbc(cells/uL)":"2500","hgb(g/dL)":"15.6","rbc(cells/uL)":"5400000"}
+},
+{
+"Subject ID":"92462",
+"Sample ID":"2015658",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"19.7","Gender":"Female","wbc(cells/uL)":"19400","hgb(g/dL)":"7.9","rbc(cells/uL)":"2630000"}
+},
+{
+"Subject ID":"92463",
+"Sample ID":"2015659",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"48.8","Gender":"Female","wbc(cells/uL)":"5600","hgb(g/dL)":"9.8","rbc(cells/uL)":"3480000"}
+},
+{
+"Subject ID":"92464",
+"Sample ID":"2015660",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"<10","Gender":"Female","wbc(cells/uL)":"2100","hgb(g/dL)":"6.8","rbc(cells/uL)":"2690000"}
+},
+{
+"Subject ID":"92465",
+"Sample ID":"2015661",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"45.9","Gender":"Male","wbc(cells/uL)":"4900","hgb(g/dL)":"12.9","rbc(cells/uL)":"4630000"}
+},
+{
+"Subject ID":"92466",
+"Sample ID":"2015662",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"39","Gender":"Female","wbc(cells/uL)":"8700","hgb(g/dL)":"10.5","rbc(cells/uL)":"4030000"}
+},
+{
+"Subject ID":"92467",
+"Sample ID":"2015663",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"31.6","Gender":"Male","wbc(cells/uL)":"6000","hgb(g/dL)":"13.1","rbc(cells/uL)":"4910000"}
+},
+{
+"Subject ID":"92468",
+"Sample ID":"2015664",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"48.4","Gender":"Male","wbc(cells/uL)":"7200","hgb(g/dL)":"14.8","rbc(cells/uL)":"5870000"}
+},
+{
+"Subject ID":"92469",
+"Sample ID":"2015665",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"23.1","Gender":"Male","wbc(cells/uL)":"4500","hgb(g/dL)":"13","rbc(cells/uL)":"4630000"}
+},
+{
+"Subject ID":"92470",
+"Sample ID":"2015666",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"47.6","Gender":"Male","wbc(cells/uL)":"3600","hgb(g/dL)":"14.9","rbc(cells/uL)":"5100000"}
+},
+{
+"Subject ID":"92471",
+"Sample ID":"2015667",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"31.6","Gender":"Female","wbc(cells/uL)":"5500","hgb(g/dL)":"13.1","rbc(cells/uL)":"5100000"}
+},
+{
+"Subject ID":"92472",
+"Sample ID":"2015668",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"33.3","Gender":"Male","wbc(cells/uL)":"4800","hgb(g/dL)":"14.1","rbc(cells/uL)":"5470000"}
+},
+{
+"Subject ID":"92473",
+"Sample ID":"2015669",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"25.3","Gender":"Male","wbc(cells/uL)":"3800","hgb(g/dL)":"14.9","rbc(cells/uL)":"5420000"}
+},
+{
+"Subject ID":"92474",
+"Sample ID":"2015670",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"28.8","Gender":"Male","wbc(cells/uL)":"6100","hgb(g/dL)":"13.4","rbc(cells/uL)":"4660000"}
+},
+{
+"Subject ID":"92475",
+"Sample ID":"2015671",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"35.8","Gender":"Male","wbc(cells/uL)":"4800","hgb(g/dL)":"13.1","rbc(cells/uL)":"4840000"}
+},
+{
+"Subject ID":"92476",
+"Sample ID":"2015672",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"21.8","Gender":"Male","wbc(cells/uL)":"7500","hgb(g/dL)":"14.8","rbc(cells/uL)":"5120000"}
+},
+{
+"Subject ID":"92477",
+"Sample ID":"2015673",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"47.9","Gender":"Female","wbc(cells/uL)":"5900","hgb(g/dL)":"10.6","rbc(cells/uL)":"4260000"}
+},
+{
+"Subject ID":"92478",
+"Sample ID":"2015674",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"36.2","Gender":"Male","wbc(cells/uL)":"5000","hgb(g/dL)":"13","rbc(cells/uL)":"4960000"}
+},
+{
+"Subject ID":"92479",
+"Sample ID":"2015675",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"41.7","Gender":"Male","wbc(cells/uL)":"6300","hgb(g/dL)":"14","rbc(cells/uL)":"5230000"}
+},
+{
+"Subject ID":"92480",
+"Sample ID":"2015784",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"25","Gender":"Male","wbc(cells/uL)":"4100","hgb(g/dL)":"12.9","rbc(cells/uL)":"4670000"}
+},
+{
+"Subject ID":"92481",
+"Sample ID":"2015785",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"68.4","Gender":"Male","wbc(cells/uL)":"6100","hgb(g/dL)":"10.9","rbc(cells/uL)":"3950000"}
+},
+{
+"Subject ID":"92482",
+"Sample ID":"2015786",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"46.3","Gender":"Male","wbc(cells/uL)":"8000","hgb(g/dL)":"14.9","rbc(cells/uL)":"5190000"}
+},
+{
+"Subject ID":"92483",
+"Sample ID":"2015787",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"27.1","Gender":"Male","wbc(cells/uL)":"4100","hgb(g/dL)":"9.4","rbc(cells/uL)":"3500000"}
+},
+{
+"Subject ID":"92484",
+"Sample ID":"2015788",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"30.6","Gender":"Male","wbc(cells/uL)":"7800","hgb(g/dL)":"15.3","rbc(cells/uL)":"5090000"}
+},
+{
+"Subject ID":"92485",
+"Sample ID":"2015789",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"47","Gender":"Male","wbc(cells/uL)":"7800","hgb(g/dL)":"15","rbc(cells/uL)":"5280000"}
+},
+{
+"Subject ID":"92486",
+"Sample ID":"2015790",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"23.4","Gender":"Male","wbc(cells/uL)":"6700","hgb(g/dL)":"13.4","rbc(cells/uL)":"4940000"}
+},
+{
+"Subject ID":"92491",
+"Sample ID":"2015791",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"22.9","Gender":"Male","wbc(cells/uL)":"5600","hgb(g/dL)":"13","rbc(cells/uL)":"4320000"}
+},
+{
+"Subject ID":"92492",
+"Sample ID":"2015792",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"37.5","Gender":"Male","wbc(cells/uL)":"7300","hgb(g/dL)":"14.7","rbc(cells/uL)":"5590000"}
+},
+{
+"Subject ID":"92493",
+"Sample ID":"2015793",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"26.6","Gender":"Male","wbc(cells/uL)":"3900","hgb(g/dL)":"15","rbc(cells/uL)":"5500000"}
+},
+{
+"Subject ID":"92494",
+"Sample ID":"2015794",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"38.8","Gender":"Female","wbc(cells/uL)":"3700","hgb(g/dL)":"14","rbc(cells/uL)":"4820000"}
+},
+{
+"Subject ID":"92495",
+"Sample ID":"2015795",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"40.8","Gender":"Male","wbc(cells/uL)":"6500","hgb(g/dL)":"14","rbc(cells/uL)":"5320000"}
+},
+{
+"Subject ID":"92496",
+"Sample ID":"2015796",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"28.8","Gender":"Male","wbc(cells/uL)":"6800","hgb(g/dL)":"13.9","rbc(cells/uL)":"5120000"}
+},
+{
+"Subject ID":"92497",
+"Sample ID":"2015797",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"42.9","Gender":"Male","wbc(cells/uL)":"5300","hgb(g/dL)":"13.1","rbc(cells/uL)":"4340000"}
+},
+{
+"Subject ID":"92498",
+"Sample ID":"2015798",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"37.5","Gender":"Male","wbc(cells/uL)":"4300","hgb(g/dL)":"15","rbc(cells/uL)":"5070000"}
+},
+{
+"Subject ID":"92499",
+"Sample ID":"2015799",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"32.6","Gender":"Female","wbc(cells/uL)":"6000","hgb(g/dL)":"14","rbc(cells/uL)":"5440000"}
+},
+{
+"Subject ID":"92500",
+"Sample ID":"2015800",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"62","Gender":"Male","wbc(cells/uL)":"5300","hgb(g/dL)":"15.7","rbc(cells/uL)":"5450000"}
+},
+{
+"Subject ID":"92501",
+"Sample ID":"2015801",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"29.5","Gender":"Male","wbc(cells/uL)":"5800","hgb(g/dL)":"14","rbc(cells/uL)":"5390000"}
+},
+{
+"Subject ID":"92502",
+"Sample ID":"2015802",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"36.5","Gender":"Male","wbc(cells/uL)":"3300","hgb(g/dL)":"15.5","rbc(cells/uL)":"5750000"}
+},
+{
+"Subject ID":"92503",
+"Sample ID":"2015803",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"39.8","Gender":"Male","wbc(cells/uL)":"4300","hgb(g/dL)":"14.6","rbc(cells/uL)":"5580000"}
+},
+{
+"Subject ID":"92504",
+"Sample ID":"2015804",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"27.8","Gender":"Female","wbc(cells/uL)":"7200","hgb(g/dL)":"9.1","rbc(cells/uL)":"3460000"}
+},
+{
+"Subject ID":"92505",
+"Sample ID":"2015805",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"37.6","Gender":"Male","wbc(cells/uL)":"4500","hgb(g/dL)":"13.9","rbc(cells/uL)":"5130000"}
+},
+{
+"Subject ID":"92506",
+"Sample ID":"2015806",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"65","Gender":"Male","wbc(cells/uL)":"5200","hgb(g/dL)":"13.5","rbc(cells/uL)":"4840000"}
+},
+{
+"Subject ID":"92507",
+"Sample ID":"2015807",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"43.1","Gender":"Male","wbc(cells/uL)":"12000","hgb(g/dL)":"6.4","rbc(cells/uL)":"2160000"}
+},
+{
+"Subject ID":"92508",
+"Sample ID":"2015808",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"34.8","Gender":"Female","wbc(cells/uL)":"5170","hgb(g/dL)":"4.8","rbc(cells/uL)":"1730000"}
+},
+{
+"Subject ID":"92509",
+"Sample ID":"2015809",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"51.8","Gender":"Female","wbc(cells/uL)":"3900","hgb(g/dL)":"13.4","rbc(cells/uL)":"4310000"}
+},
+{
+"Subject ID":"92510",
+"Sample ID":"2015810",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"20.4","Gender":"Female","wbc(cells/uL)":"3400","hgb(g/dL)":"8.9","rbc(cells/uL)":"3350000"}
+},
+{
+"Subject ID":"92511",
+"Sample ID":"2015811",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"<10","Gender":"Female","wbc(cells/uL)":"4300","hgb(g/dL)":"10.3","rbc(cells/uL)":"3680000"}
+},
+{
+"Subject ID":"92512",
+"Sample ID":"2015812",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"18.7","Gender":"Male","wbc(cells/uL)":"6300","hgb(g/dL)":"15.5","rbc(cells/uL)":"4980000"}
+},
+{
+"Subject ID":"92513",
+"Sample ID":"2015813",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"<10","Gender":"Male","wbc(cells/uL)":"1300","hgb(g/dL)":"10.1","rbc(cells/uL)":"3460000"}
+},
+{
+"Subject ID":"92514",
+"Sample ID":"2015814",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"49.3","Gender":"Male","wbc(cells/uL)":"6500","hgb(g/dL)":"13.5","rbc(cells/uL)":"5100000"}
+},
+{
+"Subject ID":"92515",
+"Sample ID":"2015835",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"45.2","Gender":"Female","wbc(cells/uL)":"4600","hgb(g/dL)":"13","rbc(cells/uL)":"5310000"}
+},
+{
+"Subject ID":"92516",
+"Sample ID":"2015836",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"48.5","Gender":"Female","wbc(cells/uL)":"3700","hgb(g/dL)":"14.1","rbc(cells/uL)":"4960000"}
+},
+{
+"Subject ID":"92517",
+"Sample ID":"2015837",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"58.4","Gender":"Male","wbc(cells/uL)":"5700","hgb(g/dL)":"15.3","rbc(cells/uL)":"5040000"}
+},
+{
+"Subject ID":"92518",
+"Sample ID":"2015838",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"53.7","Gender":"Female","wbc(cells/uL)":"3600","hgb(g/dL)":"14.1","rbc(cells/uL)":"5080000"}
+},
+{
+"Subject ID":"92519",
+"Sample ID":"2015839",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"14.3","Gender":"Female","wbc(cells/uL)":"4100","hgb(g/dL)":"13.4","rbc(cells/uL)":"5190000"}
+},
+{
+"Subject ID":"92520",
+"Sample ID":"2015840",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"37.6","Gender":"Female","wbc(cells/uL)":"5300","hgb(g/dL)":"14.1","rbc(cells/uL)":"4570000"}
+},
+{
+"Subject ID":"92521",
+"Sample ID":"2015841",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"31","Gender":"Male","wbc(cells/uL)":"2800","hgb(g/dL)":"14.9","rbc(cells/uL)":"5000000"}
+},
+{
+"Subject ID":"92522",
+"Sample ID":"2015842",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"28.9","Gender":"Male","wbc(cells/uL)":"2700","hgb(g/dL)":"13","rbc(cells/uL)":"4580000"}
+},
+{
+"Subject ID":"92523",
+"Sample ID":"2015843",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"18.7","Gender":"Male","wbc(cells/uL)":"3600","hgb(g/dL)":"13.4","rbc(cells/uL)":"4610000"}
+},
+{
+"Subject ID":"92524",
+"Sample ID":"2015844",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"27.4","Gender":"Female","wbc(cells/uL)":"5800","hgb(g/dL)":"13.1","rbc(cells/uL)":"5010000"}
+},
+{
+"Subject ID":"92525",
+"Sample ID":"2015845",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"22.4","Gender":"Male","wbc(cells/uL)":"4500","hgb(g/dL)":"13.4","rbc(cells/uL)":"4950000"}
+},
+{
+"Subject ID":"92526",
+"Sample ID":"2015846",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"13.7","Gender":"Male","wbc(cells/uL)":"2300","hgb(g/dL)":"13.1","rbc(cells/uL)":"5110000"}
+},
+{
+"Subject ID":"92527",
+"Sample ID":"2015847",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"32.9","Gender":"Male","wbc(cells/uL)":"6400","hgb(g/dL)":"12.9","rbc(cells/uL)":"4610000"}
+},
+{
+"Subject ID":"92528",
+"Sample ID":"2015848",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"54.3","Gender":"Male","wbc(cells/uL)":"5800","hgb(g/dL)":"15.1","rbc(cells/uL)":"5230000"}
+},
+{
+"Subject ID":"92529",
+"Sample ID":"2015849",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"41.3","Gender":"Male","wbc(cells/uL)":"9500","hgb(g/dL)":"14.8","rbc(cells/uL)":"4790000"}
+},
+{
+"Subject ID":"92530",
+"Sample ID":"2015850",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"18.1","Gender":"Male","wbc(cells/uL)":"7100","hgb(g/dL)":"8.9","rbc(cells/uL)":"3220000"}
+},
+{
+"Subject ID":"92531",
+"Sample ID":"2015851",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"40.3","Gender":"Male","wbc(cells/uL)":"5500","hgb(g/dL)":"13.4","rbc(cells/uL)":"5260000"}
+},
+{
+"Subject ID":"92532",
+"Sample ID":"2015852",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"54.3","Gender":"Male","wbc(cells/uL)":"4400","hgb(g/dL)":"13.4","rbc(cells/uL)":"4810000"}
+},
+{
+"Subject ID":"92533",
+"Sample ID":"2015853",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"64.1","Gender":"Male","wbc(cells/uL)":"5400","hgb(g/dL)":"14.9","rbc(cells/uL)":"5910000"}
+},
+{
+"Subject ID":"92534",
+"Sample ID":"2015854",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"41","Gender":"Female","wbc(cells/uL)":"2900","hgb(g/dL)":"10.7","rbc(cells/uL)":"4640000"}
+},
+{
+"Subject ID":"92535",
+"Sample ID":"2015855",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"57.4","Gender":"Female","wbc(cells/uL)":"4500","hgb(g/dL)":"13.6","rbc(cells/uL)":"4840000"}
+},
+{
+"Subject ID":"92536",
+"Sample ID":"2015856",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"52.4","Gender":"Female","wbc(cells/uL)":"4200","hgb(g/dL)":"13","rbc(cells/uL)":"4620000"}
+},
+{
+"Subject ID":"92537",
+"Sample ID":"2015857",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"41.1","Gender":"Male","wbc(cells/uL)":"3000","hgb(g/dL)":"13.1","rbc(cells/uL)":"5100000"}
+},
+{
+"Subject ID":"92538",
+"Sample ID":"2015858",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"25.4","Gender":"Male","wbc(cells/uL)":"5200","hgb(g/dL)":"14.8","rbc(cells/uL)":"5370000"}
+},
+{
+"Subject ID":"92539",
+"Sample ID":"2015859",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"68.4","Gender":"Female","wbc(cells/uL)":"4200","hgb(g/dL)":"12.9","rbc(cells/uL)":"4570000"}
+},
+{
+"Subject ID":"92540",
+"Sample ID":"2015860",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"36.3","Gender":"Male","wbc(cells/uL)":"2900","hgb(g/dL)":"10.6","rbc(cells/uL)":"3580000"}
+},
+{
+"Subject ID":"92541",
+"Sample ID":"2015861",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"40.9","Gender":"Male","wbc(cells/uL)":"2600","hgb(g/dL)":"14.7","rbc(cells/uL)":"5030000"}
+},
+{
+"Subject ID":"92542",
+"Sample ID":"2015862",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"27.3","Gender":"Female","wbc(cells/uL)":"3400","hgb(g/dL)":"9.8","rbc(cells/uL)":"3420000"}
+},
+{
+"Subject ID":"92543",
+"Sample ID":"2015863",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"30.6","Gender":"Female","wbc(cells/uL)":"6100","hgb(g/dL)":"8.6","rbc(cells/uL)":"2920000"}
+},
+{
+"Subject ID":"92544",
+"Sample ID":"2015864",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"18.7","Gender":"Male","wbc(cells/uL)":"7900","hgb(g/dL)":"10.4","rbc(cells/uL)":"3920000"}
+},
+{
+"Subject ID":"92545",
+"Sample ID":"2015865",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"27.7","Gender":"Male","wbc(cells/uL)":"4600","hgb(g/dL)":"13.6","rbc(cells/uL)":"4830000"}
+},
+{
+"Subject ID":"92546",
+"Sample ID":"2015866",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"22.5","Gender":"Female","wbc(cells/uL)":"8200","hgb(g/dL)":"6.4","rbc(cells/uL)":"2250000"}
+},
+{
+"Subject ID":"92547",
+"Sample ID":"2015867",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"44","Gender":"Male","wbc(cells/uL)":"5300","hgb(g/dL)":"7.3","rbc(cells/uL)":"2670000"}
+},
+{
+"Subject ID":"92548",
+"Sample ID":"2015878",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"85.6","Gender":"Male","wbc(cells/uL)":"5900","hgb(g/dL)":"14.9","rbc(cells/uL)":"5520000"}
+},
+{
+"Subject ID":"92549",
+"Sample ID":"2015885",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"47.5","Gender":"Male","wbc(cells/uL)":"3100","hgb(g/dL)":"14.8","rbc(cells/uL)":"5150000"}
+},
+{
+"Subject ID":"92551",
+"Sample ID":"2015886",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"61.1","Gender":"Male","wbc(cells/uL)":"12600","hgb(g/dL)":"14.1","rbc(cells/uL)":"4700000"}
+},
+{
+"Subject ID":"92552",
+"Sample ID":"2015892",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"47.6","Gender":"Male","wbc(cells/uL)":"3700","hgb(g/dL)":"13.1","rbc(cells/uL)":"4290000"}
+},
+{
+"Subject ID":"92553",
+"Sample ID":"2015893",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"14.4","Gender":"Male","wbc(cells/uL)":"1700","hgb(g/dL)":"8.89","rbc(cells/uL)":"3100000"}
+},
+{
+"Subject ID":"92554",
+"Sample ID":"2015894",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"31","Gender":"Male","wbc(cells/uL)":"3900","hgb(g/dL)":"14.6","rbc(cells/uL)":"4940000"}
+},
+{
+"Subject ID":"92555",
+"Sample ID":"2015895",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"39.6","Gender":"Male","wbc(cells/uL)":"6100","hgb(g/dL)":"13.9","rbc(cells/uL)":"5030000"}
+},
+{
+"Subject ID":"92556",
+"Sample ID":"2015896",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"71.9","Gender":"Male","wbc(cells/uL)":"4900","hgb(g/dL)":"15.1","rbc(cells/uL)":"5440000"}
+},
+{
+"Subject ID":"92557",
+"Sample ID":"2015897",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"55","Gender":"Male","wbc(cells/uL)":"6000","hgb(g/dL)":"14.7","rbc(cells/uL)":"5530000"}
+},
+{
+"Subject ID":"92560",
+"Sample ID":"2015899",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"43","Gender":"Female","wbc(cells/uL)":"4000","hgb(g/dL)":"10.4","rbc(cells/uL)":"3580000"}
+},
+{
+"Subject ID":"92561",
+"Sample ID":"2015900",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"30.9","Gender":"Male","wbc(cells/uL)":"6400","hgb(g/dL)":"15.5","rbc(cells/uL)":"5190000"}
+},
+{
+"Subject ID":"92562",
+"Sample ID":"2015901",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"32.8","Gender":"Female","wbc(cells/uL)":"4000","hgb(g/dL)":"9.8","rbc(cells/uL)":"3580000"}
+},
+{
+"Subject ID":"92563",
+"Sample ID":"2015904",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"38.2","Gender":"Female","wbc(cells/uL)":"4000","hgb(g/dL)":"13.1","rbc(cells/uL)":"4340000"}
+},
+{
+"Subject ID":"92564",
+"Sample ID":"2015921",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"24.4","Gender":"Male","wbc(cells/uL)":"4600","hgb(g/dL)":"15","rbc(cells/uL)":"5860000"}
+},
+{
+"Subject ID":"92565",
+"Sample ID":"2015922",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"14","Gender":"Female","wbc(cells/uL)":"3700","hgb(g/dL)":"13.9","rbc(cells/uL)":"5510000"}
+},
+{
+"Subject ID":"92566",
+"Sample ID":"2015923",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"52.5","Gender":"Male","wbc(cells/uL)":"6700","hgb(g/dL)":"14.6","rbc(cells/uL)":"5390000"}
+},
+{
+"Subject ID":"92567",
+"Sample ID":"2015924",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"38.5","Gender":"Male","wbc(cells/uL)":"5600","hgb(g/dL)":"14.9","rbc(cells/uL)":"4780000"}
+},
+{
+"Subject ID":"92568",
+"Sample ID":"2015925",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"19.3","Gender":"Female","wbc(cells/uL)":"7400","hgb(g/dL)":"14.7","rbc(cells/uL)":"5000000"}
+},
+{
+"Subject ID":"92569",
+"Sample ID":"2016028",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"<10","Gender":"Female","wbc(cells/uL)":"7000","hgb(g/dL)":"7.3","rbc(cells/uL)":"3270000"}
+},
+{
+"Subject ID":"92570",
+"Sample ID":"2015926",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"14.8","Gender":"Female","wbc(cells/uL)":"7400","hgb(g/dL)":"10.3","rbc(cells/uL)":"3750000"}
+},
+{
+"Subject ID":"92571",
+"Sample ID":"2015927",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"24","Gender":"Male","wbc(cells/uL)":"4600","hgb(g/dL)":"15.4","rbc(cells/uL)":"5480000"}
+},
+{
+"Subject ID":"92572",
+"Sample ID":"2015928",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"47.9","Gender":"Male","wbc(cells/uL)":"3700","hgb(g/dL)":"15.1","rbc(cells/uL)":"5500000"}
+},
+{
+"Subject ID":"92573",
+"Sample ID":"2015930",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"45.7","Gender":"Female","wbc(cells/uL)":"5500","hgb(g/dL)":"10.6","rbc(cells/uL)":"4080000"}
+},
+{
+"Subject ID":"92574",
+"Sample ID":"2015931",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"46.6","Gender":"Male","wbc(cells/uL)":"5300","hgb(g/dL)":"15.4","rbc(cells/uL)":"5620000"}
+},
+{
+"Subject ID":"92575",
+"Sample ID":"2015932",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"25.8","Gender":"Female","wbc(cells/uL)":"5900","hgb(g/dL)":"9","rbc(cells/uL)":"3060000"}
+},
+{
+"Subject ID":"92576",
+"Sample ID":"2015977",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"44.1","Gender":"Male","wbc(cells/uL)":"7800","hgb(g/dL)":"13.4","rbc(cells/uL)":"4140000"}
+},
+{
+"Subject ID":"92577",
+"Sample ID":"2015978",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"63.3","Gender":"Female","wbc(cells/uL)":"3700","hgb(g/dL)":"14.1","rbc(cells/uL)":"5540000"}
+},
+{
+"Subject ID":"92578",
+"Sample ID":"2015980",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"29","Gender":"Male","wbc(cells/uL)":"5500","hgb(g/dL)":"15.2","rbc(cells/uL)":"5500000"}
+},
+{
+"Subject ID":"92579",
+"Sample ID":"2015981",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"33.8","Gender":"Male","wbc(cells/uL)":"4100","hgb(g/dL)":"13.4","rbc(cells/uL)":"5210000"}
+},
+{
+"Subject ID":"92580",
+"Sample ID":"2015984",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"39.3","Gender":"Male","wbc(cells/uL)":"8700","hgb(g/dL)":"15.5","rbc(cells/uL)":"5480000"}
+},
+{
+"Subject ID":"92581",
+"Sample ID":"2015985",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"49.2","Gender":"Male","wbc(cells/uL)":"6400","hgb(g/dL)":"13.4","rbc(cells/uL)":"4680000"}
+},
+{
+"Subject ID":"92582",
+"Sample ID":"2015986",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"20.8","Gender":"Female","wbc(cells/uL)":"8100","hgb(g/dL)":"13","rbc(cells/uL)":"5410000"}
+},
+{
+"Subject ID":"92583",
+"Sample ID":"2015987",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"23.5","Gender":"Female","wbc(cells/uL)":"10100","hgb(g/dL)":"10.9","rbc(cells/uL)":"3990000"}
+},
+{
+"Subject ID":"92584",
+"Sample ID":"2015988",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"39.3","Gender":"Male","wbc(cells/uL)":"5100","hgb(g/dL)":"14","rbc(cells/uL)":"5750000"}
+},
+{
+"Subject ID":"92585",
+"Sample ID":"2016005",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"43.7","Gender":"Male","wbc(cells/uL)":"1900","hgb(g/dL)":"15.5","rbc(cells/uL)":"5290000"}
+},
+{
+"Subject ID":"92586",
+"Sample ID":"2016006",
+"Factors":{"Current Malaria Infection":"P.Vivax","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"36.9","Gender":"Male","wbc(cells/uL)":"4600","hgb(g/dL)":"15.5","rbc(cells/uL)":"5770000"}
+},
+{
+"Subject ID":"92587",
+"Sample ID":"2016007",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"28","Gender":"Male","wbc(cells/uL)":"5600","hgb(g/dL)":"14.5","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92588",
+"Sample ID":"2016008",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"29","Gender":"Male","wbc(cells/uL)":"6200","hgb(g/dL)":"14.1","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92589",
+"Sample ID":"2016009",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"26","Gender":"Male","wbc(cells/uL)":"8500","hgb(g/dL)":"13.5","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92590",
+"Sample ID":"2016010",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"-","Gender":"Female","wbc(cells/uL)":"7600","hgb(g/dL)":"12.6","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92591",
+"Sample ID":"2016011",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"-","Gender":"Female","wbc(cells/uL)":"6300","hgb(g/dL)":"12.1","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92592",
+"Sample ID":"2016012",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"-","Gender":"Female","wbc(cells/uL)":"7700","hgb(g/dL)":"12.7","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92593",
+"Sample ID":"2016013",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"-","Gender":"Male","wbc(cells/uL)":"9300","hgb(g/dL)":"13.3","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92594",
+"Sample ID":"2016014",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"-","Gender":"Female","wbc(cells/uL)":"5500","hgb(g/dL)":"11.8","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92595",
+"Sample ID":"2016015",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"-","Gender":"Female","wbc(cells/uL)":"8500","hgb(g/dL)":"13.3","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92596",
+"Sample ID":"2016016",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"40","Gender":"Male","wbc(cells/uL)":"5300","hgb(g/dL)":"12.8","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92597",
+"Sample ID":"2016017",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"20","Gender":"Male","wbc(cells/uL)":"9600","hgb(g/dL)":"14.5","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92598",
+"Sample ID":"2016018",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"35","Gender":"Male","wbc(cells/uL)":"6000","hgb(g/dL)":"15.3","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92599",
+"Sample ID":"2016019",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"36","Gender":"Female","wbc(cells/uL)":"5800","hgb(g/dL)":"14.4","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92600",
+"Sample ID":"2016020",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"31","Gender":"Male","wbc(cells/uL)":"6300","hgb(g/dL)":"15.6","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92601",
+"Sample ID":"2016021",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"40","Gender":"Male","wbc(cells/uL)":"5100","hgb(g/dL)":"14.4","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92602",
+"Sample ID":"2016022",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"19","Gender":"Female","wbc(cells/uL)":"10200","hgb(g/dL)":"11","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92603",
+"Sample ID":"2016023",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"YES","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"45","Gender":"Male","wbc(cells/uL)":"12000","hgb(g/dL)":"14.3","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92604",
+"Sample ID":"2016024",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"32","Gender":"Male","wbc(cells/uL)":"7700","hgb(g/dL)":"15.6","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92605",
+"Sample ID":"2016025",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"29","Gender":"Female","wbc(cells/uL)":"6700","hgb(g/dL)":"12.3","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"92606",
+"Sample ID":"2016026",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"NO","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"38","Gender":"Female","wbc(cells/uL)":"7500","hgb(g/dL)":"12.5","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"REe6",
+"Sample ID":"2129337",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"REe6",
+"Sample ID":"2129341",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"REe6",
+"Sample ID":"2129339",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"REe6",
+"Sample ID":"2129343",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"REe6",
+"Sample ID":"2129340",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"REe6",
+"Sample ID":"853678",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"REe6",
+"Sample ID":"2129336",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"REe6",
+"Sample ID":"2127215",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"REe6",
+"Sample ID":"2129344",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"REe6",
+"Sample ID":"2129342",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"REe6",
+"Sample ID":"2129346",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"REe6",
+"Sample ID":"2129335",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"REe6",
+"Sample ID":"2129345",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"REe6",
+"Sample ID":"2129338",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"REe6",
+"Sample ID":"2129347",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"9991100021",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"9991100022",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"9991200042",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"9991200043",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"9991200044",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"9991200045",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"9991200046",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"9991200047",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"9991200048",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"9991200049",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"9991200050",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"9991200051",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"9991200052",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"9991200053",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"9991200054",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"9991200055",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"9991200056",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"9991200057",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"9991200058",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"9991200059",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"9991200060",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"9991200061",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"9991200062",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"9991200041",
+"Factors":{"Current Malaria Infection":"None","Prior Malaria Infection":"N/A","Chloroquine Resistance":"N/A"},
+"Additional sample data":{"Age":"N/A","Gender":"N/A","wbc(cells/uL)":"-","hgb(g/dL)":"-","rbc(cells/uL)":"-"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"none","SAMPLE_TYPE":"Blood","COLLECTION_FREQUENCY":"Once or Twice"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"None"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"aliquots of 30ul sample were mixed with 100ul acetonitrile and 2.5ul internal standard. Keep on ice for 30 minutes and vortex every 15 minutes. Centrifuge for 10 minutes at 13.2rpm and 4C. Using a pipette, 100ul of supernatant was removed and placed into autosampler vials for the mass spectrometer.","SAMPLEPREP_PROTOCOL_FILENAME":"Metab_Sample_Preparation_Plasma_serum_v1_May_17_2013.docx","PROCESSING_METHOD":"Precipitation of protein, centrifuge, and remove supernatant","PROCESSING_STORAGE_CONDITIONS":"on ice","EXTRACTION_METHOD":"1:2 sample:acetonitrile","EXTRACT_STORAGE":"Pipette supernatant into autosampler vials for mass spectrometer","SAMPLE_SPIKING":"C18 standards: Caffeine and Diethyl-toluamide. Stable isotopes: [13C6]-D-glucose, [15N]-indole, [1,2-13C2]-palmitic acid, [15N,13C5]-L-methionine, [2-15N]-L-lysine dihydrochloride, [15N]-choline chloride, [13C5]-L-glutamic acid, [13C7]-benzoic acid, [15N]-L-tyrosine, [15N2]-uracil, [3,4-13C2]-cholesterol, [3,3-13C2]-cystine, [trimethyl-13C3]-caffeine, [U-13C5, U-15N2]-L-glutamine."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"Positive untargeted anion exchange chromatography (AE column)","CHROMATOGRAPHY_TYPE":"Anion exchange","INSTRUMENT_NAME":"Thermo Accela CTC","COLUMN_NAME":"Hamilton Anion Exchange HPLC Columns, 100x2.1, 2.6Âµm, Thermo Fisher","FLOW_GRADIENT":"A: 0-2mins = 10%, 2-7mins = gradient to 80%, 7-10mins = 80%. B: 0-2mins = 80%, 2-7mins = gradient to 10%, 7-10mins = 10%. C: 0-10mins = 10%","FLOW_RATE":"350?L/min","COLUMN_TEMPERATURE":"30","METHODS_FILENAME":"Metab_Orbitrap_Setup_v2_26Jun2013.docx","SOLVENT_A":"LCMS H20","SOLVENT_B":"LCMS Acetonitrile","INTERNAL_STANDARD":"[13C6]-D-glucose, [15N]-indole, [1,2-13C2]-palmitic acid, [15N,13C5]-L-methionine, [2-15N]-L-lysine dihydrochloride, [15N]-choline chloride, [13C5]-L-glutamic acid, [13C7]-benzoic acid, [15N]-L-tyrosine, [15N2]-uracil, [3,4-13C2]-cholesterol, [3,3-13C2]-cystine, [trimethyl-13C3]-caffeine, [U-13C5, U-15N2]-L-glutamine","SAMPLE_INJECTION":"10?L","SAMPLING_CONE":"HESI probe with S-lens combination for ESI","ANALYTICAL_TIME":"10 minutes","CAPILLARY_VOLTAGE":"4.6 kV","OVEN_TEMPERATURE":"45 C","RUNNING_VOLTAGE":"45","WEAK_WASH_SOLVENT_NAME":"H20 with 10% methanol","SAMPLE_SYRINGE_SIZE":"20?L"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","SOFTWARE_VERSION":"Thermo Excalibur 2.2 SP1","ANALYSIS_PROTOCOL_FILE":"Metab_Orbitrap_Setup_v2_26Jun2013.docx"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo LTQ-FT","INSTRUMENT_TYPE":"Single quadrupole","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"AE Pos: technical triplicates for each sample","CAPILLARY_VOLTAGE":"4.45","COLLISION_GAS":"N2","GAS_PRESSURE":"50","IONIZATION":"electrospray ionization","MASS_ACCURACY":"5 ppm","SOURCE_TEMPERATURE":"48","SPRAY_VOLTAGE":"3.5","ATOM_GUN_CURRENT":"1000000","DATAFORMAT":".raw, .cdf","PROBE_TIP":"HESI","RESOLUTION_SETTING":"60000","SCAN_RANGE_MOVERZ":"85-2000","MS_RESULTS_FILE":"ST000578_AN000889_Results.zip"}
+
+}

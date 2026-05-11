@@ -1,0 +1,1999 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003048","ANALYSIS_ID":"AN004999","VERSION":"1","CREATED_ON":"January 20, 2024, 5:01 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Identification and validation of serum metabolite biomarkers for endometrial cancer diagnosis","PROJECT_TYPE":"Biomarker, Endometrial cancer, Machine learning, Mass spectrometry, Metabolite","PROJECT_SUMMARY":"Endometrial cancer (EC) stands as the most prevalent gynecological tumor in women worldwide. Notably, differentiation diagnosis of abnormity detected by ultrasound findings (e.g., thickened endometrium or mass in the uterine cavity) is essential and remains challenging in clinical practice. Herein, we identified a metabolic biomarker panel for differentiation diagnosis of EC using machine learning of high-performance serum metabolic fingerprints (SMFs) and validated the biological function. We first recorded the high-performance SMFs of 191 EC and 204 Non-EC subjects via particle-enhanced laser desorption/ionization mass spectrometry (PELDI-MS). Then, we achieved an area-under-the-curve (AUC) of 0.957-0.968 for EC diagnosis through machine learning of high-performance SMFs, outperforming the clinical biomarker of cancer antigen 125 (CA-125, AUC of 0.610-0.684, P &lt; 0.05). Finally, we identified a metabolic biomarker panel of glutamine, glucose, and cholesterol linoleate with an AUC of 0.901-0.902 and validated the biological function in vitro. Therefore, our work would facilitate the development of novel diagnostic biomarkers for EC in clinics.","INSTITUTE":"Shanghai Jiao Tong University","DEPARTMENT":"School of Biomedical Engineering","LAST_NAME":"Liu","FIRST_NAME":"Wanshan","ADDRESS":"1954 Huashan Road, Shanghai, China","EMAIL":"liuwanshan@sjtu.edu.cn","PHONE":"+86-13262629289"},
+
+"STUDY":{"STUDY_TITLE":"Identification and validation of serum metabolite biomarkers for endometrial cancer diagnosis","STUDY_TYPE":"Biomarker, Endometrial cancer, Machine learning, Mass spectrometry, Metabolite","STUDY_SUMMARY":"Endometrial cancer (EC) stands as the most prevalent gynecological tumor in women worldwide. Notably, differentiation diagnosis of abnormity detected by ultrasound findings (e.g., thickened endometrium or mass in the uterine cavity) is essential and remains challenging in clinical practice. Herein, we identified a metabolic biomarker panel for differentiation diagnosis of EC using machine learning of high-performance serum metabolic fingerprints (SMFs) and validated the biological function. We first recorded the high-performance SMFs of 191 EC and 204 Non-EC subjects via particle-enhanced laser desorption/ionization mass spectrometry (PELDI-MS). Then, we achieved an area-under-the-curve (AUC) of 0.957-0.968 for EC diagnosis through machine learning of high-performance SMFs, outperforming the clinical biomarker of cancer antigen 125 (CA-125, AUC of 0.610-0.684, P &lt; 0.05). Finally, we identified a metabolic biomarker panel of glutamine, glucose, and cholesterol linoleate with an AUC of 0.901-0.902 and validated the biological function in vitro. Therefore, our work would facilitate the development of novel diagnostic biomarkers for EC in clinics.","INSTITUTE":"Shanghai Jiao Tong University","DEPARTMENT":"School of Biomedical Engineering","LAST_NAME":"Liu","FIRST_NAME":"Wanshan","ADDRESS":"1954 Huashan Road, Shanghai, China","EMAIL":"liuwanshan@sjtu.edu.cn","PHONE":"+86-13262629289"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","GENDER":"Female"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"1",
+"Sample ID":"SMFs-1",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"2",
+"Sample ID":"SMFs-2",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"3",
+"Sample ID":"SMFs-3",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"4",
+"Sample ID":"SMFs-4",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"5",
+"Sample ID":"SMFs-5",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"6",
+"Sample ID":"SMFs-6",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"7",
+"Sample ID":"SMFs-7",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"8",
+"Sample ID":"SMFs-8",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"9",
+"Sample ID":"SMFs-9",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"10",
+"Sample ID":"SMFs-10",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"11",
+"Sample ID":"SMFs-11",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"12",
+"Sample ID":"SMFs-12",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"13",
+"Sample ID":"SMFs-13",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"14",
+"Sample ID":"SMFs-14",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"15",
+"Sample ID":"SMFs-15",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"16",
+"Sample ID":"SMFs-16",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"17",
+"Sample ID":"SMFs-17",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"18",
+"Sample ID":"SMFs-18",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"19",
+"Sample ID":"SMFs-19",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"20",
+"Sample ID":"SMFs-20",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"21",
+"Sample ID":"SMFs-21",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"22",
+"Sample ID":"SMFs-22",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"23",
+"Sample ID":"SMFs-23",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"24",
+"Sample ID":"SMFs-24",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"25",
+"Sample ID":"SMFs-25",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"26",
+"Sample ID":"SMFs-26",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"27",
+"Sample ID":"SMFs-27",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"28",
+"Sample ID":"SMFs-28",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"29",
+"Sample ID":"SMFs-29",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"30",
+"Sample ID":"SMFs-30",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"31",
+"Sample ID":"SMFs-31",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"32",
+"Sample ID":"SMFs-32",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"33",
+"Sample ID":"SMFs-33",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"34",
+"Sample ID":"SMFs-34",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"35",
+"Sample ID":"SMFs-35",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"36",
+"Sample ID":"SMFs-36",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"37",
+"Sample ID":"SMFs-37",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"38",
+"Sample ID":"SMFs-38",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"39",
+"Sample ID":"SMFs-39",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"40",
+"Sample ID":"SMFs-40",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"41",
+"Sample ID":"SMFs-41",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"42",
+"Sample ID":"SMFs-42",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"43",
+"Sample ID":"SMFs-43",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"44",
+"Sample ID":"SMFs-44",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"45",
+"Sample ID":"SMFs-45",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"46",
+"Sample ID":"SMFs-46",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"47",
+"Sample ID":"SMFs-47",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"48",
+"Sample ID":"SMFs-48",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"49",
+"Sample ID":"SMFs-49",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"50",
+"Sample ID":"SMFs-50",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"51",
+"Sample ID":"SMFs-51",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"52",
+"Sample ID":"SMFs-52",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"53",
+"Sample ID":"SMFs-53",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"54",
+"Sample ID":"SMFs-54",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"55",
+"Sample ID":"SMFs-55",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"56",
+"Sample ID":"SMFs-56",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"57",
+"Sample ID":"SMFs-57",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"58",
+"Sample ID":"SMFs-58",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"59",
+"Sample ID":"SMFs-59",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"60",
+"Sample ID":"SMFs-60",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"61",
+"Sample ID":"SMFs-61",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"62",
+"Sample ID":"SMFs-62",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"63",
+"Sample ID":"SMFs-63",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"64",
+"Sample ID":"SMFs-64",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"65",
+"Sample ID":"SMFs-65",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"66",
+"Sample ID":"SMFs-66",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"67",
+"Sample ID":"SMFs-67",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"68",
+"Sample ID":"SMFs-68",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"69",
+"Sample ID":"SMFs-69",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"70",
+"Sample ID":"SMFs-70",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"71",
+"Sample ID":"SMFs-71",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"72",
+"Sample ID":"SMFs-72",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"73",
+"Sample ID":"SMFs-73",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"74",
+"Sample ID":"SMFs-74",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"75",
+"Sample ID":"SMFs-75",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"76",
+"Sample ID":"SMFs-76",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"77",
+"Sample ID":"SMFs-77",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"78",
+"Sample ID":"SMFs-78",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"79",
+"Sample ID":"SMFs-79",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"80",
+"Sample ID":"SMFs-80",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"81",
+"Sample ID":"SMFs-81",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"82",
+"Sample ID":"SMFs-82",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"83",
+"Sample ID":"SMFs-83",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"84",
+"Sample ID":"SMFs-84",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"85",
+"Sample ID":"SMFs-85",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"86",
+"Sample ID":"SMFs-86",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"87",
+"Sample ID":"SMFs-87",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"88",
+"Sample ID":"SMFs-88",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"89",
+"Sample ID":"SMFs-89",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"90",
+"Sample ID":"SMFs-90",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"91",
+"Sample ID":"SMFs-91",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"92",
+"Sample ID":"SMFs-92",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"93",
+"Sample ID":"SMFs-93",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"94",
+"Sample ID":"SMFs-94",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"95",
+"Sample ID":"SMFs-95",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"96",
+"Sample ID":"SMFs-96",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"97",
+"Sample ID":"SMFs-97",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"98",
+"Sample ID":"SMFs-98",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"99",
+"Sample ID":"SMFs-99",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"100",
+"Sample ID":"SMFs-100",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"101",
+"Sample ID":"SMFs-101",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"102",
+"Sample ID":"SMFs-102",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"103",
+"Sample ID":"SMFs-103",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"104",
+"Sample ID":"SMFs-104",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"105",
+"Sample ID":"SMFs-105",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"106",
+"Sample ID":"SMFs-106",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"107",
+"Sample ID":"SMFs-107",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"108",
+"Sample ID":"SMFs-108",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"109",
+"Sample ID":"SMFs-109",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"110",
+"Sample ID":"SMFs-110",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"111",
+"Sample ID":"SMFs-111",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"112",
+"Sample ID":"SMFs-112",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"113",
+"Sample ID":"SMFs-113",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"114",
+"Sample ID":"SMFs-114",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"115",
+"Sample ID":"SMFs-115",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"116",
+"Sample ID":"SMFs-116",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"117",
+"Sample ID":"SMFs-117",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"118",
+"Sample ID":"SMFs-118",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"119",
+"Sample ID":"SMFs-119",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"120",
+"Sample ID":"SMFs-120",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"121",
+"Sample ID":"SMFs-121",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"122",
+"Sample ID":"SMFs-122",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"123",
+"Sample ID":"SMFs-123",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"124",
+"Sample ID":"SMFs-124",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"125",
+"Sample ID":"SMFs-125",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"126",
+"Sample ID":"SMFs-126",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"127",
+"Sample ID":"SMFs-127",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"128",
+"Sample ID":"SMFs-128",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"129",
+"Sample ID":"SMFs-129",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"130",
+"Sample ID":"SMFs-130",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"131",
+"Sample ID":"SMFs-131",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"132",
+"Sample ID":"SMFs-132",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"133",
+"Sample ID":"SMFs-133",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"134",
+"Sample ID":"SMFs-134",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"135",
+"Sample ID":"SMFs-135",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"136",
+"Sample ID":"SMFs-136",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"137",
+"Sample ID":"SMFs-137",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"138",
+"Sample ID":"SMFs-138",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"139",
+"Sample ID":"SMFs-139",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"140",
+"Sample ID":"SMFs-140",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"141",
+"Sample ID":"SMFs-141",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"142",
+"Sample ID":"SMFs-142",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"143",
+"Sample ID":"SMFs-143",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"144",
+"Sample ID":"SMFs-144",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"145",
+"Sample ID":"SMFs-145",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"146",
+"Sample ID":"SMFs-146",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"147",
+"Sample ID":"SMFs-147",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"148",
+"Sample ID":"SMFs-148",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"149",
+"Sample ID":"SMFs-149",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"150",
+"Sample ID":"SMFs-150",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"151",
+"Sample ID":"SMFs-151",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"152",
+"Sample ID":"SMFs-152",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"153",
+"Sample ID":"SMFs-153",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"154",
+"Sample ID":"SMFs-154",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"155",
+"Sample ID":"SMFs-155",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"156",
+"Sample ID":"SMFs-156",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"157",
+"Sample ID":"SMFs-157",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"158",
+"Sample ID":"SMFs-158",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"159",
+"Sample ID":"SMFs-159",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"160",
+"Sample ID":"SMFs-160",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"161",
+"Sample ID":"SMFs-161",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"162",
+"Sample ID":"SMFs-162",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"163",
+"Sample ID":"SMFs-163",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"164",
+"Sample ID":"SMFs-164",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"165",
+"Sample ID":"SMFs-165",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"166",
+"Sample ID":"SMFs-166",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"167",
+"Sample ID":"SMFs-167",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"168",
+"Sample ID":"SMFs-168",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"169",
+"Sample ID":"SMFs-169",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"170",
+"Sample ID":"SMFs-170",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"171",
+"Sample ID":"SMFs-171",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"172",
+"Sample ID":"SMFs-172",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"173",
+"Sample ID":"SMFs-173",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"174",
+"Sample ID":"SMFs-174",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"175",
+"Sample ID":"SMFs-175",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"176",
+"Sample ID":"SMFs-176",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"177",
+"Sample ID":"SMFs-177",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"178",
+"Sample ID":"SMFs-178",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"179",
+"Sample ID":"SMFs-179",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"180",
+"Sample ID":"SMFs-180",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"181",
+"Sample ID":"SMFs-181",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"182",
+"Sample ID":"SMFs-182",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"183",
+"Sample ID":"SMFs-183",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"184",
+"Sample ID":"SMFs-184",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"185",
+"Sample ID":"SMFs-185",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"186",
+"Sample ID":"SMFs-186",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"187",
+"Sample ID":"SMFs-187",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"188",
+"Sample ID":"SMFs-188",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"189",
+"Sample ID":"SMFs-189",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"190",
+"Sample ID":"SMFs-190",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"191",
+"Sample ID":"SMFs-191",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"192",
+"Sample ID":"SMFs-192",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"193",
+"Sample ID":"SMFs-193",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"194",
+"Sample ID":"SMFs-194",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"195",
+"Sample ID":"SMFs-195",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"196",
+"Sample ID":"SMFs-196",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"197",
+"Sample ID":"SMFs-197",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"198",
+"Sample ID":"SMFs-198",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"199",
+"Sample ID":"SMFs-199",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"200",
+"Sample ID":"SMFs-200",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"201",
+"Sample ID":"SMFs-201",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"202",
+"Sample ID":"SMFs-202",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"203",
+"Sample ID":"SMFs-203",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"204",
+"Sample ID":"SMFs-204",
+"Factors":{"Group":"Non-EC"}
+},
+{
+"Subject ID":"205",
+"Sample ID":"SMFs-205",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"206",
+"Sample ID":"SMFs-206",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"207",
+"Sample ID":"SMFs-207",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"208",
+"Sample ID":"SMFs-208",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"209",
+"Sample ID":"SMFs-209",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"210",
+"Sample ID":"SMFs-210",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"211",
+"Sample ID":"SMFs-211",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"212",
+"Sample ID":"SMFs-212",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"213",
+"Sample ID":"SMFs-213",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"214",
+"Sample ID":"SMFs-214",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"215",
+"Sample ID":"SMFs-215",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"216",
+"Sample ID":"SMFs-216",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"217",
+"Sample ID":"SMFs-217",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"218",
+"Sample ID":"SMFs-218",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"219",
+"Sample ID":"SMFs-219",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"220",
+"Sample ID":"SMFs-220",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"221",
+"Sample ID":"SMFs-221",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"222",
+"Sample ID":"SMFs-222",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"223",
+"Sample ID":"SMFs-223",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"224",
+"Sample ID":"SMFs-224",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"225",
+"Sample ID":"SMFs-225",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"226",
+"Sample ID":"SMFs-226",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"227",
+"Sample ID":"SMFs-227",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"228",
+"Sample ID":"SMFs-228",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"229",
+"Sample ID":"SMFs-229",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"230",
+"Sample ID":"SMFs-230",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"231",
+"Sample ID":"SMFs-231",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"232",
+"Sample ID":"SMFs-232",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"233",
+"Sample ID":"SMFs-233",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"234",
+"Sample ID":"SMFs-234",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"235",
+"Sample ID":"SMFs-235",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"236",
+"Sample ID":"SMFs-236",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"237",
+"Sample ID":"SMFs-237",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"238",
+"Sample ID":"SMFs-238",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"239",
+"Sample ID":"SMFs-239",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"240",
+"Sample ID":"SMFs-240",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"241",
+"Sample ID":"SMFs-241",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"242",
+"Sample ID":"SMFs-242",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"243",
+"Sample ID":"SMFs-243",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"244",
+"Sample ID":"SMFs-244",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"245",
+"Sample ID":"SMFs-245",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"246",
+"Sample ID":"SMFs-246",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"247",
+"Sample ID":"SMFs-247",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"248",
+"Sample ID":"SMFs-248",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"249",
+"Sample ID":"SMFs-249",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"250",
+"Sample ID":"SMFs-250",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"251",
+"Sample ID":"SMFs-251",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"252",
+"Sample ID":"SMFs-252",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"253",
+"Sample ID":"SMFs-253",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"254",
+"Sample ID":"SMFs-254",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"255",
+"Sample ID":"SMFs-255",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"256",
+"Sample ID":"SMFs-256",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"257",
+"Sample ID":"SMFs-257",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"258",
+"Sample ID":"SMFs-258",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"259",
+"Sample ID":"SMFs-259",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"260",
+"Sample ID":"SMFs-260",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"261",
+"Sample ID":"SMFs-261",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"262",
+"Sample ID":"SMFs-262",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"263",
+"Sample ID":"SMFs-263",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"264",
+"Sample ID":"SMFs-264",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"265",
+"Sample ID":"SMFs-265",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"266",
+"Sample ID":"SMFs-266",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"267",
+"Sample ID":"SMFs-267",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"268",
+"Sample ID":"SMFs-268",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"269",
+"Sample ID":"SMFs-269",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"270",
+"Sample ID":"SMFs-270",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"271",
+"Sample ID":"SMFs-271",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"272",
+"Sample ID":"SMFs-272",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"273",
+"Sample ID":"SMFs-273",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"274",
+"Sample ID":"SMFs-274",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"275",
+"Sample ID":"SMFs-275",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"276",
+"Sample ID":"SMFs-276",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"277",
+"Sample ID":"SMFs-277",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"278",
+"Sample ID":"SMFs-278",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"279",
+"Sample ID":"SMFs-279",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"280",
+"Sample ID":"SMFs-280",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"281",
+"Sample ID":"SMFs-281",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"282",
+"Sample ID":"SMFs-282",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"283",
+"Sample ID":"SMFs-283",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"284",
+"Sample ID":"SMFs-284",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"285",
+"Sample ID":"SMFs-285",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"286",
+"Sample ID":"SMFs-286",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"287",
+"Sample ID":"SMFs-287",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"288",
+"Sample ID":"SMFs-288",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"289",
+"Sample ID":"SMFs-289",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"290",
+"Sample ID":"SMFs-290",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"291",
+"Sample ID":"SMFs-291",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"292",
+"Sample ID":"SMFs-292",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"293",
+"Sample ID":"SMFs-293",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"294",
+"Sample ID":"SMFs-294",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"295",
+"Sample ID":"SMFs-295",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"296",
+"Sample ID":"SMFs-296",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"297",
+"Sample ID":"SMFs-297",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"298",
+"Sample ID":"SMFs-298",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"299",
+"Sample ID":"SMFs-299",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"300",
+"Sample ID":"SMFs-300",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"301",
+"Sample ID":"SMFs-301",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"302",
+"Sample ID":"SMFs-302",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"303",
+"Sample ID":"SMFs-303",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"304",
+"Sample ID":"SMFs-304",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"305",
+"Sample ID":"SMFs-305",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"306",
+"Sample ID":"SMFs-306",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"307",
+"Sample ID":"SMFs-307",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"308",
+"Sample ID":"SMFs-308",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"309",
+"Sample ID":"SMFs-309",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"310",
+"Sample ID":"SMFs-310",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"311",
+"Sample ID":"SMFs-311",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"312",
+"Sample ID":"SMFs-312",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"313",
+"Sample ID":"SMFs-313",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"314",
+"Sample ID":"SMFs-314",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"315",
+"Sample ID":"SMFs-315",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"316",
+"Sample ID":"SMFs-316",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"317",
+"Sample ID":"SMFs-317",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"318",
+"Sample ID":"SMFs-318",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"319",
+"Sample ID":"SMFs-319",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"320",
+"Sample ID":"SMFs-320",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"321",
+"Sample ID":"SMFs-321",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"322",
+"Sample ID":"SMFs-322",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"323",
+"Sample ID":"SMFs-323",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"324",
+"Sample ID":"SMFs-324",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"325",
+"Sample ID":"SMFs-325",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"326",
+"Sample ID":"SMFs-326",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"327",
+"Sample ID":"SMFs-327",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"328",
+"Sample ID":"SMFs-328",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"329",
+"Sample ID":"SMFs-329",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"330",
+"Sample ID":"SMFs-330",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"331",
+"Sample ID":"SMFs-331",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"332",
+"Sample ID":"SMFs-332",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"333",
+"Sample ID":"SMFs-333",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"334",
+"Sample ID":"SMFs-334",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"335",
+"Sample ID":"SMFs-335",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"336",
+"Sample ID":"SMFs-336",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"337",
+"Sample ID":"SMFs-337",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"338",
+"Sample ID":"SMFs-338",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"339",
+"Sample ID":"SMFs-339",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"340",
+"Sample ID":"SMFs-340",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"341",
+"Sample ID":"SMFs-341",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"342",
+"Sample ID":"SMFs-342",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"343",
+"Sample ID":"SMFs-343",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"344",
+"Sample ID":"SMFs-344",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"345",
+"Sample ID":"SMFs-345",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"346",
+"Sample ID":"SMFs-346",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"347",
+"Sample ID":"SMFs-347",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"348",
+"Sample ID":"SMFs-348",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"349",
+"Sample ID":"SMFs-349",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"350",
+"Sample ID":"SMFs-350",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"351",
+"Sample ID":"SMFs-351",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"352",
+"Sample ID":"SMFs-352",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"353",
+"Sample ID":"SMFs-353",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"354",
+"Sample ID":"SMFs-354",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"355",
+"Sample ID":"SMFs-355",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"356",
+"Sample ID":"SMFs-356",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"357",
+"Sample ID":"SMFs-357",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"358",
+"Sample ID":"SMFs-358",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"359",
+"Sample ID":"SMFs-359",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"360",
+"Sample ID":"SMFs-360",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"361",
+"Sample ID":"SMFs-361",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"362",
+"Sample ID":"SMFs-362",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"363",
+"Sample ID":"SMFs-363",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"364",
+"Sample ID":"SMFs-364",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"365",
+"Sample ID":"SMFs-365",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"366",
+"Sample ID":"SMFs-366",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"367",
+"Sample ID":"SMFs-367",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"368",
+"Sample ID":"SMFs-368",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"369",
+"Sample ID":"SMFs-369",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"370",
+"Sample ID":"SMFs-370",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"371",
+"Sample ID":"SMFs-371",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"372",
+"Sample ID":"SMFs-372",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"373",
+"Sample ID":"SMFs-373",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"374",
+"Sample ID":"SMFs-374",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"375",
+"Sample ID":"SMFs-375",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"376",
+"Sample ID":"SMFs-376",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"377",
+"Sample ID":"SMFs-377",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"378",
+"Sample ID":"SMFs-378",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"379",
+"Sample ID":"SMFs-379",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"380",
+"Sample ID":"SMFs-380",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"381",
+"Sample ID":"SMFs-381",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"382",
+"Sample ID":"SMFs-382",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"383",
+"Sample ID":"SMFs-383",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"384",
+"Sample ID":"SMFs-384",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"385",
+"Sample ID":"SMFs-385",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"386",
+"Sample ID":"SMFs-386",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"387",
+"Sample ID":"SMFs-387",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"388",
+"Sample ID":"SMFs-388",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"389",
+"Sample ID":"SMFs-389",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"390",
+"Sample ID":"SMFs-390",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"391",
+"Sample ID":"SMFs-391",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"392",
+"Sample ID":"SMFs-392",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"393",
+"Sample ID":"SMFs-393",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"394",
+"Sample ID":"SMFs-394",
+"Factors":{"Group":"EC"}
+},
+{
+"Subject ID":"395",
+"Sample ID":"SMFs-395",
+"Factors":{"Group":"EC"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Blood was collected through venipuncture and then centrifuged at 2000 g for 10 minutes. The serum was transferred to a microtube immediately and stored at -80°C. The samples of the EC and Non-EC groups were collected during a similar period from Dec. 2018 to Sep. 2021, and the serum metabolic fingerprints (SMFs) database was recorded in Jul. 2022 using the serum samples that underwent one freeze-thaw cycle. The pathologists were blinded to any information about SMFs analysis.","SAMPLE_TYPE":"Blood (serum)","STORAGE_CONDITIONS":"-80℃"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"NA"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"1.5 μL of serum samples (10-fold dilution) were spotted on a 384 polished steel plate and dried."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"None (Direct infusion)","INSTRUMENT_NAME":"NA","COLUMN_NAME":"NA","SOLVENT_A":"NA","SOLVENT_B":"NA","FLOW_GRADIENT":"NA","FLOW_RATE":"NA","COLUMN_TEMPERATURE":"NA"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Bruker Autoflex speed TOF/TOF","INSTRUMENT_TYPE":"TOF","MS_TYPE":"MALDI","ION_MODE":"POSITIVE","MS_COMMENTS":"10 mg of organic matrices were dissolved in 1 mL of TA30 solution (acetonitrile:0.1% TFA solution, 3:7, v/v), and the particle powder was dispersed in DIW with 1.0 mg/mL. 1.5 μL of either standard metabolite solutions or serum samples (10-fold dilution) were spotted on a 384 polished steel plate and dried. The serum samples were prepared randomly to minimize subjective bias for the SMFs database construction. Subsequently, matrix solution was added and dried before detection. Mass-to-charge ratio (m/z) calibration was performed using alanine, proline, glutamic acid, glucose, lactose, maltotriose, and thyroxine. The pulse frequency and laser shots per analysis were set to 1000 Hz and 2000, respectively.","MS_RESULTS_FILE":"ST003048_AN004999_Results.txt UNITS:Peak intensity Has m/z:Yes Has RT:No RT units:No RT data"}
+
+}
+

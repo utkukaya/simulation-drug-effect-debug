@@ -1,0 +1,600 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003508","ANALYSIS_ID":"AN005761","PROJECT_ID":"PR002154","VERSION":"1","CREATED_ON":"October 2, 2024, 7:01 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Associations Between Maternal Microbiome, Metabolome and Incidence of Low-Birth Weight in Guatemalan Participants from the Women First Trial","PROJECT_SUMMARY":"Low birth weight (babies born at less than 2,500 grams) affects approximately 15 to 20 percent of global births annually and is associated with poor child development. The goal of this study was to examine relationships between maternal microbial taxa, fecal metabolites, and maternal anthropometry on incidence of LBW in resource-limited settings. This was a secondary analysis of the Women First trial conducted in a semi-rural region of Guatemala. Maternal weight was measured at 12 and 34 weeks (wk) of gestation. Infant anthropometry measures were collected within 48 h of delivery. Maternal fecal samples at 12 and 34 wk were used for microbiome (16S rRNA gene amplicon sequencing) and metabolomics analysis (34 wk only). Linear mixed models using the MaAslin2 package were utilized to assess changes in microbiome associated with LBW. Predictive models using gradient boosted machines (XGBoost) were developed using the H2o.ai engine. No differences in β-diversity were observed at either time point between mothers with LBW infants relative to normal weight (NW) infants. Simpson diversity at 12 and 34 wk was lower in mothers with LBW infants. Notable differences in genus-level abundance between LBW and NW mothers (p&lt; 0.05) were observed at 12 weeks with increasing abundances of Barnesiella, Faecalibacterium, Sutterella, and Bacterioides. At 34 weeks, there were lower abundances of Magasphaera, Phascolarctobacterium, and Turicibacter and higher abundances of Bacteriodes, and Fusobacterium in mothers with LBW infants. Fecal metabolites related to bile acids, tryptophan metabolism and fatty acid related metabolites changed in mothers with LBW infants. Classification models to predict LBW based on maternal anthropometry and predicted microbial functions showed moderate performance. Collectively, the findings indicate that less beneficial gut microbes and circulating metabolites of the mother is associated with low birth weight infants compared to normal weight. Future research should target functional and predictive roles of the maternal gut microbiome in infant birth outcomes including birthweight.","INSTITUTE":"Arkansas Children''s Nutrition Center","DEPARTMENT":"Pediatrics","LABORATORY":"Metabolomics and Analytical Chemistry Core","LAST_NAME":"Lan","FIRST_NAME":"Renny","ADDRESS":"15 Children''s Way","EMAIL":"slan@uams.edu","PHONE":"5013642813"},
+
+"STUDY":{"STUDY_TITLE":"Associations Between Maternal Microbiome, Metabolome and Incidence of Low Birth Weight in Guatemalan Participants from the Women First Trial","STUDY_SUMMARY":"Low birth weight (babies born at less than 2,500 grams) affects approximately 15 to 20 percent of global births annually and is associated with poor child development. The goal of this study was to examine relationships between maternal microbial taxa, fecal metabolites, and maternal anthropometry on incidence of LBW in resource-limited settings. This was a secondary analysis of the Women First trial conducted in a semi-rural region of Guatemala. Maternal weight was measured at 12 and 34 weeks (wk) of gestation. Infant anthropometry measures were collected within 48 h of delivery. Maternal fecal samples at 12 and 34 wk were used for microbiome (16S rRNA gene amplicon sequencing) and metabolomics analysis (34 wk only). Linear mixed models using the MaAslin2 package were utilized to assess changes in microbiome associated with LBW. Predictive models using gradient boosted machines (XGBoost) were developed using the H2o.ai engine. No differences in β-diversity were observed at either time point between mothers with LBW infants relative to normal weight (NW) infants. Simpson diversity at 12 and 34 wk was lower in mothers with LBW infants. Notable differences in genus-level abundance between LBW and NW mothers (p&lt; 0.05) were observed at 12 weeks with increasing abundances of Barnesiella, Faecalibacterium, Sutterella, and Bacterioides. At 34 weeks, there were lower abundances of Magasphaera, Phascolarctobacterium, and Turicibacter and higher abundances of Bacteriodes, and Fusobacterium in mothers with LBW infants. Fecal metabolites related to bile acids, tryptophan metabolism and fatty acid related metabolites changed in mothers with LBW infants. Classification models to predict LBW based on maternal anthropometry and predicted microbial functions showed moderate performance. Collectively, the findings indicate that less beneficial gut microbes and circulating metabolites of the mother is associated with low birth weight infants compared to normal weight. Future research should target functional and predictive roles of the maternal gut microbiome in infant birth outcomes including birthweight.","INSTITUTE":"Arkansas Children''s Nutrition Center","DEPARTMENT":"Pediatrics","LABORATORY":"Metabolomics and Analytical Chemistry Core","LAST_NAME":"Lan","FIRST_NAME":"Renny","ADDRESS":"108 Holland Lane","EMAIL":"slan@uams.edu","PHONE":"9196073272"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"626020B",
+"Sample ID":"F1",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_20B_F1_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_20B_F1_Neg_20220725.raw"}
+},
+{
+"Subject ID":"631970P",
+"Sample ID":"F10",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_70P_F10_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_70P_F10_Neg_20220725.raw"}
+},
+{
+"Subject ID":"673530J",
+"Sample ID":"F11",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm3"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_30J_F11_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_30J_F11_Neg_20220725.raw"}
+},
+{
+"Subject ID":"642110I",
+"Sample ID":"F12",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_10I_F12_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_10I_F12_Neg_20220725.raw"}
+},
+{
+"Subject ID":"626620A",
+"Sample ID":"F13",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_20A_F13_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_20A_F13_Neg_20220725.raw"}
+},
+{
+"Subject ID":"615680Q",
+"Sample ID":"F14",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_80Q_F14_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_80Q_F14_Neg_20220725.raw"}
+},
+{
+"Subject ID":"615950N",
+"Sample ID":"F15",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_50N_F15_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_50N_F15_Neg_20220725.raw"}
+},
+{
+"Subject ID":"615970H",
+"Sample ID":"F16",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_70H_F16_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_70H_F16_Neg_20220725.raw"}
+},
+{
+"Subject ID":"600950V",
+"Sample ID":"F17",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_50V_F17_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_50V_F17_Neg_20220725.raw"}
+},
+{
+"Subject ID":"662990J",
+"Sample ID":"F18",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm3"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_90J_F18_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_90J_F18_Neg_20220725.raw"}
+},
+{
+"Subject ID":"667770V",
+"Sample ID":"F19",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_70V_F19_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_70V_F19_Neg_20220725.raw"}
+},
+{
+"Subject ID":"663170T",
+"Sample ID":"F2",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_70T_F2_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_70T_F2_Neg_20220725.raw"}
+},
+{
+"Subject ID":"601280M",
+"Sample ID":"F20",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"no","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_80M_F20_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_80M_F20_Neg_20220725.raw"}
+},
+{
+"Subject ID":"606140D",
+"Sample ID":"F21",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"no","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_40D_F21_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_40D_F21_Neg_20220725.raw"}
+},
+{
+"Subject ID":"626540V",
+"Sample ID":"F22",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_40V_F22_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_40V_F22_Neg_20220725.raw"}
+},
+{
+"Subject ID":"600920H",
+"Sample ID":"F23",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_20H_F23_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_20H_F23_Neg_20220725.raw"}
+},
+{
+"Subject ID":"631930E",
+"Sample ID":"F24",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm3"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_30E_F24_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_30E_F24_Neg_20220725.raw"}
+},
+{
+"Subject ID":"600220M",
+"Sample ID":"F25",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_20M_F25_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_20M_F25_Neg_20220725.raw"}
+},
+{
+"Subject ID":"693680B",
+"Sample ID":"F26",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_80B_F26_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_80B_F26_Neg_20220725.raw"}
+},
+{
+"Subject ID":"616360G",
+"Sample ID":"F27",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm3"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_60G_F27_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_60G_F27_Neg_20220725.raw"}
+},
+{
+"Subject ID":"663040J",
+"Sample ID":"F28",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_40J_F28_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_40J_F28_Neg_20220725.raw"}
+},
+{
+"Subject ID":"616170L",
+"Sample ID":"F29",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_70L_F29_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_70L_F29_Neg_20220725.raw"}
+},
+{
+"Subject ID":"663010S",
+"Sample ID":"F3",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_10S_F3_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_10S_F3_Neg_20220725.raw"}
+},
+{
+"Subject ID":"641730G",
+"Sample ID":"F30",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm3"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_30G_F30_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_30G_F30_Neg_20220725.raw"}
+},
+{
+"Subject ID":"606170R",
+"Sample ID":"F31",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_70R_F31_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_70R_F31_Neg_20220725.raw"}
+},
+{
+"Subject ID":"610870N",
+"Sample ID":"F32",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_70N_F32_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_70N_F32_Neg_20220725.raw"}
+},
+{
+"Subject ID":"610440P",
+"Sample ID":"F33",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_40P_F33_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_40P_F33_Neg_20220725.raw"}
+},
+{
+"Subject ID":"672940S",
+"Sample ID":"F34",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_40S_F34_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_40S_F34_Neg_20220725.raw"}
+},
+{
+"Subject ID":"652160K",
+"Sample ID":"F35",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm3"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_60K_F35_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_60K_F35_Neg_20220725.raw"}
+},
+{
+"Subject ID":"653080D",
+"Sample ID":"F36",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_80D_F36_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_80D_F36_Neg_20220725.raw"}
+},
+{
+"Subject ID":"668010Q",
+"Sample ID":"F37",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_10Q_F37_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_10Q_F37_Neg_20220725.raw"}
+},
+{
+"Subject ID":"626840J",
+"Sample ID":"F38",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_40J_F38_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_40J_F38_Neg_20220725.raw"}
+},
+{
+"Subject ID":"663090R",
+"Sample ID":"F39",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm3"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_90R_F39_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_90R_F39_Neg_20220725.raw"}
+},
+{
+"Subject ID":"653880R",
+"Sample ID":"F4",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_80R_F4_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_80R_F4_Neg_20220725.raw"}
+},
+{
+"Subject ID":"636410F",
+"Sample ID":"F40",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_10F_F40_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_10F_F40_Neg_20220725.raw"}
+},
+{
+"Subject ID":"653760E",
+"Sample ID":"F5",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm3"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_60E_F5_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_60E_F5_Neg_20220725.raw"}
+},
+{
+"Subject ID":"663060D",
+"Sample ID":"F6",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm3"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_60D_F6_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_60D_F6_Neg_20220725.raw"}
+},
+{
+"Subject ID":"606150A",
+"Sample ID":"F7",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"yes","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_50A_F7_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_50A_F7_Neg_20220725.raw"}
+},
+{
+"Subject ID":"663080U",
+"Sample ID":"F8",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_80U_F8_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_80U_F8_Neg_20220725.raw"}
+},
+{
+"Subject ID":"641950P",
+"Sample ID":"F9",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_50P_F9_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_50P_F9_Neg_20220725.raw"}
+},
+{
+"Subject ID":"n/a",
+"Sample ID":"Process Blank",
+"Factors":{"Sample source":"Water","Low Birth Weight status status":"n/a","Treatment Arm":"n/a"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_Reagent_Blank_pos_02_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_Reagent_Blank_Neg_02_20220725.raw"}
+},
+{
+"Subject ID":"n/a",
+"Sample ID":"QC10",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"n/a","Treatment Arm":"n/a"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_Pool_QC10_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_Pool_QC10_Neg_20220725.raw"}
+},
+{
+"Subject ID":"n/a",
+"Sample ID":"QC11",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"n/a","Treatment Arm":"n/a"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_Pool_QC11_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_Pool_QC11_Neg_20220725.raw"}
+},
+{
+"Subject ID":"n/a",
+"Sample ID":"QC12",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"n/a","Treatment Arm":"n/a"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_Pool_QC12_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_Pool_QC12_Neg_20220725.raw"}
+},
+{
+"Subject ID":"n/a",
+"Sample ID":"QC13",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"n/a","Treatment Arm":"n/a"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_Pool_QC13_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_Pool_QC13_Neg_20220725.raw"}
+},
+{
+"Subject ID":"n/a",
+"Sample ID":"QC9",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"n/a","Treatment Arm":"n/a"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_Pool_QC9_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_Pool_QC9_Neg_20220725.raw"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Fecal samples were collected at 34 weeks gestation (Arms 1, 2, and 3). Arm 1 received a daily small-quantity lipid-based micronutrient supplement (sqLNS) starting at 3 months before conception and throughout pregnancy, Arm 2 received daily sqLNS supplementation starting at 12 weeks of gestation and through the remainder of pregnancy, and Arm 3 received only the local standard of care which included iron and folate supplementation. Stool was collected into fecal bags using a sterile scoop and placed into a Styrofoam container with ice or ice packs. The research team picked up samples the day of stool passage, transferred samples back to facility where they were aliquoted into storage tubes. Samples were stored at -80° C until analyses.","SAMPLE_TYPE":"Feces"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"This is a secondary analysis of the Women First: Preconception Maternal Intervention Nutrition Trial (ClinicalTrials.gov ID: NCT01883193, (Hambidge et al. 2019; DOI: 10.1093/ajcn/nqy228)). Only participants recruited from Chimaltenango, Guatemala were included in the study. The full study details can be found in previous publications (Hambidge et al 2019, DOI: 10.1093/ajcn/nqy228, Tang et al, 2022, DOI: 10.3389/fmicb.2022.823757). Briefly, participants were randomized into three different treatment arms: Arm 1 received a daily small-quantity lipid-based micronutrient supplement (sqLNS) starting at ≥ 3 months before conception and throughout pregnancy, Arm 2 received daily sqLNS supplementation starting at 12 weeks of gestation and through the remainder of pregnancy, and Arm 3 received only the local standard of care which typically included iron and folate supplementation (Figure 1A). All participants recruited for this study were between 16-35 years old, parity 0-5, and planned to conceive during the following 18 months. Written informed consent was obtained from all the participants. Study protocol was approved by Institutional Review Board at the University of Colorado and Comité de Ética de la Universidad Francisco Marroquín."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Approximately 100 mg of wet stool samples at 34 weeks LBW and NW group, were extracted and subjected to untargeted metabolomics analyses using liquid chromatography/mass spectrometry (LC-MS) at the Metabolomics and Analytical Chemistry Core at Arkansas Children’s Nutrition Center. Briefly, 500 µL of LC-MS grade 50% of MeOH in water and 1 ml of Acetonitrile was added to the stool. The mixture was quantitatively transferred to screw cap tube containing 200 µl of 1.44 mm beads, 100 µL of 0.5 mm beads and 3 beads of 2.8 mm beads. Samples were homogenized with a Precellys 24 two cycles, 30 secs each at 5300 rpm. . The mixture was vortexed for 10 min at 4 °C on a ThermoMixer (Eppendorf Inc., Enfield, CT) and then centrifuged at 4,347x g at 4 °C for 10 min (Centrifuge 5910 Ri, Eppendorf Inc., Enfield, CT). 700 µL of the supernatant was aliquoted and subsequently dried by using a vacuum concentrator (SpeedVac SPD210, Thermo Fisher Scientific Waltham, MA). Extracts were then reconstituted in 250μL of 5% methanol spiked with 1000 ng mL-1 sulfadimethoxine (SDMO) for immediate instrumental analysis. Pooled quality control (QC) samples were prepared by pooling equal volumes of each sample extract (50 µl).","SAMPLEPREP_PROTOCOL_ID":"Meghan_et_al_Sample_Preparation_Chromatography_and_Mass_Spectrometry_conditions.pdf"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"An Orbitrap Exploris 480 mass spectrometer (ThermoFisher Scientific, Waltham, MA) interfaced with the Vanquish UHPLC system and fitted with high flow and low flow heat-electrospray ionization (HESI) probes was used for instrumental analysis. A flow rate of 0.3 mL min–1 was employed to carry out chromatographic separations using an Acquity Premier CSH C18 1.7 μm × 2.1 × 100 mm Column (Waters, USA). Water (A) and acetonitrile (B), both acidified with 0.1% formic acid, made up the mobile phase system. The LC gradient was set to 0 min, 0% B; 2 min, 40% B; 8 min, 98% B; 10 min, 98% B; 10.5 min, 0% B; 15 min, 0% B. Throughout the analysis, a 40 °C column temperature and a 5.0 μL injection volume were employed.","CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Thermo Vanquish","COLUMN_NAME":"Acquity Premier CSH C18 (100 x 2.1 mm, 1.7 um)","SOLVENT_A":"100% water; 0.1% formic acid","SOLVENT_B":"100% acetonitrile; 0.1% formic acid","FLOW_GRADIENT":"The LC gradient was set to 0 min, 0% B; 2 min, 40% B; 8 min, 98% B; 10 min, 98% B; 10.5 min, 0% B; 15 min, 0% B.","FLOW_RATE":"0.3 mL/min","COLUMN_TEMPERATURE":"40 °C","METHODS_FILENAME":"Meghan_et_al_Sample_Preparation_Chromatography_and_Mass_Spectrometry_conditions.pdf"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","ANALYSIS_PROTOCOL_FILE":"Meghan_et_al_Sample_Preparation_Chromatography_and_Mass_Spectrometry_conditions.pdf"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Orbitrap Exploris 480","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"The samples were analysed in both positive and negative ionization mode. The electrospray ionization voltage was kept at 3.6 kV in the positive mode. Sheath gas was set to 35, auxiliary gas was set at 10, and sweep gas was set to 1 arbitrary unit (Arb). The ion transfer tube temperature (ITT) was set at 350°C and the vaporizer temperature was set at 350°C. The scan parameters for the mass spectrometer included 6 s chromatogram peak width and a 15-min duration time in DDA mode. Full MS1 used the Orbitrap mass analyzer with a resolution of 180,000, scan range (m/z) of 60–900 in positive mode and 58-870 in negative mode, maximum injection time (MIT) of 100, automatic gain control (AGC) target of 5e5, 1 microscan, and RF lens set to 70. MS/MS analysis was performed on the pooled QC samples using six rounds of iterative DDA (ThermoFisher AcquireX) at a resolution of 30,000 FWH using a stepped HCD collision energies of 20, 40, and 60 V. Other MS/MS parameters included: MIT of 50 ms, microscan set to 1, AGC set to 1e6, and a scan range of 60–900 in positive mode and 58-870 in negative mode. The top 5 abundant precursors within an isolation window of 2 m/z were chosen for MS/MS analysis. Xcalibur v4.4.16.14 (ThermoFisher Scientific, Waltham, MA) was used for instrument control and data acquisition.","MS_RESULTS_FILE":"ST003508_AN005761_Results.txt UNITS:Peak area Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003508","ANALYSIS_ID":"AN005762","PROJECT_ID":"PR002154","VERSION":"1","CREATED_ON":"October 2, 2024, 7:01 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Associations Between Maternal Microbiome, Metabolome and Incidence of Low-Birth Weight in Guatemalan Participants from the Women First Trial","PROJECT_SUMMARY":"Low birth weight (babies born at less than 2,500 grams) affects approximately 15 to 20 percent of global births annually and is associated with poor child development. The goal of this study was to examine relationships between maternal microbial taxa, fecal metabolites, and maternal anthropometry on incidence of LBW in resource-limited settings. This was a secondary analysis of the Women First trial conducted in a semi-rural region of Guatemala. Maternal weight was measured at 12 and 34 weeks (wk) of gestation. Infant anthropometry measures were collected within 48 h of delivery. Maternal fecal samples at 12 and 34 wk were used for microbiome (16S rRNA gene amplicon sequencing) and metabolomics analysis (34 wk only). Linear mixed models using the MaAslin2 package were utilized to assess changes in microbiome associated with LBW. Predictive models using gradient boosted machines (XGBoost) were developed using the H2o.ai engine. No differences in β-diversity were observed at either time point between mothers with LBW infants relative to normal weight (NW) infants. Simpson diversity at 12 and 34 wk was lower in mothers with LBW infants. Notable differences in genus-level abundance between LBW and NW mothers (p&lt; 0.05) were observed at 12 weeks with increasing abundances of Barnesiella, Faecalibacterium, Sutterella, and Bacterioides. At 34 weeks, there were lower abundances of Magasphaera, Phascolarctobacterium, and Turicibacter and higher abundances of Bacteriodes, and Fusobacterium in mothers with LBW infants. Fecal metabolites related to bile acids, tryptophan metabolism and fatty acid related metabolites changed in mothers with LBW infants. Classification models to predict LBW based on maternal anthropometry and predicted microbial functions showed moderate performance. Collectively, the findings indicate that less beneficial gut microbes and circulating metabolites of the mother is associated with low birth weight infants compared to normal weight. Future research should target functional and predictive roles of the maternal gut microbiome in infant birth outcomes including birthweight.","INSTITUTE":"Arkansas Children''s Nutrition Center","DEPARTMENT":"Pediatrics","LABORATORY":"Metabolomics and Analytical Chemistry Core","LAST_NAME":"Lan","FIRST_NAME":"Renny","ADDRESS":"15 Children''s Way","EMAIL":"slan@uams.edu","PHONE":"5013642813"},
+
+"STUDY":{"STUDY_TITLE":"Associations Between Maternal Microbiome, Metabolome and Incidence of Low Birth Weight in Guatemalan Participants from the Women First Trial","STUDY_SUMMARY":"Low birth weight (babies born at less than 2,500 grams) affects approximately 15 to 20 percent of global births annually and is associated with poor child development. The goal of this study was to examine relationships between maternal microbial taxa, fecal metabolites, and maternal anthropometry on incidence of LBW in resource-limited settings. This was a secondary analysis of the Women First trial conducted in a semi-rural region of Guatemala. Maternal weight was measured at 12 and 34 weeks (wk) of gestation. Infant anthropometry measures were collected within 48 h of delivery. Maternal fecal samples at 12 and 34 wk were used for microbiome (16S rRNA gene amplicon sequencing) and metabolomics analysis (34 wk only). Linear mixed models using the MaAslin2 package were utilized to assess changes in microbiome associated with LBW. Predictive models using gradient boosted machines (XGBoost) were developed using the H2o.ai engine. No differences in β-diversity were observed at either time point between mothers with LBW infants relative to normal weight (NW) infants. Simpson diversity at 12 and 34 wk was lower in mothers with LBW infants. Notable differences in genus-level abundance between LBW and NW mothers (p&lt; 0.05) were observed at 12 weeks with increasing abundances of Barnesiella, Faecalibacterium, Sutterella, and Bacterioides. At 34 weeks, there were lower abundances of Magasphaera, Phascolarctobacterium, and Turicibacter and higher abundances of Bacteriodes, and Fusobacterium in mothers with LBW infants. Fecal metabolites related to bile acids, tryptophan metabolism and fatty acid related metabolites changed in mothers with LBW infants. Classification models to predict LBW based on maternal anthropometry and predicted microbial functions showed moderate performance. Collectively, the findings indicate that less beneficial gut microbes and circulating metabolites of the mother is associated with low birth weight infants compared to normal weight. Future research should target functional and predictive roles of the maternal gut microbiome in infant birth outcomes including birthweight.","INSTITUTE":"Arkansas Children''s Nutrition Center","DEPARTMENT":"Pediatrics","LABORATORY":"Metabolomics and Analytical Chemistry Core","LAST_NAME":"Lan","FIRST_NAME":"Renny","ADDRESS":"108 Holland Lane","EMAIL":"slan@uams.edu","PHONE":"9196073272"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"626020B",
+"Sample ID":"F1",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_20B_F1_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_20B_F1_Neg_20220725.raw"}
+},
+{
+"Subject ID":"631970P",
+"Sample ID":"F10",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_70P_F10_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_70P_F10_Neg_20220725.raw"}
+},
+{
+"Subject ID":"673530J",
+"Sample ID":"F11",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm3"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_30J_F11_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_30J_F11_Neg_20220725.raw"}
+},
+{
+"Subject ID":"642110I",
+"Sample ID":"F12",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_10I_F12_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_10I_F12_Neg_20220725.raw"}
+},
+{
+"Subject ID":"626620A",
+"Sample ID":"F13",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_20A_F13_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_20A_F13_Neg_20220725.raw"}
+},
+{
+"Subject ID":"615680Q",
+"Sample ID":"F14",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_80Q_F14_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_80Q_F14_Neg_20220725.raw"}
+},
+{
+"Subject ID":"615950N",
+"Sample ID":"F15",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_50N_F15_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_50N_F15_Neg_20220725.raw"}
+},
+{
+"Subject ID":"615970H",
+"Sample ID":"F16",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_70H_F16_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_70H_F16_Neg_20220725.raw"}
+},
+{
+"Subject ID":"600950V",
+"Sample ID":"F17",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_50V_F17_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_50V_F17_Neg_20220725.raw"}
+},
+{
+"Subject ID":"662990J",
+"Sample ID":"F18",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm3"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_90J_F18_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_90J_F18_Neg_20220725.raw"}
+},
+{
+"Subject ID":"667770V",
+"Sample ID":"F19",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_70V_F19_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_70V_F19_Neg_20220725.raw"}
+},
+{
+"Subject ID":"663170T",
+"Sample ID":"F2",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_70T_F2_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_70T_F2_Neg_20220725.raw"}
+},
+{
+"Subject ID":"601280M",
+"Sample ID":"F20",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"no","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_80M_F20_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_80M_F20_Neg_20220725.raw"}
+},
+{
+"Subject ID":"606140D",
+"Sample ID":"F21",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"no","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_40D_F21_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_40D_F21_Neg_20220725.raw"}
+},
+{
+"Subject ID":"626540V",
+"Sample ID":"F22",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_40V_F22_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_40V_F22_Neg_20220725.raw"}
+},
+{
+"Subject ID":"600920H",
+"Sample ID":"F23",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_20H_F23_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_20H_F23_Neg_20220725.raw"}
+},
+{
+"Subject ID":"631930E",
+"Sample ID":"F24",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm3"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_30E_F24_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_30E_F24_Neg_20220725.raw"}
+},
+{
+"Subject ID":"600220M",
+"Sample ID":"F25",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_20M_F25_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_20M_F25_Neg_20220725.raw"}
+},
+{
+"Subject ID":"693680B",
+"Sample ID":"F26",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_80B_F26_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_80B_F26_Neg_20220725.raw"}
+},
+{
+"Subject ID":"616360G",
+"Sample ID":"F27",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm3"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_60G_F27_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_60G_F27_Neg_20220725.raw"}
+},
+{
+"Subject ID":"663040J",
+"Sample ID":"F28",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_40J_F28_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_40J_F28_Neg_20220725.raw"}
+},
+{
+"Subject ID":"616170L",
+"Sample ID":"F29",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_70L_F29_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_70L_F29_Neg_20220725.raw"}
+},
+{
+"Subject ID":"663010S",
+"Sample ID":"F3",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_10S_F3_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_10S_F3_Neg_20220725.raw"}
+},
+{
+"Subject ID":"641730G",
+"Sample ID":"F30",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm3"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_30G_F30_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_30G_F30_Neg_20220725.raw"}
+},
+{
+"Subject ID":"606170R",
+"Sample ID":"F31",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_70R_F31_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_70R_F31_Neg_20220725.raw"}
+},
+{
+"Subject ID":"610870N",
+"Sample ID":"F32",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_70N_F32_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_70N_F32_Neg_20220725.raw"}
+},
+{
+"Subject ID":"610440P",
+"Sample ID":"F33",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_40P_F33_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_40P_F33_Neg_20220725.raw"}
+},
+{
+"Subject ID":"672940S",
+"Sample ID":"F34",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_40S_F34_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_40S_F34_Neg_20220725.raw"}
+},
+{
+"Subject ID":"652160K",
+"Sample ID":"F35",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm3"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_60K_F35_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_60K_F35_Neg_20220725.raw"}
+},
+{
+"Subject ID":"653080D",
+"Sample ID":"F36",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_80D_F36_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_80D_F36_Neg_20220725.raw"}
+},
+{
+"Subject ID":"668010Q",
+"Sample ID":"F37",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_10Q_F37_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_10Q_F37_Neg_20220725.raw"}
+},
+{
+"Subject ID":"626840J",
+"Sample ID":"F38",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_40J_F38_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_40J_F38_Neg_20220725.raw"}
+},
+{
+"Subject ID":"663090R",
+"Sample ID":"F39",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm3"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_90R_F39_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_90R_F39_Neg_20220725.raw"}
+},
+{
+"Subject ID":"653880R",
+"Sample ID":"F4",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_80R_F4_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_80R_F4_Neg_20220725.raw"}
+},
+{
+"Subject ID":"636410F",
+"Sample ID":"F40",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm1"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_10F_F40_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_10F_F40_Neg_20220725.raw"}
+},
+{
+"Subject ID":"653760E",
+"Sample ID":"F5",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm3"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_60E_F5_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_60E_F5_Neg_20220725.raw"}
+},
+{
+"Subject ID":"663060D",
+"Sample ID":"F6",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"No","Treatment Arm":"Arm3"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_60D_F6_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_60D_F6_Neg_20220725.raw"}
+},
+{
+"Subject ID":"606150A",
+"Sample ID":"F7",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"yes","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_50A_F7_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_50A_F7_Neg_20220725.raw"}
+},
+{
+"Subject ID":"663080U",
+"Sample ID":"F8",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_80U_F8_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_80U_F8_Neg_20220725.raw"}
+},
+{
+"Subject ID":"641950P",
+"Sample ID":"F9",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"Yes","Treatment Arm":"Arm2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_50P_F9_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_50P_F9_Neg_20220725.raw"}
+},
+{
+"Subject ID":"n/a",
+"Sample ID":"Process Blank",
+"Factors":{"Sample source":"Water","Low Birth Weight status status":"n/a","Treatment Arm":"n/a"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_Reagent_Blank_pos_02_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_Reagent_Blank_Neg_02_20220725.raw"}
+},
+{
+"Subject ID":"n/a",
+"Sample ID":"QC10",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"n/a","Treatment Arm":"n/a"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_Pool_QC10_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_Pool_QC10_Neg_20220725.raw"}
+},
+{
+"Subject ID":"n/a",
+"Sample ID":"QC11",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"n/a","Treatment Arm":"n/a"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_Pool_QC11_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_Pool_QC11_Neg_20220725.raw"}
+},
+{
+"Subject ID":"n/a",
+"Sample ID":"QC12",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"n/a","Treatment Arm":"n/a"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_Pool_QC12_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_Pool_QC12_Neg_20220725.raw"}
+},
+{
+"Subject ID":"n/a",
+"Sample ID":"QC13",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"n/a","Treatment Arm":"n/a"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_Pool_QC13_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_Pool_QC13_Neg_20220725.raw"}
+},
+{
+"Subject ID":"n/a",
+"Sample ID":"QC9",
+"Factors":{"Sample source":"Feces","Low Birth Weight status status":"n/a","Treatment Arm":"n/a"},
+"Additional sample data":{"RAW_FILE_NAME(Raw data file name_Positive)":"Laxmi_Pool_QC9_Pos_20220725.raw","RAW_FILE_NAME(Raw data file name_Negative)":"Laxmi_Pool_QC9_Neg_20220725.raw"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Fecal samples were collected at 34 weeks gestation (Arms 1, 2, and 3). Arm 1 received a daily small-quantity lipid-based micronutrient supplement (sqLNS) starting at 3 months before conception and throughout pregnancy, Arm 2 received daily sqLNS supplementation starting at 12 weeks of gestation and through the remainder of pregnancy, and Arm 3 received only the local standard of care which included iron and folate supplementation. Stool was collected into fecal bags using a sterile scoop and placed into a Styrofoam container with ice or ice packs. The research team picked up samples the day of stool passage, transferred samples back to facility where they were aliquoted into storage tubes. Samples were stored at -80° C until analyses.","SAMPLE_TYPE":"Feces"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"This is a secondary analysis of the Women First: Preconception Maternal Intervention Nutrition Trial (ClinicalTrials.gov ID: NCT01883193, (Hambidge et al. 2019; DOI: 10.1093/ajcn/nqy228)). Only participants recruited from Chimaltenango, Guatemala were included in the study. The full study details can be found in previous publications (Hambidge et al 2019, DOI: 10.1093/ajcn/nqy228, Tang et al, 2022, DOI: 10.3389/fmicb.2022.823757). Briefly, participants were randomized into three different treatment arms: Arm 1 received a daily small-quantity lipid-based micronutrient supplement (sqLNS) starting at ≥ 3 months before conception and throughout pregnancy, Arm 2 received daily sqLNS supplementation starting at 12 weeks of gestation and through the remainder of pregnancy, and Arm 3 received only the local standard of care which typically included iron and folate supplementation (Figure 1A). All participants recruited for this study were between 16-35 years old, parity 0-5, and planned to conceive during the following 18 months. Written informed consent was obtained from all the participants. Study protocol was approved by Institutional Review Board at the University of Colorado and Comité de Ética de la Universidad Francisco Marroquín."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Approximately 100 mg of wet stool samples at 34 weeks LBW and NW group, were extracted and subjected to untargeted metabolomics analyses using liquid chromatography/mass spectrometry (LC-MS) at the Metabolomics and Analytical Chemistry Core at Arkansas Children’s Nutrition Center. Briefly, 500 µL of LC-MS grade 50% of MeOH in water and 1 ml of Acetonitrile was added to the stool. The mixture was quantitatively transferred to screw cap tube containing 200 µl of 1.44 mm beads, 100 µL of 0.5 mm beads and 3 beads of 2.8 mm beads. Samples were homogenized with a Precellys 24 two cycles, 30 secs each at 5300 rpm. . The mixture was vortexed for 10 min at 4 °C on a ThermoMixer (Eppendorf Inc., Enfield, CT) and then centrifuged at 4,347x g at 4 °C for 10 min (Centrifuge 5910 Ri, Eppendorf Inc., Enfield, CT). 700 µL of the supernatant was aliquoted and subsequently dried by using a vacuum concentrator (SpeedVac SPD210, Thermo Fisher Scientific Waltham, MA). Extracts were then reconstituted in 250μL of 5% methanol spiked with 1000 ng mL-1 sulfadimethoxine (SDMO) for immediate instrumental analysis. Pooled quality control (QC) samples were prepared by pooling equal volumes of each sample extract (50 µl).","SAMPLEPREP_PROTOCOL_ID":"Meghan_et_al_Sample_Preparation_Chromatography_and_Mass_Spectrometry_conditions.pdf"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"An Orbitrap Exploris 480 mass spectrometer (ThermoFisher Scientific, Waltham, MA) interfaced with the Vanquish UHPLC system and fitted with high flow and low flow heat-electrospray ionization (HESI) probes was used for instrumental analysis. A flow rate of 0.3 mL min–1 was employed to carry out chromatographic separations using an Acquity Premier CSH C18 1.7 μm × 2.1 × 100 mm Column (Waters, USA). Water (A) and acetonitrile (B), both acidified with 0.1% formic acid, made up the mobile phase system. The LC gradient was set to 0 min, 0% B; 2 min, 40% B; 8 min, 98% B; 10 min, 98% B; 10.5 min, 0% B; 15 min, 0% B. Throughout the analysis, a 40 °C column temperature and a 5.0 μL injection volume were employed.","CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Thermo Vanquish","COLUMN_NAME":"Acquity Premier CSH C18 (100 x 2.1 mm, 1.7 um)","SOLVENT_A":"100% water; 0.1% formic acid","SOLVENT_B":"100% acetonitrile; 0.1% formic acid","FLOW_GRADIENT":"The LC gradient was set to 0 min, 0% B; 2 min, 40% B; 8 min, 98% B; 10 min, 98% B; 10.5 min, 0% B; 15 min, 0% B.","FLOW_RATE":"0.3 mL/min","COLUMN_TEMPERATURE":"40 °C","METHODS_FILENAME":"Meghan_et_al_Sample_Preparation_Chromatography_and_Mass_Spectrometry_conditions.pdf"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","ANALYSIS_PROTOCOL_FILE":"Meghan_et_al_Sample_Preparation_Chromatography_and_Mass_Spectrometry_conditions.pdf"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Orbitrap Exploris 480","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"The samples were analysed in both positive and negative ionization mode. The electrospray ionization voltage was kept at 3.5 kV in the negative mode. Sheath gas was set to 35, auxiliary gas was set at 10, and sweep gas was set to 1 arbitrary unit (Arb). The ion transfer tube temperature (ITT) was set at 350°C and the vaporizer temperature was set at 350°C. The scan parameters for the mass spectrometer included 6 s chromatogram peak width and a 15-min duration time in DDA mode. Full MS1 used the Orbitrap mass analyzer with a resolution of 180,000, scan range (m/z) of 60–900 in positive mode and 58-870 in negative mode, maximum injection time (MIT) of 100, automatic gain control (AGC) target of 5e5, 1 microscan, and RF lens set to 70. MS/MS analysis was performed on the pooled QC samples using six rounds of iterative DDA (ThermoFisher AcquireX) at a resolution of 30,000 FWH using a stepped HCD collision energies of 20, 40, and 60 V. Other MS/MS parameters included: MIT of 50 ms, microscan set to 1, AGC set to 1e6, and a scan range of 60–900 in positive mode and 58-870 in negative mode. The top 5 abundant precursors within an isolation window of 2 m/z were chosen for MS/MS analysis. Xcalibur v4.4.16.14 (ThermoFisher Scientific, Waltham, MA) was used for instrument control and data acquisition.","MS_RESULTS_FILE":"ST003508_AN005762_Results.txt UNITS:Peak area Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+

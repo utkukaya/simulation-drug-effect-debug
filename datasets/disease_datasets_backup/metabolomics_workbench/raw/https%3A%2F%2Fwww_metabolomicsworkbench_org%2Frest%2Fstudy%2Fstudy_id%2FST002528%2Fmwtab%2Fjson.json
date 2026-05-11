@@ -1,0 +1,74 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST002528","ANALYSIS_ID":"AN004162","VERSION":"1","CREATED_ON":"March 28, 2023, 10:09 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Pancreatic tumors activate arginine biosynthesis to adapt to myeloid-driven amino acid stress","PROJECT_SUMMARY":"Nutrient stress in the tumor microenvironment requires cancer cells to adopt adaptive metabolic programs to maintain survival and proliferation. Therefore, knowledge of microenvironmental nutrient levels and how cancer cells cope with such nutrition is critical to understand the metabolism underpinning cancer cell biology. Previously, we performed quantitative metabolomics of the interstitial fluid (the local perfusate) of murine pancreatic ductal adenocarcinoma (PDAC) tumors to comprehensively characterize nutrient availability in the microenvironment of these tumors (Sullivan et al., 2019a). Here, we develop Tumor Interstitial Fluid Medium (TIFM), a cell culture medium that contains nutrient levels representative of the PDAC microenvironment, enabling study of PDAC metabolism under physiological nutrition. We show that PDAC cells cultured in TIFM, compared to standard laboratory models, adopt a cellular state more similar to PDAC cells in tumors. Further, using the TIFM model we identified arginine biosynthesis as a metabolic adaptation PDAC cells engage to cope with microenvironmental arginine starvation driven by myeloid cells in PDAC tumors. Altogether, these data show that nutrient availability in tumors is an important determinant of cancer cell metabolism and behavior, and cell culture models that incorporate physiological nutrient availability have improved fidelity and enable the discovery of novel cancer metabolic phenotypes.","INSTITUTE":"University of Chicago","LAST_NAME":"Apiz Saab","FIRST_NAME":"Juan","ADDRESS":"929 E. 57th St.","EMAIL":"japizsaab@uchicago.edu","PHONE":"7738346506"},
+
+"STUDY":{"STUDY_TITLE":"Concentrations of amino acids in interstitial fluid and whole tumor samples of a murine PDAC orthotopic tumor model, measured by LC-MS","STUDY_SUMMARY":"We extracted polar metabolites from the interstitial fluid and whole tumor samples of orthotopic murine PDAC tumors. Weused LC-MS to measure the concentration of amino acids in the interstitial fluid of orthotopic murine PDAC tumors and compared this to the intratumoral concentrations.","INSTITUTE":"University of Chicago","LAST_NAME":"Apiz Saab","FIRST_NAME":"Juan","ADDRESS":"929 E. 57th St.","EMAIL":"japizsaab@uchicago.edu","PHONE":"7738346506"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mammal","SUBJECT_SPECIES":"Mus musculus","TAXONOMY_ID":"10090"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"TIF_01",
+"Factors":{"Sample type":"PDAC_TIF"},
+"Additional sample data":{"RAW_FILE_NAME":"20220131_QE1_JAB_Job2501_TIF_01.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TIF_02",
+"Factors":{"Sample type":"PDAC_TIF"},
+"Additional sample data":{"RAW_FILE_NAME":"20220131_QE1_JAB_Job2501_TIF_02.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TIF_03",
+"Factors":{"Sample type":"PDAC_TIF"},
+"Additional sample data":{"RAW_FILE_NAME":"20220131_QE1_JAB_Job2501_TIF_03.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Tumor_01",
+"Factors":{"Sample type":"PDAC_Tumor"},
+"Additional sample data":{"RAW_FILE_NAME":"20220202_QE1_JAB_Job2501_Tissue_01.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Tumor_02",
+"Factors":{"Sample type":"PDAC_Tumor"},
+"Additional sample data":{"RAW_FILE_NAME":"20220202_QE1_JAB_Job2501_Tissue_02.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Tumor_03",
+"Factors":{"Sample type":"PDAC_Tumor"},
+"Additional sample data":{"RAW_FILE_NAME":"20220202_QE1_JAB_Job2501_Tissue_03.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Tumor_04",
+"Factors":{"Sample type":"PDAC_Tumor"},
+"Additional sample data":{"RAW_FILE_NAME":"20220202_QE1_JAB_Job2501_Tissue_04.raw"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Briefly, tumors were rapidly dissected after euthanizing animals. Tumors were weighed and rinsed in blood bank saline solution (150 mM NaCl) and blotted on filter paper (VWR, Radnor, PA, 28298–020). The process of dissection and tumor preparation took &lt; 3min. Tumors were cut in half and put onto 20µm nylon mesh filters (Spectrum Labs, Waltham, MA, 148134) on top of 50 mL conical tubes, and centrifuged for 10min. at 4°C at 400xg. IF was then collected, snap-frozen in liquid nitrogen and stored at -80°C until further analysis. Tumors were then immediately snap frozen using a BioSqueezer (BioSpec) cooled with liquid nitrogen and stored at -80°F until further analysis.","SAMPLE_TYPE":"Tumor, Interstitial fluid"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Orthotopic tumors were implanted in C57BL6J mice at 8-12 weeks of age. 4 weeks after induction interstitial fluid and tumors were collected."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Cryogenically frozen tumor pieces were ground to a fine homogenous powder with a liquid nitrogen cooled mortar and pestle. ~30mg of tissue powder was weighed into sample tubes, and metabolites were extracted with 600µL HPLC grade methanol, 300µL HPLC grade water, and 400µL chloroform. Samples were vortexed for 10min at 4°C, centrifuged 21,000xg at 4°C for 10 min. 400µL of the aqueous top layer was removed into a new tube and dried under nitrogen. Dried tumor extracts were resuspended in 100µL HPLC grade water and LC-MS analysis was performed. For TIF samples, we extracted polar metabolites from 5µL of sample using 45µL of a 75:25:0.1 HPLC grade acetonitrile:methanol:formic acid extraction mix. Samples in extraction mix were vortexed for 10 min at 4°C and centrifugated at 15,000x rpm for 10 min at 4°C to pellet insoluble material. 20µL of the soluble polar metabolite supernatant was moved to sample vials for analysis by LC-MS."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"HILIC","INSTRUMENT_NAME":"Thermo Dionex Ultimate 3000","COLUMN_NAME":"SeQuant ZIC-HILIC (100 x 2.1mm, 3.5um)","SOLVENT_A":"20 mM ammonium carbonate, 0.1% ammonium hydroxide","SOLVENT_B":"acetonitrile","FLOW_GRADIENT":"linear gradient from 80% to 20% B; 20–20.5 min: linear gradient from 20% to 80% B; 20.5–28 min: hold at 80% B","FLOW_RATE":"0.150 mL/min","COLUMN_TEMPERATURE":"25"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"UNSPECIFIED","MS_COMMENTS":"XCalibur 965 2.2 software (Thermo 966 Fisher Scientific) was used for identification and quantification of metabolites."},
+
+"MS_METABOLITE_DATA":{
+"Units":"Peak area (m/z)",
+
+"Data":[{"Metabolite":"alanine","TIF_01":"873643406.1","TIF_02":"300033478.8","TIF_03":"437592864.6","Tumor_01":"2487879405","Tumor_02":"2088008449","Tumor_03":"2892498109","Tumor_04":"3211396346"},{"Metabolite":"arginine","TIF_01":"13632462.61","TIF_02":"7850610.231","TIF_03":"7788971.36","Tumor_01":"663801656.8","Tumor_02":"457965182.3","Tumor_03":"713032399.7","Tumor_04":"952896429.1"},{"Metabolite":"aspartate","TIF_01":"157205296.9","TIF_02":"35249787.54","TIF_03":"36808070.15","Tumor_01":"698380583.4","Tumor_02":"508557351.1","Tumor_03":"541641452.2","Tumor_04":"683959979.3"},{"Metabolite":"citrulline","TIF_01":"185927072.7","TIF_02":"57903362.26","TIF_03":"116580604.6","Tumor_01":"470656618.3","Tumor_02":"356883299.1","Tumor_03":"851658464","Tumor_04":"608591575.2"},{"Metabolite":"glutamate","TIF_01":"587289803.3","TIF_02":"179433233","TIF_03":"293888405.1","Tumor_01":"2666382720","Tumor_02":"2260218373","Tumor_03":"2690867316","Tumor_04":"2780140686"},{"Metabolite":"glutamine","TIF_01":"636826627.4","TIF_02":"266699065.9","TIF_03":"242041168.2","Tumor_01":"3881811349","Tumor_02":"2045465512","Tumor_03":"4611460745","Tumor_04":"3128982704"},{"Metabolite":"histidine","TIF_01":"126268136.9","TIF_02":"89674333.21","TIF_03":"117725298","Tumor_01":"332995695.6","Tumor_02":"245867488.9","Tumor_03":"433578485.6","Tumor_04":"341319430.6"},{"Metabolite":"lysine","TIF_01":"68606224.9","TIF_02":"33774891.55","TIF_03":"50279290.92","Tumor_01":"450448648.5","Tumor_02":"364558732.5","Tumor_03":"540667040","Tumor_04":"616471448.3"},{"Metabolite":"methionine","TIF_01":"138586002.9","TIF_02":"38922361.09","TIF_03":"65384158.02","Tumor_01":"1082379458","Tumor_02":"714251397.4","Tumor_03":"1190624536","Tumor_04":"1599749049"},{"Metabolite":"ornithine","TIF_01":"26021252.71","TIF_02":"14590149.32","TIF_03":"18818687.74","Tumor_01":"79951183.15","Tumor_02":"61119173.03","Tumor_03":"55140924.15","Tumor_04":"98211195.03"},{"Metabolite":"phenylalanine","TIF_01":"240506144.9","TIF_02":"69328661.11","TIF_03":"97181611.23","Tumor_01":"2793575848","Tumor_02":"749753882.5","Tumor_03":"1620792060","Tumor_04":"2072956014"},{"Metabolite":"proline","TIF_01":"3717738424","TIF_02":"432391643.5","TIF_03":"1284861845","Tumor_01":"18849505357","Tumor_02":"15895818565","Tumor_03":"23520582877","Tumor_04":"24256372258"},{"Metabolite":"serine","TIF_01":"36087779.79","TIF_02":"5401935.656","TIF_03":"10843766.69","Tumor_01":"202804788.3","Tumor_02":"123109682.8","Tumor_03":"176916320.1","Tumor_04":"217025790.7"},{"Metabolite":"threonine","TIF_01":"148105928.8","TIF_02":"42999938.68","TIF_03":"73230999.21","Tumor_01":"710526494.2","Tumor_02":"492165852.6","Tumor_03":"1126531197","Tumor_04":"1260479053"},{"Metabolite":"tyrosine","TIF_01":"116193556.9","TIF_02":"35056233.9","TIF_03":"57047836.54","Tumor_01":"735802531.3","Tumor_02":"448408056.9","Tumor_03":"557984996.6","Tumor_04":"705870085.4"},{"Metabolite":"valine","TIF_01":"219686202.9","TIF_02":"64838946.44","TIF_03":"NA","Tumor_01":"2449504808","Tumor_02":"1350786174","Tumor_03":"2048903669","Tumor_04":"1855178365"}],
+
+"Metabolites":[{"metabolite_name":"alanine"},{"metabolite_name":"arginine"},{"metabolite_name":"aspartate"},{"metabolite_name":"citrulline"},{"metabolite_name":"glutamate"},{"metabolite_name":"glutamine"},{"metabolite_name":"histidine"},{"metabolite_name":"lysine"},{"metabolite_name":"methionine"},{"metabolite_name":"ornithine"},{"metabolite_name":"phenylalanine"},{"metabolite_name":"proline"},{"metabolite_name":"serine"},{"metabolite_name":"threonine"},{"metabolite_name":"tyrosine"},{"metabolite_name":"valine"}]
+}
+
+}
+

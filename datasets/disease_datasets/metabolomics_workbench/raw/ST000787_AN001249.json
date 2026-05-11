@@ -1,0 +1,773 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000787","ANALYSIS_ID":"AN001249","VERSION":"1","CREATED_ON":"July 12, 2017, 9:41 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Mayo Pilot and Feasibility: Identifying metabolic adaptations characteristic of multiple myeloma cells via mass spectrometry-based metabolite profiling","PROJECT_SUMMARY":"Multiple myeloma (MM) is a clonal plasma cell malignancy that remains incurable in most afflicted patients. It can be preceded by an asymptomatic, premalignant stage known as smoldering multiple myeloma (SMM) that does not require therapy but has an increased life-long risk of progression to MM. However, one-third of SMM patients are “high risk” for imminent progression to MM within two years of diagnosis compared to the remainder of SMM patients who continue on an indolent asymptomatic course for several years. The diagnosis of MM cannot be made until they experience overt end-organ damage such as renal failure, lytic bone destruction, anemia and hypercalcemia. Currently, we lack sensitive biomarkers that can identify all SMM patients at high risk of progression to MM. Being able to identify high risk SMM patients could allow us to initiate systemic chemotherapy before they progress to MM. Cancer cells undergo distinct metabolic adaptations to meet the augmented cellular demand for energy and nutrients created by their increased rates of cellular proliferation. The presence of an altered cellular metabolism in clonal PCs from MM patients and its role as an essential factor in the progression of SMM to MM is unknown. We hypothesize that the clonal PCs in high risk SMM patients likely have an altered metabolic phenotype similar to those present in MM patients but different when compared to clonal PCs in the remainder of the SMM patients whose clinical course remains indolent. Thus, two specific aims are proposed in this study: Aim 1 will verify if there are differences in the regulation of the metabolic pathways in clonal PCs from MM patients compared to normal PCs from healthy patients; Aim 2 will assess whether the clonal PCs from high risk SMM patients bear a distinct metabolic phenotype compared to clonal PCs from standard risk SMM patients.","INSTITUTE":"Mayo Clinic","LAST_NAME":"Gonsalves","FIRST_NAME":"Wilson","ADDRESS":"200 First St. SW, Rochester, Minnesota, 55905, USA","EMAIL":"gonsalves.wilson@mayo.edu","PHONE":"507-266-0792"},
+
+"STUDY":{"STUDY_TITLE":"Identifying metabolic adaptations characteristic of multiple myeloma cells via mass spectrometry-based metabolite profiling from Peripheral Plasma","STUDY_SUMMARY":"Will be assessing the untargeted metabolomic profiles of high risk versus low risk smoldering myeloma patients based on peripheral blood plasma, bone marrow plasma and Cd138+ plasma cells. Peripheral Plasma ms5972","INSTITUTE":"Mayo Clinic","LAST_NAME":"Gonsalves","FIRST_NAME":"Wilson","ADDRESS":"200 First St. SW, Rochester, Minnesota, 55905, USA","EMAIL":"gonsalves.wilson@mayo.edu","PHONE":"507-266-0792"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"ms5972-1",
+"Sample ID":"nC18-13jan16-01",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-2",
+"Sample ID":"nC18-13jan16-02",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"F","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-3",
+"Sample ID":"nC18-13jan16-03",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-4",
+"Sample ID":"nC18-13jan16-04",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"F","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-5",
+"Sample ID":"nC18-13jan16-05",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-6",
+"Sample ID":"nC18-13jan16-06",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"F","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-7",
+"Sample ID":"nC18-13jan16-07",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-8",
+"Sample ID":"nC18-13jan16-08",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"M","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-9",
+"Sample ID":"nC18-13jan16-09",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-10",
+"Sample ID":"nC18-13jan16-10",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-11",
+"Sample ID":"nC18-13jan16-11",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-12",
+"Sample ID":"nC18-13jan16-12",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-13",
+"Sample ID":"nC18-13jan16-13",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"F","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-14",
+"Sample ID":"nC18-13jan16-14",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-15",
+"Sample ID":"nC18-13jan16-15",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"F","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-16",
+"Sample ID":"nC18-13jan16-16",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"F","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-17",
+"Sample ID":"nC18-13jan16-17",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"F","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-18",
+"Sample ID":"nC18-13jan16-18",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"F","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-19",
+"Sample ID":"nC18-13jan16-19",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-20",
+"Sample ID":"nC18-13jan16-20",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-21",
+"Sample ID":"nC18-13jan16-21",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"M","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-22",
+"Sample ID":"nC18-13jan16-22",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-23",
+"Sample ID":"nC18-13jan16-23",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"M","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-24",
+"Sample ID":"nC18-13jan16-24",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-25",
+"Sample ID":"nC18-13jan16-25",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"M","type":"NC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-1",
+"Sample ID":"pC18-12jan16-01",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-2",
+"Sample ID":"pC18-12jan16-02",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"F","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-3",
+"Sample ID":"pC18-12jan16-03",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-4",
+"Sample ID":"pC18-12jan16-04",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"F","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-5",
+"Sample ID":"pC18-12jan16-05",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-6",
+"Sample ID":"pC18-12jan16-06",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"F","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-7",
+"Sample ID":"pC18-12jan16-07",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-8",
+"Sample ID":"pC18-12jan16-08",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"M","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-9",
+"Sample ID":"pC18-12jan16-09",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-10",
+"Sample ID":"pC18-12jan16-10",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-11",
+"Sample ID":"pC18-12jan16-11",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-12",
+"Sample ID":"pC18-12jan16-12",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-13",
+"Sample ID":"pC18-12jan16-13",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"F","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-14",
+"Sample ID":"pC18-12jan16-14",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-15",
+"Sample ID":"pC18-12jan16-15",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"F","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-16",
+"Sample ID":"pC18-12jan16-16",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"F","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-17",
+"Sample ID":"pC18-12jan16-17",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"F","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-18",
+"Sample ID":"pC18-12jan16-18",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"F","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-19",
+"Sample ID":"pC18-12jan16-19",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-20",
+"Sample ID":"pC18-12jan16-20",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-21",
+"Sample ID":"pC18-12jan16-21",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"M","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-22",
+"Sample ID":"pC18-12jan16-22",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-23",
+"Sample ID":"pC18-12jan16-23",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"M","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-24",
+"Sample ID":"pC18-12jan16-24",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-25",
+"Sample ID":"pC18-12jan16-25",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"M","type":"PC18","reps":"1"}
+},
+{
+"Subject ID":"ms5972-1",
+"Sample ID":"nhilic-13jan16-01",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-2",
+"Sample ID":"nhilic-13jan16-02",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"F","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-3",
+"Sample ID":"nhilic-13jan16-03",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-4",
+"Sample ID":"nhilic-13jan16-04",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"F","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-5",
+"Sample ID":"nhilic-13jan16-05",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-6",
+"Sample ID":"nhilic-13jan16-06",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"F","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-7",
+"Sample ID":"nhilic-13jan16-07",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-8",
+"Sample ID":"nhilic-13jan16-08",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"M","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-9",
+"Sample ID":"nhilic-13jan16-09",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-10",
+"Sample ID":"nhilic-13jan16-10",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-11",
+"Sample ID":"nhilic-13jan16-11",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-12",
+"Sample ID":"nhilic-13jan16-12",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-13",
+"Sample ID":"nhilic-13jan16-13",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"F","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-14",
+"Sample ID":"nhilic-13jan16-14",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-15",
+"Sample ID":"nhilic-13jan16-15",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"F","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-16",
+"Sample ID":"nhilic-13jan16-16",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"F","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-17",
+"Sample ID":"nhilic-13jan16-17",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"F","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-18",
+"Sample ID":"nhilic-13jan16-18",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"F","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-19",
+"Sample ID":"nhilic-13jan16-19",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-20",
+"Sample ID":"nhilic-13jan16-20",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-21",
+"Sample ID":"nhilic-13jan16-21",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"M","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-22",
+"Sample ID":"nhilic-13jan16-22",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-23",
+"Sample ID":"nhilic-13jan16-23",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"M","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-24",
+"Sample ID":"nhilic-13jan16-24",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-25",
+"Sample ID":"nhilic-13jan16-25",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"M","type":"NHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-1",
+"Sample ID":"philic-12jan16-01-r001",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-1",
+"Sample ID":"philic-12jan16-01-r002",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"PHILIC","reps":"2"}
+},
+{
+"Subject ID":"ms5972-2",
+"Sample ID":"philic-12jan16-02-r001",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"F","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-2",
+"Sample ID":"philic-12jan16-02-r002",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"F","type":"PHILIC","reps":"2"}
+},
+{
+"Subject ID":"ms5972-3",
+"Sample ID":"philic-12jan16-03-r001",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-3",
+"Sample ID":"philic-12jan16-03-r002",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"PHILIC","reps":"2"}
+},
+{
+"Subject ID":"ms5972-4",
+"Sample ID":"philic-12jan16-04-r001",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"F","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-4",
+"Sample ID":"philic-12jan16-04-r002",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"F","type":"PHILIC","reps":"2"}
+},
+{
+"Subject ID":"ms5972-5",
+"Sample ID":"philic-12jan16-05-r001",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-5",
+"Sample ID":"philic-12jan16-05-r002",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"PHILIC","reps":"2"}
+},
+{
+"Subject ID":"ms5972-6",
+"Sample ID":"philic-12jan16-06-r001",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"F","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-6",
+"Sample ID":"philic-12jan16-06-r002",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"F","type":"PHILIC","reps":"2"}
+},
+{
+"Subject ID":"ms5972-7",
+"Sample ID":"philic-12jan16-07-r001",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-7",
+"Sample ID":"philic-12jan16-07-r002",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"PHILIC","reps":"2"}
+},
+{
+"Subject ID":"ms5972-8",
+"Sample ID":"philic-12jan16-08-r001",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"M","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-8",
+"Sample ID":"philic-12jan16-08-r002",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"M","type":"PHILIC","reps":"2"}
+},
+{
+"Subject ID":"ms5972-9",
+"Sample ID":"philic-12jan16-09-r001",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-9",
+"Sample ID":"philic-12jan16-09-r002",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"PHILIC","reps":"2"}
+},
+{
+"Subject ID":"ms5972-10",
+"Sample ID":"philic-12jan16-10-r001",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-10",
+"Sample ID":"philic-12jan16-10-r002",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"PHILIC","reps":"2"}
+},
+{
+"Subject ID":"ms5972-11",
+"Sample ID":"philic-12jan16-11-r001",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-11",
+"Sample ID":"philic-12jan16-11-r002",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"PHILIC","reps":"2"}
+},
+{
+"Subject ID":"ms5972-12",
+"Sample ID":"philic-12jan16-12-r001",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-12",
+"Sample ID":"philic-12jan16-12-r002",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"PHILIC","reps":"2"}
+},
+{
+"Subject ID":"ms5972-13",
+"Sample ID":"philic-12jan16-13-r001",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"F","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-13",
+"Sample ID":"philic-12jan16-13-r002",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"F","type":"PHILIC","reps":"2"}
+},
+{
+"Subject ID":"ms5972-14",
+"Sample ID":"philic-12jan16-14-r001",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-14",
+"Sample ID":"philic-12jan16-14-r002",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"PHILIC","reps":"2"}
+},
+{
+"Subject ID":"ms5972-15",
+"Sample ID":"philic-12jan16-15-r001",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"F","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-15",
+"Sample ID":"philic-12jan16-15-r002",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"F","type":"PHILIC","reps":"2"}
+},
+{
+"Subject ID":"ms5972-16",
+"Sample ID":"philic-12jan16-16-r001",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"F","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-16",
+"Sample ID":"philic-12jan16-16-r002",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"F","type":"PHILIC","reps":"2"}
+},
+{
+"Subject ID":"ms5972-17",
+"Sample ID":"philic-12jan16-17-r001",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"F","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-17",
+"Sample ID":"philic-12jan16-17-r002",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"F","type":"PHILIC","reps":"2"}
+},
+{
+"Subject ID":"ms5972-18",
+"Sample ID":"philic-12jan16-18-r001",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"F","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-18",
+"Sample ID":"philic-12jan16-18-r002",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"F","type":"PHILIC","reps":"2"}
+},
+{
+"Subject ID":"ms5972-19",
+"Sample ID":"philic-12jan16-19-r001",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-19",
+"Sample ID":"philic-12jan16-19-r002",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"PHILIC","reps":"2"}
+},
+{
+"Subject ID":"ms5972-20",
+"Sample ID":"philic-12jan16-20-r001",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-20",
+"Sample ID":"philic-12jan16-20-r002",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"PHILIC","reps":"2"}
+},
+{
+"Subject ID":"ms5972-21",
+"Sample ID":"philic-12jan16-21-r001",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"M","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-21",
+"Sample ID":"philic-12jan16-21-r002",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"M","type":"PHILIC","reps":"2"}
+},
+{
+"Subject ID":"ms5972-22",
+"Sample ID":"philic-12jan16-22-r001",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-22",
+"Sample ID":"philic-12jan16-22-r002",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"-","Gender":"M","type":"PHILIC","reps":"2"}
+},
+{
+"Subject ID":"ms5972-23",
+"Sample ID":"philic-12jan16-23-r001",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"M","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-23",
+"Sample ID":"philic-12jan16-23-r002",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"M","type":"PHILIC","reps":"2"}
+},
+{
+"Subject ID":"ms5972-24",
+"Sample ID":"philic-12jan16-24-r001",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-24",
+"Sample ID":"philic-12jan16-24-r002",
+"Factors":{"groups":"Quick Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Quick","Gender":"M","type":"PHILIC","reps":"2"}
+},
+{
+"Subject ID":"ms5972-25",
+"Sample ID":"philic-12jan16-25-r001",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"M","type":"PHILIC","reps":"1"}
+},
+{
+"Subject ID":"ms5972-25",
+"Sample ID":"philic-12jan16-25-r002",
+"Factors":{"groups":"Slow Progressors"},
+"Additional sample data":{"VERY Quick prog/ slow prog":"Very Slow","Gender":"M","type":"PHILIC","reps":"2"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"In order to analyze the metabolites of clonal PCs (intracellular) and BM plasma (extracellular) separately, they have to be separated out from the BM samples. Thus, upon acquiring the BM samples from patients they will be placed in centrifuged at 2500 rpm for 10 minutes to separate out the plasma from the cellular fraction. The separated BM plasma is then stored in separate vials and snap frozen under liquid nitrogen for 20 seconds before storing at -80οC for further analysis. The leftover cellular component present as a pellet will be washed and reconstituted with an equal volume of RPMI 1640 medium. Erythrocytes are lysed using ammonium chloride lysing solution. After incubation on ice for 5 min, the cell suspension is diluted with RPMI medium. The cells are again pelleted by centrifugation and then suspended in RoboSep buffer (250ml PBS, 2% BSA, 1mM EDTA). The clonal CD138 positive PCs are purified using positive selection by mixing the cells with a CD138 positive selection cocktail and anti-CD138 magnetic-activated cell separation microbeads (ROBOSEP™ cell separation system, StemCell Technologies Inc) in the automated RoboSep cell separation system. The purified samples containing only CD138 positive cells are re‐suspended and then centrifuged to form a cell pellet. The goal will be to obtain at least 1-2 x 107 clonal PCs per sample. The cell pellet will be snap frozen under liquid nitrogen for 20 seconds before storing at -80οC for further analysis. Both the BM plasma samples as well as the clonal PCs pellet will be provided to the metabolomics core for sample preparation for LC-MS analysis. For Aim 2, we will be using stored BM samples from SMM patients that have already had their BM plasma and clonal PCs separated from each other and stored at -80οC. It is important to note that all these samples were collected and frozen in a timely manner. Furthermore consistency in sample collection, storage and processing is imperative for the optimal conduct of metabolomics-based experiments. This ensures that all samples being analyzed and compared with each other would have been manipulated similarly, limiting any handling biases. All patient samples in the Predolin Foundation Biobank were collected and stored by following a standardized operating procedure. BM samples were processed for BM plasma separation and clonal PCs enrichment but were then immediately snap frozen for storage at -80οC within approximately 3 hours of collection from the patient. All samples were collected in patients who have been fasting for at least 6 to 8 hours prior. To further ensure consistency in our analysis of this study, we will only use samples that have never been thawed since initial storage to preserve the stability of the metabolites originally present in the samples."},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"We will use matched BM plasma and purified clonal marrow PCs from the BM samples of SMM patients collected at the time of their diagnosis and stored within the Mayo Clinic Predolin Foundation Biobank. We will select BM samples from patients with SMM who progressed to MM within 2 years of their samples being collected and stored; this will constitute the high risk SMM group. We will also select BM samples from SMM patients who have not progressed to MM within at least 2 years of follow up of their samples being collected and stored; this will constitute the standard risk SMM group. The strength of this approach is that we will utilize stored SMM samples from one of the most comprehensively characterized monoclonal gammopathy biobanks available. Secondly, all samples will be obtained from collection dates at least 2 years prior in order to ensure adequate follow-up time to assess their current clinical status. This would avoid the need to prospectively collect samples from SMM patients and clinically follow them for a number of years before we are able to gauge who were clinically high or standard risk for progression. There are over 700 SMM patients who have had their BM samples collected and stored in the biobank from 1996 to 2013; more than half these patients have progressed to MM."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"The metabolite profiling as well as sample preparations will be undertaken at the Mayo Clinic Metabolomics Resource Core. The matched BM plasma and clonal PCs pellets from the stored patient samples will undergo metabolite extraction and analysis by LC-MS. They will be deproteinized with cold methanol (1:4 ratio) and centrifuged at 15,000 g for 20 minutes at 4οC. The supernatants will be divided into 2 aliquots and dried down under a stream of nitrogen for 90 minutes and stored at -20C until ready for analysis. These samples will undergo preparation for metabolite separation and analysis on a Time-of-Flight (TOF) Mass Spectrometer (Agilent Technologies 6220 TOF) coupled with an Ultra High Pressure Liquid Chromatograph (Waters Acquity). The dried metabolites will be re‐suspended in H2O/acetonitrile solution containing injection standards. Profiling data will be acquired under both positive and negative electrospray ionization modes separately over a scan range of 50 - 1200 m/z at a resolution of 10,000. Metabolite separation will be achieved using two columns of differing polarity, a hydrophilic interaction column (HILIC, ethylene-bridged hybrid 2.1 x 150 mm, 1.7 mm; Waters) and a reversed-phase C18 column (high-strength silica 2.1 x 150 mm, 1.8 mm; Waters). For positive ion detection, mobile phase A will contain 100% water with 0.1% formic acid and mobile phase B will contain 100% methanol with 0.1% formic acid. For negative ion detection, formic acid will be replaced with 0.1% ammonium bicarbonate. For each column, the run time will be 20 min using a flow rate of 400 microL/min. A total of four runs per sample will be performed to give maximum coverage of metabolites. Samples will be injected in triplicate with blank injections between samples. Quality control samples, made up of a subset of samples from the study will be injected several times during a run."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"HILIC","INSTRUMENT_NAME":"Agilent 1290 Infinity","COLUMN_NAME":"Waters Acquity BEH Amide (150 x 2.1mm, 1.7um)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"MS_COMMENTS":"-","INSTRUMENT_NAME":"Agilent 6550 QTOF","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_RESULTS_FILE":"ST000787_AN001249_Results.txt UNITS:intensity"}
+
+}

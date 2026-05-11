@@ -1,0 +1,2987 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST001423","ANALYSIS_ID":"AN002381","VERSION":"1","CREATED_ON":"July 10, 2020, 4:44 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Aspirin Metabolomics in Colorectal Cancer Chemoprevention - Blood","PROJECT_TYPE":"NIH/NCI R01CA188038","PROJECT_SUMMARY":"Substantial evidence supports the effectiveness of aspirin for cancer chemoprevention in addition to its well established role in cardiovascular protection. In recent meta-analyses of randomized controlled trials in human, daily aspirin use reduced incidence, metastasis and mortality from several common types of cancer, especially colorectal cancer. The mechanism(s) by which aspirin exerts an anticancer benefit is uncertain; numerous effects have been described involving both cyclooxygenase-dependent and -independent pathways. The goal of this research is to elucidate the key metabolic changes that are responsible for the anticancer effects of aspirin in humans using untargeted metabolomics analysis. Metabolomics, or global metabolite profiling, is an emerging discipline that has the potential to transform the study of pharmaceutical agents. Our innovative approach will use high-resolution mass spectroscopy to detect thousands of metabolites in blood plasma and normal colon mucosa biopsies that were collected from participants in the Aspirin/Folate Polyp Prevention Study, a randomized, double-blind, placebo-controlled trial of aspirin and/or folic acid supplementation for the prevention of colorectal adenomas. Participants in the trial were assigned with equal probability to three aspirin treatment arms (placebo, 81mg, or 325mg daily). Over the three-year period, 81mg/day of aspirin reduced the risk of adenomas, whereas the 325 mg/day dose had less effect. The aims of the current proposal are to identify metabolomic signatures, including specific metabolites and metabolic pathways, that are associated with aspirin treatment in blood and normal colon mucosal tissue of participants after three years of randomized aspirin treatment; and then to assess the associations of these metabolic signatures with adenoma risk and whether they mediate the reductions in risk due to 81 mg/day aspirin treatment. We will prioritize metabolites for study by evaluating metabolite levels in patients from the placebo and treatment arms while controlling the false discovery rate, use correlation analysis to enhance identification of relevant metabolic modules associated with these prioritized metabolites, and apply pathway mapping with post-hoc application of ion dissociation spectroscopy to representative metabolites to confirm pathway identification. Because aspirin is a multifunctional drug that is thought to modify numerous pathways with potential roles in carcinogenesis, a global discovery-based metabolomics approach is the best way to identify its key activities. The public health significance of this work is substantial because understanding the mechanism of aspirin's anticancer effects is key to optimizing its use and to the development of novel drugs targeting the metabolic pathways identified.","INSTITUTE":"Emory University Dept of Medicine","DEPARTMENT":"School of Medicine","LABORATORY":"Clinical Biomarkers Laboratory","LAST_NAME":"Tran","FIRST_NAME":"ViLinh","ADDRESS":"615 Michael St, suite 225","EMAIL":"vtran6@emory.edu","PHONE":"4047275091","FUNDING_SOURCE":"NIH/NCI R01CA188038"},
+
+"STUDY":{"STUDY_TITLE":"Aspirin Metabolomics in Colorectal Cancer Chemoprevention - blood (part-II)","STUDY_SUMMARY":"Substantial evidence supports the effectiveness of aspirin for cancer chemoprevention in addition to its well established role in cardiovascular protection. In recent meta-analyses of randomized controlled trials in human, daily aspirin use reduced incidence, metastasis and mortality from several common types of cancer, especially colorectal cancer. The mechanism(s) by which aspirin exerts an anticancer benefit is uncertain; numerous effects have been described involving both cyclooxygenase-dependent and -independent pathways. The goal of this research is to elucidate the key metabolic changes that are responsible for the anticancer effects of aspirin in humans using untargeted metabolomics analysis. Metabolomics, or global metabolite profiling, is an emerging discipline that has the potential to transform the study of pharmaceutical agents. Our innovative approach will use high-resolution mass spectroscopy to detect thousands of metabolites in blood plasma that were collected from participants in the Aspirin/Folate Polyp Prevention Study, a randomized, double-blind, placebo-controlled trial of aspirin for the prevention of colorectal adenomas. Participants in the trial were assigned with equal probability to three aspirin treatment arms (placebo, 81mg, or 325mg daily). Over the three-year period, 81mg/day of aspirin reduced the risk of adenomas, whereas the 325 mg/day dose had less effect. The aims of the current proposal are to identify metabolomic signatures, including specific metabolites and metabolic pathways, that are associated with aspirin treatment in blood after three years of randomized aspirin treatment; and then to assess the associations of these metabolic signatures with adenoma risk and whether they mediate the reductions in risk due to 81 mg/day aspirin treatment. We will prioritize metabolites for study by evaluating metabolite levels in patients from the placebo and treatment arms while controlling the false discovery rate, use correlation analysis to enhance identification of relevant metabolic modules associated with these prioritized metabolites, and apply pathway mapping with post-hoc application of ion dissociation spectroscopy to representative metabolites to confirm pathway identification. Because aspirin is a multifunctional drug that is thought to modify numerous pathways with potential roles in carcinogenesis, a global discovery-based metabolomics approach is the best way to identify its key activities. The public health significance of this work is substantial because understanding the mechanism of aspirin's anticancer effects is key to optimizing its use and to the development of novel drugs targeting the metabolic pathways identified.","INSTITUTE":"Emory University","DEPARTMENT":"School of Medicine","LABORATORY":"Clincal Biomarkers Laboratory","LAST_NAME":"Uppal","FIRST_NAME":"Karan","ADDRESS":"615 Michael St, Suite 225","EMAIL":"kuppal2@emory.edu","PHONE":"(404) 727 5027","TOTAL_SUBJECTS":"446","STUDY_COMMENTS":"Aspirin Metabolomics Priority 2"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","AGE_OR_AGE_RANGE":"29-82","GENDER":"Male and female"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"Quality Control",
+"Sample ID":"nist_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160715_M198_001"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_1a_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160715_M198_007"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_1b_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160715_M198_013"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000207_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"70905","RAW_FILE_NAME":"VT_160715_M198_019"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000208_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"70905","RAW_FILE_NAME":"VT_160715_M198_025"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000342_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"40564","RAW_FILE_NAME":"VT_160715_M198_031"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000344_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"40564","RAW_FILE_NAME":"VT_160715_M198_037"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000493_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"21798","RAW_FILE_NAME":"VT_160715_M198_043"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005703_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"21798","RAW_FILE_NAME":"VT_160715_M198_049"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105639_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"60566","RAW_FILE_NAME":"VT_160715_M198_055"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006424_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"60566","RAW_FILE_NAME":"VT_160715_M198_061"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105795_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"50958","RAW_FILE_NAME":"VT_160715_M198_067"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105794_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"50958","RAW_FILE_NAME":"VT_160715_M198_073"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105931_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"21732","RAW_FILE_NAME":"VT_160715_M198_079"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105932_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"21732","RAW_FILE_NAME":"VT_160715_M198_085"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106527_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"50409","RAW_FILE_NAME":"VT_160715_M198_091"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006194_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"50409","RAW_FILE_NAME":"VT_160715_M198_097"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106702_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"10539","RAW_FILE_NAME":"VT_160715_M198_103"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000794_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"10539","RAW_FILE_NAME":"VT_160715_M198_109"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106759_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"10976","RAW_FILE_NAME":"VT_160715_M198_115"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005391_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"10976","RAW_FILE_NAME":"VT_160715_M198_121"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000266_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"80298","RAW_FILE_NAME":"VT_160715_M198_127"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000267_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"80298","RAW_FILE_NAME":"VT_160715_M198_133"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_1c_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160715_M198_139"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_2a_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160716_M198_001"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000321_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"21058","RAW_FILE_NAME":"VT_160716_M198_007"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000322_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"21058","RAW_FILE_NAME":"VT_160716_M198_013"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000351_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"40632","RAW_FILE_NAME":"VT_160716_M198_019"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005994_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"40632","RAW_FILE_NAME":"VT_160716_M198_025"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105590_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"30473","RAW_FILE_NAME":"VT_160716_M198_031"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105591_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"30473","RAW_FILE_NAME":"VT_160716_M198_037"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105652_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"60667","RAW_FILE_NAME":"VT_160716_M198_043"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006241_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"60667","RAW_FILE_NAME":"VT_160716_M198_049"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105802_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"51017","RAW_FILE_NAME":"VT_160716_M198_055"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105803_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"51017","RAW_FILE_NAME":"VT_160716_M198_061"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105939_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"80366","RAW_FILE_NAME":"VT_160716_M198_067"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006462_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"80366","RAW_FILE_NAME":"VT_160716_M198_073"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106545_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"91335","RAW_FILE_NAME":"VT_160716_M198_079"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40007108_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"91335","RAW_FILE_NAME":"VT_160716_M198_085"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106736_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"10796","RAW_FILE_NAME":"VT_160716_M198_091"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40015435_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"10796","RAW_FILE_NAME":"VT_160716_M198_097"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106777_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"11136","RAW_FILE_NAME":"VT_160716_M198_103"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106778_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"11136","RAW_FILE_NAME":"VT_160716_M198_109"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000327_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"21080","RAW_FILE_NAME":"VT_160716_M198_115"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005525_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"21080","RAW_FILE_NAME":"VT_160716_M198_121"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_2b_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160716_M198_127"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_3a_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160717_M198_001"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000354_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"40676","RAW_FILE_NAME":"VT_160717_M198_007"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005974_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"40676","RAW_FILE_NAME":"VT_160717_M198_013"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105615_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"30664","RAW_FILE_NAME":"VT_160717_M198_019"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105616_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"30664","RAW_FILE_NAME":"VT_160717_M198_025"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105669_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"60790","RAW_FILE_NAME":"VT_160717_M198_031"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105670_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"60790","RAW_FILE_NAME":"VT_160717_M198_037"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105843_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"51296","RAW_FILE_NAME":"VT_160717_M198_043"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105844_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"51296","RAW_FILE_NAME":"VT_160717_M198_049"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106127_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"90626","RAW_FILE_NAME":"VT_160717_M198_055"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106128_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"90626","RAW_FILE_NAME":"VT_160717_M198_061"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106561_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"91425","RAW_FILE_NAME":"VT_160717_M198_067"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106562_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"91425","RAW_FILE_NAME":"VT_160717_M198_073"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106738_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"10810","RAW_FILE_NAME":"VT_160717_M198_079"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106739_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"10810","RAW_FILE_NAME":"VT_160717_M198_085"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106809_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"91000","RAW_FILE_NAME":"VT_160717_M198_091"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006981_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"91000","RAW_FILE_NAME":"VT_160717_M198_097"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000447_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"20349","RAW_FILE_NAME":"VT_160717_M198_103"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000448_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"20349","RAW_FILE_NAME":"VT_160717_M198_109"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105617_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"30675","RAW_FILE_NAME":"VT_160717_M198_115"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005820_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"30675","RAW_FILE_NAME":"VT_160717_M198_121"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_3b_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160717_M198_127"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_4a_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160718_M198_001"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000463_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"20472","RAW_FILE_NAME":"VT_160718_M198_007"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005458_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"20472","RAW_FILE_NAME":"VT_160718_M198_013"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105687_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"60926","RAW_FILE_NAME":"VT_160718_M198_019"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105688_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"60926","RAW_FILE_NAME":"VT_160718_M198_025"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105909_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"21563","RAW_FILE_NAME":"VT_160718_M198_031"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005670_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"21563","RAW_FILE_NAME":"VT_160718_M198_037"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106489_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"50082","RAW_FILE_NAME":"VT_160718_M198_043"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001563_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"50082","RAW_FILE_NAME":"VT_160718_M198_049"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106628_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"60656","RAW_FILE_NAME":"VT_160718_M198_055"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40015648_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"60656","RAW_FILE_NAME":"VT_160718_M198_061"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106740_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"10831","RAW_FILE_NAME":"VT_160718_M198_067"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40015255_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"10831","RAW_FILE_NAME":"VT_160718_M198_073"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106832_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"91122","RAW_FILE_NAME":"VT_160718_M198_079"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40007071_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"91122","RAW_FILE_NAME":"VT_160718_M198_085"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105749_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"60296","RAW_FILE_NAME":"VT_160718_M198_091"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006427_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"60296","RAW_FILE_NAME":"VT_160718_M198_097"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106493_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"50106","RAW_FILE_NAME":"VT_160718_M198_103"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106494_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"50106","RAW_FILE_NAME":"VT_160718_M198_109"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106746_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"80860","RAW_FILE_NAME":"VT_160718_M198_115"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105993_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"80860","RAW_FILE_NAME":"VT_160718_M198_121"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_4b_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160718_M198_127"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_5a_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160720_M198_001"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106839_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"91155","RAW_FILE_NAME":"VT_160720_M198_007"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106840_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"91155","RAW_FILE_NAME":"VT_160720_M198_013"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106293_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"11439","RAW_FILE_NAME":"VT_160720_M198_019"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005484_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"11439","RAW_FILE_NAME":"VT_160720_M198_025"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000503_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"31228","RAW_FILE_NAME":"VT_160720_M198_031"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000504_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"31228","RAW_FILE_NAME":"VT_160720_M198_037"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000678_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"50532","RAW_FILE_NAME":"VT_160720_M198_043"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000679_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"50532","RAW_FILE_NAME":"VT_160720_M198_049"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001758_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"80792","RAW_FILE_NAME":"VT_160720_M198_055"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001159_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"80792","RAW_FILE_NAME":"VT_160720_M198_061"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001837_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"80355","RAW_FILE_NAME":"VT_160720_M198_067"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40015939_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"80355","RAW_FILE_NAME":"VT_160720_M198_073"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001918_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"90569","RAW_FILE_NAME":"VT_160720_M198_079"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006975_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"90569","RAW_FILE_NAME":"VT_160720_M198_085"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001971_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"91010","RAW_FILE_NAME":"VT_160720_M198_091"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006980_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"91010","RAW_FILE_NAME":"VT_160720_M198_097"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002014_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"91403","RAW_FILE_NAME":"VT_160720_M198_103"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003308_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"91403","RAW_FILE_NAME":"VT_160720_M198_109"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106206_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"41341","RAW_FILE_NAME":"VT_160720_M198_115"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006081_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"41341","RAW_FILE_NAME":"VT_160720_M198_121"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_5b_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160720_M198_127"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_6a_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160721_M198_001"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106265_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"11226","RAW_FILE_NAME":"VT_160721_M198_007"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106266_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"11226","RAW_FILE_NAME":"VT_160721_M198_013"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106354_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"70300","RAW_FILE_NAME":"VT_160721_M198_019"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001361_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"70300","RAW_FILE_NAME":"VT_160721_M198_025"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000542_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"90042","RAW_FILE_NAME":"VT_160721_M198_031"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40015916_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"90042","RAW_FILE_NAME":"VT_160721_M198_037"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000685_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"50611","RAW_FILE_NAME":"VT_160721_M198_043"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006136_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"50611","RAW_FILE_NAME":"VT_160721_M198_049"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001792_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"90187","RAW_FILE_NAME":"VT_160721_M198_055"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006974_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"90187","RAW_FILE_NAME":"VT_160721_M198_061"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001883_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"91559","RAW_FILE_NAME":"VT_160721_M198_067"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003096_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"91559","RAW_FILE_NAME":"VT_160721_M198_073"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001921_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"90580","RAW_FILE_NAME":"VT_160721_M198_079"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106121_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"90580","RAW_FILE_NAME":"VT_160721_M198_085"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001973_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"91021","RAW_FILE_NAME":"VT_160721_M198_091"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106814_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"91021","RAW_FILE_NAME":"VT_160721_M198_097"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002076_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"71109","RAW_FILE_NAME":"VT_160721_M198_103"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006672_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"71109","RAW_FILE_NAME":"VT_160721_M198_109"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106267_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"11248","RAW_FILE_NAME":"VT_160721_M198_115"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106268_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"11248","RAW_FILE_NAME":"VT_160721_M198_121"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_6b_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160721_M198_127"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_7a_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160722_M198_001"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106290_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"11428","RAW_FILE_NAME":"VT_160722_M198_007"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005416_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"11428","RAW_FILE_NAME":"VT_160722_M198_013"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106404_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"30811","RAW_FILE_NAME":"VT_160722_M198_019"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005824_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"30811","RAW_FILE_NAME":"VT_160722_M198_025"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000548_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"90086","RAW_FILE_NAME":"VT_160722_M198_031"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000549_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"90086","RAW_FILE_NAME":"VT_160722_M198_037"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000725_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"50846","RAW_FILE_NAME":"VT_160722_M198_043"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006303_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"50846","RAW_FILE_NAME":"VT_160722_M198_049"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001797_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"90222","RAW_FILE_NAME":"VT_160722_M198_055"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000570_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"90222","RAW_FILE_NAME":"VT_160722_M198_061"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001903_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"90457","RAW_FILE_NAME":"VT_160722_M198_067"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106104_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"90457","RAW_FILE_NAME":"VT_160722_M198_073"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001948_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"90828","RAW_FILE_NAME":"VT_160722_M198_079"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006920_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"90828","RAW_FILE_NAME":"VT_160722_M198_085"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001979_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"91065","RAW_FILE_NAME":"VT_160722_M198_091"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106822_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"91065","RAW_FILE_NAME":"VT_160722_M198_097"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002080_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"71186","RAW_FILE_NAME":"VT_160722_M198_103"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001260_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"71186","RAW_FILE_NAME":"VT_160722_M198_109"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106422_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"30901","RAW_FILE_NAME":"VT_160722_M198_115"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005791_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"30901","RAW_FILE_NAME":"VT_160722_M198_121"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_7b_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160722_M198_127"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_8a_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160723_M198_001"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000606_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"40182","RAW_FILE_NAME":"VT_160723_M198_007"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001426_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"40182","RAW_FILE_NAME":"VT_160723_M198_013"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001756_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"80759","RAW_FILE_NAME":"VT_160723_M198_019"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105980_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"80759","RAW_FILE_NAME":"VT_160723_M198_025"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001828_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"81255","RAW_FILE_NAME":"VT_160723_M198_031"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000533_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"81255","RAW_FILE_NAME":"VT_160723_M198_037"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001907_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"90480","RAW_FILE_NAME":"VT_160723_M198_043"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40015852_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"90480","RAW_FILE_NAME":"VT_160723_M198_049"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001954_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"90883","RAW_FILE_NAME":"VT_160723_M198_055"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006928_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"90883","RAW_FILE_NAME":"VT_160723_M198_061"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001983_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"91133","RAW_FILE_NAME":"VT_160723_M198_067"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106836_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"91133","RAW_FILE_NAME":"VT_160723_M198_073"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002091_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"71265","RAW_FILE_NAME":"VT_160723_M198_079"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000228_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"71265","RAW_FILE_NAME":"VT_160723_M198_085"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000661_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"40542","RAW_FILE_NAME":"VT_160723_M198_091"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000662_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"40542","RAW_FILE_NAME":"VT_160723_M198_097"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001830_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"81266","RAW_FILE_NAME":"VT_160723_M198_103"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006966_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"81266","RAW_FILE_NAME":"VT_160723_M198_109"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001959_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"90930","RAW_FILE_NAME":"VT_160723_M198_115"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006977_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"90930","RAW_FILE_NAME":"VT_160723_M198_121"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_8b_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160723_M198_127"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_9a_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160725_M198_001"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002095_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"71344","RAW_FILE_NAME":"VT_160725_M198_007"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40015913_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"71344","RAW_FILE_NAME":"VT_160725_M198_013"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002164_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"61354","RAW_FILE_NAME":"VT_160725_M198_019"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006377_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"61354","RAW_FILE_NAME":"VT_160725_M198_025"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002208_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"70029","RAW_FILE_NAME":"VT_160725_M198_031"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001317_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"70029","RAW_FILE_NAME":"VT_160725_M198_037"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002312_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"70174","RAW_FILE_NAME":"VT_160725_M198_043"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001342_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"70174","RAW_FILE_NAME":"VT_160725_M198_049"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002452_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"50396","RAW_FILE_NAME":"VT_160725_M198_055"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006195_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"50396","RAW_FILE_NAME":"VT_160725_M198_061"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002528_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"50745","RAW_FILE_NAME":"VT_160725_M198_067"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000707_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"50745","RAW_FILE_NAME":"VT_160725_M198_073"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002563_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"51263","RAW_FILE_NAME":"VT_160725_M198_079"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006299_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"51263","RAW_FILE_NAME":"VT_160725_M198_085"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002638_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"60768","RAW_FILE_NAME":"VT_160725_M198_091"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001725_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"60768","RAW_FILE_NAME":"VT_160725_M198_097"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003330_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"20406","RAW_FILE_NAME":"VT_160725_M198_103"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005493_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"20406","RAW_FILE_NAME":"VT_160725_M198_109"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002097_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"71399","RAW_FILE_NAME":"VT_160725_M198_115"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006745_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"71399","RAW_FILE_NAME":"VT_160725_M198_121"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_9b_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160725_M198_127"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_10a_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160726_M198_001"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002098_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"71401","RAW_FILE_NAME":"VT_160726_M198_007"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106609_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"71401","RAW_FILE_NAME":"VT_160726_M198_013"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002174_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"61477","RAW_FILE_NAME":"VT_160726_M198_019"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106676_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"61477","RAW_FILE_NAME":"VT_160726_M198_025"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002232_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"70589","RAW_FILE_NAME":"VT_160726_M198_031"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106387_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"70589","RAW_FILE_NAME":"VT_160726_M198_037"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002314_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"70185","RAW_FILE_NAME":"VT_160726_M198_043"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001345_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"70185","RAW_FILE_NAME":"VT_160726_M198_049"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002473_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"50600","RAW_FILE_NAME":"VT_160726_M198_055"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40015319_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"50600","RAW_FILE_NAME":"VT_160726_M198_061"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002539_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"50824","RAW_FILE_NAME":"VT_160726_M198_067"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000721_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"50824","RAW_FILE_NAME":"VT_160726_M198_073"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002578_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"51364","RAW_FILE_NAME":"VT_160726_M198_079"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105854_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"51364","RAW_FILE_NAME":"VT_160726_M198_085"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002662_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"60410","RAW_FILE_NAME":"VT_160726_M198_091"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006364_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"60410","RAW_FILE_NAME":"VT_160726_M198_097"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003342_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"20529","RAW_FILE_NAME":"VT_160726_M198_103"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000470_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"20529","RAW_FILE_NAME":"VT_160726_M198_109"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002147_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"61196","RAW_FILE_NAME":"VT_160726_M198_115"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006465_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"61196","RAW_FILE_NAME":"VT_160726_M198_121"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_10b_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160726_M198_127"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_11a_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160727_M198_001"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002160_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"61332","RAW_FILE_NAME":"VT_160727_M198_007"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006543_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"61332","RAW_FILE_NAME":"VT_160727_M198_013"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002192_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"61590","RAW_FILE_NAME":"VT_160727_M198_019"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106696_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"61590","RAW_FILE_NAME":"VT_160727_M198_025"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002246_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"70714","RAW_FILE_NAME":"VT_160727_M198_031"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001391_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"70714","RAW_FILE_NAME":"VT_160727_M198_037"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002371_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"41442","RAW_FILE_NAME":"VT_160727_M198_043"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106219_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"41442","RAW_FILE_NAME":"VT_160727_M198_049"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002499_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"51039","RAW_FILE_NAME":"VT_160727_M198_055"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006335_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"51039","RAW_FILE_NAME":"VT_160727_M198_061"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002553_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"51195","RAW_FILE_NAME":"VT_160727_M198_067"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105825_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"51195","RAW_FILE_NAME":"VT_160727_M198_073"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002605_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"60241","RAW_FILE_NAME":"VT_160727_M198_079"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40015408_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"60241","RAW_FILE_NAME":"VT_160727_M198_085"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003327_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"20360","RAW_FILE_NAME":"VT_160727_M198_091"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000451_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"20360","RAW_FILE_NAME":"VT_160727_M198_097"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003356_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"20620","RAW_FILE_NAME":"VT_160727_M198_103"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005633_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"20620","RAW_FILE_NAME":"VT_160727_M198_109"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002197_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"61624","RAW_FILE_NAME":"VT_160727_M198_115"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006512_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"61624","RAW_FILE_NAME":"VT_160727_M198_121"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_11b_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160727_M198_127"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_12a_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160728_M198_001"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002251_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"70736","RAW_FILE_NAME":"VT_160728_M198_007"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000002_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"70736","RAW_FILE_NAME":"VT_160728_M198_013"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002431_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"50229","RAW_FILE_NAME":"VT_160728_M198_019"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006293_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"50229","RAW_FILE_NAME":"VT_160728_M198_025"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002505_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"51094","RAW_FILE_NAME":"VT_160728_M198_031"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105811_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"51094","RAW_FILE_NAME":"VT_160728_M198_037"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002562_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"51252","RAW_FILE_NAME":"VT_160728_M198_043"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006371_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"51252","RAW_FILE_NAME":"VT_160728_M198_049"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002618_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"60599","RAW_FILE_NAME":"VT_160728_M198_055"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105644_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"60599","RAW_FILE_NAME":"VT_160728_M198_061"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003329_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"20382","RAW_FILE_NAME":"VT_160728_M198_067"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000453_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"20382","RAW_FILE_NAME":"VT_160728_M198_073"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003360_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"20652","RAW_FILE_NAME":"VT_160728_M198_079"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40015135_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"20652","RAW_FILE_NAME":"VT_160728_M198_085"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002271_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"70870","RAW_FILE_NAME":"VT_160728_M198_091"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001402_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"70870","RAW_FILE_NAME":"VT_160728_M198_097"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002508_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"51107","RAW_FILE_NAME":"VT_160728_M198_103"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40015185_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"51107","RAW_FILE_NAME":"VT_160728_M198_109"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40002636_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"60757","RAW_FILE_NAME":"VT_160728_M198_115"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105664_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"60757","RAW_FILE_NAME":"VT_160728_M198_121"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_12b_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160728_M198_127"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_13a_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160729_M198_001"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003364_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"20685","RAW_FILE_NAME":"VT_160729_M198_007"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005531_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"20685","RAW_FILE_NAME":"VT_160729_M198_013"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003440_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"20046","RAW_FILE_NAME":"VT_160729_M198_019"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000872_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"20046","RAW_FILE_NAME":"VT_160729_M198_025"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003495_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"11584","RAW_FILE_NAME":"VT_160729_M198_031"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000862_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"11584","RAW_FILE_NAME":"VT_160729_M198_037"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003540_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"10381","RAW_FILE_NAME":"VT_160729_M198_043"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005386_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"10381","RAW_FILE_NAME":"VT_160729_M198_049"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003591_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"11260","RAW_FILE_NAME":"VT_160729_M198_055"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40015066_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"11260","RAW_FILE_NAME":"VT_160729_M198_061"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003657_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"21250","RAW_FILE_NAME":"VT_160729_M198_067"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005626_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"21250","RAW_FILE_NAME":"VT_160729_M198_073"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003707_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"21585","RAW_FILE_NAME":"VT_160729_M198_079"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105914_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"21585","RAW_FILE_NAME":"VT_160729_M198_085"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003744_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"21990","RAW_FILE_NAME":"VT_160729_M198_091"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005735_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"21990","RAW_FILE_NAME":"VT_160729_M198_097"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003788_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"30495","RAW_FILE_NAME":"VT_160729_M198_103"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40015590_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"30495","RAW_FILE_NAME":"VT_160729_M198_109"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003365_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"20696","RAW_FILE_NAME":"VT_160729_M198_115"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005557_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"20696","RAW_FILE_NAME":"VT_160729_M198_121"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_13b_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160729_M198_127"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_14a_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160730_M198_001"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003373_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"20775","RAW_FILE_NAME":"VT_160730_M198_007"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005534_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"20775","RAW_FILE_NAME":"VT_160730_M198_013"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003451_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"20136","RAW_FILE_NAME":"VT_160730_M198_019"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000422_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"20136","RAW_FILE_NAME":"VT_160730_M198_025"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003509_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"10056","RAW_FILE_NAME":"VT_160730_M198_031"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000745_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"10056","RAW_FILE_NAME":"VT_160730_M198_037"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003548_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"10416","RAW_FILE_NAME":"VT_160730_M198_043"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40015927_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"10416","RAW_FILE_NAME":"VT_160730_M198_049"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003596_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"11316","RAW_FILE_NAME":"VT_160730_M198_055"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106273_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"11316","RAW_FILE_NAME":"VT_160730_M198_061"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003658_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"21260","RAW_FILE_NAME":"VT_160730_M198_067"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105864_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"21260","RAW_FILE_NAME":"VT_160730_M198_073"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003709_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"21609","RAW_FILE_NAME":"VT_160730_M198_079"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105916_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"21609","RAW_FILE_NAME":"VT_160730_M198_085"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003756_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"22105","RAW_FILE_NAME":"VT_160730_M198_091"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005758_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"22105","RAW_FILE_NAME":"VT_160730_M198_097"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003801_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"30700","RAW_FILE_NAME":"VT_160730_M198_103"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105622_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"30700","RAW_FILE_NAME":"VT_160730_M198_109"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003377_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"20821","RAW_FILE_NAME":"VT_160730_M198_115"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000289_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"20821","RAW_FILE_NAME":"VT_160730_M198_121"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_14b_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160730_M198_127"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_15a_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160731_M198_001"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003434_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"20013","RAW_FILE_NAME":"VT_160731_M198_007"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000868_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"20013","RAW_FILE_NAME":"VT_160731_M198_013"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003464_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"11349","RAW_FILE_NAME":"VT_160731_M198_019"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106280_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"11349","RAW_FILE_NAME":"VT_160731_M198_025"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003511_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"10067","RAW_FILE_NAME":"VT_160731_M198_031"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000746_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"10067","RAW_FILE_NAME":"VT_160731_M198_037"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003554_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"10506","RAW_FILE_NAME":"VT_160731_M198_043"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005350_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"10506","RAW_FILE_NAME":"VT_160731_M198_049"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003620_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"10910","RAW_FILE_NAME":"VT_160731_M198_055"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005411_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"10910","RAW_FILE_NAME":"VT_160731_M198_061"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003675_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"21383","RAW_FILE_NAME":"VT_160731_M198_067"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40015617_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"21383","RAW_FILE_NAME":"VT_160731_M198_073"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003716_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"21700","RAW_FILE_NAME":"VT_160731_M198_079"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105926_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"21700","RAW_FILE_NAME":"VT_160731_M198_085"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003760_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"30036","RAW_FILE_NAME":"VT_160731_M198_091"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001007_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"30036","RAW_FILE_NAME":"VT_160731_M198_097"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003821_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"30945","RAW_FILE_NAME":"VT_160731_M198_103"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40015625_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"30945","RAW_FILE_NAME":"VT_160731_M198_109"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003467_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"11350","RAW_FILE_NAME":"VT_160731_M198_115"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005496_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"11350","RAW_FILE_NAME":"VT_160731_M198_121"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_15b_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160731_M198_127"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_16a_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160801_M198_001"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003519_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"10135","RAW_FILE_NAME":"VT_160801_M198_007"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000757_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"10135","RAW_FILE_NAME":"VT_160801_M198_013"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003573_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"11079","RAW_FILE_NAME":"VT_160801_M198_019"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106772_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"11079","RAW_FILE_NAME":"VT_160801_M198_025"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003623_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"10943","RAW_FILE_NAME":"VT_160801_M198_031"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005393_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"10943","RAW_FILE_NAME":"VT_160801_M198_037"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003678_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"21407","RAW_FILE_NAME":"VT_160801_M198_043"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005592_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"21407","RAW_FILE_NAME":"VT_160801_M198_049"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003732_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"21866","RAW_FILE_NAME":"VT_160801_M198_055"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105511_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"21866","RAW_FILE_NAME":"VT_160801_M198_061"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003777_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"30339","RAW_FILE_NAME":"VT_160801_M198_067"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105573_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"30339","RAW_FILE_NAME":"VT_160801_M198_073"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005286_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"10640","RAW_FILE_NAME":"VT_160801_M198_079"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005280_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"10640","RAW_FILE_NAME":"VT_160801_M198_085"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003526_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"10179","RAW_FILE_NAME":"VT_160801_M198_091"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000763_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"10179","RAW_FILE_NAME":"VT_160801_M198_097"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003630_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"21014","RAW_FILE_NAME":"VT_160801_M198_103"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000315_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"21014","RAW_FILE_NAME":"VT_160801_M198_109"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003736_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"21901","RAW_FILE_NAME":"VT_160801_M198_115"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105517_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"21901","RAW_FILE_NAME":"VT_160801_M198_121"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_16b_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160801_M198_127"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_17a_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160802_M198_001"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005288_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"10190","RAW_FILE_NAME":"VT_160802_M198_007"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40003151_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"10190","RAW_FILE_NAME":"VT_160802_M198_013"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005537_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"20911","RAW_FILE_NAME":"VT_160802_M198_019"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005521_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"20911","RAW_FILE_NAME":"VT_160802_M198_025"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005754_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"30181","RAW_FILE_NAME":"VT_160802_M198_031"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005739_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"30181","RAW_FILE_NAME":"VT_160802_M198_037"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005903_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"40070","RAW_FILE_NAME":"VT_160802_M198_043"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001413_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"40070","RAW_FILE_NAME":"VT_160802_M198_049"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005917_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"40127","RAW_FILE_NAME":"VT_160802_M198_055"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001419_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"40127","RAW_FILE_NAME":"VT_160802_M198_061"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006067_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"50677","RAW_FILE_NAME":"VT_160802_M198_067"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000697_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"50677","RAW_FILE_NAME":"VT_160802_M198_073"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006145_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"41880","RAW_FILE_NAME":"VT_160802_M198_079"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006159_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"41880","RAW_FILE_NAME":"VT_160802_M198_085"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006320_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"50813","RAW_FILE_NAME":"VT_160802_M198_091"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000718_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"50813","RAW_FILE_NAME":"VT_160802_M198_097"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006499_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"61387","RAW_FILE_NAME":"VT_160802_M198_103"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106668_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"61387","RAW_FILE_NAME":"VT_160802_M198_109"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005333_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"10550","RAW_FILE_NAME":"VT_160802_M198_115"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106705_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"10550","RAW_FILE_NAME":"VT_160802_M198_121"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_17b_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160802_M198_127"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_18a_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160803_M198_001"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005368_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"10450","RAW_FILE_NAME":"VT_160803_M198_007"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005384_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"10450","RAW_FILE_NAME":"VT_160803_M198_013"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005622_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"21249","RAW_FILE_NAME":"VT_160803_M198_019"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005604_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"21249","RAW_FILE_NAME":"VT_160803_M198_025"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005782_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"21710","RAW_FILE_NAME":"VT_160803_M198_031"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005765_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"21710","RAW_FILE_NAME":"VT_160803_M198_037"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005905_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"40149","RAW_FILE_NAME":"VT_160803_M198_043"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001423_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"40149","RAW_FILE_NAME":"VT_160803_M198_049"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005918_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"40081","RAW_FILE_NAME":"VT_160803_M198_055"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001415_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"40081","RAW_FILE_NAME":"VT_160803_M198_061"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006078_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"41385","RAW_FILE_NAME":"VT_160803_M198_067"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106214_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"41385","RAW_FILE_NAME":"VT_160803_M198_073"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006150_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"50666","RAW_FILE_NAME":"VT_160803_M198_079"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000695_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"50666","RAW_FILE_NAME":"VT_160803_M198_085"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006362_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"61297","RAW_FILE_NAME":"VT_160803_M198_091"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106654_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"61297","RAW_FILE_NAME":"VT_160803_M198_097"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006562_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"80254","RAW_FILE_NAME":"VT_160803_M198_103"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000265_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"80254","RAW_FILE_NAME":"VT_160803_M198_109"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005406_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"11180","RAW_FILE_NAME":"VT_160803_M198_115"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000837_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"11180","RAW_FILE_NAME":"VT_160803_M198_121"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_18b_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160803_M198_127"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_19a_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160804_M198_001"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005501_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"20079","RAW_FILE_NAME":"VT_160804_M198_007"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000879_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"20079","RAW_FILE_NAME":"VT_160804_M198_013"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005751_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"30104","RAW_FILE_NAME":"VT_160804_M198_019"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001017_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"30104","RAW_FILE_NAME":"VT_160804_M198_025"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005812_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"30250","RAW_FILE_NAME":"VT_160804_M198_031"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106625_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"30250","RAW_FILE_NAME":"VT_160804_M198_037"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005906_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"40193","RAW_FILE_NAME":"VT_160804_M198_043"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001429_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"40193","RAW_FILE_NAME":"VT_160804_M198_049"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006003_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"40373","RAW_FILE_NAME":"VT_160804_M198_055"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000633_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"40373","RAW_FILE_NAME":"VT_160804_M198_061"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006104_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"41172","RAW_FILE_NAME":"VT_160804_M198_067"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006094_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"41172","RAW_FILE_NAME":"VT_160804_M198_073"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006183_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"60623","RAW_FILE_NAME":"VT_160804_M198_079"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40015382_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"60623","RAW_FILE_NAME":"VT_160804_M198_085"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006442_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"60386","RAW_FILE_NAME":"VT_160804_M198_091"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006426_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"60386","RAW_FILE_NAME":"VT_160804_M198_097"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006607_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"71276","RAW_FILE_NAME":"VT_160804_M198_103"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000230_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"71276","RAW_FILE_NAME":"VT_160804_M198_109"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005753_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"30160","RAW_FILE_NAME":"VT_160804_M198_115"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005738_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"30160","RAW_FILE_NAME":"VT_160804_M198_121"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_19b_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160804_M198_127"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_20a_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160805_M198_001"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005843_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"30137","RAW_FILE_NAME":"VT_160805_M198_007"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005829_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"30137","RAW_FILE_NAME":"VT_160805_M198_013"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005909_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"30462","RAW_FILE_NAME":"VT_160805_M198_019"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105589_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"30462","RAW_FILE_NAME":"VT_160805_M198_025"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006035_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"40968","RAW_FILE_NAME":"VT_160805_M198_031"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001489_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"40968","RAW_FILE_NAME":"VT_160805_M198_037"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006117_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"50207","RAW_FILE_NAME":"VT_160805_M198_043"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006133_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"50207","RAW_FILE_NAME":"VT_160805_M198_049"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006251_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"50139","RAW_FILE_NAME":"VT_160805_M198_055"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001571_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"50139","RAW_FILE_NAME":"VT_160805_M198_061"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006484_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"61073","RAW_FILE_NAME":"VT_160805_M198_067"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006509_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"61073","RAW_FILE_NAME":"VT_160805_M198_073"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006620_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"61657","RAW_FILE_NAME":"VT_160805_M198_079"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006598_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"61657","RAW_FILE_NAME":"VT_160805_M198_085"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005899_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"31060","RAW_FILE_NAME":"VT_160805_M198_091"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40015704_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"31060","RAW_FILE_NAME":"VT_160805_M198_097"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006066_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"41622","RAW_FILE_NAME":"VT_160805_M198_103"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106246_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"41622","RAW_FILE_NAME":"VT_160805_M198_109"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006289_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"50947","RAW_FILE_NAME":"VT_160805_M198_115"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006275_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"50947","RAW_FILE_NAME":"VT_160805_M198_121"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_20b_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160805_M198_127"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_21a_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160808_M198_001"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006824_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"41117","RAW_FILE_NAME":"VT_160808_M198_007"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40016034_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"41117","RAW_FILE_NAME":"VT_160808_M198_013"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40007061_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"91368","RAW_FILE_NAME":"VT_160808_M198_019"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40015207_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"91368","RAW_FILE_NAME":"VT_160808_M198_025"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40022389_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"50363","RAW_FILE_NAME":"VT_160808_M198_031"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106524_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"50363","RAW_FILE_NAME":"VT_160808_M198_037"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40022729_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"60130","RAW_FILE_NAME":"VT_160808_M198_043"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400105726_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"60130","RAW_FILE_NAME":"VT_160808_M198_049"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40022884_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"40452","RAW_FILE_NAME":"VT_160808_M198_055"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005979_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"40452","RAW_FILE_NAME":"VT_160808_M198_061"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006829_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"30328","RAW_FILE_NAME":"VT_160808_M198_067"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006834_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"30328","RAW_FILE_NAME":"VT_160808_M198_073"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40014515_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"61398","RAW_FILE_NAME":"VT_160808_M198_079"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106670_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"61398","RAW_FILE_NAME":"VT_160808_M198_085"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40022463_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"60107","RAW_FILE_NAME":"VT_160808_M198_091"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40015418_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"60107","RAW_FILE_NAME":"VT_160808_M198_097"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40022736_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"70365","RAW_FILE_NAME":"VT_160808_M198_103"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006699_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"70365","RAW_FILE_NAME":"VT_160808_M198_109"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40022886_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"41879","RAW_FILE_NAME":"VT_160808_M198_115"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"400106480_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"41879","RAW_FILE_NAME":"VT_160808_M198_121"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_21b_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160808_M198_127"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_22a_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160809_M198_001"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006904_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"80781","RAW_FILE_NAME":"VT_160809_M198_007"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001158_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"80781","RAW_FILE_NAME":"VT_160809_M198_013"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40014518_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"40474","RAW_FILE_NAME":"VT_160809_M198_019"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005944_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"40474","RAW_FILE_NAME":"VT_160809_M198_025"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40022474_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"50161","RAW_FILE_NAME":"VT_160809_M198_031"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001573_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"50161","RAW_FILE_NAME":"VT_160809_M198_037"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40022743_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"30282","RAW_FILE_NAME":"VT_160809_M198_043"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40015575_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"30282","RAW_FILE_NAME":"VT_160809_M198_049"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40022904_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"80546","RAW_FILE_NAME":"VT_160809_M198_055"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001194_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"80546","RAW_FILE_NAME":"VT_160809_M198_061"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40006953_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"81009","RAW_FILE_NAME":"VT_160809_M198_067"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40015520_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"81009","RAW_FILE_NAME":"VT_160809_M198_073"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40021544_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"90031","RAW_FILE_NAME":"VT_160809_M198_079"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001038_1",
+"Factors":{"Sex":"F","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"90031","RAW_FILE_NAME":"VT_160809_M198_085"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40022479_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"20226","RAW_FILE_NAME":"VT_160809_M198_091"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40005470_1",
+"Factors":{"Sex":"M","Treatment":"325mg"},
+"Additional sample data":{"SampleID":"20226","RAW_FILE_NAME":"VT_160809_M198_097"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40022874_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"21306","RAW_FILE_NAME":"VT_160809_M198_103"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40000953_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"21306","RAW_FILE_NAME":"VT_160809_M198_109"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40022906_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"81064","RAW_FILE_NAME":"VT_160809_M198_115"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001179_1",
+"Factors":{"Sex":"M","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"81064","RAW_FILE_NAME":"VT_160809_M198_121"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40007050_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"91199","RAW_FILE_NAME":"VT_160809_M198_127"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40007067_1",
+"Factors":{"Sex":"F","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"91199","RAW_FILE_NAME":"VT_160809_M198_133"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40022480_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"70231","RAW_FILE_NAME":"VT_160809_M198_139"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40001351_1",
+"Factors":{"Sex":"F","Treatment":"81mg"},
+"Additional sample data":{"SampleID":"70231","RAW_FILE_NAME":"VT_160809_M198_145"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40022907_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"81086","RAW_FILE_NAME":"VT_160809_M198_151"}
+},
+{
+"Subject ID":"Plasma Study Sample",
+"Sample ID":"40015816_1",
+"Factors":{"Sex":"M","Treatment":"placebo"},
+"Additional sample data":{"SampleID":"81086","RAW_FILE_NAME":"VT_160809_M198_157"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_22b_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160809_M198_163"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"q3June2014_22c_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160809_M198_169"}
+},
+{
+"Subject ID":"Quality Control",
+"Sample ID":"nist2_1",
+"Factors":{"Sex":"NA","Treatment":"NA"},
+"Additional sample data":{"SampleID":"NA","RAW_FILE_NAME":"VT_160809_M198_175"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Blood plasma samples were collected from non-fasting participants in the Aspirin/Folate Polyp Prevention Study at enrollment (baseline) and after three years of study treatment. Blood samples were collected in tubes containing EDTA and after centrifugation aliquots of plasma were transferred to 1.8ml freezer tubes and stored frozen at -20C or lower. The samples were shipped on dry ice from the clinical centers to the Dartmouth biorepository storage facility (for storage at -70C) and subsequently to the metabolomics analysis lab at Emory University.","SAMPLE_TYPE":"Blood (plasma)","STORAGE_CONDITIONS":"Described in summary"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Samples were received frozen in aliquouts of &lt;250uL. Prior to analysis, samples were thawed and prepared for HRM analysis using the standard protocols described in the Sample Preparation section."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Samples were prepared for metabolomics analysis using established methods(Johnson et al. (2010). Analyst; Go et al. (2015). Tox Sci). Prior to analysis, plasma aliquots were removed from storage at -80 degrees C and thawed on ice. Each cryotube was then vortexed briefly to ensure homogeneity, and 50 microliters was transferred to a clean microfuge tube. Immediately after, the plasma was treated with 100 microliters of ice-cold LC-MS grade acetonitrile (Sigma Aldrich) containing 2.5 microliters of internal standard solution with eight stable isotopic chemicals selected to cover a range of chemical properties. Following addition of acetonitrile, urine was equilibrated for 30 min on ice, upon which precipitated proteins were removed by centrifuge (14,000rpm at 4 degrees C for 10 min). The resulting supernatant (100 microliters) was removed, added to a low volume autosampler vial and maintained at 4 degrees C until analysis (&lt;22 h).","SAMPLEPREP_PROTOCOL_ID":"HRM_SP_082016_01","SAMPLEPREP_PROTOCOL_FILENAME":"EmoryUniversity_HRM_SP_082016_01.pdf","SAMPLEPREP_PROTOCOL_COMMENTS":"Date effective: 30 July 2016","PROCESSING_STORAGE_CONDITIONS":"On ice","EXTRACTION_METHOD":"2:1 acetonitrile: sample followed by vortexing and centrifugation","EXTRACT_STORAGE":"4℃"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"The C18 column is operated parallel to the HILIC column for simultaneous analytical separation and column flushing through the use of a dual head HPLC pump equipped with 10-port and 6- port switching valves. During operation of the C18 method, the MS is operated in negative ion mode and 10 uL of sample is injected onto the C18 column while the HILIC column is flushing with wash solution. Flow rate is maintained at 0.35 mL/min until 2 min, increased to 0.4 mL/min at 6 min and held for 4 min. Solvent A is 100% LC-MS grade water, solvent B is 100% LC-MS grade acetonitrile and solvent C is 2% formic acid (v/v) in LC-MS grade water. Initial mobile phase conditions are 80% A, 15% B, 5% C hold for 0.5 min, with linear gradient to 0% A, 95% B, 5% C at 2 min, hold for 4 min, resulting in a total analytical run time of 10 min. During the flushing phase (HILIC analytical separation), the C18 column is equilibrated with a wash solution of 0% A, 95% B, 5% C until 7.5 min, followed by an equilibration solution of 80% A, 15% B, 5% C for 2.5 min.","CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Dionex UltiMate 3000","COLUMN_NAME":"Thermo Fisher Accucore HILIC with guard cartridge(50x2.1mm 2.6u)","FLOW_RATE":"0.35 mL/min for 2 min; linear increase to 0.4 mL/min at 6 min held for 4 min","COLUMN_TEMPERATURE":"60C","METHODS_FILENAME":"20160120_posC18120kres10mim_ESI_hilicposwash_acore.meth","SOLVENT_A":"LC-MS grade water","SOLVENT_B":"LC-MS grade acetonitrile","SAMPLE_INJECTION":"10 uL","ANALYTICAL_TIME":"10 min","SAMPLE_LOOP_SIZE":"15 uL","SAMPLE_SYRINGE_SIZE":"100 uL"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","LABORATORY_NAME":"Clinical Biomarkers Laboratory","OPERATOR_NAME":"Vilinh Tran","DETECTOR_TYPE":"Orbitrap","SOFTWARE_VERSION":"Xcalibur 3.0.63","ACQUISITION_DATE":"7/15/16-8/9/16","ANALYSIS_PROTOCOL_FILE":"EmoryUniversity_HRM_QEHF-MS_092017_10min_v2","DATA_FORMAT":"Profile"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive HF hybrid Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"None","CAPILLARY_TEMPERATURE":"250C","COLLISION_GAS":"N2","DRY_GAS_FLOW":"45","DRY_GAS_TEMP":"150C","MASS_ACCURACY":"&lt; 3ppm","SPRAY_VOLTAGE":"-4000","ACTIVATION_PARAMETER":"5.00E+05","ACTIVATION_TIME":"118ms","INTERFACE_VOLTAGE":"S-Lens RF level= 55","MS_RESULTS_FILE":"ST001423_AN002381_Results.txt UNITS:peak area Has m/z:Yes Has RT:Yes RT units:Seconds"}
+
+}

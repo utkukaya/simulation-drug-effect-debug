@@ -1,0 +1,3743 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003124","ANALYSIS_ID":"AN005121","VERSION":"1","CREATED_ON":"March 14, 2024, 10:32 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Serum metabolites in inherited retinal degenerations","PROJECT_TYPE":"Untargeted meetabolomics analysis","PROJECT_SUMMARY":"Inherited retinal degeneration (IRD) contains a group of retinopathies characterized by high heterogeneity in phenotypes and a widely variable genetic background. The diagnosis of IRD is challenging owing to its phenotypic and genotypic complexity. Metabolomics, the emerging tool investigating comprehensive small molecule constitution of biological samples, provides instantaneous phenotypic information as metabolites reflect both genetic and environmental factors. In this project, we aimed to discover potential biomarkers and establish a diagnosis model for classifying specific IRDs.","INSTITUTE":"National Taiwan University","DEPARTMENT":"Department of Chemistry","LABORATORY":"Cheng-Chih Hsu''s lab","LAST_NAME":"Chung","FIRST_NAME":"Hsin-Hsiang","ADDRESS":"No. 1, Sec. 4, Roosevelt Rd., Taipei, Taipei, 106, Taiwan","EMAIL":"hhchung@ntu.edu.tw","PHONE":"+886-2-3366-1681"},
+
+"STUDY":{"STUDY_TITLE":"Serum metabolites in inherited retinal degenerations","STUDY_SUMMARY":"The diagnosis of inherited retinal degeneration (IRD) is challenging owing to its phenotypic and genotypic complexity. Clinical information is important before a genetic diagnosis is made. Metabolomics studies the entire picture of bioproducts, which are determined using genetic codes and biological reactions. We demonstrated that the common diagnoses of IRD, including retinitis pigmentosa (RP), cone-rod dystrophy (CRD), Stargardt disease (STGD), and Bietti’s crystalline dystrophy (BCD), could be differentiated based on their metabolite heatmaps. Hundreds of metabolites were identified in the volcano plot compared with that of the control group in every IRD except BCD, considered as potential diagnosing markers. The phenotypes of CRD and STGD overlapped but could be differentiated by their metabolomic features with the assistance of a machine learning model with 100% accuracy. Moreover, EYS-, USH2A-associated, and other RP, sharing considerable similar characteristics in clinical findings, could also be diagnosed using the machine learning model with 85.7% accuracy. Further study would be needed to validate the results in the external dataset. By incorporating mass spectrometry and machine learning, a metabolomics-based diagnostic workflow for the clinical and molecular diagnoses of IRD was proposed in our study.","INSTITUTE":"National Taiwan University","DEPARTMENT":"Department of Chemistry","LABORATORY":"Cheng-Chih Hsu''s lab","LAST_NAME":"Chung","FIRST_NAME":"Hsin-Hsiang","ADDRESS":"No. 1, Sec. 4, Roosevelt Rd.","EMAIL":"hhchung@ntu.edu.tw","PHONE":"+886-2-3366-1681","TOTAL_SUBJECTS":"155","NUM_MALES":"90","NUM_FEMALES":"65"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"N060",
+"Sample ID":"N060_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_060.mzXML"}
+},
+{
+"Subject ID":"N097",
+"Sample ID":"N097_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_097.mzXML"}
+},
+{
+"Subject ID":"N106",
+"Sample ID":"N106_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_106.mzXML"}
+},
+{
+"Subject ID":"N176",
+"Sample ID":"N176_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_176.mzXML"}
+},
+{
+"Subject ID":"N184",
+"Sample ID":"N184_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_184.mzXML"}
+},
+{
+"Subject ID":"N185",
+"Sample ID":"N185_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_185.mzXML"}
+},
+{
+"Subject ID":"N186",
+"Sample ID":"N186_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_186.mzXML"}
+},
+{
+"Subject ID":"N188",
+"Sample ID":"N188_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_188.mzXML"}
+},
+{
+"Subject ID":"N191",
+"Sample ID":"N191_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_191.mzXML"}
+},
+{
+"Subject ID":"N195",
+"Sample ID":"N195_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_195.mzXML"}
+},
+{
+"Subject ID":"N198",
+"Sample ID":"N198_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_198.mzXML"}
+},
+{
+"Subject ID":"N200",
+"Sample ID":"N200_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_200.mzXML"}
+},
+{
+"Subject ID":"N202",
+"Sample ID":"N202_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_202.mzXML"}
+},
+{
+"Subject ID":"N203",
+"Sample ID":"N203_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_203.mzXML"}
+},
+{
+"Subject ID":"N229",
+"Sample ID":"N229_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_229.mzXML"}
+},
+{
+"Subject ID":"N239",
+"Sample ID":"N239_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_239.mzXML"}
+},
+{
+"Subject ID":"N247",
+"Sample ID":"N247_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_247.mzXML"}
+},
+{
+"Subject ID":"N249",
+"Sample ID":"N249_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_249.mzXML"}
+},
+{
+"Subject ID":"N297",
+"Sample ID":"N297_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_297.mzXML"}
+},
+{
+"Subject ID":"N299",
+"Sample ID":"N299_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_299.mzXML"}
+},
+{
+"Subject ID":"N301",
+"Sample ID":"N301_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_301.mzXML"}
+},
+{
+"Subject ID":"N302",
+"Sample ID":"N302_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_302.mzXML"}
+},
+{
+"Subject ID":"N340",
+"Sample ID":"N340_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_340.mzXML"}
+},
+{
+"Subject ID":"N447",
+"Sample ID":"N447_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_447.mzXML"}
+},
+{
+"Subject ID":"N450",
+"Sample ID":"N450_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_450.mzXML"}
+},
+{
+"Subject ID":"N451",
+"Sample ID":"N451_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_451.mzXML"}
+},
+{
+"Subject ID":"N452",
+"Sample ID":"N452_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_452.mzXML"}
+},
+{
+"Subject ID":"N462",
+"Sample ID":"N462_LP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_Control_normal_462.mzXML"}
+},
+{
+"Subject ID":"B002",
+"Sample ID":"B002_LP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_BCD_CYP4V2_002.mzXML"}
+},
+{
+"Subject ID":"B021",
+"Sample ID":"B021_LP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_BCD_CYP4V2_021.mzXML"}
+},
+{
+"Subject ID":"B051",
+"Sample ID":"B051_LP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_BCD_CYP4V2_051.mzXML"}
+},
+{
+"Subject ID":"B108",
+"Sample ID":"B108_LP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_BCD_CYP4V2_108.mzXML"}
+},
+{
+"Subject ID":"B143",
+"Sample ID":"B143_LP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_BCD_CYP4V2_143.mzXML"}
+},
+{
+"Subject ID":"B174",
+"Sample ID":"B174_LP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_BCD_CYP4V2_174.mzXML"}
+},
+{
+"Subject ID":"B189",
+"Sample ID":"B189_LP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_BCD_CYP4V2_189.mzXML"}
+},
+{
+"Subject ID":"B193",
+"Sample ID":"B193_LP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_BCD_CYP4V2_193.mzXML"}
+},
+{
+"Subject ID":"B204",
+"Sample ID":"B204_LP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_BCD_CYP4V2_204.mzXML"}
+},
+{
+"Subject ID":"B236",
+"Sample ID":"B236_LP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_BCD_CYP4V2_236.mzXML"}
+},
+{
+"Subject ID":"B284",
+"Sample ID":"B284_LP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_BCD_CYP4V2_284.mzXML"}
+},
+{
+"Subject ID":"B327",
+"Sample ID":"B327_LP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_BCD_CYP4V2_327.mzXML"}
+},
+{
+"Subject ID":"B350",
+"Sample ID":"B350_LP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_BCD_CYP4V2_350.mzXML"}
+},
+{
+"Subject ID":"B448",
+"Sample ID":"B448_LP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_BCD_CYP4V2_448.mzXML"}
+},
+{
+"Subject ID":"B461",
+"Sample ID":"B461_LP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_BCD_CYP4V2_461.mzXML"}
+},
+{
+"Subject ID":"B468",
+"Sample ID":"B468_LP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_BCD_CYP4V2_468.mzXML"}
+},
+{
+"Subject ID":"C005",
+"Sample ID":"C005_LP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_CD_CRD_005.mzXML"}
+},
+{
+"Subject ID":"C007",
+"Sample ID":"C007_LP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_CD_CRD_007.mzXML"}
+},
+{
+"Subject ID":"C008",
+"Sample ID":"C008_LP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_CD_CRD_008.mzXML"}
+},
+{
+"Subject ID":"C012",
+"Sample ID":"C012_LP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_CD_CRD_012.mzXML"}
+},
+{
+"Subject ID":"C030",
+"Sample ID":"C030_LP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_CD_CRD_030.mzXML"}
+},
+{
+"Subject ID":"C120",
+"Sample ID":"C120_LP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_CD_CRD_120.mzXML"}
+},
+{
+"Subject ID":"C121",
+"Sample ID":"C121_LP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_CD_CRD_121.mzXML"}
+},
+{
+"Subject ID":"C133",
+"Sample ID":"C133_LP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_CD_CRD_133.mzXML"}
+},
+{
+"Subject ID":"C144",
+"Sample ID":"C144_LP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_CD_CRD_144.mzXML"}
+},
+{
+"Subject ID":"C168",
+"Sample ID":"C168_LP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_CD_CRD_168.mzXML"}
+},
+{
+"Subject ID":"C220",
+"Sample ID":"C220_LP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_CD_CRD_220.mzXML"}
+},
+{
+"Subject ID":"C273",
+"Sample ID":"C273_LP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_CD_CRD_273.mzXML"}
+},
+{
+"Subject ID":"C285",
+"Sample ID":"C285_LP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_CD_CRD_285.mzXML"}
+},
+{
+"Subject ID":"C319",
+"Sample ID":"C319_LP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_CD_CRD_319.mzXML"}
+},
+{
+"Subject ID":"C371",
+"Sample ID":"C371_LP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_CD_CRD_371.mzXML"}
+},
+{
+"Subject ID":"C375",
+"Sample ID":"C375_LP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_CD_CRD_375.mzXML"}
+},
+{
+"Subject ID":"C400",
+"Sample ID":"C400_LP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_CD_CRD_400.mzXML"}
+},
+{
+"Subject ID":"C416",
+"Sample ID":"C416_LP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_CD_CRD_416.mzXML"}
+},
+{
+"Subject ID":"C424",
+"Sample ID":"C424_LP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_CD_CRD_424.mzXML"}
+},
+{
+"Subject ID":"C442",
+"Sample ID":"C442_LP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_CD_CRD_442.mzXML"}
+},
+{
+"Subject ID":"C457",
+"Sample ID":"C457_LP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_CD_CRD_457.mzXML"}
+},
+{
+"Subject ID":"RA069",
+"Sample ID":"RA069_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_ABCA4_069.mzXML"}
+},
+{
+"Subject ID":"RA079",
+"Sample ID":"RA079_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_ABCA4_079.mzXML"}
+},
+{
+"Subject ID":"RA080",
+"Sample ID":"RA080_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_ABCA4_080.mzXML"}
+},
+{
+"Subject ID":"RA132",
+"Sample ID":"RA132_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_ABCA4_132.mzXML"}
+},
+{
+"Subject ID":"RA183",
+"Sample ID":"RA183_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_ABCA4_183.mzXML"}
+},
+{
+"Subject ID":"RA221",
+"Sample ID":"RA221_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_ABCA4_221.mzXML"}
+},
+{
+"Subject ID":"RA222",
+"Sample ID":"RA222_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_ABCA4_222.mzXML"}
+},
+{
+"Subject ID":"RA300",
+"Sample ID":"RA300_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_ABCA4_300.mzXML"}
+},
+{
+"Subject ID":"RA310",
+"Sample ID":"RA310_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_ABCA4_310.mzXML"}
+},
+{
+"Subject ID":"RA332",
+"Sample ID":"RA332_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_ABCA4_332.mzXML"}
+},
+{
+"Subject ID":"RA406",
+"Sample ID":"RA406_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_ABCA4_406.mzXML"}
+},
+{
+"Subject ID":"RE013",
+"Sample ID":"RE013_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_013.mzXML"}
+},
+{
+"Subject ID":"RE022",
+"Sample ID":"RE022_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_022.mzXML"}
+},
+{
+"Subject ID":"RE036",
+"Sample ID":"RE036_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_036.mzXML"}
+},
+{
+"Subject ID":"RE047",
+"Sample ID":"RE047_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_047.mzXML"}
+},
+{
+"Subject ID":"RE048",
+"Sample ID":"RE048_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_048.mzXML"}
+},
+{
+"Subject ID":"RE109",
+"Sample ID":"RE109_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_109.mzXML"}
+},
+{
+"Subject ID":"RE113",
+"Sample ID":"RE113_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_113.mzXML"}
+},
+{
+"Subject ID":"RE125",
+"Sample ID":"RE125_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_125.mzXML"}
+},
+{
+"Subject ID":"RE138",
+"Sample ID":"RE138_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_138.mzXML"}
+},
+{
+"Subject ID":"RE206",
+"Sample ID":"RE206_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_206.mzXML"}
+},
+{
+"Subject ID":"RE214",
+"Sample ID":"RE214_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_214.mzXML"}
+},
+{
+"Subject ID":"RE264",
+"Sample ID":"RE264_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_264.mzXML"}
+},
+{
+"Subject ID":"RE265",
+"Sample ID":"RE265_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_265.mzXML"}
+},
+{
+"Subject ID":"RE267",
+"Sample ID":"RE267_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_267.mzXML"}
+},
+{
+"Subject ID":"RE280",
+"Sample ID":"RE280_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_280.mzXML"}
+},
+{
+"Subject ID":"RE303",
+"Sample ID":"RE303_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_303.mzXML"}
+},
+{
+"Subject ID":"RE353",
+"Sample ID":"RE353_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_353.mzXML"}
+},
+{
+"Subject ID":"RE357",
+"Sample ID":"RE357_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_357.mzXML"}
+},
+{
+"Subject ID":"RE370",
+"Sample ID":"RE370_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_370.mzXML"}
+},
+{
+"Subject ID":"RE383",
+"Sample ID":"RE383_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_383.mzXML"}
+},
+{
+"Subject ID":"RE384",
+"Sample ID":"RE384_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_384.mzXML"}
+},
+{
+"Subject ID":"RE397",
+"Sample ID":"RE397_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_397.mzXML"}
+},
+{
+"Subject ID":"RE398",
+"Sample ID":"RE398_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_398.mzXML"}
+},
+{
+"Subject ID":"RE407",
+"Sample ID":"RE407_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_407.mzXML"}
+},
+{
+"Subject ID":"RE445",
+"Sample ID":"RE445_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_EYS_445.mzXML"}
+},
+{
+"Subject ID":"RP072",
+"Sample ID":"RP072_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_PRPF31_072.mzXML"}
+},
+{
+"Subject ID":"RP073",
+"Sample ID":"RP073_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_PRPF31_073.mzXML"}
+},
+{
+"Subject ID":"RP117",
+"Sample ID":"RP117_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_PRPF31_117.mzXML"}
+},
+{
+"Subject ID":"RP207",
+"Sample ID":"RP207_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_PRPF31_207.mzXML"}
+},
+{
+"Subject ID":"RP217",
+"Sample ID":"RP217_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_PRPF31_217.mzXML"}
+},
+{
+"Subject ID":"RP218",
+"Sample ID":"RP218_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_PRPF31_218.mzXML"}
+},
+{
+"Subject ID":"RP283",
+"Sample ID":"RP283_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_PRPF31_283.mzXML"}
+},
+{
+"Subject ID":"RP379",
+"Sample ID":"RP379_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_PRPF31_379.mzXML"}
+},
+{
+"Subject ID":"RP394",
+"Sample ID":"RP394_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_PRPF31_394.mzXML"}
+},
+{
+"Subject ID":"RP446",
+"Sample ID":"RP446_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_PRPF31_446.mzXML"}
+},
+{
+"Subject ID":"RP453",
+"Sample ID":"RP453_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_PRPF31_453.mzXML"}
+},
+{
+"Subject ID":"RU015",
+"Sample ID":"RU015_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_USH2A_015.mzXML"}
+},
+{
+"Subject ID":"RU031",
+"Sample ID":"RU031_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_USH2A_031.mzXML"}
+},
+{
+"Subject ID":"RU034",
+"Sample ID":"RU034_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_USH2A_034.mzXML"}
+},
+{
+"Subject ID":"RU054",
+"Sample ID":"RU054_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_USH2A_054.mzXML"}
+},
+{
+"Subject ID":"RU055",
+"Sample ID":"RU055_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_USH2A_055.mzXML"}
+},
+{
+"Subject ID":"RU062",
+"Sample ID":"RU062_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_USH2A_062.mzXML"}
+},
+{
+"Subject ID":"RU070",
+"Sample ID":"RU070_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_USH2A_070.mzXML"}
+},
+{
+"Subject ID":"RU102",
+"Sample ID":"RU102_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_USH2A_102.mzXML"}
+},
+{
+"Subject ID":"RU104",
+"Sample ID":"RU104_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_USH2A_104.mzXML"}
+},
+{
+"Subject ID":"RU110",
+"Sample ID":"RU110_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_USH2A_110.mzXML"}
+},
+{
+"Subject ID":"RU163",
+"Sample ID":"RU163_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_USH2A_163.mzXML"}
+},
+{
+"Subject ID":"RU172",
+"Sample ID":"RU172_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_USH2A_172.mzXML"}
+},
+{
+"Subject ID":"RU272",
+"Sample ID":"RU272_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_USH2A_272.mzXML"}
+},
+{
+"Subject ID":"RU293",
+"Sample ID":"RU293_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_USH2A_293.mzXML"}
+},
+{
+"Subject ID":"RU322",
+"Sample ID":"RU322_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_USH2A_322.mzXML"}
+},
+{
+"Subject ID":"RU333",
+"Sample ID":"RU333_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_USH2A_333.mzXML"}
+},
+{
+"Subject ID":"RU382",
+"Sample ID":"RU382_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_USH2A_382.mzXML"}
+},
+{
+"Subject ID":"RU405",
+"Sample ID":"RU405_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_USH2A_405.mzXML"}
+},
+{
+"Subject ID":"RU429",
+"Sample ID":"RU429_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_USH2A_429.mzXML"}
+},
+{
+"Subject ID":"RU430",
+"Sample ID":"RU430_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_USH2A_430.mzXML"}
+},
+{
+"Subject ID":"RU434",
+"Sample ID":"RU434_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_USH2A_434.mzXML"}
+},
+{
+"Subject ID":"RU455",
+"Sample ID":"RU455_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_USH2A_455.mzXML"}
+},
+{
+"Subject ID":"RU456",
+"Sample ID":"RU456_LP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_RP_USH2A_456.mzXML"}
+},
+{
+"Subject ID":"S019",
+"Sample ID":"S019_LP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_STGD_ABCA4_019.mzXML"}
+},
+{
+"Subject ID":"S026",
+"Sample ID":"S026_LP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_STGD_ABCA4_026.mzXML"}
+},
+{
+"Subject ID":"S041",
+"Sample ID":"S041_LP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_STGD_ABCA4_041.mzXML"}
+},
+{
+"Subject ID":"S044",
+"Sample ID":"S044_LP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_STGD_ABCA4_044.mzXML"}
+},
+{
+"Subject ID":"S066",
+"Sample ID":"S066_LP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_STGD_ABCA4_066.mzXML"}
+},
+{
+"Subject ID":"S083",
+"Sample ID":"S083_LP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_STGD_ABCA4_083.mzXML"}
+},
+{
+"Subject ID":"S155",
+"Sample ID":"S155_LP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_STGD_ABCA4_155.mzXML"}
+},
+{
+"Subject ID":"S157",
+"Sample ID":"S157_LP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_STGD_ABCA4_157.mzXML"}
+},
+{
+"Subject ID":"S159",
+"Sample ID":"S159_LP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_STGD_ABCA4_159.mzXML"}
+},
+{
+"Subject ID":"S253",
+"Sample ID":"S253_LP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_STGD_ABCA4_253.mzXML"}
+},
+{
+"Subject ID":"S268",
+"Sample ID":"S268_LP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_STGD_ABCA4_268.mzXML"}
+},
+{
+"Subject ID":"S286",
+"Sample ID":"S286_LP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_STGD_ABCA4_286.mzXML"}
+},
+{
+"Subject ID":"S287",
+"Sample ID":"S287_LP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_STGD_ABCA4_287.mzXML"}
+},
+{
+"Subject ID":"S321",
+"Sample ID":"S321_LP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_STGD_ABCA4_321.mzXML"}
+},
+{
+"Subject ID":"S356",
+"Sample ID":"S356_LP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_STGD_ABCA4_356.mzXML"}
+},
+{
+"Subject ID":"S390",
+"Sample ID":"S390_LP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_STGD_ABCA4_390.mzXML"}
+},
+{
+"Subject ID":"S391",
+"Sample ID":"S391_LP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_STGD_ABCA4_391.mzXML"}
+},
+{
+"Subject ID":"S392",
+"Sample ID":"S392_LP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_STGD_ABCA4_392.mzXML"}
+},
+{
+"Subject ID":"S401",
+"Sample ID":"S401_LP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_STGD_ABCA4_401.mzXML"}
+},
+{
+"Subject ID":"S435",
+"Sample ID":"S435_LP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210114_Lipid_pos_HRD_STGD_ABCA4_435.mzXML"}
+},
+{
+"Subject ID":"N060",
+"Sample ID":"N060_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_060.mzXML"}
+},
+{
+"Subject ID":"N097",
+"Sample ID":"N097_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_097.mzXML"}
+},
+{
+"Subject ID":"N106",
+"Sample ID":"N106_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_106.mzXML"}
+},
+{
+"Subject ID":"N176",
+"Sample ID":"N176_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_176.mzXML"}
+},
+{
+"Subject ID":"N184",
+"Sample ID":"N184_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_184.mzXML"}
+},
+{
+"Subject ID":"N185",
+"Sample ID":"N185_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_185.mzXML"}
+},
+{
+"Subject ID":"N186",
+"Sample ID":"N186_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_186.mzXML"}
+},
+{
+"Subject ID":"N188",
+"Sample ID":"N188_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_188.mzXML"}
+},
+{
+"Subject ID":"N191",
+"Sample ID":"N191_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_191.mzXML"}
+},
+{
+"Subject ID":"N195",
+"Sample ID":"N195_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_195.mzXML"}
+},
+{
+"Subject ID":"N198",
+"Sample ID":"N198_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_198.mzXML"}
+},
+{
+"Subject ID":"N200",
+"Sample ID":"N200_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_200.mzXML"}
+},
+{
+"Subject ID":"N202",
+"Sample ID":"N202_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_202.mzXML"}
+},
+{
+"Subject ID":"N203",
+"Sample ID":"N203_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_203.mzXML"}
+},
+{
+"Subject ID":"N229",
+"Sample ID":"N229_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_229.mzXML"}
+},
+{
+"Subject ID":"N239",
+"Sample ID":"N239_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_239.mzXML"}
+},
+{
+"Subject ID":"N247",
+"Sample ID":"N247_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_247.mzXML"}
+},
+{
+"Subject ID":"N249",
+"Sample ID":"N249_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_249.mzXML"}
+},
+{
+"Subject ID":"N297",
+"Sample ID":"N297_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_297.mzXML"}
+},
+{
+"Subject ID":"N299",
+"Sample ID":"N299_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_299.mzXML"}
+},
+{
+"Subject ID":"N301",
+"Sample ID":"N301_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_301.mzXML"}
+},
+{
+"Subject ID":"N302",
+"Sample ID":"N302_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_302.mzXML"}
+},
+{
+"Subject ID":"N340",
+"Sample ID":"N340_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_340.mzXML"}
+},
+{
+"Subject ID":"N447",
+"Sample ID":"N447_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_447.mzXML"}
+},
+{
+"Subject ID":"N450",
+"Sample ID":"N450_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_450.mzXML"}
+},
+{
+"Subject ID":"N451",
+"Sample ID":"N451_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_451.mzXML"}
+},
+{
+"Subject ID":"N452",
+"Sample ID":"N452_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_452.mzXML"}
+},
+{
+"Subject ID":"N462",
+"Sample ID":"N462_LN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_Control_normal_462.mzXML"}
+},
+{
+"Subject ID":"B002",
+"Sample ID":"B002_LN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_BCD_CYP4V2_002.mzXML"}
+},
+{
+"Subject ID":"B021",
+"Sample ID":"B021_LN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_BCD_CYP4V2_021.mzXML"}
+},
+{
+"Subject ID":"B051",
+"Sample ID":"B051_LN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_BCD_CYP4V2_051.mzXML"}
+},
+{
+"Subject ID":"B108",
+"Sample ID":"B108_LN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_BCD_CYP4V2_108.mzXML"}
+},
+{
+"Subject ID":"B143",
+"Sample ID":"B143_LN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_BCD_CYP4V2_143.mzXML"}
+},
+{
+"Subject ID":"B174",
+"Sample ID":"B174_LN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_BCD_CYP4V2_174.mzXML"}
+},
+{
+"Subject ID":"B189",
+"Sample ID":"B189_LN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_BCD_CYP4V2_189.mzXML"}
+},
+{
+"Subject ID":"B193",
+"Sample ID":"B193_LN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_BCD_CYP4V2_193.mzXML"}
+},
+{
+"Subject ID":"B204",
+"Sample ID":"B204_LN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_BCD_CYP4V2_204.mzXML"}
+},
+{
+"Subject ID":"B236",
+"Sample ID":"B236_LN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_BCD_CYP4V2_236.mzXML"}
+},
+{
+"Subject ID":"B284",
+"Sample ID":"B284_LN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_BCD_CYP4V2_284.mzXML"}
+},
+{
+"Subject ID":"B327",
+"Sample ID":"B327_LN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_BCD_CYP4V2_327.mzXML"}
+},
+{
+"Subject ID":"B350",
+"Sample ID":"B350_LN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_BCD_CYP4V2_350.mzXML"}
+},
+{
+"Subject ID":"B448",
+"Sample ID":"B448_LN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_BCD_CYP4V2_448.mzXML"}
+},
+{
+"Subject ID":"B461",
+"Sample ID":"B461_LN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_BCD_CYP4V2_461.mzXML"}
+},
+{
+"Subject ID":"B468",
+"Sample ID":"B468_LN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_BCD_CYP4V2_468.mzXML"}
+},
+{
+"Subject ID":"C005",
+"Sample ID":"C005_LN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_CD_CRD_005.mzXML"}
+},
+{
+"Subject ID":"C007",
+"Sample ID":"C007_LN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_CD_CRD_007.mzXML"}
+},
+{
+"Subject ID":"C008",
+"Sample ID":"C008_LN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_CD_CRD_008.mzXML"}
+},
+{
+"Subject ID":"C012",
+"Sample ID":"C012_LN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_CD_CRD_012.mzXML"}
+},
+{
+"Subject ID":"C030",
+"Sample ID":"C030_LN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_CD_CRD_030.mzXML"}
+},
+{
+"Subject ID":"C120",
+"Sample ID":"C120_LN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_CD_CRD_120.mzXML"}
+},
+{
+"Subject ID":"C121",
+"Sample ID":"C121_LN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_CD_CRD_121.mzXML"}
+},
+{
+"Subject ID":"C133",
+"Sample ID":"C133_LN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_CD_CRD_133.mzXML"}
+},
+{
+"Subject ID":"C144",
+"Sample ID":"C144_LN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_CD_CRD_144.mzXML"}
+},
+{
+"Subject ID":"C168",
+"Sample ID":"C168_LN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_CD_CRD_168.mzXML"}
+},
+{
+"Subject ID":"C220",
+"Sample ID":"C220_LN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_CD_CRD_220.mzXML"}
+},
+{
+"Subject ID":"C273",
+"Sample ID":"C273_LN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_CD_CRD_273.mzXML"}
+},
+{
+"Subject ID":"C285",
+"Sample ID":"C285_LN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_CD_CRD_285.mzXML"}
+},
+{
+"Subject ID":"C319",
+"Sample ID":"C319_LN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_CD_CRD_319.mzXML"}
+},
+{
+"Subject ID":"C371",
+"Sample ID":"C371_LN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_CD_CRD_371.mzXML"}
+},
+{
+"Subject ID":"C375",
+"Sample ID":"C375_LN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_CD_CRD_375.mzXML"}
+},
+{
+"Subject ID":"C400",
+"Sample ID":"C400_LN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_CD_CRD_400.mzXML"}
+},
+{
+"Subject ID":"C416",
+"Sample ID":"C416_LN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_CD_CRD_416.mzXML"}
+},
+{
+"Subject ID":"C424",
+"Sample ID":"C424_LN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_CD_CRD_424.mzXML"}
+},
+{
+"Subject ID":"C442",
+"Sample ID":"C442_LN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_CD_CRD_442.mzXML"}
+},
+{
+"Subject ID":"C457",
+"Sample ID":"C457_LN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_CD_CRD_457.mzXML"}
+},
+{
+"Subject ID":"RA069",
+"Sample ID":"RA069_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_ABCA4_069.mzXML"}
+},
+{
+"Subject ID":"RA079",
+"Sample ID":"RA079_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_ABCA4_079.mzXML"}
+},
+{
+"Subject ID":"RA080",
+"Sample ID":"RA080_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_ABCA4_080.mzXML"}
+},
+{
+"Subject ID":"RA132",
+"Sample ID":"RA132_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_ABCA4_132.mzXML"}
+},
+{
+"Subject ID":"RA183",
+"Sample ID":"RA183_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_ABCA4_183.mzXML"}
+},
+{
+"Subject ID":"RA221",
+"Sample ID":"RA221_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_ABCA4_221.mzXML"}
+},
+{
+"Subject ID":"RA222",
+"Sample ID":"RA222_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_ABCA4_222.mzXML"}
+},
+{
+"Subject ID":"RA300",
+"Sample ID":"RA300_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_ABCA4_300.mzXML"}
+},
+{
+"Subject ID":"RA310",
+"Sample ID":"RA310_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_ABCA4_310.mzXML"}
+},
+{
+"Subject ID":"RA332",
+"Sample ID":"RA332_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_ABCA4_332.mzXML"}
+},
+{
+"Subject ID":"RA406",
+"Sample ID":"RA406_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_ABCA4_406.mzXML"}
+},
+{
+"Subject ID":"RE013",
+"Sample ID":"RE013_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_013.mzXML"}
+},
+{
+"Subject ID":"RE022",
+"Sample ID":"RE022_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_022.mzXML"}
+},
+{
+"Subject ID":"RE036",
+"Sample ID":"RE036_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_036.mzXML"}
+},
+{
+"Subject ID":"RE047",
+"Sample ID":"RE047_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_047.mzXML"}
+},
+{
+"Subject ID":"RE048",
+"Sample ID":"RE048_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_048.mzXML"}
+},
+{
+"Subject ID":"RE109",
+"Sample ID":"RE109_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_109.mzXML"}
+},
+{
+"Subject ID":"RE113",
+"Sample ID":"RE113_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_113.mzXML"}
+},
+{
+"Subject ID":"RE125",
+"Sample ID":"RE125_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_125.mzXML"}
+},
+{
+"Subject ID":"RE138",
+"Sample ID":"RE138_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_138.mzXML"}
+},
+{
+"Subject ID":"RE206",
+"Sample ID":"RE206_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_206.mzXML"}
+},
+{
+"Subject ID":"RE214",
+"Sample ID":"RE214_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_214.mzXML"}
+},
+{
+"Subject ID":"RE264",
+"Sample ID":"RE264_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_264.mzXML"}
+},
+{
+"Subject ID":"RE265",
+"Sample ID":"RE265_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_265.mzXML"}
+},
+{
+"Subject ID":"RE267",
+"Sample ID":"RE267_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_267.mzXML"}
+},
+{
+"Subject ID":"RE280",
+"Sample ID":"RE280_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_280.mzXML"}
+},
+{
+"Subject ID":"RE303",
+"Sample ID":"RE303_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_303.mzXML"}
+},
+{
+"Subject ID":"RE353",
+"Sample ID":"RE353_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_353.mzXML"}
+},
+{
+"Subject ID":"RE357",
+"Sample ID":"RE357_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_357.mzXML"}
+},
+{
+"Subject ID":"RE370",
+"Sample ID":"RE370_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_370.mzXML"}
+},
+{
+"Subject ID":"RE383",
+"Sample ID":"RE383_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_383.mzXML"}
+},
+{
+"Subject ID":"RE384",
+"Sample ID":"RE384_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_384.mzXML"}
+},
+{
+"Subject ID":"RE397",
+"Sample ID":"RE397_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_397.mzXML"}
+},
+{
+"Subject ID":"RE398",
+"Sample ID":"RE398_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_398.mzXML"}
+},
+{
+"Subject ID":"RE407",
+"Sample ID":"RE407_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_407.mzXML"}
+},
+{
+"Subject ID":"RE445",
+"Sample ID":"RE445_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_EYS_445.mzXML"}
+},
+{
+"Subject ID":"RP072",
+"Sample ID":"RP072_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_PRPF31_072.mzXML"}
+},
+{
+"Subject ID":"RP073",
+"Sample ID":"RP073_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_PRPF31_073.mzXML"}
+},
+{
+"Subject ID":"RP117",
+"Sample ID":"RP117_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_PRPF31_117.mzXML"}
+},
+{
+"Subject ID":"RP207",
+"Sample ID":"RP207_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_PRPF31_207.mzXML"}
+},
+{
+"Subject ID":"RP217",
+"Sample ID":"RP217_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_PRPF31_217.mzXML"}
+},
+{
+"Subject ID":"RP218",
+"Sample ID":"RP218_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_PRPF31_218.mzXML"}
+},
+{
+"Subject ID":"RP283",
+"Sample ID":"RP283_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_PRPF31_283.mzXML"}
+},
+{
+"Subject ID":"RP379",
+"Sample ID":"RP379_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_PRPF31_379.mzXML"}
+},
+{
+"Subject ID":"RP394",
+"Sample ID":"RP394_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_PRPF31_394.mzXML"}
+},
+{
+"Subject ID":"RP446",
+"Sample ID":"RP446_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_PRPF31_446.mzXML"}
+},
+{
+"Subject ID":"RP453",
+"Sample ID":"RP453_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_PRPF31_453.mzXML"}
+},
+{
+"Subject ID":"RU015",
+"Sample ID":"RU015_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_USH2A_015.mzXML"}
+},
+{
+"Subject ID":"RU031",
+"Sample ID":"RU031_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_USH2A_031.mzXML"}
+},
+{
+"Subject ID":"RU034",
+"Sample ID":"RU034_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_USH2A_034.mzXML"}
+},
+{
+"Subject ID":"RU054",
+"Sample ID":"RU054_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_USH2A_054.mzXML"}
+},
+{
+"Subject ID":"RU055",
+"Sample ID":"RU055_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_USH2A_055.mzXML"}
+},
+{
+"Subject ID":"RU062",
+"Sample ID":"RU062_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_USH2A_062.mzXML"}
+},
+{
+"Subject ID":"RU070",
+"Sample ID":"RU070_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_USH2A_070.mzXML"}
+},
+{
+"Subject ID":"RU102",
+"Sample ID":"RU102_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_USH2A_102.mzXML"}
+},
+{
+"Subject ID":"RU104",
+"Sample ID":"RU104_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_USH2A_104.mzXML"}
+},
+{
+"Subject ID":"RU110",
+"Sample ID":"RU110_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_USH2A_110.mzXML"}
+},
+{
+"Subject ID":"RU163",
+"Sample ID":"RU163_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_USH2A_163.mzXML"}
+},
+{
+"Subject ID":"RU172",
+"Sample ID":"RU172_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_USH2A_172.mzXML"}
+},
+{
+"Subject ID":"RU272",
+"Sample ID":"RU272_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_USH2A_272.mzXML"}
+},
+{
+"Subject ID":"RU293",
+"Sample ID":"RU293_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_USH2A_293.mzXML"}
+},
+{
+"Subject ID":"RU322",
+"Sample ID":"RU322_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_USH2A_322.mzXML"}
+},
+{
+"Subject ID":"RU333",
+"Sample ID":"RU333_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_USH2A_333.mzXML"}
+},
+{
+"Subject ID":"RU382",
+"Sample ID":"RU382_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_USH2A_382.mzXML"}
+},
+{
+"Subject ID":"RU405",
+"Sample ID":"RU405_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_USH2A_405.mzXML"}
+},
+{
+"Subject ID":"RU429",
+"Sample ID":"RU429_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_USH2A_429.mzXML"}
+},
+{
+"Subject ID":"RU430",
+"Sample ID":"RU430_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_USH2A_430.mzXML"}
+},
+{
+"Subject ID":"RU434",
+"Sample ID":"RU434_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_USH2A_434.mzXML"}
+},
+{
+"Subject ID":"RU455",
+"Sample ID":"RU455_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_USH2A_455.mzXML"}
+},
+{
+"Subject ID":"RU456",
+"Sample ID":"RU456_LN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_RP_USH2A_456.mzXML"}
+},
+{
+"Subject ID":"S019",
+"Sample ID":"S019_LN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_STGD_ABCA4_019.mzXML"}
+},
+{
+"Subject ID":"S026",
+"Sample ID":"S026_LN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_STGD_ABCA4_026.mzXML"}
+},
+{
+"Subject ID":"S041",
+"Sample ID":"S041_LN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_STGD_ABCA4_041.mzXML"}
+},
+{
+"Subject ID":"S044",
+"Sample ID":"S044_LN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_STGD_ABCA4_044.mzXML"}
+},
+{
+"Subject ID":"S066",
+"Sample ID":"S066_LN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_STGD_ABCA4_066.mzXML"}
+},
+{
+"Subject ID":"S083",
+"Sample ID":"S083_LN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_STGD_ABCA4_083.mzXML"}
+},
+{
+"Subject ID":"S155",
+"Sample ID":"S155_LN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_STGD_ABCA4_155.mzXML"}
+},
+{
+"Subject ID":"S157",
+"Sample ID":"S157_LN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_STGD_ABCA4_157.mzXML"}
+},
+{
+"Subject ID":"S159",
+"Sample ID":"S159_LN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_STGD_ABCA4_159.mzXML"}
+},
+{
+"Subject ID":"S253",
+"Sample ID":"S253_LN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_STGD_ABCA4_253.mzXML"}
+},
+{
+"Subject ID":"S268",
+"Sample ID":"S268_LN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_STGD_ABCA4_268.mzXML"}
+},
+{
+"Subject ID":"S286",
+"Sample ID":"S286_LN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_STGD_ABCA4_286.mzXML"}
+},
+{
+"Subject ID":"S287",
+"Sample ID":"S287_LN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_STGD_ABCA4_287.mzXML"}
+},
+{
+"Subject ID":"S321",
+"Sample ID":"S321_LN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_STGD_ABCA4_321.mzXML"}
+},
+{
+"Subject ID":"S356",
+"Sample ID":"S356_LN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_STGD_ABCA4_356.mzXML"}
+},
+{
+"Subject ID":"S390",
+"Sample ID":"S390_LN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_STGD_ABCA4_390.mzXML"}
+},
+{
+"Subject ID":"S391",
+"Sample ID":"S391_LN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_STGD_ABCA4_391.mzXML"}
+},
+{
+"Subject ID":"S392",
+"Sample ID":"S392_LN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_STGD_ABCA4_392.mzXML"}
+},
+{
+"Subject ID":"S401",
+"Sample ID":"S401_LN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_STGD_ABCA4_401.mzXML"}
+},
+{
+"Subject ID":"S435",
+"Sample ID":"S435_LN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210127_Lipid_neg_HRD_STGD_ABCA4_435.mzXML"}
+},
+{
+"Subject ID":"N060",
+"Sample ID":"N060_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_060.mzXML"}
+},
+{
+"Subject ID":"N097",
+"Sample ID":"N097_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_097.mzXML"}
+},
+{
+"Subject ID":"N106",
+"Sample ID":"N106_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_106.mzXML"}
+},
+{
+"Subject ID":"N176",
+"Sample ID":"N176_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_176.mzXML"}
+},
+{
+"Subject ID":"N184",
+"Sample ID":"N184_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_184.mzXML"}
+},
+{
+"Subject ID":"N185",
+"Sample ID":"N185_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_185.mzXML"}
+},
+{
+"Subject ID":"N186",
+"Sample ID":"N186_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_186.mzXML"}
+},
+{
+"Subject ID":"N188",
+"Sample ID":"N188_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_188.mzXML"}
+},
+{
+"Subject ID":"N191",
+"Sample ID":"N191_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_191.mzXML"}
+},
+{
+"Subject ID":"N195",
+"Sample ID":"N195_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_195.mzXML"}
+},
+{
+"Subject ID":"N198",
+"Sample ID":"N198_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_198.mzXML"}
+},
+{
+"Subject ID":"N200",
+"Sample ID":"N200_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_200.mzXML"}
+},
+{
+"Subject ID":"N202",
+"Sample ID":"N202_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_202.mzXML"}
+},
+{
+"Subject ID":"N203",
+"Sample ID":"N203_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_203.mzXML"}
+},
+{
+"Subject ID":"N229",
+"Sample ID":"N229_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_229.mzXML"}
+},
+{
+"Subject ID":"N239",
+"Sample ID":"N239_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_239.mzXML"}
+},
+{
+"Subject ID":"N247",
+"Sample ID":"N247_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_247.mzXML"}
+},
+{
+"Subject ID":"N249",
+"Sample ID":"N249_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_249.mzXML"}
+},
+{
+"Subject ID":"N297",
+"Sample ID":"N297_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_297.mzXML"}
+},
+{
+"Subject ID":"N299",
+"Sample ID":"N299_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_299.mzXML"}
+},
+{
+"Subject ID":"N301",
+"Sample ID":"N301_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_301.mzXML"}
+},
+{
+"Subject ID":"N302",
+"Sample ID":"N302_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_302.mzXML"}
+},
+{
+"Subject ID":"N340",
+"Sample ID":"N340_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_340.mzXML"}
+},
+{
+"Subject ID":"N447",
+"Sample ID":"N447_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_447.mzXML"}
+},
+{
+"Subject ID":"N450",
+"Sample ID":"N450_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_450.mzXML"}
+},
+{
+"Subject ID":"N451",
+"Sample ID":"N451_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_451.mzXML"}
+},
+{
+"Subject ID":"N452",
+"Sample ID":"N452_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_452.mzXML"}
+},
+{
+"Subject ID":"N462",
+"Sample ID":"N462_MP",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_Control_normal_462.mzXML"}
+},
+{
+"Subject ID":"B002",
+"Sample ID":"B002_MP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_BCD_CYP4V2_002.mzXML"}
+},
+{
+"Subject ID":"B021",
+"Sample ID":"B021_MP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_BCD_CYP4V2_021.mzXML"}
+},
+{
+"Subject ID":"B051",
+"Sample ID":"B051_MP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_BCD_CYP4V2_051.mzXML"}
+},
+{
+"Subject ID":"B108",
+"Sample ID":"B108_MP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_BCD_CYP4V2_108.mzXML"}
+},
+{
+"Subject ID":"B143",
+"Sample ID":"B143_MP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_BCD_CYP4V2_143.mzXML"}
+},
+{
+"Subject ID":"B174",
+"Sample ID":"B174_MP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_BCD_CYP4V2_174.mzXML"}
+},
+{
+"Subject ID":"B189",
+"Sample ID":"B189_MP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_BCD_CYP4V2_189.mzXML"}
+},
+{
+"Subject ID":"B193",
+"Sample ID":"B193_MP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_BCD_CYP4V2_193.mzXML"}
+},
+{
+"Subject ID":"B204",
+"Sample ID":"B204_MP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_BCD_CYP4V2_204.mzXML"}
+},
+{
+"Subject ID":"B236",
+"Sample ID":"B236_MP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_BCD_CYP4V2_236.mzXML"}
+},
+{
+"Subject ID":"B284",
+"Sample ID":"B284_MP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_BCD_CYP4V2_284.mzXML"}
+},
+{
+"Subject ID":"B327",
+"Sample ID":"B327_MP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_BCD_CYP4V2_327.mzXML"}
+},
+{
+"Subject ID":"B350",
+"Sample ID":"B350_MP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_BCD_CYP4V2_350.mzXML"}
+},
+{
+"Subject ID":"B448",
+"Sample ID":"B448_MP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_BCD_CYP4V2_448.mzXML"}
+},
+{
+"Subject ID":"B461",
+"Sample ID":"B461_MP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_BCD_CYP4V2_461.mzXML"}
+},
+{
+"Subject ID":"B468",
+"Sample ID":"B468_MP",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_BCD_CYP4V2_468.mzXML"}
+},
+{
+"Subject ID":"C005",
+"Sample ID":"C005_MP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_CD_CRD_005.mzXML"}
+},
+{
+"Subject ID":"C007",
+"Sample ID":"C007_MP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_CD_CRD_007.mzXML"}
+},
+{
+"Subject ID":"C008",
+"Sample ID":"C008_MP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_CD_CRD_008.mzXML"}
+},
+{
+"Subject ID":"C012",
+"Sample ID":"C012_MP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_CD_CRD_012.mzXML"}
+},
+{
+"Subject ID":"C030",
+"Sample ID":"C030_MP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_CD_CRD_030.mzXML"}
+},
+{
+"Subject ID":"C120",
+"Sample ID":"C120_MP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_CD_CRD_120.mzXML"}
+},
+{
+"Subject ID":"C121",
+"Sample ID":"C121_MP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_CD_CRD_121.mzXML"}
+},
+{
+"Subject ID":"C133",
+"Sample ID":"C133_MP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_CD_CRD_133.mzXML"}
+},
+{
+"Subject ID":"C144",
+"Sample ID":"C144_MP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_CD_CRD_144.mzXML"}
+},
+{
+"Subject ID":"C168",
+"Sample ID":"C168_MP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_CD_CRD_168.mzXML"}
+},
+{
+"Subject ID":"C220",
+"Sample ID":"C220_MP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_CD_CRD_220.mzXML"}
+},
+{
+"Subject ID":"C273",
+"Sample ID":"C273_MP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_CD_CRD_273.mzXML"}
+},
+{
+"Subject ID":"C285",
+"Sample ID":"C285_MP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_CD_CRD_285.mzXML"}
+},
+{
+"Subject ID":"C319",
+"Sample ID":"C319_MP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_CD_CRD_319.mzXML"}
+},
+{
+"Subject ID":"C371",
+"Sample ID":"C371_MP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_CD_CRD_371.mzXML"}
+},
+{
+"Subject ID":"C375",
+"Sample ID":"C375_MP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_CD_CRD_375.mzXML"}
+},
+{
+"Subject ID":"C400",
+"Sample ID":"C400_MP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_CD_CRD_400.mzXML"}
+},
+{
+"Subject ID":"C416",
+"Sample ID":"C416_MP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_CD_CRD_416.mzXML"}
+},
+{
+"Subject ID":"C424",
+"Sample ID":"C424_MP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_CD_CRD_424.mzXML"}
+},
+{
+"Subject ID":"C442",
+"Sample ID":"C442_MP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_CD_CRD_442.mzXML"}
+},
+{
+"Subject ID":"C457",
+"Sample ID":"C457_MP",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_CD_CRD_457.mzXML"}
+},
+{
+"Subject ID":"RA069",
+"Sample ID":"RA069_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_ABCA4_069.mzXML"}
+},
+{
+"Subject ID":"RA079",
+"Sample ID":"RA079_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_ABCA4_079.mzXML"}
+},
+{
+"Subject ID":"RA080",
+"Sample ID":"RA080_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_ABCA4_080.mzXML"}
+},
+{
+"Subject ID":"RA132",
+"Sample ID":"RA132_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_ABCA4_132.mzXML"}
+},
+{
+"Subject ID":"RA183",
+"Sample ID":"RA183_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_ABCA4_183.mzXML"}
+},
+{
+"Subject ID":"RA221",
+"Sample ID":"RA221_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_ABCA4_221.mzXML"}
+},
+{
+"Subject ID":"RA222",
+"Sample ID":"RA222_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_ABCA4_222.mzXML"}
+},
+{
+"Subject ID":"RA300",
+"Sample ID":"RA300_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_ABCA4_300.mzXML"}
+},
+{
+"Subject ID":"RA310",
+"Sample ID":"RA310_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_ABCA4_310.mzXML"}
+},
+{
+"Subject ID":"RA332",
+"Sample ID":"RA332_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_ABCA4_332.mzXML"}
+},
+{
+"Subject ID":"RA406",
+"Sample ID":"RA406_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_ABCA4_406.mzXML"}
+},
+{
+"Subject ID":"RE013",
+"Sample ID":"RE013_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_013.mzXML"}
+},
+{
+"Subject ID":"RE022",
+"Sample ID":"RE022_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_022.mzXML"}
+},
+{
+"Subject ID":"RE036",
+"Sample ID":"RE036_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_036.mzXML"}
+},
+{
+"Subject ID":"RE047",
+"Sample ID":"RE047_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_047.mzXML"}
+},
+{
+"Subject ID":"RE048",
+"Sample ID":"RE048_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_048.mzXML"}
+},
+{
+"Subject ID":"RE109",
+"Sample ID":"RE109_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_109.mzXML"}
+},
+{
+"Subject ID":"RE113",
+"Sample ID":"RE113_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_113.mzXML"}
+},
+{
+"Subject ID":"RE125",
+"Sample ID":"RE125_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_125.mzXML"}
+},
+{
+"Subject ID":"RE138",
+"Sample ID":"RE138_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_138.mzXML"}
+},
+{
+"Subject ID":"RE206",
+"Sample ID":"RE206_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_206.mzXML"}
+},
+{
+"Subject ID":"RE214",
+"Sample ID":"RE214_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_214.mzXML"}
+},
+{
+"Subject ID":"RE264",
+"Sample ID":"RE264_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_264.mzXML"}
+},
+{
+"Subject ID":"RE265",
+"Sample ID":"RE265_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_265.mzXML"}
+},
+{
+"Subject ID":"RE267",
+"Sample ID":"RE267_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_267.mzXML"}
+},
+{
+"Subject ID":"RE280",
+"Sample ID":"RE280_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_280.mzXML"}
+},
+{
+"Subject ID":"RE303",
+"Sample ID":"RE303_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_303.mzXML"}
+},
+{
+"Subject ID":"RE353",
+"Sample ID":"RE353_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_353.mzXML"}
+},
+{
+"Subject ID":"RE357",
+"Sample ID":"RE357_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_357.mzXML"}
+},
+{
+"Subject ID":"RE370",
+"Sample ID":"RE370_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_370.mzXML"}
+},
+{
+"Subject ID":"RE383",
+"Sample ID":"RE383_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_383.mzXML"}
+},
+{
+"Subject ID":"RE384",
+"Sample ID":"RE384_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_384.mzXML"}
+},
+{
+"Subject ID":"RE397",
+"Sample ID":"RE397_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_397.mzXML"}
+},
+{
+"Subject ID":"RE398",
+"Sample ID":"RE398_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_398.mzXML"}
+},
+{
+"Subject ID":"RE407",
+"Sample ID":"RE407_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_407.mzXML"}
+},
+{
+"Subject ID":"RE445",
+"Sample ID":"RE445_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_EYS_445.mzXML"}
+},
+{
+"Subject ID":"RP072",
+"Sample ID":"RP072_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_PRPF31_072.mzXML"}
+},
+{
+"Subject ID":"RP073",
+"Sample ID":"RP073_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_PRPF31_073.mzXML"}
+},
+{
+"Subject ID":"RP117",
+"Sample ID":"RP117_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_PRPF31_117.mzXML"}
+},
+{
+"Subject ID":"RP207",
+"Sample ID":"RP207_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_PRPF31_207.mzXML"}
+},
+{
+"Subject ID":"RP217",
+"Sample ID":"RP217_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_PRPF31_217.mzXML"}
+},
+{
+"Subject ID":"RP218",
+"Sample ID":"RP218_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_PRPF31_218.mzXML"}
+},
+{
+"Subject ID":"RP283",
+"Sample ID":"RP283_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_PRPF31_283.mzXML"}
+},
+{
+"Subject ID":"RP379",
+"Sample ID":"RP379_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_PRPF31_379.mzXML"}
+},
+{
+"Subject ID":"RP394",
+"Sample ID":"RP394_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_PRPF31_394.mzXML"}
+},
+{
+"Subject ID":"RP446",
+"Sample ID":"RP446_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_PRPF31_446.mzXML"}
+},
+{
+"Subject ID":"RP453",
+"Sample ID":"RP453_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_PRPF31_453.mzXML"}
+},
+{
+"Subject ID":"RU015",
+"Sample ID":"RU015_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_USH2A_015.mzXML"}
+},
+{
+"Subject ID":"RU031",
+"Sample ID":"RU031_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_USH2A_031.mzXML"}
+},
+{
+"Subject ID":"RU034",
+"Sample ID":"RU034_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_USH2A_034.mzXML"}
+},
+{
+"Subject ID":"RU054",
+"Sample ID":"RU054_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_USH2A_054.mzXML"}
+},
+{
+"Subject ID":"RU055",
+"Sample ID":"RU055_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_USH2A_055.mzXML"}
+},
+{
+"Subject ID":"RU062",
+"Sample ID":"RU062_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_USH2A_062.mzXML"}
+},
+{
+"Subject ID":"RU070",
+"Sample ID":"RU070_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_USH2A_070.mzXML"}
+},
+{
+"Subject ID":"RU102",
+"Sample ID":"RU102_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_USH2A_102.mzXML"}
+},
+{
+"Subject ID":"RU104",
+"Sample ID":"RU104_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_USH2A_104.mzXML"}
+},
+{
+"Subject ID":"RU110",
+"Sample ID":"RU110_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_USH2A_110.mzXML"}
+},
+{
+"Subject ID":"RU163",
+"Sample ID":"RU163_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_USH2A_163.mzXML"}
+},
+{
+"Subject ID":"RU172",
+"Sample ID":"RU172_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_USH2A_172.mzXML"}
+},
+{
+"Subject ID":"RU272",
+"Sample ID":"RU272_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_USH2A_272.mzXML"}
+},
+{
+"Subject ID":"RU293",
+"Sample ID":"RU293_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_USH2A_293.mzXML"}
+},
+{
+"Subject ID":"RU322",
+"Sample ID":"RU322_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_USH2A_322.mzXML"}
+},
+{
+"Subject ID":"RU333",
+"Sample ID":"RU333_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_USH2A_333.mzXML"}
+},
+{
+"Subject ID":"RU382",
+"Sample ID":"RU382_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_USH2A_382.mzXML"}
+},
+{
+"Subject ID":"RU405",
+"Sample ID":"RU405_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_USH2A_405.mzXML"}
+},
+{
+"Subject ID":"RU429",
+"Sample ID":"RU429_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_USH2A_429.mzXML"}
+},
+{
+"Subject ID":"RU430",
+"Sample ID":"RU430_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_USH2A_430.mzXML"}
+},
+{
+"Subject ID":"RU434",
+"Sample ID":"RU434_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_USH2A_434.mzXML"}
+},
+{
+"Subject ID":"RU455",
+"Sample ID":"RU455_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_USH2A_455.mzXML"}
+},
+{
+"Subject ID":"RU456",
+"Sample ID":"RU456_MP",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_RP_USH2A_456.mzXML"}
+},
+{
+"Subject ID":"S019",
+"Sample ID":"S019_MP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_STGD_ABCA4_019.mzXML"}
+},
+{
+"Subject ID":"S026",
+"Sample ID":"S026_MP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_STGD_ABCA4_026.mzXML"}
+},
+{
+"Subject ID":"S041",
+"Sample ID":"S041_MP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_STGD_ABCA4_041.mzXML"}
+},
+{
+"Subject ID":"S044",
+"Sample ID":"S044_MP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_STGD_ABCA4_044.mzXML"}
+},
+{
+"Subject ID":"S066",
+"Sample ID":"S066_MP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_STGD_ABCA4_066.mzXML"}
+},
+{
+"Subject ID":"S083",
+"Sample ID":"S083_MP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_STGD_ABCA4_083.mzXML"}
+},
+{
+"Subject ID":"S155",
+"Sample ID":"S155_MP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_STGD_ABCA4_155.mzXML"}
+},
+{
+"Subject ID":"S157",
+"Sample ID":"S157_MP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_STGD_ABCA4_157.mzXML"}
+},
+{
+"Subject ID":"S159",
+"Sample ID":"S159_MP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_STGD_ABCA4_159.mzXML"}
+},
+{
+"Subject ID":"S253",
+"Sample ID":"S253_MP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_STGD_ABCA4_253.mzXML"}
+},
+{
+"Subject ID":"S268",
+"Sample ID":"S268_MP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_STGD_ABCA4_268.mzXML"}
+},
+{
+"Subject ID":"S286",
+"Sample ID":"S286_MP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_STGD_ABCA4_286.mzXML"}
+},
+{
+"Subject ID":"S287",
+"Sample ID":"S287_MP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_STGD_ABCA4_287.mzXML"}
+},
+{
+"Subject ID":"S321",
+"Sample ID":"S321_MP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_STGD_ABCA4_321.mzXML"}
+},
+{
+"Subject ID":"S356",
+"Sample ID":"S356_MP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_STGD_ABCA4_356.mzXML"}
+},
+{
+"Subject ID":"S390",
+"Sample ID":"S390_MP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_STGD_ABCA4_390.mzXML"}
+},
+{
+"Subject ID":"S391",
+"Sample ID":"S391_MP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_STGD_ABCA4_391.mzXML"}
+},
+{
+"Subject ID":"S392",
+"Sample ID":"S392_MP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_STGD_ABCA4_392.mzXML"}
+},
+{
+"Subject ID":"S401",
+"Sample ID":"S401_MP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_STGD_ABCA4_401.mzXML"}
+},
+{
+"Subject ID":"S435",
+"Sample ID":"S435_MP",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210206_Metabolites_pos_HRD_STGD_ABCA4_435.mzXML"}
+},
+{
+"Subject ID":"N060",
+"Sample ID":"N060_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_060.mzXML"}
+},
+{
+"Subject ID":"N097",
+"Sample ID":"N097_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_097.mzXML"}
+},
+{
+"Subject ID":"N106",
+"Sample ID":"N106_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_106.mzXML"}
+},
+{
+"Subject ID":"N176",
+"Sample ID":"N176_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_176.mzXML"}
+},
+{
+"Subject ID":"N184",
+"Sample ID":"N184_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_184.mzXML"}
+},
+{
+"Subject ID":"N185",
+"Sample ID":"N185_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_185.mzXML"}
+},
+{
+"Subject ID":"N186",
+"Sample ID":"N186_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_186.mzXML"}
+},
+{
+"Subject ID":"N188",
+"Sample ID":"N188_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_188.mzXML"}
+},
+{
+"Subject ID":"N191",
+"Sample ID":"N191_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_191.mzXML"}
+},
+{
+"Subject ID":"N195",
+"Sample ID":"N195_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_195.mzXML"}
+},
+{
+"Subject ID":"N198",
+"Sample ID":"N198_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_198.mzXML"}
+},
+{
+"Subject ID":"N200",
+"Sample ID":"N200_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_200.mzXML"}
+},
+{
+"Subject ID":"N202",
+"Sample ID":"N202_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_202.mzXML"}
+},
+{
+"Subject ID":"N203",
+"Sample ID":"N203_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_203.mzXML"}
+},
+{
+"Subject ID":"N229",
+"Sample ID":"N229_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_229.mzXML"}
+},
+{
+"Subject ID":"N239",
+"Sample ID":"N239_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_239.mzXML"}
+},
+{
+"Subject ID":"N247",
+"Sample ID":"N247_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_247.mzXML"}
+},
+{
+"Subject ID":"N249",
+"Sample ID":"N249_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_249.mzXML"}
+},
+{
+"Subject ID":"N297",
+"Sample ID":"N297_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_297.mzXML"}
+},
+{
+"Subject ID":"N299",
+"Sample ID":"N299_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_299.mzXML"}
+},
+{
+"Subject ID":"N301",
+"Sample ID":"N301_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_301.mzXML"}
+},
+{
+"Subject ID":"N302",
+"Sample ID":"N302_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_302.mzXML"}
+},
+{
+"Subject ID":"N340",
+"Sample ID":"N340_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_340.mzXML"}
+},
+{
+"Subject ID":"N447",
+"Sample ID":"N447_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_447.mzXML"}
+},
+{
+"Subject ID":"N450",
+"Sample ID":"N450_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_450.mzXML"}
+},
+{
+"Subject ID":"N451",
+"Sample ID":"N451_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_451.mzXML"}
+},
+{
+"Subject ID":"N452",
+"Sample ID":"N452_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_452.mzXML"}
+},
+{
+"Subject ID":"N462",
+"Sample ID":"N462_MN",
+"Factors":{"Sample source":"Serum","Disease":"Healthy participants","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_Control_normal_462.mzXML"}
+},
+{
+"Subject ID":"B002",
+"Sample ID":"B002_MN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_BCD_CYP4V2_002.mzXML"}
+},
+{
+"Subject ID":"B021",
+"Sample ID":"B021_MN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_BCD_CYP4V2_021.mzXML"}
+},
+{
+"Subject ID":"B051",
+"Sample ID":"B051_MN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_BCD_CYP4V2_051.mzXML"}
+},
+{
+"Subject ID":"B108",
+"Sample ID":"B108_MN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_BCD_CYP4V2_108.mzXML"}
+},
+{
+"Subject ID":"B143",
+"Sample ID":"B143_MN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_BCD_CYP4V2_143.mzXML"}
+},
+{
+"Subject ID":"B174",
+"Sample ID":"B174_MN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_BCD_CYP4V2_174.mzXML"}
+},
+{
+"Subject ID":"B189",
+"Sample ID":"B189_MN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_BCD_CYP4V2_189.mzXML"}
+},
+{
+"Subject ID":"B193",
+"Sample ID":"B193_MN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_BCD_CYP4V2_193.mzXML"}
+},
+{
+"Subject ID":"B204",
+"Sample ID":"B204_MN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_BCD_CYP4V2_204.mzXML"}
+},
+{
+"Subject ID":"B236",
+"Sample ID":"B236_MN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_BCD_CYP4V2_236.mzXML"}
+},
+{
+"Subject ID":"B284",
+"Sample ID":"B284_MN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_BCD_CYP4V2_284.mzXML"}
+},
+{
+"Subject ID":"B327",
+"Sample ID":"B327_MN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_BCD_CYP4V2_327.mzXML"}
+},
+{
+"Subject ID":"B350",
+"Sample ID":"B350_MN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_BCD_CYP4V2_350.mzXML"}
+},
+{
+"Subject ID":"B448",
+"Sample ID":"B448_MN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_BCD_CYP4V2_448.mzXML"}
+},
+{
+"Subject ID":"B461",
+"Sample ID":"B461_MN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_BCD_CYP4V2_461.mzXML"}
+},
+{
+"Subject ID":"B468",
+"Sample ID":"B468_MN",
+"Factors":{"Sample source":"Serum","Disease":"BCD","Causative gene":"CYP4V2"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_BCD_CYP4V2_468.mzXML"}
+},
+{
+"Subject ID":"C005",
+"Sample ID":"C005_MN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_CD_CRD_005.mzXML"}
+},
+{
+"Subject ID":"C007",
+"Sample ID":"C007_MN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_CD_CRD_007.mzXML"}
+},
+{
+"Subject ID":"C008",
+"Sample ID":"C008_MN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_CD_CRD_008.mzXML"}
+},
+{
+"Subject ID":"C012",
+"Sample ID":"C012_MN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_CD_CRD_012.mzXML"}
+},
+{
+"Subject ID":"C030",
+"Sample ID":"C030_MN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_CD_CRD_030.mzXML"}
+},
+{
+"Subject ID":"C120",
+"Sample ID":"C120_MN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_CD_CRD_120.mzXML"}
+},
+{
+"Subject ID":"C121",
+"Sample ID":"C121_MN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_CD_CRD_121.mzXML"}
+},
+{
+"Subject ID":"C133",
+"Sample ID":"C133_MN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_CD_CRD_133.mzXML"}
+},
+{
+"Subject ID":"C144",
+"Sample ID":"C144_MN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_CD_CRD_144.mzXML"}
+},
+{
+"Subject ID":"C168",
+"Sample ID":"C168_MN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_CD_CRD_168.mzXML"}
+},
+{
+"Subject ID":"C220",
+"Sample ID":"C220_MN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_CD_CRD_220.mzXML"}
+},
+{
+"Subject ID":"C273",
+"Sample ID":"C273_MN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_CD_CRD_273.mzXML"}
+},
+{
+"Subject ID":"C285",
+"Sample ID":"C285_MN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_CD_CRD_285.mzXML"}
+},
+{
+"Subject ID":"C319",
+"Sample ID":"C319_MN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_CD_CRD_319.mzXML"}
+},
+{
+"Subject ID":"C371",
+"Sample ID":"C371_MN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_CD_CRD_371.mzXML"}
+},
+{
+"Subject ID":"C375",
+"Sample ID":"C375_MN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_CD_CRD_375.mzXML"}
+},
+{
+"Subject ID":"C400",
+"Sample ID":"C400_MN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_CD_CRD_400.mzXML"}
+},
+{
+"Subject ID":"C416",
+"Sample ID":"C416_MN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_CD_CRD_416.mzXML"}
+},
+{
+"Subject ID":"C424",
+"Sample ID":"C424_MN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_CD_CRD_424.mzXML"}
+},
+{
+"Subject ID":"C442",
+"Sample ID":"C442_MN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_CD_CRD_442.mzXML"}
+},
+{
+"Subject ID":"C457",
+"Sample ID":"C457_MN",
+"Factors":{"Sample source":"Serum","Disease":"CDCRD","Causative gene":"-"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_CD_CRD_457.mzXML"}
+},
+{
+"Subject ID":"RA069",
+"Sample ID":"RA069_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_ABCA4_069.mzXML"}
+},
+{
+"Subject ID":"RA079",
+"Sample ID":"RA079_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_ABCA4_079.mzXML"}
+},
+{
+"Subject ID":"RA080",
+"Sample ID":"RA080_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_ABCA4_080.mzXML"}
+},
+{
+"Subject ID":"RA132",
+"Sample ID":"RA132_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_ABCA4_132.mzXML"}
+},
+{
+"Subject ID":"RA183",
+"Sample ID":"RA183_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_ABCA4_183.mzXML"}
+},
+{
+"Subject ID":"RA221",
+"Sample ID":"RA221_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_ABCA4_221.mzXML"}
+},
+{
+"Subject ID":"RA222",
+"Sample ID":"RA222_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_ABCA4_222.mzXML"}
+},
+{
+"Subject ID":"RA300",
+"Sample ID":"RA300_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_ABCA4_300.mzXML"}
+},
+{
+"Subject ID":"RA310",
+"Sample ID":"RA310_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_ABCA4_310.mzXML"}
+},
+{
+"Subject ID":"RA332",
+"Sample ID":"RA332_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_ABCA4_332.mzXML"}
+},
+{
+"Subject ID":"RA406",
+"Sample ID":"RA406_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_ABCA4_406.mzXML"}
+},
+{
+"Subject ID":"RE013",
+"Sample ID":"RE013_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_013.mzXML"}
+},
+{
+"Subject ID":"RE022",
+"Sample ID":"RE022_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_022.mzXML"}
+},
+{
+"Subject ID":"RE036",
+"Sample ID":"RE036_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_036.mzXML"}
+},
+{
+"Subject ID":"RE047",
+"Sample ID":"RE047_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_047.mzXML"}
+},
+{
+"Subject ID":"RE048",
+"Sample ID":"RE048_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_048.mzXML"}
+},
+{
+"Subject ID":"RE109",
+"Sample ID":"RE109_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_109.mzXML"}
+},
+{
+"Subject ID":"RE113",
+"Sample ID":"RE113_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_113.mzXML"}
+},
+{
+"Subject ID":"RE125",
+"Sample ID":"RE125_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_125.mzXML"}
+},
+{
+"Subject ID":"RE138",
+"Sample ID":"RE138_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_138.mzXML"}
+},
+{
+"Subject ID":"RE206",
+"Sample ID":"RE206_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_206.mzXML"}
+},
+{
+"Subject ID":"RE214",
+"Sample ID":"RE214_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_214.mzXML"}
+},
+{
+"Subject ID":"RE264",
+"Sample ID":"RE264_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_264.mzXML"}
+},
+{
+"Subject ID":"RE265",
+"Sample ID":"RE265_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_265.mzXML"}
+},
+{
+"Subject ID":"RE267",
+"Sample ID":"RE267_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_267.mzXML"}
+},
+{
+"Subject ID":"RE280",
+"Sample ID":"RE280_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_280.mzXML"}
+},
+{
+"Subject ID":"RE303",
+"Sample ID":"RE303_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_303.mzXML"}
+},
+{
+"Subject ID":"RE353",
+"Sample ID":"RE353_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_353.mzXML"}
+},
+{
+"Subject ID":"RE357",
+"Sample ID":"RE357_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_357.mzXML"}
+},
+{
+"Subject ID":"RE370",
+"Sample ID":"RE370_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_370.mzXML"}
+},
+{
+"Subject ID":"RE383",
+"Sample ID":"RE383_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_383.mzXML"}
+},
+{
+"Subject ID":"RE384",
+"Sample ID":"RE384_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_384.mzXML"}
+},
+{
+"Subject ID":"RE397",
+"Sample ID":"RE397_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_397.mzXML"}
+},
+{
+"Subject ID":"RE398",
+"Sample ID":"RE398_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_398.mzXML"}
+},
+{
+"Subject ID":"RE407",
+"Sample ID":"RE407_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_407.mzXML"}
+},
+{
+"Subject ID":"RE445",
+"Sample ID":"RE445_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"EYS"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_EYS_445.mzXML"}
+},
+{
+"Subject ID":"RP072",
+"Sample ID":"RP072_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_PRPF31_072.mzXML"}
+},
+{
+"Subject ID":"RP073",
+"Sample ID":"RP073_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_PRPF31_073.mzXML"}
+},
+{
+"Subject ID":"RP117",
+"Sample ID":"RP117_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_PRPF31_117.mzXML"}
+},
+{
+"Subject ID":"RP207",
+"Sample ID":"RP207_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_PRPF31_207.mzXML"}
+},
+{
+"Subject ID":"RP217",
+"Sample ID":"RP217_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_PRPF31_217.mzXML"}
+},
+{
+"Subject ID":"RP218",
+"Sample ID":"RP218_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_PRPF31_218.mzXML"}
+},
+{
+"Subject ID":"RP283",
+"Sample ID":"RP283_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_PRPF31_283.mzXML"}
+},
+{
+"Subject ID":"RP379",
+"Sample ID":"RP379_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_PRPF31_379.mzXML"}
+},
+{
+"Subject ID":"RP394",
+"Sample ID":"RP394_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_PRPF31_394.mzXML"}
+},
+{
+"Subject ID":"RP446",
+"Sample ID":"RP446_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_PRPF31_446.mzXML"}
+},
+{
+"Subject ID":"RP453",
+"Sample ID":"RP453_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"PRPF31"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_PRPF31_453.mzXML"}
+},
+{
+"Subject ID":"RU015",
+"Sample ID":"RU015_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_USH2A_015.mzXML"}
+},
+{
+"Subject ID":"RU031",
+"Sample ID":"RU031_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_USH2A_031.mzXML"}
+},
+{
+"Subject ID":"RU034",
+"Sample ID":"RU034_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_USH2A_034.mzXML"}
+},
+{
+"Subject ID":"RU054",
+"Sample ID":"RU054_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_USH2A_054.mzXML"}
+},
+{
+"Subject ID":"RU055",
+"Sample ID":"RU055_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_USH2A_055.mzXML"}
+},
+{
+"Subject ID":"RU062",
+"Sample ID":"RU062_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_USH2A_062.mzXML"}
+},
+{
+"Subject ID":"RU070",
+"Sample ID":"RU070_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_USH2A_070.mzXML"}
+},
+{
+"Subject ID":"RU102",
+"Sample ID":"RU102_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_USH2A_102.mzXML"}
+},
+{
+"Subject ID":"RU104",
+"Sample ID":"RU104_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_USH2A_104.mzXML"}
+},
+{
+"Subject ID":"RU110",
+"Sample ID":"RU110_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_USH2A_110.mzXML"}
+},
+{
+"Subject ID":"RU163",
+"Sample ID":"RU163_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_USH2A_163.mzXML"}
+},
+{
+"Subject ID":"RU172",
+"Sample ID":"RU172_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_USH2A_172.mzXML"}
+},
+{
+"Subject ID":"RU272",
+"Sample ID":"RU272_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_USH2A_272.mzXML"}
+},
+{
+"Subject ID":"RU293",
+"Sample ID":"RU293_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_USH2A_293.mzXML"}
+},
+{
+"Subject ID":"RU322",
+"Sample ID":"RU322_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_USH2A_322.mzXML"}
+},
+{
+"Subject ID":"RU333",
+"Sample ID":"RU333_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_USH2A_333.mzXML"}
+},
+{
+"Subject ID":"RU382",
+"Sample ID":"RU382_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_USH2A_382.mzXML"}
+},
+{
+"Subject ID":"RU405",
+"Sample ID":"RU405_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_USH2A_405.mzXML"}
+},
+{
+"Subject ID":"RU429",
+"Sample ID":"RU429_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_USH2A_429.mzXML"}
+},
+{
+"Subject ID":"RU430",
+"Sample ID":"RU430_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_USH2A_430.mzXML"}
+},
+{
+"Subject ID":"RU434",
+"Sample ID":"RU434_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_USH2A_434.mzXML"}
+},
+{
+"Subject ID":"RU455",
+"Sample ID":"RU455_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_USH2A_455.mzXML"}
+},
+{
+"Subject ID":"RU456",
+"Sample ID":"RU456_MN",
+"Factors":{"Sample source":"Serum","Disease":"RP","Causative gene":"USH2A"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_RP_USH2A_456.mzXML"}
+},
+{
+"Subject ID":"S019",
+"Sample ID":"S019_MN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_STGD_ABCA4_019.mzXML"}
+},
+{
+"Subject ID":"S026",
+"Sample ID":"S026_MN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_STGD_ABCA4_026.mzXML"}
+},
+{
+"Subject ID":"S041",
+"Sample ID":"S041_MN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_STGD_ABCA4_041.mzXML"}
+},
+{
+"Subject ID":"S044",
+"Sample ID":"S044_MN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_STGD_ABCA4_044.mzXML"}
+},
+{
+"Subject ID":"S066",
+"Sample ID":"S066_MN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_STGD_ABCA4_066.mzXML"}
+},
+{
+"Subject ID":"S083",
+"Sample ID":"S083_MN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_STGD_ABCA4_083.mzXML"}
+},
+{
+"Subject ID":"S155",
+"Sample ID":"S155_MN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_STGD_ABCA4_155.mzXML"}
+},
+{
+"Subject ID":"S157",
+"Sample ID":"S157_MN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_STGD_ABCA4_157.mzXML"}
+},
+{
+"Subject ID":"S159",
+"Sample ID":"S159_MN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_STGD_ABCA4_159.mzXML"}
+},
+{
+"Subject ID":"S253",
+"Sample ID":"S253_MN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_STGD_ABCA4_253.mzXML"}
+},
+{
+"Subject ID":"S268",
+"Sample ID":"S268_MN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_STGD_ABCA4_268.mzXML"}
+},
+{
+"Subject ID":"S286",
+"Sample ID":"S286_MN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_STGD_ABCA4_286.mzXML"}
+},
+{
+"Subject ID":"S287",
+"Sample ID":"S287_MN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_STGD_ABCA4_287.mzXML"}
+},
+{
+"Subject ID":"S321",
+"Sample ID":"S321_MN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_STGD_ABCA4_321.mzXML"}
+},
+{
+"Subject ID":"S356",
+"Sample ID":"S356_MN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_STGD_ABCA4_356.mzXML"}
+},
+{
+"Subject ID":"S390",
+"Sample ID":"S390_MN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_STGD_ABCA4_390.mzXML"}
+},
+{
+"Subject ID":"S391",
+"Sample ID":"S391_MN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_STGD_ABCA4_391.mzXML"}
+},
+{
+"Subject ID":"S392",
+"Sample ID":"S392_MN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_STGD_ABCA4_392.mzXML"}
+},
+{
+"Subject ID":"S401",
+"Sample ID":"S401_MN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_STGD_ABCA4_401.mzXML"}
+},
+{
+"Subject ID":"S435",
+"Sample ID":"S435_MN",
+"Factors":{"Sample source":"Serum","Disease":"STGD","Causative gene":"ABCA4"},
+"Additional sample data":{"RAW_FILE_NAME(Raw_FILE_NAME)":"20210216_Metabolites_neg_HRD_STGD_ABCA4_435.mzXML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Patients diagnosed with IRDs, including RP, STGD, CD/CRD, and BCD, at the National Taiwan University Hospital (NTUH) between 2015 and 2020 were prospectively enrolled in this cross-sectional observational study. The study protocol adhered to the tenets of the Declaration of Helsinki and was approved by the Institutional Review Board of NTUH. Serum samples of all participants were collected within 1 to 3 p.m. without fasting status. The serum samples were stored under -80°C before analysis.","SAMPLE_TYPE":"Blood (serum)"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Not applicable"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"The MTBE extraction protocol, with laboratory modifications, was used to extract lipids and polar metabolites from the serum. The 10 μL internal standards (IS) mixture contains 15:0-18:1-d7-PC (2 ppm), 15:0-18:1-d7-PG (2 ppm), and L-tryptophan-(indole-d5) (10 ppm) were spiked into an aliquot of 50 μL serum. Then the sample was extracted by adding 600 μL MTBE and 150 μL MeOH and vortexed for 30 min at room temperature. Next, the sample was added with 200 μL water and centrifuged for 3 min at 13,697 g for phase separation. The upper portion containing serum lipids was transferred to another tube. The extraction was repeated by adding 100 μL water, 100 μL MeOH, and 300 μL MTBE. The sample was vortexed for an additional 10 min and centrifuged for 3 min at 13,697 g. The upper portion was mixed with the lower portion, and the combined solution was dried in a vacuum concentrator (Vacufuge plus Vacuum Concentrator, Eppendorf) for 3 h. The sample reconstitution was performed by adding 100 μL of reconstituted solution (ACN/IPA/water, v/v/v = 65/30/5). For the lower portion, 150 μL cold MeOH was added and stored under a -20°C environment for 2 h, followed by 10 min of 21,401 g centrifugation for protein precipitation. Next, the supernatant was dried using a vacuum concentrator overnight and then reconstituted by adding 100 μL reconstituted solution (ACN/water, v/v = 50/50). The protein precipitation was repeated by mixing 60 μL reconstituted sample with 120 μL cold ACN and then putting the mixtures in a -20°C freezer for an hour. After a 15 min centrifugation at 21,401 g under 4°C, super supernatants (120 μL) were collected and stored under -80°C before further analysis."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"Chromatography methods for metabolite extract, positive-ion mode.","CHROMATOGRAPHY_TYPE":"HILIC","INSTRUMENT_NAME":"Thermo Dionex Ultimate 3000","COLUMN_NAME":"Waters ACQUITY UPLC BEH Amide (150 x 2.1mm,1.7um)","SOLVENT_A":"100% Water; 0.1% formic acid","SOLVENT_B":"100% Acetonitrile; 0.1% formic acid","FLOW_GRADIENT":"0–1 min, 90% B; 1–9 min, 90-40% B; 9–11.5 min, 40% B; 11.5–12 min, 40–90% B; and 12–14 min, 90% B","FLOW_RATE":"0.25 mL/min","COLUMN_TEMPERATURE":"40℃"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"MS data were processed using Thermo Scientific Compound Discoverer v3.2 software.","CAPILLARY_TEMPERATURE":"280℃","ION_SOURCE_TEMPERATURE":"180℃","ION_SPRAY_VOLTAGE":"3.5 kV","MS_RESULTS_FILE":"ST003124_AN005121_Results.txt UNITS:Peak area Has m/z:Neutral masses Has RT:Yes RT units:Minutes"}
+
+}

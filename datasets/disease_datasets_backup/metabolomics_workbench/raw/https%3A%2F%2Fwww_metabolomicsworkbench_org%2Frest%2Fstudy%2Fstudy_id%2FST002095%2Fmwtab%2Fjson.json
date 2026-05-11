@@ -1,0 +1,798 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST002095","ANALYSIS_ID":"AN003423","VERSION":"1","CREATED_ON":"March 8, 2022, 6:14 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Addressing batch effects in large-scale metabolomics with augmented experimental design and meta-analysis","PROJECT_SUMMARY":"Untargeted NMR study conducted using a NEO 800 MHz Bruker NMR spectrometer where polar extracts were collected on three groups of C. elegans: natural isolates, central metabolism mutants, and UDP-glucuronosyltrasnferase mutants. An augmented design, rank transformation of the raw data, strict QA/QC followed by a meta-analysis was performed.","INSTITUTE":"University of Georgia - Complex Carbohydrate Research Center","LABORATORY":"Edison Lab","LAST_NAME":"Garcia","FIRST_NAME":"Brianna","ADDRESS":"315 Riverbend Road","EMAIL":"brianna.garcia@uga.edu","PHONE":"7065424401","FUNDING_SOURCE":"U2CES030167","CONTRIBUTORS":"Amanda O. Shaver, Goncalo J. Gouveia, Alison M. Morse, Zihao Liu, Carter K. Asef, Ricardo M. Borges, Franklin E. Leach III, Erik C. Andersen, I. Jonathan Amster, Facundo M. Fernández, Arthur S. Edison, and Lauren M. McIntyre"},
+
+"STUDY":{"STUDY_TITLE":"Addressing batch effects in large-scale metabolomics with augmented experimental design and meta-analysis (Part 1)","STUDY_SUMMARY":"Untargeted NMR study conducted using a NEO 800 MHz Bruker NMR spectrometer where polar extracts were collected on three groups of C. elegans: natural isolates, central metabolism mutants, and UDP-glucuronosyltrasnferase mutants. An augmented design, rank transformation of the raw data, strict QA/QC followed by a meta-analysis was performed.","INSTITUTE":"University of Georgia - Complex Carbohydrate Research Center","LABORATORY":"Edison Lab","LAST_NAME":"Garcia","FIRST_NAME":"Brianna","ADDRESS":"315 Riverbend Road, Athens, GA, 30602, USA","EMAIL":"brianna.garcia@uga.edu","NUM_GROUPS":"3","TOTAL_SUBJECTS":"116","STUDY_COMMENTS":"Three study groups of C. elegans strains were used: central metabolism mutants (CMM), UDP-glucuronosyltransferase (UGT) mutants, and natural isolates.","PHONE":"7065424401"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Invertebrate","SUBJECT_SPECIES":"Caenorhabditis elegans","TAXONOMY_ID":"6239"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"aos100_ga_ms2_73",
+"Factors":{"set":"2","batch":"4","genotype":"KJ550"},
+"Additional sample data":{"RAW_FILE_NAME":"73","rack_position":"C3","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos101_ga_ms2_121",
+"Factors":{"set":"3","batch":"6","genotype":"UGT49"},
+"Additional sample data":{"RAW_FILE_NAME":"121","rack_position":"C3","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos102_ga_ms3_122",
+"Factors":{"set":"3","batch":"6","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"122","rack_position":"C4","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos105_co_ms2_123",
+"Factors":{"set":"3","batch":"6","genotype":"VC2524"},
+"Additional sample data":{"RAW_FILE_NAME":"123","rack_position":"C5","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos106_co_ms2_25",
+"Factors":{"set":"1","batch":"2","genotype":"N2"},
+"Additional sample data":{"RAW_FILE_NAME":"25","rack_position":"C1","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos107_ga_bku_80",
+"Factors":{"set":"2","batch":"4","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"80","rack_position":"C10","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos108_ga_ms2_27",
+"Factors":{"set":"1","batch":"2","genotype":"RB2011"},
+"Additional sample data":{"RAW_FILE_NAME":"27","rack_position":"C3","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos109_ga_ms2_81",
+"Factors":{"set":"2","batch":"4","genotype":"KJ550"},
+"Additional sample data":{"RAW_FILE_NAME":"81","rack_position":"C11","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos111_ga_ms2_82",
+"Factors":{"set":"2","batch":"4","genotype":"RB2550"},
+"Additional sample data":{"RAW_FILE_NAME":"82","rack_position":"C12","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos113_ga_ms1_124",
+"Factors":{"set":"3","batch":"6","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"124","rack_position":"C6","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos113_ga_ms1_28",
+"Factors":{"set":"1","batch":"2","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"28","rack_position":"C4","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos113_ga_ms1_84",
+"Factors":{"set":"2","batch":"4","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"84","rack_position":"D2","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos114_ga_ms2_125",
+"Factors":{"set":"3","batch":"6","genotype":"RB2055"},
+"Additional sample data":{"RAW_FILE_NAME":"125","rack_position":"C7","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos115_gt_ms1_29",
+"Factors":{"set":"1","batch":"2","genotype":"CB4856"},
+"Additional sample data":{"RAW_FILE_NAME":"29","rack_position":"C5","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos116_ga_ms2_83",
+"Factors":{"set":"2","batch":"4","genotype":"RB2347"},
+"Additional sample data":{"RAW_FILE_NAME":"83","rack_position":"D1","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos118_ga_ms2_126",
+"Factors":{"set":"3","batch":"6","genotype":"RB2055"},
+"Additional sample data":{"RAW_FILE_NAME":"126","rack_position":"C8","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos120_ga_ms2_127",
+"Factors":{"set":"3","batch":"6","genotype":"AUM2073"},
+"Additional sample data":{"RAW_FILE_NAME":"127","rack_position":"C9","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos122_ga_ms2_4",
+"Factors":{"set":"1","batch":"1","genotype":"RB2011"},
+"Additional sample data":{"RAW_FILE_NAME":"4","rack_position":"A4","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos125_ga_ms2_85",
+"Factors":{"set":"2","batch":"4","genotype":"VC1265"},
+"Additional sample data":{"RAW_FILE_NAME":"85","rack_position":"D3","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos127_ga_ms2_5",
+"Factors":{"set":"1","batch":"1","genotype":"CX11314"},
+"Additional sample data":{"RAW_FILE_NAME":"5","rack_position":"A5","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos127_ga_ms3_24",
+"Factors":{"set":"1","batch":"2","genotype":"CX11314"},
+"Additional sample data":{"RAW_FILE_NAME":"24","rack_position":"B12","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos129_ga_ms2_6",
+"Factors":{"set":"1","batch":"1","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"6","rack_position":"A6","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos133_ga_ms2_128",
+"Factors":{"set":"3","batch":"6","genotype":"UGT49"},
+"Additional sample data":{"RAW_FILE_NAME":"128","rack_position":"C10","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos134_ga_ms2_86",
+"Factors":{"set":"2","batch":"4","genotype":"KJ550"},
+"Additional sample data":{"RAW_FILE_NAME":"86","rack_position":"D4","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos135_ga_ms2_129",
+"Factors":{"set":"3","batch":"6","genotype":"AUM2073"},
+"Additional sample data":{"RAW_FILE_NAME":"129","rack_position":"C11","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos140_ga_ms3_87",
+"Factors":{"set":"2","batch":"4","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"87","rack_position":"D5","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos140_gt_ms3_130",
+"Factors":{"set":"3","batch":"6","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"130","rack_position":"C12","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos142_ga_ms2_7",
+"Factors":{"set":"1","batch":"1","genotype":"CB4856"},
+"Additional sample data":{"RAW_FILE_NAME":"7","rack_position":"A7","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos145_ga_ms2_8",
+"Factors":{"set":"1","batch":"1","genotype":"CB4856"},
+"Additional sample data":{"RAW_FILE_NAME":"8","rack_position":"A8","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos149_ga_ms2_9",
+"Factors":{"set":"1","batch":"1","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"9","rack_position":"A9","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos165_ga_ms2_30",
+"Factors":{"set":"1","batch":"2","genotype":"DL238"},
+"Additional sample data":{"RAW_FILE_NAME":"30","rack_position":"C6","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos166_ga_ms2_131",
+"Factors":{"set":"3","batch":"6","genotype":"UGT49"},
+"Additional sample data":{"RAW_FILE_NAME":"131","rack_position":"D1","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos167_ga_ms3_31",
+"Factors":{"set":"1","batch":"2","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"31","rack_position":"C7","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos167_ga_ms4_132",
+"Factors":{"set":"3","batch":"6","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"132","rack_position":"D2","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos169_ga_ms2_133",
+"Factors":{"set":"3","batch":"6","genotype":"AUM2073"},
+"Additional sample data":{"RAW_FILE_NAME":"133","rack_position":"D3","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos170_ga_ms2_32",
+"Factors":{"set":"1","batch":"2","genotype":"CB4856"},
+"Additional sample data":{"RAW_FILE_NAME":"32","rack_position":"C8","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos171_ga_ms2_88",
+"Factors":{"set":"2","batch":"4","genotype":"RB2347"},
+"Additional sample data":{"RAW_FILE_NAME":"88","rack_position":"D6","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos173_ga_ms2_33",
+"Factors":{"set":"1","batch":"2","genotype":"RB2011"},
+"Additional sample data":{"RAW_FILE_NAME":"33","rack_position":"C9","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos174_ga_ms2_34",
+"Factors":{"set":"1","batch":"2","genotype":"DL238"},
+"Additional sample data":{"RAW_FILE_NAME":"34","rack_position":"C10","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos175_ga_ms2_35",
+"Factors":{"set":"1","batch":"2","genotype":"CX11314"},
+"Additional sample data":{"RAW_FILE_NAME":"35","rack_position":"C11","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos180_ga_ms2_89",
+"Factors":{"set":"2","batch":"4","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"89","rack_position":"D7","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos181_ga_ms2_99",
+"Factors":{"set":"3","batch":"5","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"99","rack_position":"A5","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos184_ga_ms2_50",
+"Factors":{"set":"2","batch":"3","genotype":"VC1265"},
+"Additional sample data":{"RAW_FILE_NAME":"50","rack_position":"A4","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos185_ga_ms2_51",
+"Factors":{"set":"2","batch":"3","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"51","rack_position":"A5","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos188_ga_ms3_36",
+"Factors":{"set":"1","batch":"2","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"36","rack_position":"C12","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos192_ga_ms2_37",
+"Factors":{"set":"1","batch":"2","genotype":"DL238"},
+"Additional sample data":{"RAW_FILE_NAME":"37","rack_position":"D1","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos193_ga_ms2_136",
+"Factors":{"set":"3","batch":"6","genotype":"UGT60"},
+"Additional sample data":{"RAW_FILE_NAME":"136","rack_position":"D6","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos193_ga_ms3_100",
+"Factors":{"set":"3","batch":"5","genotype":"UGT60"},
+"Additional sample data":{"RAW_FILE_NAME":"100","rack_position":"A6","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos196_ga_ms2_101",
+"Factors":{"set":"3","batch":"5","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"101","rack_position":"A7","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos196_ga_ms3_135",
+"Factors":{"set":"3","batch":"6","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"135","rack_position":"D5","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos197_ga_ms1_134",
+"Factors":{"set":"3","batch":"6","genotype":"RB2055"},
+"Additional sample data":{"RAW_FILE_NAME":"134","rack_position":"D4","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos198_ga_ms2_137",
+"Factors":{"set":"3","batch":"6","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"137","rack_position":"D7","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos199_ga_ms2_38",
+"Factors":{"set":"1","batch":"2","genotype":"CX11314"},
+"Additional sample data":{"RAW_FILE_NAME":"38","rack_position":"D2","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos200_ga_ms2_39",
+"Factors":{"set":"1","batch":"2","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"39","rack_position":"D3","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos25_ga_ms2_10",
+"Factors":{"set":"1","batch":"1","genotype":"CX11314"},
+"Additional sample data":{"RAW_FILE_NAME":"10","rack_position":"A10","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos26_ga_ms2_102",
+"Factors":{"set":"3","batch":"5","genotype":"RB2055"},
+"Additional sample data":{"RAW_FILE_NAME":"102","rack_position":"A8","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos27_ga_ms3_11",
+"Factors":{"set":"1","batch":"1","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"11","rack_position":"A11","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos27_ga_ms4_52",
+"Factors":{"set":"2","batch":"3","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"52","rack_position":"A6","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos28_ga_ms2_53",
+"Factors":{"set":"2","batch":"3","genotype":"KJ550"},
+"Additional sample data":{"RAW_FILE_NAME":"53","rack_position":"A7","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos32_ga_ms2_12",
+"Factors":{"set":"1","batch":"1","genotype":"RB2011"},
+"Additional sample data":{"RAW_FILE_NAME":"12","rack_position":"A12","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos33_ga_ms2_105",
+"Factors":{"set":"3","batch":"5","genotype":"UGT60"},
+"Additional sample data":{"RAW_FILE_NAME":"105","rack_position":"A11","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos35_ga_ms2_54",
+"Factors":{"set":"2","batch":"3","genotype":"RB2550"},
+"Additional sample data":{"RAW_FILE_NAME":"54","rack_position":"A8","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos36_ga_ms2_55",
+"Factors":{"set":"2","batch":"3","genotype":"RB2347"},
+"Additional sample data":{"RAW_FILE_NAME":"55","rack_position":"A9","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos37_ga_ms2_56",
+"Factors":{"set":"2","batch":"3","genotype":"RB2347"},
+"Additional sample data":{"RAW_FILE_NAME":"56","rack_position":"A10","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos38_ga_ms2_57",
+"Factors":{"set":"2","batch":"3","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"57","rack_position":"A11","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos39_ga_ms2_103",
+"Factors":{"set":"3","batch":"5","genotype":"UGT49"},
+"Additional sample data":{"RAW_FILE_NAME":"103","rack_position":"A9","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos40_ga_ms2_58",
+"Factors":{"set":"2","batch":"3","genotype":"RB2550"},
+"Additional sample data":{"RAW_FILE_NAME":"58","rack_position":"A12","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos41_ga_ms2_104",
+"Factors":{"set":"3","batch":"5","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"104","rack_position":"A10","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos42_ga_ms2_59",
+"Factors":{"set":"2","batch":"3","genotype":"VC1265"},
+"Additional sample data":{"RAW_FILE_NAME":"59","rack_position":"B1","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos43_ga_bku_60",
+"Factors":{"set":"2","batch":"3","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"60","rack_position":"B2","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos43_ga_ms4_13",
+"Factors":{"set":"1","batch":"1","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"13","rack_position":"B1","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos44_ga_ms2_106",
+"Factors":{"set":"3","batch":"5","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"106","rack_position":"A12","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos45_ga_ms2_110",
+"Factors":{"set":"3","batch":"5","genotype":"RB2055"},
+"Additional sample data":{"RAW_FILE_NAME":"110","rack_position":"B4","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos46_ga_ms2_14",
+"Factors":{"set":"1","batch":"1","genotype":"DL238"},
+"Additional sample data":{"RAW_FILE_NAME":"14","rack_position":"B2","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos47_ga_ms2_107",
+"Factors":{"set":"3","batch":"5","genotype":"VC2524"},
+"Additional sample data":{"RAW_FILE_NAME":"107","rack_position":"B1","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos48_ga_ms2_15",
+"Factors":{"set":"1","batch":"1","genotype":"N2"},
+"Additional sample data":{"RAW_FILE_NAME":"15","rack_position":"B3","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos49_ga_ms2_108",
+"Factors":{"set":"3","batch":"5","genotype":"UGT49"},
+"Additional sample data":{"RAW_FILE_NAME":"108","rack_position":"B2","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos50_ga_ms2_16",
+"Factors":{"set":"1","batch":"1","genotype":"DL238"},
+"Additional sample data":{"RAW_FILE_NAME":"16","rack_position":"B4","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos51_ga_ms2_109",
+"Factors":{"set":"3","batch":"5","genotype":"AUM2073"},
+"Additional sample data":{"RAW_FILE_NAME":"109","rack_position":"B3","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos53_ga_ms2_40",
+"Factors":{"set":"1","batch":"2","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"40","rack_position":"D4","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos56_ga_ms2_41",
+"Factors":{"set":"1","batch":"2","genotype":"N2"},
+"Additional sample data":{"RAW_FILE_NAME":"41","rack_position":"D5","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos58_ga_ms2_18",
+"Factors":{"set":"1","batch":"1","genotype":"N2"},
+"Additional sample data":{"RAW_FILE_NAME":"18","rack_position":"B6","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos65_ga_ms2_19",
+"Factors":{"set":"1","batch":"1","genotype":"DL238"},
+"Additional sample data":{"RAW_FILE_NAME":"19","rack_position":"B7","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos66_ga_ms2_112",
+"Factors":{"set":"3","batch":"5","genotype":"UGT60"},
+"Additional sample data":{"RAW_FILE_NAME":"112","rack_position":"B6","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos67_ga_ms2_20",
+"Factors":{"set":"1","batch":"1","genotype":"N2"},
+"Additional sample data":{"RAW_FILE_NAME":"20","rack_position":"B8","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos69_ga_ms1_64",
+"Factors":{"set":"2","batch":"3","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"64","rack_position":"B6","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos69_ga_ms3_114",
+"Factors":{"set":"3","batch":"5","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"114","rack_position":"B8","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos70_ga_ms2_113",
+"Factors":{"set":"3","batch":"5","genotype":"VC2524"},
+"Additional sample data":{"RAW_FILE_NAME":"113","rack_position":"B7","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos71_ga_ms2_62",
+"Factors":{"set":"2","batch":"3","genotype":"RB2550"},
+"Additional sample data":{"RAW_FILE_NAME":"62","rack_position":"B4","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos73_ga_ms2_70",
+"Factors":{"set":"2","batch":"4","genotype":"VC1265"},
+"Additional sample data":{"RAW_FILE_NAME":"70","rack_position":"B12","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos74_ga_ms2_63",
+"Factors":{"set":"2","batch":"3","genotype":"RB2347"},
+"Additional sample data":{"RAW_FILE_NAME":"63","rack_position":"B5","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos75_ga_ms4_115",
+"Factors":{"set":"3","batch":"5","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"115","rack_position":"B9","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos76_ga_ms2_21",
+"Factors":{"set":"1","batch":"1","genotype":"CX11314"},
+"Additional sample data":{"RAW_FILE_NAME":"21","rack_position":"B9","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos78_ga_ms4_22",
+"Factors":{"set":"1","batch":"1","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"22","rack_position":"B10","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos79_ga_ms2_116",
+"Factors":{"set":"3","batch":"5","genotype":"AUM2073"},
+"Additional sample data":{"RAW_FILE_NAME":"116","rack_position":"B10","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos81_ga_ms2_71",
+"Factors":{"set":"2","batch":"4","genotype":"RB2550"},
+"Additional sample data":{"RAW_FILE_NAME":"71","rack_position":"C1","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos82_ga_ms2_75",
+"Factors":{"set":"2","batch":"4","genotype":"RB2347"},
+"Additional sample data":{"RAW_FILE_NAME":"75","rack_position":"C5","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos83_ga_ms2_117",
+"Factors":{"set":"3","batch":"5","genotype":"RB2055"},
+"Additional sample data":{"RAW_FILE_NAME":"117","rack_position":"B11","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos84_ga_ms2_76",
+"Factors":{"set":"2","batch":"4","genotype":"VC1265"},
+"Additional sample data":{"RAW_FILE_NAME":"76","rack_position":"C6","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos85_ga_ms2_140",
+"Factors":{"set":"3","batch":"6","genotype":"VC2524"},
+"Additional sample data":{"RAW_FILE_NAME":"140","rack_position":"D10","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos85_ga_ms3_98",
+"Factors":{"set":"3","batch":"5","genotype":"VC2524"},
+"Additional sample data":{"RAW_FILE_NAME":"98","rack_position":"A4","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos86_ga_ms2_65",
+"Factors":{"set":"2","batch":"3","genotype":"KJ550"},
+"Additional sample data":{"RAW_FILE_NAME":"65","rack_position":"B7","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos87_co_ms3_72",
+"Factors":{"set":"2","batch":"4","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"72","rack_position":"C2","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos87_ga_ms3_118",
+"Factors":{"set":"3","batch":"5","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"118","rack_position":"B12","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos88_ga_ms2_138",
+"Factors":{"set":"3","batch":"6","genotype":"UGT49"},
+"Additional sample data":{"RAW_FILE_NAME":"138","rack_position":"D8","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos90_ga_ms3_66",
+"Factors":{"set":"2","batch":"3","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"66","rack_position":"B8","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos91_ga_ms2_119",
+"Factors":{"set":"3","batch":"5","genotype":"AUM2073"},
+"Additional sample data":{"RAW_FILE_NAME":"119","rack_position":"C1","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos92_ga_ms2_77",
+"Factors":{"set":"2","batch":"4","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"77","rack_position":"C7","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos93_ga_ms2_78",
+"Factors":{"set":"2","batch":"4","genotype":"VC1265"},
+"Additional sample data":{"RAW_FILE_NAME":"78","rack_position":"C8","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos94_ga_ms2_139",
+"Factors":{"set":"3","batch":"6","genotype":"VC2524"},
+"Additional sample data":{"RAW_FILE_NAME":"139","rack_position":"D9","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos95_ga_ms2_79",
+"Factors":{"set":"2","batch":"4","genotype":"RB2347"},
+"Additional sample data":{"RAW_FILE_NAME":"79","rack_position":"C9","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos96_ga_ms2_74",
+"Factors":{"set":"2","batch":"4","genotype":"RB2550"},
+"Additional sample data":{"RAW_FILE_NAME":"74","rack_position":"C4","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos98_ga_ms2_67",
+"Factors":{"set":"2","batch":"3","genotype":"VC1265"},
+"Additional sample data":{"RAW_FILE_NAME":"67","rack_position":"B9","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos99_ga_ms2_141",
+"Factors":{"set":"3","batch":"6","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"141","rack_position":"D11","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos99_ga_ms2_26",
+"Factors":{"set":"1","batch":"2","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"26","rack_position":"C2","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"aos99_ga_ms2_68",
+"Factors":{"set":"2","batch":"3","genotype":"PD1074"},
+"Additional sample data":{"RAW_FILE_NAME":"68","rack_position":"B10","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pooled_mutant_142",
+"Factors":{"set":"3","batch":"6","genotype":"pooled_mutant"},
+"Additional sample data":{"RAW_FILE_NAME":"142","rack_position":"D12","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pooled_mutant_90",
+"Factors":{"set":"2","batch":"4","genotype":"pooled_mutant"},
+"Additional sample data":{"RAW_FILE_NAME":"90","rack_position":"D8","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pooled_natural_isolate_42",
+"Factors":{"set":"1","batch":"2","genotype":"pooled_natural_isolate"},
+"Additional sample data":{"RAW_FILE_NAME":"42","rack_position":"D6","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pooled_pd1074_143",
+"Factors":{"set":"3","batch":"6","genotype":"pooled_pd1074"},
+"Additional sample data":{"RAW_FILE_NAME":"143","rack_position":"E1","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pooled_pd1074_43",
+"Factors":{"set":"1","batch":"2","genotype":"pooled_pd1074"},
+"Additional sample data":{"RAW_FILE_NAME":"43","rack_position":"D7","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"pooled_pd1074_91",
+"Factors":{"set":"2","batch":"4","genotype":"pooled_pd1074"},
+"Additional sample data":{"RAW_FILE_NAME":"91","rack_position":"D9","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"solera_144",
+"Factors":{"set":"3","batch":"6","genotype":"solera"},
+"Additional sample data":{"RAW_FILE_NAME":"144","rack_position":"E2","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"solera_3",
+"Factors":{"set":"1","batch":"1","genotype":"solera"},
+"Additional sample data":{"RAW_FILE_NAME":"3","rack_position":"A3","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"solera_44",
+"Factors":{"set":"1","batch":"2","genotype":"solera"},
+"Additional sample data":{"RAW_FILE_NAME":"44","rack_position":"D8","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"solera_49",
+"Factors":{"set":"2","batch":"3","genotype":"solera"},
+"Additional sample data":{"RAW_FILE_NAME":"49","rack_position":"A3","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"solera_92",
+"Factors":{"set":"2","batch":"4","genotype":"solera"},
+"Additional sample data":{"RAW_FILE_NAME":"92","rack_position":"D10","parameters":"proton"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"solera_97",
+"Factors":{"set":"3","batch":"5","genotype":"solera"},
+"Additional sample data":{"RAW_FILE_NAME":"97","rack_position":"A3","parameters":"proton"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Escherichia coli (E. coli) IBAT (iterative batch average method) reference material and food source used throughout this experiment. Briefly, for each biological sample, a large-scale culture plate (LSCP) was used to generate a large mixed-stage population of worms (four to seven LSCP replicates per test strain). For each LSCP, worms were collected, population size estimated, and subsequently divided into at least 12 identical aliquots of 200,000 worms in ddH2O and flash-frozen in liquid nitrogen and stored at -80°C. As a quality control sample, C. elegans IBAT reference material was generated and saved in 200,000 worm aliquots.","SAMPLE_TYPE":"Worms","VOLUMEORAMOUNT_COLLECTED":"200,000 worms","STORAGE_CONDITIONS":"-80℃"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"No treatments."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Frozen lyophilized C. elegans aliquots were retrieved from -80°C. 200 μL of 1 mm zirconia beads were added to each sample and homogenized at 420 rcf for 90 seconds in a FastPrep-96 homogenizer and subsequently placed on dry ice for 90 seconds to avoid overheating, this step was repeated twice for a total of three rounds. Using the homogenized samples, 1 mL of 100% IPA chilled to -20°C was added to the lyophilized/homogenized sample powder and Zirconia beads in two increments of 500 μL. After each addition of 500 μL, samples were vortexed for 30 seconds – 1 minute and left at RT for 15 - 20 minutes. After RT incubation, samples were stored overnight (~12 hours) at -20°C. Samples were centrifuged for 30 minutes at 4°C (20,800 rcf). The supernatant was transferred to a new tube to use for analysis of non-polar molecules. 1 mL of pre-chilled 80:20 MeOH:H2O (4°C) was added to the remaining worm pellet to analyze polar molecules. The polar fraction shook at 4°C for 30 minutes. Samples were centrifuged at 20,800 rcf for 30 minutes at 4°C. The supernatant was transferred to a new tube to use for analysis of non-polar molecules. Both polar and non-polar samples were placed in a Labconco Centrivap at RT and monitored until completely dry. Once dry, polar and non-polar samples were reconstituted in D2O (99%, Cambridge Isotope Laboratories, Inc.) in a buffered solution with DSS (D6) and CDCl3 (99.96%, Cambridge Isotope Laboratories, Inc.) respectively. Samples were vortexed until fully soluble, and 45 μL of each sample were transferred into 1.7 mm NMR tubes (Bruker SampleJet) for acquisition.","PROCESSING_STORAGE_CONDITIONS":"-80℃","EXTRACTION_METHOD":"Sequential extraction of (1) IPA for non-polar molecule followed by (2) 80/20 MeOH/H2O for polar","EXTRACT_STORAGE":"-80℃","SAMPLE_RESUSPENSION":"CDCl3 for non-polar; D2O (99%, Cambridge Isotope Laboratories, Inc.) in a buffered solution with DSS (D6) for polar"},
+
+"ANALYSIS":{"DATA_FORMAT":"ft"},
+
+"NM":{"INSTRUMENT_NAME":"Bruker Neo 800 MHz","INSTRUMENT_TYPE":"FT-NMR","NMR_EXPERIMENT_TYPE":"1D-1H","SPECTROMETER_FREQUENCY":"800","NMR_PROBE":"1.7 mm TCI cryoprobe","NMR_SOLVENT":"D2O","NMR_TUBE_SIZE":"1.7 mm","SHIMMING_METHOD":"Automatic (“Topshim”)","PULSE_SEQUENCE":"noesypr1d","WATER_SUPPRESSION":"3758.64 @ 4.7 ppm","RECEIVER_GAIN":"65.1","TEMPERATURE":"6","NUMBER_OF_SCANS":"128","DUMMY_SCANS":"2","ACQUISITION_TIME":"1.31 sec","SPECTRAL_WIDTH":"15","NUM_DATA_POINTS_ACQUIRED":"32,768","LINE_BROADENING":"1.5","APODIZATION":"exponential","BASELINE_CORRECTION_METHOD":"Polynomial Automatic fit","CHEMICAL_SHIFT_REF_STD":"0.00"},
+
+"NMR_METABOLITE_DATA":{
+"Units":"Meta-Analysis Effect Size",
+
+"Data":[{"Metabolite":"Alanine","solera_3":"0","aos122_ga_ms2_4":"-0.23015","aos127_ga_ms2_5":"-1.124614","aos129_ga_ms2_6":"0","aos142_ga_ms2_7":"-0.819388","aos145_ga_ms2_8":"-0.819388","aos149_ga_ms2_9":"0","aos25_ga_ms2_10":"-1.124614","aos27_ga_ms3_11":"0","aos32_ga_ms2_12":"-0.23015","aos43_ga_ms4_13":"0","aos46_ga_ms2_14":"-1.817541","aos48_ga_ms2_15":"-0.274674","aos50_ga_ms2_16":"-1.817541","aos58_ga_ms2_18":"-0.274674","aos65_ga_ms2_19":"-1.817541","aos67_ga_ms2_20":"-0.274674","aos76_ga_ms2_21":"-1.124614","aos78_ga_ms4_22":"0","aos127_ga_ms3_24":"-1.124614","aos106_co_ms2_25":"-0.274674","aos99_ga_ms2_26":"0","aos108_ga_ms2_27":"-0.23015","aos113_ga_ms1_28":"0","aos115_gt_ms1_29":"-0.819388","aos165_ga_ms2_30":"-1.817541","aos167_ga_ms3_31":"0","aos170_ga_ms2_32":"-0.819388","aos173_ga_ms2_33":"-0.23015","aos174_ga_ms2_34":"-1.817541","aos175_ga_ms2_35":"-1.124614","aos188_ga_ms3_36":"0","aos192_ga_ms2_37":"-1.817541","aos199_ga_ms2_38":"-1.124614","aos200_ga_ms2_39":"0","aos53_ga_ms2_40":"0","aos56_ga_ms2_41":"-0.274674","pooled_natural_isolate_42":"0","pooled_pd1074_43":"0","solera_44":"0","solera_49":"0","aos184_ga_ms2_50":"-1.544587","aos185_ga_ms2_51":"0","aos27_ga_ms4_52":"0","aos28_ga_ms2_53":"-0.475168","aos35_ga_ms2_54":"-0.860419","aos36_ga_ms2_55":"-0.927182","aos37_ga_ms2_56":"-0.927182","aos38_ga_ms2_57":"0","aos40_ga_ms2_58":"-0.860419","aos42_ga_ms2_59":"-1.544587","aos43_ga_bku_60":"0","aos71_ga_ms2_62":"-0.860419","aos74_ga_ms2_63":"-0.927182","aos69_ga_ms1_64":"0","aos86_ga_ms2_65":"-0.475168","aos90_ga_ms3_66":"0","aos98_ga_ms2_67":"-1.544587","aos99_ga_ms2_68":"0","aos73_ga_ms2_70":"-1.544587","aos81_ga_ms2_71":"-0.860419","aos87_co_ms3_72":"0","aos100_ga_ms2_73":"-0.475168","aos96_ga_ms2_74":"-0.860419","aos82_ga_ms2_75":"-0.927182","aos84_ga_ms2_76":"-1.544587","aos92_ga_ms2_77":"0","aos93_ga_ms2_78":"-1.544587","aos95_ga_ms2_79":"-0.927182","aos107_ga_bku_80":"0","aos109_ga_ms2_81":"-0.475168","aos111_ga_ms2_82":"-0.860419","aos116_ga_ms2_83":"-0.927182","aos113_ga_ms1_84":"0","aos125_ga_ms2_85":"-1.544587","aos134_ga_ms2_86":"-0.475168","aos140_ga_ms3_87":"0","aos171_ga_ms2_88":"-0.927182","aos180_ga_ms2_89":"0","pooled_mutant_90":"0","pooled_pd1074_91":"0","solera_92":"0","solera_97":"0","aos85_ga_ms3_98":"-0.012513","aos181_ga_ms2_99":"0","aos193_ga_ms3_100":"-1.657681","aos196_ga_ms2_101":"0","aos26_ga_ms2_102":"-0.238366","aos39_ga_ms2_103":"0.025303","aos41_ga_ms2_104":"0","aos33_ga_ms2_105":"-1.657681","aos44_ga_ms2_106":"0","aos47_ga_ms2_107":"-0.012513","aos49_ga_ms2_108":"0.025303","aos51_ga_ms2_109":"0.005842","aos45_ga_ms2_110":"-0.238366","aos66_ga_ms2_112":"-1.657681","aos70_ga_ms2_113":"-0.012513","aos69_ga_ms3_114":"0","aos75_ga_ms4_115":"0","aos79_ga_ms2_116":"0.005842","aos83_ga_ms2_117":"-0.238366","aos87_ga_ms3_118":"0","aos91_ga_ms2_119":"0.005842","aos101_ga_ms2_121":"0.025303","aos102_ga_ms3_122":"0","aos105_co_ms2_123":"-0.012513","aos113_ga_ms1_124":"0","aos114_ga_ms2_125":"-0.238366","aos118_ga_ms2_126":"-0.238366","aos120_ga_ms2_127":"0.005842","aos133_ga_ms2_128":"0.025303","aos135_ga_ms2_129":"0.005842","aos140_gt_ms3_130":"0","aos166_ga_ms2_131":"0.025303","aos167_ga_ms4_132":"0","aos169_ga_ms2_133":"0.005842","aos197_ga_ms1_134":"-0.238366","aos196_ga_ms3_135":"0","aos193_ga_ms2_136":"-1.657681","aos198_ga_ms2_137":"0","aos88_ga_ms2_138":"0.025303","aos94_ga_ms2_139":"-0.012513","aos85_ga_ms2_140":"-0.012513","aos99_ga_ms2_141":"0","pooled_mutant_142":"0","pooled_pd1074_143":"0","solera_144":"0"},{"Metabolite":"Alpha-ketoglutaricacid","solera_3":"0","aos122_ga_ms2_4":"-0.528332","aos127_ga_ms2_5":"-0.249315","aos129_ga_ms2_6":"0","aos142_ga_ms2_7":"-0.510078","aos145_ga_ms2_8":"-0.510078","aos149_ga_ms2_9":"0","aos25_ga_ms2_10":"-0.249315","aos27_ga_ms3_11":"0","aos32_ga_ms2_12":"-0.528332","aos43_ga_ms4_13":"0","aos46_ga_ms2_14":"-0.298928","aos48_ga_ms2_15":"0.167327","aos50_ga_ms2_16":"-0.298928","aos58_ga_ms2_18":"0.167327","aos65_ga_ms2_19":"-0.298928","aos67_ga_ms2_20":"0.167327","aos76_ga_ms2_21":"-0.249315","aos78_ga_ms4_22":"0","aos127_ga_ms3_24":"-0.249315","aos106_co_ms2_25":"0.167327","aos99_ga_ms2_26":"0","aos108_ga_ms2_27":"-0.528332","aos113_ga_ms1_28":"0","aos115_gt_ms1_29":"-0.510078","aos165_ga_ms2_30":"-0.298928","aos167_ga_ms3_31":"0","aos170_ga_ms2_32":"-0.510078","aos173_ga_ms2_33":"-0.528332","aos174_ga_ms2_34":"-0.298928","aos175_ga_ms2_35":"-0.249315","aos188_ga_ms3_36":"0","aos192_ga_ms2_37":"-0.298928","aos199_ga_ms2_38":"-0.249315","aos200_ga_ms2_39":"0","aos53_ga_ms2_40":"0","aos56_ga_ms2_41":"0.167327","pooled_natural_isolate_42":"0","pooled_pd1074_43":"0","solera_44":"0","solera_49":"0","aos184_ga_ms2_50":"0.750574","aos185_ga_ms2_51":"0","aos27_ga_ms4_52":"0","aos28_ga_ms2_53":"0.589539","aos35_ga_ms2_54":"0.601099","aos36_ga_ms2_55":"1.034203","aos37_ga_ms2_56":"1.034203","aos38_ga_ms2_57":"0","aos40_ga_ms2_58":"0.601099","aos42_ga_ms2_59":"0.750574","aos43_ga_bku_60":"0","aos71_ga_ms2_62":"0.601099","aos74_ga_ms2_63":"1.034203","aos69_ga_ms1_64":"0","aos86_ga_ms2_65":"0.589539","aos90_ga_ms3_66":"0","aos98_ga_ms2_67":"0.750574","aos99_ga_ms2_68":"0","aos73_ga_ms2_70":"0.750574","aos81_ga_ms2_71":"0.601099","aos87_co_ms3_72":"0","aos100_ga_ms2_73":"0.589539","aos96_ga_ms2_74":"0.601099","aos82_ga_ms2_75":"1.034203","aos84_ga_ms2_76":"0.750574","aos92_ga_ms2_77":"0","aos93_ga_ms2_78":"0.750574","aos95_ga_ms2_79":"1.034203","aos107_ga_bku_80":"0","aos109_ga_ms2_81":"0.589539","aos111_ga_ms2_82":"0.601099","aos116_ga_ms2_83":"1.034203","aos113_ga_ms1_84":"0","aos125_ga_ms2_85":"0.750574","aos134_ga_ms2_86":"0.589539","aos140_ga_ms3_87":"0","aos171_ga_ms2_88":"1.034203","aos180_ga_ms2_89":"0","pooled_mutant_90":"0","pooled_pd1074_91":"0","solera_92":"0","solera_97":"0","aos85_ga_ms3_98":"0.066873","aos181_ga_ms2_99":"0","aos193_ga_ms3_100":"-1.123184","aos196_ga_ms2_101":"0","aos26_ga_ms2_102":"0.104008","aos39_ga_ms2_103":"-0.019468","aos41_ga_ms2_104":"0","aos33_ga_ms2_105":"-1.123184","aos44_ga_ms2_106":"0","aos47_ga_ms2_107":"0.066873","aos49_ga_ms2_108":"-0.019468","aos51_ga_ms2_109":"-0.592905","aos45_ga_ms2_110":"0.104008","aos66_ga_ms2_112":"-1.123184","aos70_ga_ms2_113":"0.066873","aos69_ga_ms3_114":"0","aos75_ga_ms4_115":"0","aos79_ga_ms2_116":"-0.592905","aos83_ga_ms2_117":"0.104008","aos87_ga_ms3_118":"0","aos91_ga_ms2_119":"-0.592905","aos101_ga_ms2_121":"-0.019468","aos102_ga_ms3_122":"0","aos105_co_ms2_123":"0.066873","aos113_ga_ms1_124":"0","aos114_ga_ms2_125":"0.104008","aos118_ga_ms2_126":"0.104008","aos120_ga_ms2_127":"-0.592905","aos133_ga_ms2_128":"-0.019468","aos135_ga_ms2_129":"-0.592905","aos140_gt_ms3_130":"0","aos166_ga_ms2_131":"-0.019468","aos167_ga_ms4_132":"0","aos169_ga_ms2_133":"-0.592905","aos197_ga_ms1_134":"0.104008","aos196_ga_ms3_135":"0","aos193_ga_ms2_136":"-1.123184","aos198_ga_ms2_137":"0","aos88_ga_ms2_138":"-0.019468","aos94_ga_ms2_139":"0.066873","aos85_ga_ms2_140":"0.066873","aos99_ga_ms2_141":"0","pooled_mutant_142":"0","pooled_pd1074_143":"0","solera_144":"0"},{"Metabolite":"Aminoadipic Acid","solera_3":"0","aos122_ga_ms2_4":"-0.211993","aos127_ga_ms2_5":"0.034314","aos129_ga_ms2_6":"0","aos142_ga_ms2_7":"-0.018745","aos145_ga_ms2_8":"-0.018745","aos149_ga_ms2_9":"0","aos25_ga_ms2_10":"0.034314","aos27_ga_ms3_11":"0","aos32_ga_ms2_12":"-0.211993","aos43_ga_ms4_13":"0","aos46_ga_ms2_14":"0.117599","aos48_ga_ms2_15":"-0.003361","aos50_ga_ms2_16":"0.117599","aos58_ga_ms2_18":"-0.003361","aos65_ga_ms2_19":"0.117599","aos67_ga_ms2_20":"-0.003361","aos76_ga_ms2_21":"0.034314","aos78_ga_ms4_22":"0","aos127_ga_ms3_24":"0.034314","aos106_co_ms2_25":"-0.003361","aos99_ga_ms2_26":"0","aos108_ga_ms2_27":"-0.211993","aos113_ga_ms1_28":"0","aos115_gt_ms1_29":"-0.018745","aos165_ga_ms2_30":"0.117599","aos167_ga_ms3_31":"0","aos170_ga_ms2_32":"-0.018745","aos173_ga_ms2_33":"-0.211993","aos174_ga_ms2_34":"0.117599","aos175_ga_ms2_35":"0.034314","aos188_ga_ms3_36":"0","aos192_ga_ms2_37":"0.117599","aos199_ga_ms2_38":"0.034314","aos200_ga_ms2_39":"0","aos53_ga_ms2_40":"0","aos56_ga_ms2_41":"-0.003361","pooled_natural_isolate_42":"0","pooled_pd1074_43":"0","solera_44":"0","solera_49":"0","aos184_ga_ms2_50":"0.472934","aos185_ga_ms2_51":"0","aos27_ga_ms4_52":"0","aos28_ga_ms2_53":"0.912031","aos35_ga_ms2_54":"0.603121","aos36_ga_ms2_55":"-1.183221","aos37_ga_ms2_56":"-1.183221","aos38_ga_ms2_57":"0","aos40_ga_ms2_58":"0.603121","aos42_ga_ms2_59":"0.472934","aos43_ga_bku_60":"0","aos71_ga_ms2_62":"0.603121","aos74_ga_ms2_63":"-1.183221","aos69_ga_ms1_64":"0","aos86_ga_ms2_65":"0.912031","aos90_ga_ms3_66":"0","aos98_ga_ms2_67":"0.472934","aos99_ga_ms2_68":"0","aos73_ga_ms2_70":"0.472934","aos81_ga_ms2_71":"0.603121","aos87_co_ms3_72":"0","aos100_ga_ms2_73":"0.912031","aos96_ga_ms2_74":"0.603121","aos82_ga_ms2_75":"-1.183221","aos84_ga_ms2_76":"0.472934","aos92_ga_ms2_77":"0","aos93_ga_ms2_78":"0.472934","aos95_ga_ms2_79":"-1.183221","aos107_ga_bku_80":"0","aos109_ga_ms2_81":"0.912031","aos111_ga_ms2_82":"0.603121","aos116_ga_ms2_83":"-1.183221","aos113_ga_ms1_84":"0","aos125_ga_ms2_85":"0.472934","aos134_ga_ms2_86":"0.912031","aos140_ga_ms3_87":"0","aos171_ga_ms2_88":"-1.183221","aos180_ga_ms2_89":"0","pooled_mutant_90":"0","pooled_pd1074_91":"0","solera_92":"0","solera_97":"0","aos85_ga_ms3_98":"0.162383","aos181_ga_ms2_99":"0","aos193_ga_ms3_100":"-1.68334","aos196_ga_ms2_101":"0","aos26_ga_ms2_102":"0.449783","aos39_ga_ms2_103":"-0.410916","aos41_ga_ms2_104":"0","aos33_ga_ms2_105":"-1.68334","aos44_ga_ms2_106":"0","aos47_ga_ms2_107":"0.162383","aos49_ga_ms2_108":"-0.410916","aos51_ga_ms2_109":"0.01922","aos45_ga_ms2_110":"0.449783","aos66_ga_ms2_112":"-1.68334","aos70_ga_ms2_113":"0.162383","aos69_ga_ms3_114":"0","aos75_ga_ms4_115":"0","aos79_ga_ms2_116":"0.01922","aos83_ga_ms2_117":"0.449783","aos87_ga_ms3_118":"0","aos91_ga_ms2_119":"0.01922","aos101_ga_ms2_121":"-0.410916","aos102_ga_ms3_122":"0","aos105_co_ms2_123":"0.162383","aos113_ga_ms1_124":"0","aos114_ga_ms2_125":"0.449783","aos118_ga_ms2_126":"0.449783","aos120_ga_ms2_127":"0.01922","aos133_ga_ms2_128":"-0.410916","aos135_ga_ms2_129":"0.01922","aos140_gt_ms3_130":"0","aos166_ga_ms2_131":"-0.410916","aos167_ga_ms4_132":"0","aos169_ga_ms2_133":"0.01922","aos197_ga_ms1_134":"0.449783","aos196_ga_ms3_135":"0","aos193_ga_ms2_136":"-1.68334","aos198_ga_ms2_137":"0","aos88_ga_ms2_138":"-0.410916","aos94_ga_ms2_139":"0.162383","aos85_ga_ms2_140":"0.162383","aos99_ga_ms2_141":"0","pooled_mutant_142":"0","pooled_pd1074_143":"0","solera_144":"0"},{"Metabolite":"Arginine","solera_3":"0","aos122_ga_ms2_4":"0.251938","aos127_ga_ms2_5":"-0.157927","aos129_ga_ms2_6":"0","aos142_ga_ms2_7":"-0.461421","aos145_ga_ms2_8":"-0.461421","aos149_ga_ms2_9":"0","aos25_ga_ms2_10":"-0.157927","aos27_ga_ms3_11":"0","aos32_ga_ms2_12":"0.251938","aos43_ga_ms4_13":"0","aos46_ga_ms2_14":"-0.691601","aos48_ga_ms2_15":"0.378902","aos50_ga_ms2_16":"-0.691601","aos58_ga_ms2_18":"0.378902","aos65_ga_ms2_19":"-0.691601","aos67_ga_ms2_20":"0.378902","aos76_ga_ms2_21":"-0.157927","aos78_ga_ms4_22":"0","aos127_ga_ms3_24":"-0.157927","aos106_co_ms2_25":"0.378902","aos99_ga_ms2_26":"0","aos108_ga_ms2_27":"0.251938","aos113_ga_ms1_28":"0","aos115_gt_ms1_29":"-0.461421","aos165_ga_ms2_30":"-0.691601","aos167_ga_ms3_31":"0","aos170_ga_ms2_32":"-0.461421","aos173_ga_ms2_33":"0.251938","aos174_ga_ms2_34":"-0.691601","aos175_ga_ms2_35":"-0.157927","aos188_ga_ms3_36":"0","aos192_ga_ms2_37":"-0.691601","aos199_ga_ms2_38":"-0.157927","aos200_ga_ms2_39":"0","aos53_ga_ms2_40":"0","aos56_ga_ms2_41":"0.378902","pooled_natural_isolate_42":"0","pooled_pd1074_43":"0","solera_44":"0","solera_49":"0","aos184_ga_ms2_50":"-0.360823","aos185_ga_ms2_51":"0","aos27_ga_ms4_52":"0","aos28_ga_ms2_53":"-0.231279","aos35_ga_ms2_54":"-0.32124","aos36_ga_ms2_55":"-0.182838","aos37_ga_ms2_56":"-0.182838","aos38_ga_ms2_57":"0","aos40_ga_ms2_58":"-0.32124","aos42_ga_ms2_59":"-0.360823","aos43_ga_bku_60":"0","aos71_ga_ms2_62":"-0.32124","aos74_ga_ms2_63":"-0.182838","aos69_ga_ms1_64":"0","aos86_ga_ms2_65":"-0.231279","aos90_ga_ms3_66":"0","aos98_ga_ms2_67":"-0.360823","aos99_ga_ms2_68":"0","aos73_ga_ms2_70":"-0.360823","aos81_ga_ms2_71":"-0.32124","aos87_co_ms3_72":"0","aos100_ga_ms2_73":"-0.231279","aos96_ga_ms2_74":"-0.32124","aos82_ga_ms2_75":"-0.182838","aos84_ga_ms2_76":"-0.360823","aos92_ga_ms2_77":"0","aos93_ga_ms2_78":"-0.360823","aos95_ga_ms2_79":"-0.182838","aos107_ga_bku_80":"0","aos109_ga_ms2_81":"-0.231279","aos111_ga_ms2_82":"-0.32124","aos116_ga_ms2_83":"-0.182838","aos113_ga_ms1_84":"0","aos125_ga_ms2_85":"-0.360823","aos134_ga_ms2_86":"-0.231279","aos140_ga_ms3_87":"0","aos171_ga_ms2_88":"-0.182838","aos180_ga_ms2_89":"0","pooled_mutant_90":"0","pooled_pd1074_91":"0","solera_92":"0","solera_97":"0","aos85_ga_ms3_98":"-1.580416","aos181_ga_ms2_99":"0","aos193_ga_ms3_100":"-0.735602","aos196_ga_ms2_101":"0","aos26_ga_ms2_102":"-0.519002","aos39_ga_ms2_103":"-0.61448","aos41_ga_ms2_104":"0","aos33_ga_ms2_105":"-0.735602","aos44_ga_ms2_106":"0","aos47_ga_ms2_107":"-1.580416","aos49_ga_ms2_108":"-0.61448","aos51_ga_ms2_109":"-0.459422","aos45_ga_ms2_110":"-0.519002","aos66_ga_ms2_112":"-0.735602","aos70_ga_ms2_113":"-1.580416","aos69_ga_ms3_114":"0","aos75_ga_ms4_115":"0","aos79_ga_ms2_116":"-0.459422","aos83_ga_ms2_117":"-0.519002","aos87_ga_ms3_118":"0","aos91_ga_ms2_119":"-0.459422","aos101_ga_ms2_121":"-0.61448","aos102_ga_ms3_122":"0","aos105_co_ms2_123":"-1.580416","aos113_ga_ms1_124":"0","aos114_ga_ms2_125":"-0.519002","aos118_ga_ms2_126":"-0.519002","aos120_ga_ms2_127":"-0.459422","aos133_ga_ms2_128":"-0.61448","aos135_ga_ms2_129":"-0.459422","aos140_gt_ms3_130":"0","aos166_ga_ms2_131":"-0.61448","aos167_ga_ms4_132":"0","aos169_ga_ms2_133":"-0.459422","aos197_ga_ms1_134":"-0.519002","aos196_ga_ms3_135":"0","aos193_ga_ms2_136":"-0.735602","aos198_ga_ms2_137":"0","aos88_ga_ms2_138":"-0.61448","aos94_ga_ms2_139":"-1.580416","aos85_ga_ms2_140":"-1.580416","aos99_ga_ms2_141":"0","pooled_mutant_142":"0","pooled_pd1074_143":"0","solera_144":"0"},{"Metabolite":"Beta-Alanine","solera_3":"0","aos122_ga_ms2_4":"-0.570826","aos127_ga_ms2_5":"-0.279728","aos129_ga_ms2_6":"0","aos142_ga_ms2_7":"-1.167126","aos145_ga_ms2_8":"-1.167126","aos149_ga_ms2_9":"0","aos25_ga_ms2_10":"-0.279728","aos27_ga_ms3_11":"0","aos32_ga_ms2_12":"-0.570826","aos43_ga_ms4_13":"0","aos46_ga_ms2_14":"0.396056","aos48_ga_ms2_15":"-0.065886","aos50_ga_ms2_16":"0.396056","aos58_ga_ms2_18":"-0.065886","aos65_ga_ms2_19":"0.396056","aos67_ga_ms2_20":"-0.065886","aos76_ga_ms2_21":"-0.279728","aos78_ga_ms4_22":"0","aos127_ga_ms3_24":"-0.279728","aos106_co_ms2_25":"-0.065886","aos99_ga_ms2_26":"0","aos108_ga_ms2_27":"-0.570826","aos113_ga_ms1_28":"0","aos115_gt_ms1_29":"-1.167126","aos165_ga_ms2_30":"0.396056","aos167_ga_ms3_31":"0","aos170_ga_ms2_32":"-1.167126","aos173_ga_ms2_33":"-0.570826","aos174_ga_ms2_34":"0.396056","aos175_ga_ms2_35":"-0.279728","aos188_ga_ms3_36":"0","aos192_ga_ms2_37":"0.396056","aos199_ga_ms2_38":"-0.279728","aos200_ga_ms2_39":"0","aos53_ga_ms2_40":"0","aos56_ga_ms2_41":"-0.065886","pooled_natural_isolate_42":"0","pooled_pd1074_43":"0","solera_44":"0","solera_49":"0","aos184_ga_ms2_50":"-1.075913","aos185_ga_ms2_51":"0","aos27_ga_ms4_52":"0","aos28_ga_ms2_53":"0.412792","aos35_ga_ms2_54":"0.363843","aos36_ga_ms2_55":"-1.02047","aos37_ga_ms2_56":"-1.02047","aos38_ga_ms2_57":"0","aos40_ga_ms2_58":"0.363843","aos42_ga_ms2_59":"-1.075913","aos43_ga_bku_60":"0","aos71_ga_ms2_62":"0.363843","aos74_ga_ms2_63":"-1.02047","aos69_ga_ms1_64":"0","aos86_ga_ms2_65":"0.412792","aos90_ga_ms3_66":"0","aos98_ga_ms2_67":"-1.075913","aos99_ga_ms2_68":"0","aos73_ga_ms2_70":"-1.075913","aos81_ga_ms2_71":"0.363843","aos87_co_ms3_72":"0","aos100_ga_ms2_73":"0.412792","aos96_ga_ms2_74":"0.363843","aos82_ga_ms2_75":"-1.02047","aos84_ga_ms2_76":"-1.075913","aos92_ga_ms2_77":"0","aos93_ga_ms2_78":"-1.075913","aos95_ga_ms2_79":"-1.02047","aos107_ga_bku_80":"0","aos109_ga_ms2_81":"0.412792","aos111_ga_ms2_82":"0.363843","aos116_ga_ms2_83":"-1.02047","aos113_ga_ms1_84":"0","aos125_ga_ms2_85":"-1.075913","aos134_ga_ms2_86":"0.412792","aos140_ga_ms3_87":"0","aos171_ga_ms2_88":"-1.02047","aos180_ga_ms2_89":"0","pooled_mutant_90":"0","pooled_pd1074_91":"0","solera_92":"0","solera_97":"0","aos85_ga_ms3_98":"0.416767","aos181_ga_ms2_99":"0","aos193_ga_ms3_100":"-0.589659","aos196_ga_ms2_101":"0","aos26_ga_ms2_102":"0.324775","aos39_ga_ms2_103":"-0.231497","aos41_ga_ms2_104":"0","aos33_ga_ms2_105":"-0.589659","aos44_ga_ms2_106":"0","aos47_ga_ms2_107":"0.416767","aos49_ga_ms2_108":"-0.231497","aos51_ga_ms2_109":"-0.371894","aos45_ga_ms2_110":"0.324775","aos66_ga_ms2_112":"-0.589659","aos70_ga_ms2_113":"0.416767","aos69_ga_ms3_114":"0","aos75_ga_ms4_115":"0","aos79_ga_ms2_116":"-0.371894","aos83_ga_ms2_117":"0.324775","aos87_ga_ms3_118":"0","aos91_ga_ms2_119":"-0.371894","aos101_ga_ms2_121":"-0.231497","aos102_ga_ms3_122":"0","aos105_co_ms2_123":"0.416767","aos113_ga_ms1_124":"0","aos114_ga_ms2_125":"0.324775","aos118_ga_ms2_126":"0.324775","aos120_ga_ms2_127":"-0.371894","aos133_ga_ms2_128":"-0.231497","aos135_ga_ms2_129":"-0.371894","aos140_gt_ms3_130":"0","aos166_ga_ms2_131":"-0.231497","aos167_ga_ms4_132":"0","aos169_ga_ms2_133":"-0.371894","aos197_ga_ms1_134":"0.324775","aos196_ga_ms3_135":"0","aos193_ga_ms2_136":"-0.589659","aos198_ga_ms2_137":"0","aos88_ga_ms2_138":"-0.231497","aos94_ga_ms2_139":"0.416767","aos85_ga_ms2_140":"0.416767","aos99_ga_ms2_141":"0","pooled_mutant_142":"0","pooled_pd1074_143":"0","solera_144":"0"},{"Metabolite":"Betaine","solera_3":"0","aos122_ga_ms2_4":"0.061722","aos127_ga_ms2_5":"0.949833","aos129_ga_ms2_6":"0","aos142_ga_ms2_7":"0.321814","aos145_ga_ms2_8":"0.321814","aos149_ga_ms2_9":"0","aos25_ga_ms2_10":"0.949833","aos27_ga_ms3_11":"0","aos32_ga_ms2_12":"0.061722","aos43_ga_ms4_13":"0","aos46_ga_ms2_14":"0.790819","aos48_ga_ms2_15":"-0.608655","aos50_ga_ms2_16":"0.790819","aos58_ga_ms2_18":"-0.608655","aos65_ga_ms2_19":"0.790819","aos67_ga_ms2_20":"-0.608655","aos76_ga_ms2_21":"0.949833","aos78_ga_ms4_22":"0","aos127_ga_ms3_24":"0.949833","aos106_co_ms2_25":"-0.608655","aos99_ga_ms2_26":"0","aos108_ga_ms2_27":"0.061722","aos113_ga_ms1_28":"0","aos115_gt_ms1_29":"0.321814","aos165_ga_ms2_30":"0.790819","aos167_ga_ms3_31":"0","aos170_ga_ms2_32":"0.321814","aos173_ga_ms2_33":"0.061722","aos174_ga_ms2_34":"0.790819","aos175_ga_ms2_35":"0.949833","aos188_ga_ms3_36":"0","aos192_ga_ms2_37":"0.790819","aos199_ga_ms2_38":"0.949833","aos200_ga_ms2_39":"0","aos53_ga_ms2_40":"0","aos56_ga_ms2_41":"-0.608655","pooled_natural_isolate_42":"0","pooled_pd1074_43":"0","solera_44":"0","solera_49":"0","aos184_ga_ms2_50":"1.477162","aos185_ga_ms2_51":"0","aos27_ga_ms4_52":"0","aos28_ga_ms2_53":"0.633106","aos35_ga_ms2_54":"0.04351","aos36_ga_ms2_55":"-0.059613","aos37_ga_ms2_56":"-0.059613","aos38_ga_ms2_57":"0","aos40_ga_ms2_58":"0.04351","aos42_ga_ms2_59":"1.477162","aos43_ga_bku_60":"0","aos71_ga_ms2_62":"0.04351","aos74_ga_ms2_63":"-0.059613","aos69_ga_ms1_64":"0","aos86_ga_ms2_65":"0.633106","aos90_ga_ms3_66":"0","aos98_ga_ms2_67":"1.477162","aos99_ga_ms2_68":"0","aos73_ga_ms2_70":"1.477162","aos81_ga_ms2_71":"0.04351","aos87_co_ms3_72":"0","aos100_ga_ms2_73":"0.633106","aos96_ga_ms2_74":"0.04351","aos82_ga_ms2_75":"-0.059613","aos84_ga_ms2_76":"1.477162","aos92_ga_ms2_77":"0","aos93_ga_ms2_78":"1.477162","aos95_ga_ms2_79":"-0.059613","aos107_ga_bku_80":"0","aos109_ga_ms2_81":"0.633106","aos111_ga_ms2_82":"0.04351","aos116_ga_ms2_83":"-0.059613","aos113_ga_ms1_84":"0","aos125_ga_ms2_85":"1.477162","aos134_ga_ms2_86":"0.633106","aos140_ga_ms3_87":"0","aos171_ga_ms2_88":"-0.059613","aos180_ga_ms2_89":"0","pooled_mutant_90":"0","pooled_pd1074_91":"0","solera_92":"0","solera_97":"0","aos85_ga_ms3_98":"0.036838","aos181_ga_ms2_99":"0","aos193_ga_ms3_100":"0.502253","aos196_ga_ms2_101":"0","aos26_ga_ms2_102":"0.309327","aos39_ga_ms2_103":"-0.18891","aos41_ga_ms2_104":"0","aos33_ga_ms2_105":"0.502253","aos44_ga_ms2_106":"0","aos47_ga_ms2_107":"0.036838","aos49_ga_ms2_108":"-0.18891","aos51_ga_ms2_109":"0.269425","aos45_ga_ms2_110":"0.309327","aos66_ga_ms2_112":"0.502253","aos70_ga_ms2_113":"0.036838","aos69_ga_ms3_114":"0","aos75_ga_ms4_115":"0","aos79_ga_ms2_116":"0.269425","aos83_ga_ms2_117":"0.309327","aos87_ga_ms3_118":"0","aos91_ga_ms2_119":"0.269425","aos101_ga_ms2_121":"-0.18891","aos102_ga_ms3_122":"0","aos105_co_ms2_123":"0.036838","aos113_ga_ms1_124":"0","aos114_ga_ms2_125":"0.309327","aos118_ga_ms2_126":"0.309327","aos120_ga_ms2_127":"0.269425","aos133_ga_ms2_128":"-0.18891","aos135_ga_ms2_129":"0.269425","aos140_gt_ms3_130":"0","aos166_ga_ms2_131":"-0.18891","aos167_ga_ms4_132":"0","aos169_ga_ms2_133":"0.269425","aos197_ga_ms1_134":"0.309327","aos196_ga_ms3_135":"0","aos193_ga_ms2_136":"0.502253","aos198_ga_ms2_137":"0","aos88_ga_ms2_138":"-0.18891","aos94_ga_ms2_139":"0.036838","aos85_ga_ms2_140":"0.036838","aos99_ga_ms2_141":"0","pooled_mutant_142":"0","pooled_pd1074_143":"0","solera_144":"0"},{"Metabolite":"Citrate","solera_3":"0","aos122_ga_ms2_4":"-0.286804","aos127_ga_ms2_5":"0.393442","aos129_ga_ms2_6":"0","aos142_ga_ms2_7":"-0.215436","aos145_ga_ms2_8":"-0.215436","aos149_ga_ms2_9":"0","aos25_ga_ms2_10":"0.393442","aos27_ga_ms3_11":"0","aos32_ga_ms2_12":"-0.286804","aos43_ga_ms4_13":"0","aos46_ga_ms2_14":"-0.48134","aos48_ga_ms2_15":"-0.159013","aos50_ga_ms2_16":"-0.48134","aos58_ga_ms2_18":"-0.159013","aos65_ga_ms2_19":"-0.48134","aos67_ga_ms2_20":"-0.159013","aos76_ga_ms2_21":"0.393442","aos78_ga_ms4_22":"0","aos127_ga_ms3_24":"0.393442","aos106_co_ms2_25":"-0.159013","aos99_ga_ms2_26":"0","aos108_ga_ms2_27":"-0.286804","aos113_ga_ms1_28":"0","aos115_gt_ms1_29":"-0.215436","aos165_ga_ms2_30":"-0.48134","aos167_ga_ms3_31":"0","aos170_ga_ms2_32":"-0.215436","aos173_ga_ms2_33":"-0.286804","aos174_ga_ms2_34":"-0.48134","aos175_ga_ms2_35":"0.393442","aos188_ga_ms3_36":"0","aos192_ga_ms2_37":"-0.48134","aos199_ga_ms2_38":"0.393442","aos200_ga_ms2_39":"0","aos53_ga_ms2_40":"0","aos56_ga_ms2_41":"-0.159013","pooled_natural_isolate_42":"0","pooled_pd1074_43":"0","solera_44":"0","solera_49":"0","aos184_ga_ms2_50":"0.70852","aos185_ga_ms2_51":"0","aos27_ga_ms4_52":"0","aos28_ga_ms2_53":"1.248221","aos35_ga_ms2_54":"0.559872","aos36_ga_ms2_55":"-0.473973","aos37_ga_ms2_56":"-0.473973","aos38_ga_ms2_57":"0","aos40_ga_ms2_58":"0.559872","aos42_ga_ms2_59":"0.70852","aos43_ga_bku_60":"0","aos71_ga_ms2_62":"0.559872","aos74_ga_ms2_63":"-0.473973","aos69_ga_ms1_64":"0","aos86_ga_ms2_65":"1.248221","aos90_ga_ms3_66":"0","aos98_ga_ms2_67":"0.70852","aos99_ga_ms2_68":"0","aos73_ga_ms2_70":"0.70852","aos81_ga_ms2_71":"0.559872","aos87_co_ms3_72":"0","aos100_ga_ms2_73":"1.248221","aos96_ga_ms2_74":"0.559872","aos82_ga_ms2_75":"-0.473973","aos84_ga_ms2_76":"0.70852","aos92_ga_ms2_77":"0","aos93_ga_ms2_78":"0.70852","aos95_ga_ms2_79":"-0.473973","aos107_ga_bku_80":"0","aos109_ga_ms2_81":"1.248221","aos111_ga_ms2_82":"0.559872","aos116_ga_ms2_83":"-0.473973","aos113_ga_ms1_84":"0","aos125_ga_ms2_85":"0.70852","aos134_ga_ms2_86":"1.248221","aos140_ga_ms3_87":"0","aos171_ga_ms2_88":"-0.473973","aos180_ga_ms2_89":"0","pooled_mutant_90":"0","pooled_pd1074_91":"0","solera_92":"0","solera_97":"0","aos85_ga_ms3_98":"0.490978","aos181_ga_ms2_99":"0","aos193_ga_ms3_100":"-0.792528","aos196_ga_ms2_101":"0","aos26_ga_ms2_102":"0.955364","aos39_ga_ms2_103":"0.391259","aos41_ga_ms2_104":"0","aos33_ga_ms2_105":"-0.792528","aos44_ga_ms2_106":"0","aos47_ga_ms2_107":"0.490978","aos49_ga_ms2_108":"0.391259","aos51_ga_ms2_109":"1.32943","aos45_ga_ms2_110":"0.955364","aos66_ga_ms2_112":"-0.792528","aos70_ga_ms2_113":"0.490978","aos69_ga_ms3_114":"0","aos75_ga_ms4_115":"0","aos79_ga_ms2_116":"1.32943","aos83_ga_ms2_117":"0.955364","aos87_ga_ms3_118":"0","aos91_ga_ms2_119":"1.32943","aos101_ga_ms2_121":"0.391259","aos102_ga_ms3_122":"0","aos105_co_ms2_123":"0.490978","aos113_ga_ms1_124":"0","aos114_ga_ms2_125":"0.955364","aos118_ga_ms2_126":"0.955364","aos120_ga_ms2_127":"1.32943","aos133_ga_ms2_128":"0.391259","aos135_ga_ms2_129":"1.32943","aos140_gt_ms3_130":"0","aos166_ga_ms2_131":"0.391259","aos167_ga_ms4_132":"0","aos169_ga_ms2_133":"1.32943","aos197_ga_ms1_134":"0.955364","aos196_ga_ms3_135":"0","aos193_ga_ms2_136":"-0.792528","aos198_ga_ms2_137":"0","aos88_ga_ms2_138":"0.391259","aos94_ga_ms2_139":"0.490978","aos85_ga_ms2_140":"0.490978","aos99_ga_ms2_141":"0","pooled_mutant_142":"0","pooled_pd1074_143":"0","solera_144":"0"},{"Metabolite":"Glutamic Acid","solera_3":"0","aos122_ga_ms2_4":"-0.418965","aos127_ga_ms2_5":"-0.257069","aos129_ga_ms2_6":"0","aos142_ga_ms2_7":"0.211972","aos145_ga_ms2_8":"0.211972","aos149_ga_ms2_9":"0","aos25_ga_ms2_10":"-0.257069","aos27_ga_ms3_11":"0","aos32_ga_ms2_12":"-0.418965","aos43_ga_ms4_13":"0","aos46_ga_ms2_14":"-0.222336","aos48_ga_ms2_15":"0.081564","aos50_ga_ms2_16":"-0.222336","aos58_ga_ms2_18":"0.081564","aos65_ga_ms2_19":"-0.222336","aos67_ga_ms2_20":"0.081564","aos76_ga_ms2_21":"-0.257069","aos78_ga_ms4_22":"0","aos127_ga_ms3_24":"-0.257069","aos106_co_ms2_25":"0.081564","aos99_ga_ms2_26":"0","aos108_ga_ms2_27":"-0.418965","aos113_ga_ms1_28":"0","aos115_gt_ms1_29":"0.211972","aos165_ga_ms2_30":"-0.222336","aos167_ga_ms3_31":"0","aos170_ga_ms2_32":"0.211972","aos173_ga_ms2_33":"-0.418965","aos174_ga_ms2_34":"-0.222336","aos175_ga_ms2_35":"-0.257069","aos188_ga_ms3_36":"0","aos192_ga_ms2_37":"-0.222336","aos199_ga_ms2_38":"-0.257069","aos200_ga_ms2_39":"0","aos53_ga_ms2_40":"0","aos56_ga_ms2_41":"0.081564","pooled_natural_isolate_42":"0","pooled_pd1074_43":"0","solera_44":"0","solera_49":"0","aos184_ga_ms2_50":"0.382588","aos185_ga_ms2_51":"0","aos27_ga_ms4_52":"0","aos28_ga_ms2_53":"1.107445","aos35_ga_ms2_54":"-0.035073","aos36_ga_ms2_55":"-0.804993","aos37_ga_ms2_56":"-0.804993","aos38_ga_ms2_57":"0","aos40_ga_ms2_58":"-0.035073","aos42_ga_ms2_59":"0.382588","aos43_ga_bku_60":"0","aos71_ga_ms2_62":"-0.035073","aos74_ga_ms2_63":"-0.804993","aos69_ga_ms1_64":"0","aos86_ga_ms2_65":"1.107445","aos90_ga_ms3_66":"0","aos98_ga_ms2_67":"0.382588","aos99_ga_ms2_68":"0","aos73_ga_ms2_70":"0.382588","aos81_ga_ms2_71":"-0.035073","aos87_co_ms3_72":"0","aos100_ga_ms2_73":"1.107445","aos96_ga_ms2_74":"-0.035073","aos82_ga_ms2_75":"-0.804993","aos84_ga_ms2_76":"0.382588","aos92_ga_ms2_77":"0","aos93_ga_ms2_78":"0.382588","aos95_ga_ms2_79":"-0.804993","aos107_ga_bku_80":"0","aos109_ga_ms2_81":"1.107445","aos111_ga_ms2_82":"-0.035073","aos116_ga_ms2_83":"-0.804993","aos113_ga_ms1_84":"0","aos125_ga_ms2_85":"0.382588","aos134_ga_ms2_86":"1.107445","aos140_ga_ms3_87":"0","aos171_ga_ms2_88":"-0.804993","aos180_ga_ms2_89":"0","pooled_mutant_90":"0","pooled_pd1074_91":"0","solera_92":"0","solera_97":"0","aos85_ga_ms3_98":"1.401899","aos181_ga_ms2_99":"0","aos193_ga_ms3_100":"-1.170481","aos196_ga_ms2_101":"0","aos26_ga_ms2_102":"0.620117","aos39_ga_ms2_103":"-0.268387","aos41_ga_ms2_104":"0","aos33_ga_ms2_105":"-1.170481","aos44_ga_ms2_106":"0","aos47_ga_ms2_107":"1.401899","aos49_ga_ms2_108":"-0.268387","aos51_ga_ms2_109":"0.525855","aos45_ga_ms2_110":"0.620117","aos66_ga_ms2_112":"-1.170481","aos70_ga_ms2_113":"1.401899","aos69_ga_ms3_114":"0","aos75_ga_ms4_115":"0","aos79_ga_ms2_116":"0.525855","aos83_ga_ms2_117":"0.620117","aos87_ga_ms3_118":"0","aos91_ga_ms2_119":"0.525855","aos101_ga_ms2_121":"-0.268387","aos102_ga_ms3_122":"0","aos105_co_ms2_123":"1.401899","aos113_ga_ms1_124":"0","aos114_ga_ms2_125":"0.620117","aos118_ga_ms2_126":"0.620117","aos120_ga_ms2_127":"0.525855","aos133_ga_ms2_128":"-0.268387","aos135_ga_ms2_129":"0.525855","aos140_gt_ms3_130":"0","aos166_ga_ms2_131":"-0.268387","aos167_ga_ms4_132":"0","aos169_ga_ms2_133":"0.525855","aos197_ga_ms1_134":"0.620117","aos196_ga_ms3_135":"0","aos193_ga_ms2_136":"-1.170481","aos198_ga_ms2_137":"0","aos88_ga_ms2_138":"-0.268387","aos94_ga_ms2_139":"1.401899","aos85_ga_ms2_140":"1.401899","aos99_ga_ms2_141":"0","pooled_mutant_142":"0","pooled_pd1074_143":"0","solera_144":"0"},{"Metabolite":"Glycerol","solera_3":"0","aos122_ga_ms2_4":"-0.287413","aos127_ga_ms2_5":"-0.088006","aos129_ga_ms2_6":"0","aos142_ga_ms2_7":"0.262747","aos145_ga_ms2_8":"0.262747","aos149_ga_ms2_9":"0","aos25_ga_ms2_10":"-0.088006","aos27_ga_ms3_11":"0","aos32_ga_ms2_12":"-0.287413","aos43_ga_ms4_13":"0","aos46_ga_ms2_14":"-0.307942","aos48_ga_ms2_15":"-0.694312","aos50_ga_ms2_16":"-0.307942","aos58_ga_ms2_18":"-0.694312","aos65_ga_ms2_19":"-0.307942","aos67_ga_ms2_20":"-0.694312","aos76_ga_ms2_21":"-0.088006","aos78_ga_ms4_22":"0","aos127_ga_ms3_24":"-0.088006","aos106_co_ms2_25":"-0.694312","aos99_ga_ms2_26":"0","aos108_ga_ms2_27":"-0.287413","aos113_ga_ms1_28":"0","aos115_gt_ms1_29":"0.262747","aos165_ga_ms2_30":"-0.307942","aos167_ga_ms3_31":"0","aos170_ga_ms2_32":"0.262747","aos173_ga_ms2_33":"-0.287413","aos174_ga_ms2_34":"-0.307942","aos175_ga_ms2_35":"-0.088006","aos188_ga_ms3_36":"0","aos192_ga_ms2_37":"-0.307942","aos199_ga_ms2_38":"-0.088006","aos200_ga_ms2_39":"0","aos53_ga_ms2_40":"0","aos56_ga_ms2_41":"-0.694312","pooled_natural_isolate_42":"0","pooled_pd1074_43":"0","solera_44":"0","solera_49":"0","aos184_ga_ms2_50":"0.089613","aos185_ga_ms2_51":"0","aos27_ga_ms4_52":"0","aos28_ga_ms2_53":"0.01624","aos35_ga_ms2_54":"-0.400122","aos36_ga_ms2_55":"0.004357","aos37_ga_ms2_56":"0.004357","aos38_ga_ms2_57":"0","aos40_ga_ms2_58":"-0.400122","aos42_ga_ms2_59":"0.089613","aos43_ga_bku_60":"0","aos71_ga_ms2_62":"-0.400122","aos74_ga_ms2_63":"0.004357","aos69_ga_ms1_64":"0","aos86_ga_ms2_65":"0.01624","aos90_ga_ms3_66":"0","aos98_ga_ms2_67":"0.089613","aos99_ga_ms2_68":"0","aos73_ga_ms2_70":"0.089613","aos81_ga_ms2_71":"-0.400122","aos87_co_ms3_72":"0","aos100_ga_ms2_73":"0.01624","aos96_ga_ms2_74":"-0.400122","aos82_ga_ms2_75":"0.004357","aos84_ga_ms2_76":"0.089613","aos92_ga_ms2_77":"0","aos93_ga_ms2_78":"0.089613","aos95_ga_ms2_79":"0.004357","aos107_ga_bku_80":"0","aos109_ga_ms2_81":"0.01624","aos111_ga_ms2_82":"-0.400122","aos116_ga_ms2_83":"0.004357","aos113_ga_ms1_84":"0","aos125_ga_ms2_85":"0.089613","aos134_ga_ms2_86":"0.01624","aos140_ga_ms3_87":"0","aos171_ga_ms2_88":"0.004357","aos180_ga_ms2_89":"0","pooled_mutant_90":"0","pooled_pd1074_91":"0","solera_92":"0","solera_97":"0","aos85_ga_ms3_98":"-0.370794","aos181_ga_ms2_99":"0","aos193_ga_ms3_100":"-1.087809","aos196_ga_ms2_101":"0","aos26_ga_ms2_102":"-0.202833","aos39_ga_ms2_103":"-0.770785","aos41_ga_ms2_104":"0","aos33_ga_ms2_105":"-1.087809","aos44_ga_ms2_106":"0","aos47_ga_ms2_107":"-0.370794","aos49_ga_ms2_108":"-0.770785","aos51_ga_ms2_109":"-1.897781","aos45_ga_ms2_110":"-0.202833","aos66_ga_ms2_112":"-1.087809","aos70_ga_ms2_113":"-0.370794","aos69_ga_ms3_114":"0","aos75_ga_ms4_115":"0","aos79_ga_ms2_116":"-1.897781","aos83_ga_ms2_117":"-0.202833","aos87_ga_ms3_118":"0","aos91_ga_ms2_119":"-1.897781","aos101_ga_ms2_121":"-0.770785","aos102_ga_ms3_122":"0","aos105_co_ms2_123":"-0.370794","aos113_ga_ms1_124":"0","aos114_ga_ms2_125":"-0.202833","aos118_ga_ms2_126":"-0.202833","aos120_ga_ms2_127":"-1.897781","aos133_ga_ms2_128":"-0.770785","aos135_ga_ms2_129":"-1.897781","aos140_gt_ms3_130":"0","aos166_ga_ms2_131":"-0.770785","aos167_ga_ms4_132":"0","aos169_ga_ms2_133":"-1.897781","aos197_ga_ms1_134":"-0.202833","aos196_ga_ms3_135":"0","aos193_ga_ms2_136":"-1.087809","aos198_ga_ms2_137":"0","aos88_ga_ms2_138":"-0.770785","aos94_ga_ms2_139":"-0.370794","aos85_ga_ms2_140":"-0.370794","aos99_ga_ms2_141":"0","pooled_mutant_142":"0","pooled_pd1074_143":"0","solera_144":"0"},{"Metabolite":"Glycerophosphocholine","solera_3":"0","aos122_ga_ms2_4":"0.121302","aos127_ga_ms2_5":"-0.614151","aos129_ga_ms2_6":"0","aos142_ga_ms2_7":"0.69088","aos145_ga_ms2_8":"0.69088","aos149_ga_ms2_9":"0","aos25_ga_ms2_10":"-0.614151","aos27_ga_ms3_11":"0","aos32_ga_ms2_12":"0.121302","aos43_ga_ms4_13":"0","aos46_ga_ms2_14":"0.245856","aos48_ga_ms2_15":"-0.556415","aos50_ga_ms2_16":"0.245856","aos58_ga_ms2_18":"-0.556415","aos65_ga_ms2_19":"0.245856","aos67_ga_ms2_20":"-0.556415","aos76_ga_ms2_21":"-0.614151","aos78_ga_ms4_22":"0","aos127_ga_ms3_24":"-0.614151","aos106_co_ms2_25":"-0.556415","aos99_ga_ms2_26":"0","aos108_ga_ms2_27":"0.121302","aos113_ga_ms1_28":"0","aos115_gt_ms1_29":"0.69088","aos165_ga_ms2_30":"0.245856","aos167_ga_ms3_31":"0","aos170_ga_ms2_32":"0.69088","aos173_ga_ms2_33":"0.121302","aos174_ga_ms2_34":"0.245856","aos175_ga_ms2_35":"-0.614151","aos188_ga_ms3_36":"0","aos192_ga_ms2_37":"0.245856","aos199_ga_ms2_38":"-0.614151","aos200_ga_ms2_39":"0","aos53_ga_ms2_40":"0","aos56_ga_ms2_41":"-0.556415","pooled_natural_isolate_42":"0","pooled_pd1074_43":"0","solera_44":"0","solera_49":"0","aos184_ga_ms2_50":"0.290975","aos185_ga_ms2_51":"0","aos27_ga_ms4_52":"0","aos28_ga_ms2_53":"-0.426067","aos35_ga_ms2_54":"0.306291","aos36_ga_ms2_55":"1.354073","aos37_ga_ms2_56":"1.354073","aos38_ga_ms2_57":"0","aos40_ga_ms2_58":"0.306291","aos42_ga_ms2_59":"0.290975","aos43_ga_bku_60":"0","aos71_ga_ms2_62":"0.306291","aos74_ga_ms2_63":"1.354073","aos69_ga_ms1_64":"0","aos86_ga_ms2_65":"-0.426067","aos90_ga_ms3_66":"0","aos98_ga_ms2_67":"0.290975","aos99_ga_ms2_68":"0","aos73_ga_ms2_70":"0.290975","aos81_ga_ms2_71":"0.306291","aos87_co_ms3_72":"0","aos100_ga_ms2_73":"-0.426067","aos96_ga_ms2_74":"0.306291","aos82_ga_ms2_75":"1.354073","aos84_ga_ms2_76":"0.290975","aos92_ga_ms2_77":"0","aos93_ga_ms2_78":"0.290975","aos95_ga_ms2_79":"1.354073","aos107_ga_bku_80":"0","aos109_ga_ms2_81":"-0.426067","aos111_ga_ms2_82":"0.306291","aos116_ga_ms2_83":"1.354073","aos113_ga_ms1_84":"0","aos125_ga_ms2_85":"0.290975","aos134_ga_ms2_86":"-0.426067","aos140_ga_ms3_87":"0","aos171_ga_ms2_88":"1.354073","aos180_ga_ms2_89":"0","pooled_mutant_90":"0","pooled_pd1074_91":"0","solera_92":"0","solera_97":"0","aos85_ga_ms3_98":"0.178314","aos181_ga_ms2_99":"0","aos193_ga_ms3_100":"1.143237","aos196_ga_ms2_101":"0","aos26_ga_ms2_102":"0.106563","aos39_ga_ms2_103":"0.534895","aos41_ga_ms2_104":"0","aos33_ga_ms2_105":"1.143237","aos44_ga_ms2_106":"0","aos47_ga_ms2_107":"0.178314","aos49_ga_ms2_108":"0.534895","aos51_ga_ms2_109":"-0.001128","aos45_ga_ms2_110":"0.106563","aos66_ga_ms2_112":"1.143237","aos70_ga_ms2_113":"0.178314","aos69_ga_ms3_114":"0","aos75_ga_ms4_115":"0","aos79_ga_ms2_116":"-0.001128","aos83_ga_ms2_117":"0.106563","aos87_ga_ms3_118":"0","aos91_ga_ms2_119":"-0.001128","aos101_ga_ms2_121":"0.534895","aos102_ga_ms3_122":"0","aos105_co_ms2_123":"0.178314","aos113_ga_ms1_124":"0","aos114_ga_ms2_125":"0.106563","aos118_ga_ms2_126":"0.106563","aos120_ga_ms2_127":"-0.001128","aos133_ga_ms2_128":"0.534895","aos135_ga_ms2_129":"-0.001128","aos140_gt_ms3_130":"0","aos166_ga_ms2_131":"0.534895","aos167_ga_ms4_132":"0","aos169_ga_ms2_133":"-0.001128","aos197_ga_ms1_134":"0.106563","aos196_ga_ms3_135":"0","aos193_ga_ms2_136":"1.143237","aos198_ga_ms2_137":"0","aos88_ga_ms2_138":"0.534895","aos94_ga_ms2_139":"0.178314","aos85_ga_ms2_140":"0.178314","aos99_ga_ms2_141":"0","pooled_mutant_142":"0","pooled_pd1074_143":"0","solera_144":"0"},{"Metabolite":"Lactic Acid","solera_3":"0","aos122_ga_ms2_4":"-0.386604","aos127_ga_ms2_5":"0.092378","aos129_ga_ms2_6":"0","aos142_ga_ms2_7":"0.043098","aos145_ga_ms2_8":"0.043098","aos149_ga_ms2_9":"0","aos25_ga_ms2_10":"0.092378","aos27_ga_ms3_11":"0","aos32_ga_ms2_12":"-0.386604","aos43_ga_ms4_13":"0","aos46_ga_ms2_14":"-0.934497","aos48_ga_ms2_15":"-0.740539","aos50_ga_ms2_16":"-0.934497","aos58_ga_ms2_18":"-0.740539","aos65_ga_ms2_19":"-0.934497","aos67_ga_ms2_20":"-0.740539","aos76_ga_ms2_21":"0.092378","aos78_ga_ms4_22":"0","aos127_ga_ms3_24":"0.092378","aos106_co_ms2_25":"-0.740539","aos99_ga_ms2_26":"0","aos108_ga_ms2_27":"-0.386604","aos113_ga_ms1_28":"0","aos115_gt_ms1_29":"0.043098","aos165_ga_ms2_30":"-0.934497","aos167_ga_ms3_31":"0","aos170_ga_ms2_32":"0.043098","aos173_ga_ms2_33":"-0.386604","aos174_ga_ms2_34":"-0.934497","aos175_ga_ms2_35":"0.092378","aos188_ga_ms3_36":"0","aos192_ga_ms2_37":"-0.934497","aos199_ga_ms2_38":"0.092378","aos200_ga_ms2_39":"0","aos53_ga_ms2_40":"0","aos56_ga_ms2_41":"-0.740539","pooled_natural_isolate_42":"0","pooled_pd1074_43":"0","solera_44":"0","solera_49":"0","aos184_ga_ms2_50":"-1.439684","aos185_ga_ms2_51":"0","aos27_ga_ms4_52":"0","aos28_ga_ms2_53":"-0.238555","aos35_ga_ms2_54":"0.217184","aos36_ga_ms2_55":"-0.302324","aos37_ga_ms2_56":"-0.302324","aos38_ga_ms2_57":"0","aos40_ga_ms2_58":"0.217184","aos42_ga_ms2_59":"-1.439684","aos43_ga_bku_60":"0","aos71_ga_ms2_62":"0.217184","aos74_ga_ms2_63":"-0.302324","aos69_ga_ms1_64":"0","aos86_ga_ms2_65":"-0.238555","aos90_ga_ms3_66":"0","aos98_ga_ms2_67":"-1.439684","aos99_ga_ms2_68":"0","aos73_ga_ms2_70":"-1.439684","aos81_ga_ms2_71":"0.217184","aos87_co_ms3_72":"0","aos100_ga_ms2_73":"-0.238555","aos96_ga_ms2_74":"0.217184","aos82_ga_ms2_75":"-0.302324","aos84_ga_ms2_76":"-1.439684","aos92_ga_ms2_77":"0","aos93_ga_ms2_78":"-1.439684","aos95_ga_ms2_79":"-0.302324","aos107_ga_bku_80":"0","aos109_ga_ms2_81":"-0.238555","aos111_ga_ms2_82":"0.217184","aos116_ga_ms2_83":"-0.302324","aos113_ga_ms1_84":"0","aos125_ga_ms2_85":"-1.439684","aos134_ga_ms2_86":"-0.238555","aos140_ga_ms3_87":"0","aos171_ga_ms2_88":"-0.302324","aos180_ga_ms2_89":"0","pooled_mutant_90":"0","pooled_pd1074_91":"0","solera_92":"0","solera_97":"0","aos85_ga_ms3_98":"-0.035831","aos181_ga_ms2_99":"0","aos193_ga_ms3_100":"-1.870454","aos196_ga_ms2_101":"0","aos26_ga_ms2_102":"-0.280089","aos39_ga_ms2_103":"-0.135206","aos41_ga_ms2_104":"0","aos33_ga_ms2_105":"-1.870454","aos44_ga_ms2_106":"0","aos47_ga_ms2_107":"-0.035831","aos49_ga_ms2_108":"-0.135206","aos51_ga_ms2_109":"0.29443","aos45_ga_ms2_110":"-0.280089","aos66_ga_ms2_112":"-1.870454","aos70_ga_ms2_113":"-0.035831","aos69_ga_ms3_114":"0","aos75_ga_ms4_115":"0","aos79_ga_ms2_116":"0.29443","aos83_ga_ms2_117":"-0.280089","aos87_ga_ms3_118":"0","aos91_ga_ms2_119":"0.29443","aos101_ga_ms2_121":"-0.135206","aos102_ga_ms3_122":"0","aos105_co_ms2_123":"-0.035831","aos113_ga_ms1_124":"0","aos114_ga_ms2_125":"-0.280089","aos118_ga_ms2_126":"-0.280089","aos120_ga_ms2_127":"0.29443","aos133_ga_ms2_128":"-0.135206","aos135_ga_ms2_129":"0.29443","aos140_gt_ms3_130":"0","aos166_ga_ms2_131":"-0.135206","aos167_ga_ms4_132":"0","aos169_ga_ms2_133":"0.29443","aos197_ga_ms1_134":"-0.280089","aos196_ga_ms3_135":"0","aos193_ga_ms2_136":"-1.870454","aos198_ga_ms2_137":"0","aos88_ga_ms2_138":"-0.135206","aos94_ga_ms2_139":"-0.035831","aos85_ga_ms2_140":"-0.035831","aos99_ga_ms2_141":"0","pooled_mutant_142":"0","pooled_pd1074_143":"0","solera_144":"0"},{"Metabolite":"Leucine","solera_3":"0","aos122_ga_ms2_4":"0.049919","aos127_ga_ms2_5":"-0.477646","aos129_ga_ms2_6":"0","aos142_ga_ms2_7":"-1.365599","aos145_ga_ms2_8":"-1.365599","aos149_ga_ms2_9":"0","aos25_ga_ms2_10":"-0.477646","aos27_ga_ms3_11":"0","aos32_ga_ms2_12":"0.049919","aos43_ga_ms4_13":"0","aos46_ga_ms2_14":"0.297196","aos48_ga_ms2_15":"0.207684","aos50_ga_ms2_16":"0.297196","aos58_ga_ms2_18":"0.207684","aos65_ga_ms2_19":"0.297196","aos67_ga_ms2_20":"0.207684","aos76_ga_ms2_21":"-0.477646","aos78_ga_ms4_22":"0","aos127_ga_ms3_24":"-0.477646","aos106_co_ms2_25":"0.207684","aos99_ga_ms2_26":"0","aos108_ga_ms2_27":"0.049919","aos113_ga_ms1_28":"0","aos115_gt_ms1_29":"-1.365599","aos165_ga_ms2_30":"0.297196","aos167_ga_ms3_31":"0","aos170_ga_ms2_32":"-1.365599","aos173_ga_ms2_33":"0.049919","aos174_ga_ms2_34":"0.297196","aos175_ga_ms2_35":"-0.477646","aos188_ga_ms3_36":"0","aos192_ga_ms2_37":"0.297196","aos199_ga_ms2_38":"-0.477646","aos200_ga_ms2_39":"0","aos53_ga_ms2_40":"0","aos56_ga_ms2_41":"0.207684","pooled_natural_isolate_42":"0","pooled_pd1074_43":"0","solera_44":"0","solera_49":"0","aos184_ga_ms2_50":"-0.494658","aos185_ga_ms2_51":"0","aos27_ga_ms4_52":"0","aos28_ga_ms2_53":"-0.842401","aos35_ga_ms2_54":"-0.439124","aos36_ga_ms2_55":"-0.509318","aos37_ga_ms2_56":"-0.509318","aos38_ga_ms2_57":"0","aos40_ga_ms2_58":"-0.439124","aos42_ga_ms2_59":"-0.494658","aos43_ga_bku_60":"0","aos71_ga_ms2_62":"-0.439124","aos74_ga_ms2_63":"-0.509318","aos69_ga_ms1_64":"0","aos86_ga_ms2_65":"-0.842401","aos90_ga_ms3_66":"0","aos98_ga_ms2_67":"-0.494658","aos99_ga_ms2_68":"0","aos73_ga_ms2_70":"-0.494658","aos81_ga_ms2_71":"-0.439124","aos87_co_ms3_72":"0","aos100_ga_ms2_73":"-0.842401","aos96_ga_ms2_74":"-0.439124","aos82_ga_ms2_75":"-0.509318","aos84_ga_ms2_76":"-0.494658","aos92_ga_ms2_77":"0","aos93_ga_ms2_78":"-0.494658","aos95_ga_ms2_79":"-0.509318","aos107_ga_bku_80":"0","aos109_ga_ms2_81":"-0.842401","aos111_ga_ms2_82":"-0.439124","aos116_ga_ms2_83":"-0.509318","aos113_ga_ms1_84":"0","aos125_ga_ms2_85":"-0.494658","aos134_ga_ms2_86":"-0.842401","aos140_ga_ms3_87":"0","aos171_ga_ms2_88":"-0.509318","aos180_ga_ms2_89":"0","pooled_mutant_90":"0","pooled_pd1074_91":"0","solera_92":"0","solera_97":"0","aos85_ga_ms3_98":"-0.454232","aos181_ga_ms2_99":"0","aos193_ga_ms3_100":"-0.922843","aos196_ga_ms2_101":"0","aos26_ga_ms2_102":"-0.263703","aos39_ga_ms2_103":"-1.288177","aos41_ga_ms2_104":"0","aos33_ga_ms2_105":"-0.922843","aos44_ga_ms2_106":"0","aos47_ga_ms2_107":"-0.454232","aos49_ga_ms2_108":"-1.288177","aos51_ga_ms2_109":"-1.632951","aos45_ga_ms2_110":"-0.263703","aos66_ga_ms2_112":"-0.922843","aos70_ga_ms2_113":"-0.454232","aos69_ga_ms3_114":"0","aos75_ga_ms4_115":"0","aos79_ga_ms2_116":"-1.632951","aos83_ga_ms2_117":"-0.263703","aos87_ga_ms3_118":"0","aos91_ga_ms2_119":"-1.632951","aos101_ga_ms2_121":"-1.288177","aos102_ga_ms3_122":"0","aos105_co_ms2_123":"-0.454232","aos113_ga_ms1_124":"0","aos114_ga_ms2_125":"-0.263703","aos118_ga_ms2_126":"-0.263703","aos120_ga_ms2_127":"-1.632951","aos133_ga_ms2_128":"-1.288177","aos135_ga_ms2_129":"-1.632951","aos140_gt_ms3_130":"0","aos166_ga_ms2_131":"-1.288177","aos167_ga_ms4_132":"0","aos169_ga_ms2_133":"-1.632951","aos197_ga_ms1_134":"-0.263703","aos196_ga_ms3_135":"0","aos193_ga_ms2_136":"-0.922843","aos198_ga_ms2_137":"0","aos88_ga_ms2_138":"-1.288177","aos94_ga_ms2_139":"-0.454232","aos85_ga_ms2_140":"-0.454232","aos99_ga_ms2_141":"0","pooled_mutant_142":"0","pooled_pd1074_143":"0","solera_144":"0"},{"Metabolite":"Lysine","solera_3":"0","aos122_ga_ms2_4":"-0.665585","aos127_ga_ms2_5":"-0.768113","aos129_ga_ms2_6":"0","aos142_ga_ms2_7":"-1.222949","aos145_ga_ms2_8":"-1.222949","aos149_ga_ms2_9":"0","aos25_ga_ms2_10":"-0.768113","aos27_ga_ms3_11":"0","aos32_ga_ms2_12":"-0.665585","aos43_ga_ms4_13":"0","aos46_ga_ms2_14":"-1.37589","aos48_ga_ms2_15":"-0.717376","aos50_ga_ms2_16":"-1.37589","aos58_ga_ms2_18":"-0.717376","aos65_ga_ms2_19":"-1.37589","aos67_ga_ms2_20":"-0.717376","aos76_ga_ms2_21":"-0.768113","aos78_ga_ms4_22":"0","aos127_ga_ms3_24":"-0.768113","aos106_co_ms2_25":"-0.717376","aos99_ga_ms2_26":"0","aos108_ga_ms2_27":"-0.665585","aos113_ga_ms1_28":"0","aos115_gt_ms1_29":"-1.222949","aos165_ga_ms2_30":"-1.37589","aos167_ga_ms3_31":"0","aos170_ga_ms2_32":"-1.222949","aos173_ga_ms2_33":"-0.665585","aos174_ga_ms2_34":"-1.37589","aos175_ga_ms2_35":"-0.768113","aos188_ga_ms3_36":"0","aos192_ga_ms2_37":"-1.37589","aos199_ga_ms2_38":"-0.768113","aos200_ga_ms2_39":"0","aos53_ga_ms2_40":"0","aos56_ga_ms2_41":"-0.717376","pooled_natural_isolate_42":"0","pooled_pd1074_43":"0","solera_44":"0","solera_49":"0","aos184_ga_ms2_50":"-2.53902","aos185_ga_ms2_51":"0","aos27_ga_ms4_52":"0","aos28_ga_ms2_53":"-0.440303","aos35_ga_ms2_54":"-1.001108","aos36_ga_ms2_55":"-0.636728","aos37_ga_ms2_56":"-0.636728","aos38_ga_ms2_57":"0","aos40_ga_ms2_58":"-1.001108","aos42_ga_ms2_59":"-2.53902","aos43_ga_bku_60":"0","aos71_ga_ms2_62":"-1.001108","aos74_ga_ms2_63":"-0.636728","aos69_ga_ms1_64":"0","aos86_ga_ms2_65":"-0.440303","aos90_ga_ms3_66":"0","aos98_ga_ms2_67":"-2.53902","aos99_ga_ms2_68":"0","aos73_ga_ms2_70":"-2.53902","aos81_ga_ms2_71":"-1.001108","aos87_co_ms3_72":"0","aos100_ga_ms2_73":"-0.440303","aos96_ga_ms2_74":"-1.001108","aos82_ga_ms2_75":"-0.636728","aos84_ga_ms2_76":"-2.53902","aos92_ga_ms2_77":"0","aos93_ga_ms2_78":"-2.53902","aos95_ga_ms2_79":"-0.636728","aos107_ga_bku_80":"0","aos109_ga_ms2_81":"-0.440303","aos111_ga_ms2_82":"-1.001108","aos116_ga_ms2_83":"-0.636728","aos113_ga_ms1_84":"0","aos125_ga_ms2_85":"-2.53902","aos134_ga_ms2_86":"-0.440303","aos140_ga_ms3_87":"0","aos171_ga_ms2_88":"-0.636728","aos180_ga_ms2_89":"0","pooled_mutant_90":"0","pooled_pd1074_91":"0","solera_92":"0","solera_97":"0","aos85_ga_ms3_98":"0.140974","aos181_ga_ms2_99":"0","aos193_ga_ms3_100":"-1.886965","aos196_ga_ms2_101":"0","aos26_ga_ms2_102":"-0.500682","aos39_ga_ms2_103":"-0.045624","aos41_ga_ms2_104":"0","aos33_ga_ms2_105":"-1.886965","aos44_ga_ms2_106":"0","aos47_ga_ms2_107":"0.140974","aos49_ga_ms2_108":"-0.045624","aos51_ga_ms2_109":"0.018077","aos45_ga_ms2_110":"-0.500682","aos66_ga_ms2_112":"-1.886965","aos70_ga_ms2_113":"0.140974","aos69_ga_ms3_114":"0","aos75_ga_ms4_115":"0","aos79_ga_ms2_116":"0.018077","aos83_ga_ms2_117":"-0.500682","aos87_ga_ms3_118":"0","aos91_ga_ms2_119":"0.018077","aos101_ga_ms2_121":"-0.045624","aos102_ga_ms3_122":"0","aos105_co_ms2_123":"0.140974","aos113_ga_ms1_124":"0","aos114_ga_ms2_125":"-0.500682","aos118_ga_ms2_126":"-0.500682","aos120_ga_ms2_127":"0.018077","aos133_ga_ms2_128":"-0.045624","aos135_ga_ms2_129":"0.018077","aos140_gt_ms3_130":"0","aos166_ga_ms2_131":"-0.045624","aos167_ga_ms4_132":"0","aos169_ga_ms2_133":"0.018077","aos197_ga_ms1_134":"-0.500682","aos196_ga_ms3_135":"0","aos193_ga_ms2_136":"-1.886965","aos198_ga_ms2_137":"0","aos88_ga_ms2_138":"-0.045624","aos94_ga_ms2_139":"0.140974","aos85_ga_ms2_140":"0.140974","aos99_ga_ms2_141":"0","pooled_mutant_142":"0","pooled_pd1074_143":"0","solera_144":"0"},{"Metabolite":"Phenylalanine","solera_3":"0","aos122_ga_ms2_4":"-0.168121","aos127_ga_ms2_5":"0.016181","aos129_ga_ms2_6":"0","aos142_ga_ms2_7":"-0.502732","aos145_ga_ms2_8":"-0.502732","aos149_ga_ms2_9":"0","aos25_ga_ms2_10":"0.016181","aos27_ga_ms3_11":"0","aos32_ga_ms2_12":"-0.168121","aos43_ga_ms4_13":"0","aos46_ga_ms2_14":"-0.569458","aos48_ga_ms2_15":"-0.162279","aos50_ga_ms2_16":"-0.569458","aos58_ga_ms2_18":"-0.162279","aos65_ga_ms2_19":"-0.569458","aos67_ga_ms2_20":"-0.162279","aos76_ga_ms2_21":"0.016181","aos78_ga_ms4_22":"0","aos127_ga_ms3_24":"0.016181","aos106_co_ms2_25":"-0.162279","aos99_ga_ms2_26":"0","aos108_ga_ms2_27":"-0.168121","aos113_ga_ms1_28":"0","aos115_gt_ms1_29":"-0.502732","aos165_ga_ms2_30":"-0.569458","aos167_ga_ms3_31":"0","aos170_ga_ms2_32":"-0.502732","aos173_ga_ms2_33":"-0.168121","aos174_ga_ms2_34":"-0.569458","aos175_ga_ms2_35":"0.016181","aos188_ga_ms3_36":"0","aos192_ga_ms2_37":"-0.569458","aos199_ga_ms2_38":"0.016181","aos200_ga_ms2_39":"0","aos53_ga_ms2_40":"0","aos56_ga_ms2_41":"-0.162279","pooled_natural_isolate_42":"0","pooled_pd1074_43":"0","solera_44":"0","solera_49":"0","aos184_ga_ms2_50":"-1.294959","aos185_ga_ms2_51":"0","aos27_ga_ms4_52":"0","aos28_ga_ms2_53":"0.028675","aos35_ga_ms2_54":"0.125612","aos36_ga_ms2_55":"-0.693134","aos37_ga_ms2_56":"-0.693134","aos38_ga_ms2_57":"0","aos40_ga_ms2_58":"0.125612","aos42_ga_ms2_59":"-1.294959","aos43_ga_bku_60":"0","aos71_ga_ms2_62":"0.125612","aos74_ga_ms2_63":"-0.693134","aos69_ga_ms1_64":"0","aos86_ga_ms2_65":"0.028675","aos90_ga_ms3_66":"0","aos98_ga_ms2_67":"-1.294959","aos99_ga_ms2_68":"0","aos73_ga_ms2_70":"-1.294959","aos81_ga_ms2_71":"0.125612","aos87_co_ms3_72":"0","aos100_ga_ms2_73":"0.028675","aos96_ga_ms2_74":"0.125612","aos82_ga_ms2_75":"-0.693134","aos84_ga_ms2_76":"-1.294959","aos92_ga_ms2_77":"0","aos93_ga_ms2_78":"-1.294959","aos95_ga_ms2_79":"-0.693134","aos107_ga_bku_80":"0","aos109_ga_ms2_81":"0.028675","aos111_ga_ms2_82":"0.125612","aos116_ga_ms2_83":"-0.693134","aos113_ga_ms1_84":"0","aos125_ga_ms2_85":"-1.294959","aos134_ga_ms2_86":"0.028675","aos140_ga_ms3_87":"0","aos171_ga_ms2_88":"-0.693134","aos180_ga_ms2_89":"0","pooled_mutant_90":"0","pooled_pd1074_91":"0","solera_92":"0","solera_97":"0","aos85_ga_ms3_98":"0.396995","aos181_ga_ms2_99":"0","aos193_ga_ms3_100":"0.739369","aos196_ga_ms2_101":"0","aos26_ga_ms2_102":"-0.434887","aos39_ga_ms2_103":"-0.00914","aos41_ga_ms2_104":"0","aos33_ga_ms2_105":"0.739369","aos44_ga_ms2_106":"0","aos47_ga_ms2_107":"0.396995","aos49_ga_ms2_108":"-0.00914","aos51_ga_ms2_109":"-0.270684","aos45_ga_ms2_110":"-0.434887","aos66_ga_ms2_112":"0.739369","aos70_ga_ms2_113":"0.396995","aos69_ga_ms3_114":"0","aos75_ga_ms4_115":"0","aos79_ga_ms2_116":"-0.270684","aos83_ga_ms2_117":"-0.434887","aos87_ga_ms3_118":"0","aos91_ga_ms2_119":"-0.270684","aos101_ga_ms2_121":"-0.00914","aos102_ga_ms3_122":"0","aos105_co_ms2_123":"0.396995","aos113_ga_ms1_124":"0","aos114_ga_ms2_125":"-0.434887","aos118_ga_ms2_126":"-0.434887","aos120_ga_ms2_127":"-0.270684","aos133_ga_ms2_128":"-0.00914","aos135_ga_ms2_129":"-0.270684","aos140_gt_ms3_130":"0","aos166_ga_ms2_131":"-0.00914","aos167_ga_ms4_132":"0","aos169_ga_ms2_133":"-0.270684","aos197_ga_ms1_134":"-0.434887","aos196_ga_ms3_135":"0","aos193_ga_ms2_136":"0.739369","aos198_ga_ms2_137":"0","aos88_ga_ms2_138":"-0.00914","aos94_ga_ms2_139":"0.396995","aos85_ga_ms2_140":"0.396995","aos99_ga_ms2_141":"0","pooled_mutant_142":"0","pooled_pd1074_143":"0","solera_144":"0"},{"Metabolite":"Proline","solera_3":"0","aos122_ga_ms2_4":"0.679422","aos127_ga_ms2_5":"-0.322136","aos129_ga_ms2_6":"0","aos142_ga_ms2_7":"0.755932","aos145_ga_ms2_8":"0.755932","aos149_ga_ms2_9":"0","aos25_ga_ms2_10":"-0.322136","aos27_ga_ms3_11":"0","aos32_ga_ms2_12":"0.679422","aos43_ga_ms4_13":"0","aos46_ga_ms2_14":"-0.833196","aos48_ga_ms2_15":"0.691452","aos50_ga_ms2_16":"-0.833196","aos58_ga_ms2_18":"0.691452","aos65_ga_ms2_19":"-0.833196","aos67_ga_ms2_20":"0.691452","aos76_ga_ms2_21":"-0.322136","aos78_ga_ms4_22":"0","aos127_ga_ms3_24":"-0.322136","aos106_co_ms2_25":"0.691452","aos99_ga_ms2_26":"0","aos108_ga_ms2_27":"0.679422","aos113_ga_ms1_28":"0","aos115_gt_ms1_29":"0.755932","aos165_ga_ms2_30":"-0.833196","aos167_ga_ms3_31":"0","aos170_ga_ms2_32":"0.755932","aos173_ga_ms2_33":"0.679422","aos174_ga_ms2_34":"-0.833196","aos175_ga_ms2_35":"-0.322136","aos188_ga_ms3_36":"0","aos192_ga_ms2_37":"-0.833196","aos199_ga_ms2_38":"-0.322136","aos200_ga_ms2_39":"0","aos53_ga_ms2_40":"0","aos56_ga_ms2_41":"0.691452","pooled_natural_isolate_42":"0","pooled_pd1074_43":"0","solera_44":"0","solera_49":"0","aos184_ga_ms2_50":"-0.23378","aos185_ga_ms2_51":"0","aos27_ga_ms4_52":"0","aos28_ga_ms2_53":"-0.588561","aos35_ga_ms2_54":"-0.110463","aos36_ga_ms2_55":"0.152754","aos37_ga_ms2_56":"0.152754","aos38_ga_ms2_57":"0","aos40_ga_ms2_58":"-0.110463","aos42_ga_ms2_59":"-0.23378","aos43_ga_bku_60":"0","aos71_ga_ms2_62":"-0.110463","aos74_ga_ms2_63":"0.152754","aos69_ga_ms1_64":"0","aos86_ga_ms2_65":"-0.588561","aos90_ga_ms3_66":"0","aos98_ga_ms2_67":"-0.23378","aos99_ga_ms2_68":"0","aos73_ga_ms2_70":"-0.23378","aos81_ga_ms2_71":"-0.110463","aos87_co_ms3_72":"0","aos100_ga_ms2_73":"-0.588561","aos96_ga_ms2_74":"-0.110463","aos82_ga_ms2_75":"0.152754","aos84_ga_ms2_76":"-0.23378","aos92_ga_ms2_77":"0","aos93_ga_ms2_78":"-0.23378","aos95_ga_ms2_79":"0.152754","aos107_ga_bku_80":"0","aos109_ga_ms2_81":"-0.588561","aos111_ga_ms2_82":"-0.110463","aos116_ga_ms2_83":"0.152754","aos113_ga_ms1_84":"0","aos125_ga_ms2_85":"-0.23378","aos134_ga_ms2_86":"-0.588561","aos140_ga_ms3_87":"0","aos171_ga_ms2_88":"0.152754","aos180_ga_ms2_89":"0","pooled_mutant_90":"0","pooled_pd1074_91":"0","solera_92":"0","solera_97":"0","aos85_ga_ms3_98":"-1.570966","aos181_ga_ms2_99":"0","aos193_ga_ms3_100":"0.25146","aos196_ga_ms2_101":"0","aos26_ga_ms2_102":"0.287602","aos39_ga_ms2_103":"0.070554","aos41_ga_ms2_104":"0","aos33_ga_ms2_105":"0.25146","aos44_ga_ms2_106":"0","aos47_ga_ms2_107":"-1.570966","aos49_ga_ms2_108":"0.070554","aos51_ga_ms2_109":"-0.487962","aos45_ga_ms2_110":"0.287602","aos66_ga_ms2_112":"0.25146","aos70_ga_ms2_113":"-1.570966","aos69_ga_ms3_114":"0","aos75_ga_ms4_115":"0","aos79_ga_ms2_116":"-0.487962","aos83_ga_ms2_117":"0.287602","aos87_ga_ms3_118":"0","aos91_ga_ms2_119":"-0.487962","aos101_ga_ms2_121":"0.070554","aos102_ga_ms3_122":"0","aos105_co_ms2_123":"-1.570966","aos113_ga_ms1_124":"0","aos114_ga_ms2_125":"0.287602","aos118_ga_ms2_126":"0.287602","aos120_ga_ms2_127":"-0.487962","aos133_ga_ms2_128":"0.070554","aos135_ga_ms2_129":"-0.487962","aos140_gt_ms3_130":"0","aos166_ga_ms2_131":"0.070554","aos167_ga_ms4_132":"0","aos169_ga_ms2_133":"-0.487962","aos197_ga_ms1_134":"0.287602","aos196_ga_ms3_135":"0","aos193_ga_ms2_136":"0.25146","aos198_ga_ms2_137":"0","aos88_ga_ms2_138":"0.070554","aos94_ga_ms2_139":"-1.570966","aos85_ga_ms2_140":"-1.570966","aos99_ga_ms2_141":"0","pooled_mutant_142":"0","pooled_pd1074_143":"0","solera_144":"0"},{"Metabolite":"Trehalose","solera_3":"0","aos122_ga_ms2_4":"0.011654","aos127_ga_ms2_5":"0.517929","aos129_ga_ms2_6":"0","aos142_ga_ms2_7":"0.410599","aos145_ga_ms2_8":"0.410599","aos149_ga_ms2_9":"0","aos25_ga_ms2_10":"0.517929","aos27_ga_ms3_11":"0","aos32_ga_ms2_12":"0.011654","aos43_ga_ms4_13":"0","aos46_ga_ms2_14":"0.212905","aos48_ga_ms2_15":"-0.630753","aos50_ga_ms2_16":"0.212905","aos58_ga_ms2_18":"-0.630753","aos65_ga_ms2_19":"0.212905","aos67_ga_ms2_20":"-0.630753","aos76_ga_ms2_21":"0.517929","aos78_ga_ms4_22":"0","aos127_ga_ms3_24":"0.517929","aos106_co_ms2_25":"-0.630753","aos99_ga_ms2_26":"0","aos108_ga_ms2_27":"0.011654","aos113_ga_ms1_28":"0","aos115_gt_ms1_29":"0.410599","aos165_ga_ms2_30":"0.212905","aos167_ga_ms3_31":"0","aos170_ga_ms2_32":"0.410599","aos173_ga_ms2_33":"0.011654","aos174_ga_ms2_34":"0.212905","aos175_ga_ms2_35":"0.517929","aos188_ga_ms3_36":"0","aos192_ga_ms2_37":"0.212905","aos199_ga_ms2_38":"0.517929","aos200_ga_ms2_39":"0","aos53_ga_ms2_40":"0","aos56_ga_ms2_41":"-0.630753","pooled_natural_isolate_42":"0","pooled_pd1074_43":"0","solera_44":"0","solera_49":"0","aos184_ga_ms2_50":"0.257873","aos185_ga_ms2_51":"0","aos27_ga_ms4_52":"0","aos28_ga_ms2_53":"-1.558872","aos35_ga_ms2_54":"-1.297018","aos36_ga_ms2_55":"0.114771","aos37_ga_ms2_56":"0.114771","aos38_ga_ms2_57":"0","aos40_ga_ms2_58":"-1.297018","aos42_ga_ms2_59":"0.257873","aos43_ga_bku_60":"0","aos71_ga_ms2_62":"-1.297018","aos74_ga_ms2_63":"0.114771","aos69_ga_ms1_64":"0","aos86_ga_ms2_65":"-1.558872","aos90_ga_ms3_66":"0","aos98_ga_ms2_67":"0.257873","aos99_ga_ms2_68":"0","aos73_ga_ms2_70":"0.257873","aos81_ga_ms2_71":"-1.297018","aos87_co_ms3_72":"0","aos100_ga_ms2_73":"-1.558872","aos96_ga_ms2_74":"-1.297018","aos82_ga_ms2_75":"0.114771","aos84_ga_ms2_76":"0.257873","aos92_ga_ms2_77":"0","aos93_ga_ms2_78":"0.257873","aos95_ga_ms2_79":"0.114771","aos107_ga_bku_80":"0","aos109_ga_ms2_81":"-1.558872","aos111_ga_ms2_82":"-1.297018","aos116_ga_ms2_83":"0.114771","aos113_ga_ms1_84":"0","aos125_ga_ms2_85":"0.257873","aos134_ga_ms2_86":"-1.558872","aos140_ga_ms3_87":"0","aos171_ga_ms2_88":"0.114771","aos180_ga_ms2_89":"0","pooled_mutant_90":"0","pooled_pd1074_91":"0","solera_92":"0","solera_97":"0","aos85_ga_ms3_98":"-0.869069","aos181_ga_ms2_99":"0","aos193_ga_ms3_100":"0.255138","aos196_ga_ms2_101":"0","aos26_ga_ms2_102":"-0.095568","aos39_ga_ms2_103":"0.165738","aos41_ga_ms2_104":"0","aos33_ga_ms2_105":"0.255138","aos44_ga_ms2_106":"0","aos47_ga_ms2_107":"-0.869069","aos49_ga_ms2_108":"0.165738","aos51_ga_ms2_109":"0.078461","aos45_ga_ms2_110":"-0.095568","aos66_ga_ms2_112":"0.255138","aos70_ga_ms2_113":"-0.869069","aos69_ga_ms3_114":"0","aos75_ga_ms4_115":"0","aos79_ga_ms2_116":"0.078461","aos83_ga_ms2_117":"-0.095568","aos87_ga_ms3_118":"0","aos91_ga_ms2_119":"0.078461","aos101_ga_ms2_121":"0.165738","aos102_ga_ms3_122":"0","aos105_co_ms2_123":"-0.869069","aos113_ga_ms1_124":"0","aos114_ga_ms2_125":"-0.095568","aos118_ga_ms2_126":"-0.095568","aos120_ga_ms2_127":"0.078461","aos133_ga_ms2_128":"0.165738","aos135_ga_ms2_129":"0.078461","aos140_gt_ms3_130":"0","aos166_ga_ms2_131":"0.165738","aos167_ga_ms4_132":"0","aos169_ga_ms2_133":"0.078461","aos197_ga_ms1_134":"-0.095568","aos196_ga_ms3_135":"0","aos193_ga_ms2_136":"0.255138","aos198_ga_ms2_137":"0","aos88_ga_ms2_138":"0.165738","aos94_ga_ms2_139":"-0.869069","aos85_ga_ms2_140":"-0.869069","aos99_ga_ms2_141":"0","pooled_mutant_142":"0","pooled_pd1074_143":"0","solera_144":"0"}],
+
+"Metabolites":[{"Metabolite":"Alanine","ppm":"ppm_1_4761","PubChem ID":"5950","KEGG ID":"C00041"},{"Metabolite":"Alpha-ketoglutaricacid","ppm":"ppm_2_5027","PubChem ID":"51","KEGG ID":"C01127"},{"Metabolite":"Aminoadipic Acid","ppm":"ppm_2_237","PubChem ID":"469","KEGG ID":"C00956"},{"Metabolite":"Arginine","ppm":"ppm_3_2547","PubChem ID":"6322","KEGG ID":"C02385"},{"Metabolite":"Beta-Alanine","ppm":"ppm_3_1839","PubChem ID":"239","KEGG ID":"C00099"},{"Metabolite":"Betaine","ppm":"ppm_3_2672","PubChem ID":"247","KEGG ID":"C00719"},{"Metabolite":"Citrate","ppm":"ppm_2_5584","PubChem ID":"31348","KEGG ID":"C00158"},{"Metabolite":"Glutamic Acid","ppm":"ppm_2_0778","PubChem ID":"33032","KEGG ID":"C00025"},{"Metabolite":"Glycerol","ppm":"ppm_3_5782","PubChem ID":"753","KEGG ID":"C00116"},{"Metabolite":"Glycerophosphocholine","ppm":"ppm_3_9436","PubChem ID":"657272","KEGG ID":"C00670"},{"Metabolite":"Lactic Acid","ppm":"ppm_1_3238","PubChem ID":"612","KEGG ID":"C01432"},{"Metabolite":"Leucine","ppm":"ppm_1_6686","PubChem ID":"6106","KEGG ID":"C16439"},{"Metabolite":"Lysine","ppm":"ppm_3_0393","PubChem ID":"5962","KEGG ID":"C00047"},{"Metabolite":"Phenylalanine","ppm":"ppm_7_3231","PubChem ID":"6140","KEGG ID":"C02057"},{"Metabolite":"Proline","ppm":"ppm_2_0306","PubChem ID":"145742","KEGG ID":"C00148"},{"Metabolite":"Trehalose","ppm":"ppm_5_2069","PubChem ID":"7427","KEGG ID":"C01083"}]
+}
+
+}
+

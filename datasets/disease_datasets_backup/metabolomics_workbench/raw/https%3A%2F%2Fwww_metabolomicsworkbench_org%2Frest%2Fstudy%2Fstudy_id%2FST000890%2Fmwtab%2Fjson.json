@@ -1,0 +1,677 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000890","ANALYSIS_ID":"AN001452","VERSION":"1","CREATED_ON":"November 8, 2017, 9:35 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Endogenous Retinoid X Receptor Ligands in Mouse Hemotopoietic Cells","PROJECT_TYPE":"MS Identification and Quantification of Ligands","PROJECT_SUMMARY":"The retinoid X receptor α (RXRA) has been implicated in diverse hematological processes. However, it is unknown whether natural ligands of RXRA are present or regulated in hematopoietic cells. We quantified lipids in the serum of mice treated with a vitamin A deficient diet, a fatty acid deficient diet, and following phenylhydrazine treatment. In parallel, these serum samples were applied to RXRA reporter cells to identify conditions which contained increased concentrations of natural RXRA ligands. Mass spectrometry quantification of serum lipids was correlated with data from the RXRA reporter cells to identify serum lipids that increased in conditions associated with augmented RXRA ligand concentrations in the RXRA reporter assay.","INSTITUTE":"Washington University Scholl of Medicine","DEPARTMENT":"Diabetic Cardiovascular Disease Center, School of Medicine","LABORATORY":"Metabolomics Core","LAST_NAME":"Fujiwara","FIRST_NAME":"Hideji","ADDRESS":"660 South Euclide Avenue, St. Lois, MO 63110","EMAIL":"hfujiwar@wustl.edu","PHONE":"314-747-0494","FUNDING_SOURCE":"NIH R01 HL128447, NIH P30 DK020579","PUBLICATIONS":"Science Signaling 2018, being accepted for publication","CONTRIBUTORS":"Haixia Niu, Hideji Fujiwara, Orsola di Martino, Gayla Hadwiger, Thomas E. Frederick, María P. Menéndez-Gutiérrez, Mercedes Ricote, Gregory R. Bowman, John S. Welch"},
+
+"STUDY":{"STUDY_TITLE":"Identification of RXR Ligands","STUDY_TYPE":"Idenfication of Ligands by HPLC-MS","STUDY_SUMMARY":"Free fatty acids in mouse plasma were identified and quantified by LC-MS. Through differential feeding and PHZ (phnylhydrazine) dosing, coupled with mass spectrometry, we identified the long chain fatty acid C24:5 as a natural RXRA ligand, which was dynamically increased in concentration in response to hematopoietic stress. Collectively, these data demonstrate that natural RXRA ligands are present and are dynamically regulated in vivo in mouse hematopoietic cells.","INSTITUTE":"Washington University School of Medicine","DEPARTMENT":"Diabetic Cardiovascular Disease Center","LABORATORY":"Metabolomics Core","LAST_NAME":"Fujiwara","FIRST_NAME":"Hideji","ADDRESS":"660 South Euclid Ave, St. Louis MO 63110","EMAIL":"hfujiwar@wustl.edu","PHONE":"314-747-0494"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Animals","SUBJECT_SPECIES":"Mus musculus","TAXONOMY_ID":"10090","GENOTYPE_STRAIN":"C57/B6","AGE_OR_AGE_RANGE":"8-16 weeks"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"mouse serum",
+"Sample ID":"4629 PB1-PHZ",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"4630 PB1-PHZ",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"4632 PB1",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"4633 PB1",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"4629 BM1-PHZ",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"4630 BM1-PHZ",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"4632 BM1",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"4633 BM1",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"4629 PB2-PHZ",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"4630 PB2-PHZ",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"4632 PB2",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"4633 PB2",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"4629 BM2-PHZ",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"4630 BM2-PHZ",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"4632 BM2",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"4633 BM2",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD1-11",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD1-21",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD1-31",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD1-41",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD-PHZ1-11",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD-PHZ1-21",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD-PHZ1-31",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD-PHZ1-41",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD1-12",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD1-22",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD1-32",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD1-42",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD-PHZ1-12",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD-PHZ1-22",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD-PHZ1-32",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD-PHZ1-42",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VADC-1",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VADC-2",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VADC-3",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VADC-4",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VADC-PHZ-1",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VADC-PHZ-2",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VADC-PHZ-3",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VADC-PHZ-4",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VADC-PHZ-5",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NF-1",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NF-2",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NF-3",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NF-11",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NF-21",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NF-31",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NF-PHZ-21",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NF-PHZ-31",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NF-PHZ-41",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NFC-PHZ-11",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"4","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NFC-PHZ-21",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"4","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NF-12",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NF-22",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NF-32",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NF-PHZ-22",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NF-PHZ-32",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NF-PHZ-42",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NFC-PHZ-12",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"4","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NFC-PHZ-22",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"4","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NF-13",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NF-23",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NF-33",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NF-PHZ-23",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NF-PHZ-33",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NF-PHZ-43",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NFC-PHZ-13",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"4","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"NFC-PHZ-23",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"4","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VDAC21",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VDAC31",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VDAC41",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VDAC51",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD2-11",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD2-21",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD2-31",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD2-41",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD2-51",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD-PHZ2-11",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD-PHZ2-21",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD-PHZ2-31",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD-PHZ2-41",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD-PHZ2-51",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"FC-11",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"FC-21",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"FC-31",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"FC-41",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"F-11",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"F-21",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"F-31",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"F-41",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"F-51",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VDAC22",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VDAC32",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VDAC42",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VDAC52",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD2-12",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD2-22",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD2-32",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD2-42",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD2-52",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD-PHZ2-12",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD-PHZ2-22",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD-PHZ2-32",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD-PHZ2-42",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD-PHZ2-52",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"1"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"FC-12",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"FC-22",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"FC-32",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"FC-42",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"F-12",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"F-22",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"F-32",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"F-42",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"F-52",
+"Factors":{"Diet of subject mice":"Non-fat-diet","Feeding period (wk)":"4","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD3-11",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD3-21",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD3-31",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD3-41",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD3-51",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD3-12",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD3-22",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD3-32",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD3-42",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VAD3-52",
+"Factors":{"Diet of subject mice":"vitamin A deficient diet","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VADC-13",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VADC-23",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VADC-33",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VADC-43",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+},
+{
+"Subject ID":"mouse serum",
+"Sample ID":"VADC-53",
+"Factors":{"Diet of subject mice":"control chow","Feeding period (wk)":"12","PHZ dose (mg)":"mock"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Mouse plasma was collected by obtaining peripheral blood via peri-orbital bleeding. Approximately 100 ul blood is placed in a microvette vial with pre-loaded KEDTA and then centrifuged at 14,000 rpm for 10 minutes at 4 degrees. Plasma is removed and stored at -80 C until analysis."},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Phenylhydrazine was administered at 1mg once on day 1 and plasma was collected on day 4. Vitamin A deficient diet: Teklad, TD.86143. Control diet: Teklad, TD.91280. Fatty acid deficient diet: Teklad, TD.03314. Control diet: Teklad, TD.130321."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"For free fatty acids analysis, 100 μL of plasma extraction sample or 400 μL pull-down samples was used for DMAPA (dimethylaminopropylamine) derivatization for improving MS sensitivity of free fatty acids. Prior to the derivatization, 50 ng of AA-d8 (deuterated arachidonic acid –d8) as the internal standard was added to each sample. The solvents in the sample were dried under a stream of nitrogen. To derivatize the sample, 50 μL of 50 mM EDC (N-ethyl-N-(3-dimethylaminopropyl)-carbodiimide hydrochloride) and 50 mM DMAPA and 50 mM DMAP (4-dimethylaminopyridine) were added to the dried fatty acid samples and heated at 50 ◦C for 30 minutes. The samples were dried under nitrogen and then dissolved in 1 mL of ethanol : water for MS."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"For DMAPA derivatized Fatty acid analysis. Shimadzu 20AD two pump system was used. Solvent A: 0.1% formic acid in water. Solvent B: 0.1% in Acetonitrile. The initial LC condition was 30% B. The solvent gradient was programmed from 30% B to 99% B in 4 min and was hold for 1 min at the flow rate of 1 mL/min. Then, it was immediately brought back to 30 % B and was hold for 2 min. An Agilent Eclipse XDB-C18 column (3.0 x100 mm x 3.5 µm) was used for this analysis.","CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Shimadzu 20AD","COLUMN_NAME":"Agilent Eclipse XDB-C18 (100 x 3.0mm,3.5um)","FLOW_GRADIENT":"30% B to 99% B in 4 min","FLOW_RATE":"1 mL/min","COLUMN_TEMPERATURE":"60 C","SOLVENT_A":"0.1% formic acid in water","SOLVENT_B":"0.1% formic acid in ACN","ANALYTICAL_TIME":"7 min"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"MS_COMMENTS":"-","INSTRUMENT_NAME":"ABI Sciex API 4000 QTrap","INSTRUMENT_TYPE":"Triple quadrupole","MS_TYPE":"ESI","ION_MODE":"POSITIVE"},
+
+"MS_METABOLITE_DATA":{
+"Units":"peak area ratio",
+
+"Data":[{"Metabolite":"Fatty Acid C18:3 α-Linoleic acid","4629 PB1-PHZ":"1.37","4630 PB1-PHZ":"1.13","4632 PB1":"0.865","4633 PB1":"0.875","4629 BM1-PHZ":"0.332","4630 BM1-PHZ":"0.498","4632 BM1":"0.659","4633 BM1":"0.291","4629 PB2-PHZ":"1.4","4630 PB2-PHZ":"1.15","4632 PB2":"0.873","4633 PB2":"0.853","4629 BM2-PHZ":"0.298","4630 BM2-PHZ":"0.519","4632 BM2":"0.72","4633 BM2":"0.276","VAD1-11":"0.488","VAD1-21":"0.704","VAD1-31":"0.6","VAD1-41":"0.446","VAD-PHZ1-11":"0.857","VAD-PHZ1-21":"0.649","VAD-PHZ1-31":"0.627","VAD-PHZ1-41":"0.793","VAD1-12":"0.459","VAD1-22":"0.685","VAD1-32":"0.583","VAD1-42":"0.474","VAD-PHZ1-12":"0.88","VAD-PHZ1-22":"0.663","VAD-PHZ1-32":"0.58","VAD-PHZ1-42":"0.769","VADC-1":"0.435","VADC-2":"0.408","VADC-3":"0.339","VADC-4":"0.795","VADC-PHZ-1":"0.906","VADC-PHZ-2":"0.941","VADC-PHZ-3":"0.734","VADC-PHZ-4":"0.98","VADC-PHZ-5":"0.606","NF-1":"1.61","NF-2":"2.07","NF-3":"1.32","NF-11":"1.84","NF-21":"2.14","NF-31":"1.23","NF-PHZ-21":"1.6","NF-PHZ-31":"1.1","NF-PHZ-41":"2.19","NFC-PHZ-11":"3.18","NFC-PHZ-21":"4.09","NF-12":"1.86","NF-22":"2.32","NF-32":"1.26","NF-PHZ-22":"1.78","NF-PHZ-32":"1","NF-PHZ-42":"2.24","NFC-PHZ-12":"3.13","NFC-PHZ-22":"4.03","NF-13":"1.51","NF-23":"2.24","NF-33":"1.24","NF-PHZ-23":"1.85","NF-PHZ-33":"1.11","NF-PHZ-43":"2.25","NFC-PHZ-13":"3.11","NFC-PHZ-23":"4.12"},{"Metabolite":"Fatty Acid C20:2 Eicosadienoic acid","4629 PB1-PHZ":"0.371","4630 PB1-PHZ":"0.284","4632 PB1":"0.182","4633 PB1":"0.433","4629 BM1-PHZ":"0.27","4630 BM1-PHZ":"0.528","4632 BM1":"0.384","4633 BM1":"0.238","4629 PB2-PHZ":"0.361","4630 PB2-PHZ":"0.289","4632 PB2":"0.17","4633 PB2":"0.413","4629 BM2-PHZ":"0.241","4630 BM2-PHZ":"0.551","4632 BM2":"0.411","4633 BM2":"0.251","VAD1-11":"0.212","VAD1-21":"0.18","VAD1-31":"0.248","VAD1-41":"0.191","VAD-PHZ1-11":"0.401","VAD-PHZ1-21":"0.245","VAD-PHZ1-31":"0.241","VAD-PHZ1-41":"0.321","VAD1-12":"0.221","VAD1-22":"0.183","VAD1-32":"0.267","VAD1-42":"0.182","VAD-PHZ1-12":"0.407","VAD-PHZ1-22":"0.234","VAD-PHZ1-32":"0.222","VAD-PHZ1-42":"0.293","VADC-1":"0.317","VADC-2":"0.248","VADC-3":"0.33","VADC-4":"0.303","VADC-PHZ-1":"0.539","VADC-PHZ-2":"0.782","VADC-PHZ-3":"0.538","VADC-PHZ-4":"0.693","VADC-PHZ-5":"0.457","NF-1":"0.96","NF-2":"0.985","NF-3":"0.766","NF-11":"1.05","NF-21":"0.967","NF-31":"0.734","NF-PHZ-21":"0.977","NF-PHZ-31":"0.882","NF-PHZ-41":"0.887","NFC-PHZ-11":"1.8","NFC-PHZ-21":"1.85","NF-12":"1.08","NF-22":"1.09","NF-32":"0.726","NF-PHZ-22":"1.05","NF-PHZ-32":"0.88","NF-PHZ-42":"0.944","NFC-PHZ-12":"1.71","NFC-PHZ-22":"1.66","NF-13":"1.12","NF-23":"1.05","NF-33":"0.703","NF-PHZ-23":"1.06","NF-PHZ-33":"0.841","NF-PHZ-43":"0.977","NFC-PHZ-13":"1.89","NFC-PHZ-23":"1.9"},{"Metabolite":"Fatty Acid C20:3 Mead acid","4629 PB1-PHZ":"0.357","4630 PB1-PHZ":"0.274","4632 PB1":"0.252","4633 PB1":"0.238","4629 BM1-PHZ":"0.28","4630 BM1-PHZ":"0.396","4632 BM1":"0.316","4633 BM1":"0.181","4629 PB2-PHZ":"0.365","4630 PB2-PHZ":"0.26","4632 PB2":"0.251","4633 PB2":"0.23","4629 BM2-PHZ":"0.254","4630 BM2-PHZ":"0.415","4632 BM2":"0.337","4633 BM2":"0.209","VAD1-11":"0.332","VAD1-21":"0.229","VAD1-31":"0.349","VAD1-41":"0.269","VAD-PHZ1-11":"0.597","VAD-PHZ1-21":"0.23","VAD-PHZ1-31":"0.263","VAD-PHZ1-41":"0.373","VAD1-12":"0.32","VAD1-22":"0.238","VAD1-32":"0.329","VAD1-42":"0.258","VAD-PHZ1-12":"0.6","VAD-PHZ1-22":"0.24","VAD-PHZ1-32":"0.25","VAD-PHZ1-42":"0.342","VADC-1":"0.588","VADC-2":"0.44","VADC-3":"0.447","VADC-4":"0.435","VADC-PHZ-1":"0.838","VADC-PHZ-2":"0.859","VADC-PHZ-3":"0.736","VADC-PHZ-4":"0.761","VADC-PHZ-5":"0.731","NF-1":"0.922","NF-2":"0.927","NF-3":"0.669","NF-11":"1.01","NF-21":"0.868","NF-31":"0.755","NF-PHZ-21":"1.01","NF-PHZ-31":"0.862","NF-PHZ-41":"1.15","NFC-PHZ-11":"1.03","NFC-PHZ-21":"1.25","NF-12":"1.08","NF-22":"0.879","NF-32":"0.653","NF-PHZ-22":"1.07","NF-PHZ-32":"0.802","NF-PHZ-42":"1.17","NFC-PHZ-12":"1.09","NFC-PHZ-22":"1.05","NF-13":"1.13","NF-23":"0.963","NF-33":"0.632","NF-PHZ-23":"1.15","NF-PHZ-33":"0.847","NF-PHZ-43":"1.25","NFC-PHZ-13":"1.25","NFC-PHZ-23":"1.42"},{"Metabolite":"Fatty Acid C20:5","4629 PB1-PHZ":"0.298","4630 PB1-PHZ":"0.212","4632 PB1":"0.208","4633 PB1":"0.182","4629 BM1-PHZ":"0.11","4630 BM1-PHZ":"0.213","4632 BM1":"0.178","4633 BM1":"0.104","4629 PB2-PHZ":"0.298","4630 PB2-PHZ":"0.219","4632 PB2":"0.207","4633 PB2":"0.197","4629 BM2-PHZ":"0.0986","4630 BM2-PHZ":"0.202","4632 BM2":"0.191","4633 BM2":"0.106","VAD1-11":"0","VAD1-21":"0.0161","VAD1-31":"0.00724","VAD1-41":"0.0135","VAD-PHZ1-11":"0.00309","VAD-PHZ1-21":"0.015","VAD-PHZ1-31":"0.0152","VAD-PHZ1-41":"0.0205","VAD1-12":"0.0108","VAD1-22":"0.00908","VAD1-32":"0.0141","VAD1-42":"0.0131","VAD-PHZ1-12":"0","VAD-PHZ1-22":"0.0174","VAD-PHZ1-32":"0.0135","VAD-PHZ1-42":"0.00752","VADC-1":"0.0203","VADC-2":"0.0147","VADC-3":"0","VADC-4":"0.0268","VADC-PHZ-1":"0.0316","VADC-PHZ-2":"0.0505","VADC-PHZ-3":"0.0389","VADC-PHZ-4":"0.0484","VADC-PHZ-5":"0.0844","NF-1":"0.153","NF-2":"0.212","NF-3":"0.302","NF-11":"0.475","NF-21":"0.214","NF-31":"0.605","NF-PHZ-21":"0.635","NF-PHZ-31":"0.166","NF-PHZ-41":"0.631","NFC-PHZ-11":"0.217","NFC-PHZ-21":"0.647","NF-12":"0.476","NF-22":"0.26","NF-32":"0.563","NF-PHZ-22":"0.408","NF-PHZ-32":"0.166","NF-PHZ-42":"0.315","NFC-PHZ-12":"0.204","NFC-PHZ-22":"0.645","NF-13":"0.136","NF-23":"0.224","NF-33":"0.534","NF-PHZ-23":"0.396","NF-PHZ-33":"0.16","NF-PHZ-43":"0.314","NFC-PHZ-13":"0.173","NFC-PHZ-23":"0.343"},{"Metabolite":"Fatty Acid C22:0 Behenic acid","4629 PB1-PHZ":"0.138","4630 PB1-PHZ":"0.124","4632 PB1":"0.121","4633 PB1":"0.37","4629 BM1-PHZ":"0.194","4630 BM1-PHZ":"0.259","4632 BM1":"0.239","4633 BM1":"0.185","4629 PB2-PHZ":"0.136","4630 PB2-PHZ":"0.121","4632 PB2":"0.12","4633 PB2":"0.359","4629 BM2-PHZ":"0.183","4630 BM2-PHZ":"0.283","4632 BM2":"0.255","4633 BM2":"0.195","VAD1-11":"0.0977","VAD1-21":"0.104","VAD1-31":"0.11","VAD1-41":"0.108","VAD-PHZ1-11":"0.101","VAD-PHZ1-21":"0.0965","VAD-PHZ1-31":"0.0927","VAD-PHZ1-41":"0.0972","VAD1-12":"0.103","VAD1-22":"0.105","VAD1-32":"0.108","VAD1-42":"0.105","VAD-PHZ1-12":"0.102","VAD-PHZ1-22":"0.0932","VAD-PHZ1-32":"0.0945","VAD-PHZ1-42":"0.101","VADC-1":"0.109","VADC-2":"0.103","VADC-3":"0.0853","VADC-4":"0.116","VADC-PHZ-1":"0.138","VADC-PHZ-2":"0.16","VADC-PHZ-3":"0.11","VADC-PHZ-4":"0.157","VADC-PHZ-5":"0.0853","NF-1":"0.475","NF-2":"0.477","NF-3":"0.369","NF-11":"0.434","NF-21":"0.378","NF-31":"0.338","NF-PHZ-21":"0.349","NF-PHZ-31":"0.276","NF-PHZ-41":"0.372","NFC-PHZ-11":"0.648","NFC-PHZ-21":"0.69","NF-12":"0.388","NF-22":"0.411","NF-32":"0.332","NF-PHZ-22":"0.377","NF-PHZ-32":"0.287","NF-PHZ-42":"0.376","NFC-PHZ-12":"0.638","NFC-PHZ-22":"0.731","NF-13":"0.328","NF-23":"0.425","NF-33":"0.33","NF-PHZ-23":"0.392","NF-PHZ-33":"0.323","NF-PHZ-43":"0.365","NFC-PHZ-13":"0.656","NFC-PHZ-23":"0.81"},{"Metabolite":"Fatty Acid C22:1 Erucic acid","4629 PB1-PHZ":"0.0438","4630 PB1-PHZ":"0.0314","4632 PB1":"0.0246","4633 PB1":"0.111","4629 BM1-PHZ":"0.0347","4630 BM1-PHZ":"0.052","4632 BM1":"0.0442","4633 BM1":"0.0419","4629 PB2-PHZ":"0.0437","4630 PB2-PHZ":"0.0281","4632 PB2":"0.025","4633 PB2":"0.113","4629 BM2-PHZ":"0.0325","4630 BM2-PHZ":"0.0527","4632 BM2":"0.051","4633 BM2":"0.0471","VAD1-11":"0.0451","VAD1-21":"0.0487","VAD1-31":"0.0572","VAD1-41":"0.0539","VAD-PHZ1-11":"0.049","VAD-PHZ1-21":"0.039","VAD-PHZ1-31":"0.0706","VAD-PHZ1-41":"0.044","VAD1-12":"0.0444","VAD1-22":"0.0433","VAD1-32":"0.0526","VAD1-42":"0.051","VAD-PHZ1-12":"0.0471","VAD-PHZ1-22":"0.0363","VAD-PHZ1-32":"0.0647","VAD-PHZ1-42":"0.0414","VADC-1":"0.037","VADC-2":"0.0442","VADC-3":"0.034","VADC-4":"0.0459","VADC-PHZ-1":"0.0634","VADC-PHZ-2":"0.079","VADC-PHZ-3":"0.0421","VADC-PHZ-4":"0.0474","VADC-PHZ-5":"0.0299","NF-1":"0.0831","NF-2":"0.122","NF-3":"0.0833","NF-11":"0.0819","NF-21":"0.117","NF-31":"0.0803","NF-PHZ-21":"0.148","NF-PHZ-31":"0.12","NF-PHZ-41":"0.124","NFC-PHZ-11":"0.18","NFC-PHZ-21":"0.21","NF-12":"0.0739","NF-22":"0.113","NF-32":"0.0745","NF-PHZ-22":"0.164","NF-PHZ-32":"0.11","NF-PHZ-42":"0.127","NFC-PHZ-12":"0.188","NFC-PHZ-22":"0.2","NF-13":"0.0797","NF-23":"0.116","NF-33":"0.0783","NF-PHZ-23":"0.183","NF-PHZ-33":"0.119","NF-PHZ-43":"0.143","NFC-PHZ-13":"0.188","NFC-PHZ-23":"0.209"},{"Metabolite":"Fatty Acid C22:2 Docosadienoic acid","4629 PB1-PHZ":"0.0204","4630 PB1-PHZ":"0.0326","4632 PB1":"0.0141","4633 PB1":"0.0717","4629 BM1-PHZ":"0.0436","4630 BM1-PHZ":"0.105","4632 BM1":"0.0557","4633 BM1":"0.0395","4629 PB2-PHZ":"0.0244","4630 PB2-PHZ":"0.0339","4632 PB2":"0.0154","4633 PB2":"0.0817","4629 BM2-PHZ":"0.0423","4630 BM2-PHZ":"0.111","4632 BM2":"0.0619","4633 BM2":"0.0482","VAD1-11":"1.36","VAD1-21":"1.25","VAD1-31":"1.32","VAD1-41":"1.26","VAD-PHZ1-11":"1.34","VAD-PHZ1-21":"1.34","VAD-PHZ1-31":"1.36","VAD-PHZ1-41":"1.5","VAD1-12":"1.36","VAD1-22":"1.25","VAD1-32":"1.3","VAD1-42":"1.25","VAD-PHZ1-12":"1.43","VAD-PHZ1-22":"1.35","VAD-PHZ1-32":"1.28","VAD-PHZ1-42":"1.45","VADC-1":"1.66","VADC-2":"1.55","VADC-3":"1.27","VADC-4":"1.4","VADC-PHZ-1":"1.39","VADC-PHZ-2":"1.33","VADC-PHZ-3":"1.31","VADC-PHZ-4":"1.22","VADC-PHZ-5":"1.34","NF-1":"2.53","NF-2":"2.76","NF-3":"2.67","NF-11":"2.82","NF-21":"3.27","NF-31":"3.07","NF-PHZ-21":"3.01","NF-PHZ-31":"2.82","NF-PHZ-41":"2.87","NFC-PHZ-11":"3.43","NFC-PHZ-21":"3.40","NF-12":"3.17","NF-22":"3.52","NF-32":"3.11","NF-PHZ-22":"3.22","NF-PHZ-32":"3.19","NF-PHZ-42":"3.04","NFC-PHZ-12":"3.82","NFC-PHZ-22":"3.51","NF-13":"3.00","NF-23":"3.50","NF-33":"3.21","NF-PHZ-23":"3.64","NF-PHZ-33":"3.34","NF-PHZ-43":"3.41","NFC-PHZ-13":"3.99","NFC-PHZ-23":"4.08"},{"Metabolite":"Fatty Acid C22:3","4629 PB1-PHZ":"0.0156","4630 PB1-PHZ":"0.0169","4632 PB1":"0.00795","4633 PB1":"0.0655","4629 BM1-PHZ":"0.0336","4630 BM1-PHZ":"0.0446","4632 BM1":"0.0274","4633 BM1":"0.0184","4629 PB2-PHZ":"0.0131","4630 PB2-PHZ":"0.0167","4632 PB2":"0.00806","4633 PB2":"0.0654","4629 BM2-PHZ":"0.0289","4630 BM2-PHZ":"0.0449","4632 BM2":"0.0277","4633 BM2":"0.0176","VAD1-11":"0.0214","VAD1-21":"0.0161","VAD1-31":"0.0193","VAD1-41":"0.0182","VAD-PHZ1-11":"0.0458","VAD-PHZ1-21":"0.0198","VAD-PHZ1-31":"0.0283","VAD-PHZ1-41":"0.0262","VAD1-12":"0.0199","VAD1-22":"0.0201","VAD1-32":"0.0206","VAD1-42":"0.0176","VAD-PHZ1-12":"0.0612","VAD-PHZ1-22":"0.0211","VAD-PHZ1-32":"0.0271","VAD-PHZ1-42":"0.0263","VADC-1":"0.0277","VADC-2":"0.0208","VADC-3":"0.0342","VADC-4":"0.0254","VADC-PHZ-1":"0.0621","VADC-PHZ-2":"0.076","VADC-PHZ-3":"0.0566","VADC-PHZ-4":"0.0576","VADC-PHZ-5":"0.0545","NF-1":"0.193","NF-2":"0.203","NF-3":"0.116","NF-11":"0.193","NF-21":"0.196","NF-31":"0.115","NF-PHZ-21":"0.155","NF-PHZ-31":"0.158","NF-PHZ-41":"0.132","NFC-PHZ-11":"0.286","NFC-PHZ-21":"0.278","NF-12":"0.196","NF-22":"0.211","NF-32":"0.11","NF-PHZ-22":"0.161","NF-PHZ-32":"0.154","NF-PHZ-42":"0.134","NFC-PHZ-12":"0.278","NFC-PHZ-22":"0.268","NF-13":"0.199","NF-23":"0.208","NF-33":"0.11","NF-PHZ-23":"0.181","NF-PHZ-33":"0.171","NF-PHZ-43":"0.14","NFC-PHZ-13":"0.31","NFC-PHZ-23":"0.289"},{"Metabolite":"Fatty Acid C22:4 Docosateraenoic acid","4629 PB1-PHZ":"0.174","4630 PB1-PHZ":"0.228","4632 PB1":"0.0822","4633 PB1":"0.0888","4629 BM1-PHZ":"0.236","4630 BM1-PHZ":"0.458","4632 BM1":"0.295","4633 BM1":"0.196","4629 PB2-PHZ":"0.168","4630 PB2-PHZ":"0.221","4632 PB2":"0.0824","4633 PB2":"0.0868","4629 BM2-PHZ":"0.207","4630 BM2-PHZ":"0.478","4632 BM2":"0.307","4633 BM2":"0.205","VAD1-11":"0.393","VAD1-21":"0.424","VAD1-31":"0.437","VAD1-41":"0.377","VAD-PHZ1-11":"0.91","VAD-PHZ1-21":"0.668","VAD-PHZ1-31":"0.491","VAD-PHZ1-41":"0.745","VAD1-12":"0.436","VAD1-22":"0.449","VAD1-32":"0.417","VAD1-42":"0.373","VAD-PHZ1-12":"0.965","VAD-PHZ1-22":"0.692","VAD-PHZ1-32":"0.459","VAD-PHZ1-42":"0.715","VADC-1":"0.408","VADC-2":"0.338","VADC-3":"0.357","VADC-4":"0.452","VADC-PHZ-1":"0.936","VADC-PHZ-2":"0.919","VADC-PHZ-3":"0.793","VADC-PHZ-4":"0.849","VADC-PHZ-5":"0.766","NF-1":"0.139","NF-2":"0.11","NF-3":"0.107","NF-11":"0.157","NF-21":"0.126","NF-31":"0.117","NF-PHZ-21":"0.183","NF-PHZ-31":"0.156","NF-PHZ-41":"0.231","NFC-PHZ-11":"0.533","NFC-PHZ-21":"0.521","NF-12":"0.162","NF-22":"0.132","NF-32":"0.104","NF-PHZ-22":"0.182","NF-PHZ-32":"0.139","NF-PHZ-42":"0.239","NFC-PHZ-12":"0.492","NFC-PHZ-22":"0.511","NF-13":"0.141","NF-23":"0.127","NF-33":"0.105","NF-PHZ-23":"0.209","NF-PHZ-33":"0.162","NF-PHZ-43":"0.248","NFC-PHZ-13":"0.541","NFC-PHZ-23":"0.584"},{"Metabolite":"Fatty Acid C22:5","4629 PB1-PHZ":"0.396","4630 PB1-PHZ":"0.422","4632 PB1":"0.172","4633 PB1":"0.17","4629 BM1-PHZ":"0.222","4630 BM1-PHZ":"0.567","4632 BM1":"0.321","4633 BM1":"0.197","4629 PB2-PHZ":"0.381","4630 PB2-PHZ":"0.436","4632 PB2":"0.189","4633 PB2":"0.165","4629 BM2-PHZ":"0.202","4630 BM2-PHZ":"0.567","4632 BM2":"0.35","4633 BM2":"0.198","VAD1-11":"0.872","VAD1-21":"0.813","VAD1-31":"0.729","VAD1-41":"0.845","VAD-PHZ1-11":"1.42","VAD-PHZ1-21":"1.06","VAD-PHZ1-31":"0.844","VAD-PHZ1-41":"1.23","VAD1-12":"0.863","VAD1-22":"0.877","VAD1-32":"0.724","VAD1-42":"0.81","VAD-PHZ1-12":"1.47","VAD-PHZ1-22":"1.02","VAD-PHZ1-32":"0.818","VAD-PHZ1-42":"1.19","VADC-1":"0.653","VADC-2":"0.634","VADC-3":"0.737","VADC-4":"0.729","VADC-PHZ-1":"1.27","VADC-PHZ-2":"1.22","VADC-PHZ-3":"1.09","VADC-PHZ-4":"1.12","VADC-PHZ-5":"0.971","NF-1":"0.291","NF-2":"0.155","NF-3":"0.191","NF-11":"0.306","NF-21":"0.167","NF-31":"0.192","NF-PHZ-21":"0.187","NF-PHZ-31":"0.206","NF-PHZ-41":"0.195","NFC-PHZ-11":"0.529","NFC-PHZ-21":"0.531","NF-12":"0.303","NF-22":"0.164","NF-32":"0.166","NF-PHZ-22":"0.195","NF-PHZ-32":"0.195","NF-PHZ-42":"0.201","NFC-PHZ-12":"0.536","NFC-PHZ-22":"0.509","NF-13":"0.303","NF-23":"0.158","NF-33":"0.19","NF-PHZ-23":"0.205","NF-PHZ-33":"0.198","NF-PHZ-43":"0.228","NFC-PHZ-13":"0.578","NFC-PHZ-23":"0.583"},{"Metabolite":"Fatty Acid C22:6 Docosahexaenoic acid","4629 PB1-PHZ":"1.3","4630 PB1-PHZ":"1.27","4632 PB1":"0.908","4633 PB1":"0.895","4629 BM1-PHZ":"0.567","4630 BM1-PHZ":"1.4","4632 BM1":"0.758","4633 BM1":"0.526","4629 PB2-PHZ":"1.33","4630 PB2-PHZ":"1.32","4632 PB2":"0.926","4633 PB2":"0.893","4629 BM2-PHZ":"0.536","4630 BM2-PHZ":"1.38","4632 BM2":"0.78","4633 BM2":"0.534","VAD1-11":"0.188","VAD1-21":"0.158","VAD1-31":"0.189","VAD1-41":"0.16","VAD-PHZ1-11":"0.167","VAD-PHZ1-21":"0.166","VAD-PHZ1-31":"0.114","VAD-PHZ1-41":"0.183","VAD1-12":"0.189","VAD1-22":"0.172","VAD1-32":"0.18","VAD1-42":"0.151","VAD-PHZ1-12":"0.179","VAD-PHZ1-22":"0.167","VAD-PHZ1-32":"0.111","VAD-PHZ1-42":"0.173","VADC-1":"0.194","VADC-2":"0.148","VADC-3":"0.129","VADC-4":"0.159","VADC-PHZ-1":"0.234","VADC-PHZ-2":"0.241","VADC-PHZ-3":"0.208","VADC-PHZ-4":"0.232","VADC-PHZ-5":"0.167","NF-1":"2.34","NF-2":"2.22","NF-3":"1.91","NF-11":"2.55","NF-21":"2.35","NF-31":"1.94","NF-PHZ-21":"2.53","NF-PHZ-31":"2.19","NF-PHZ-41":"2.36","NFC-PHZ-11":"2.83","NFC-PHZ-21":"3.49","NF-12":"2.64","NF-22":"2.32","NF-32":"1.82","NF-PHZ-22":"2.4","NF-PHZ-32":"2.06","NF-PHZ-42":"2.21","NFC-PHZ-12":"2.93","NFC-PHZ-22":"3.14","NF-13":"2.64","NF-23":"2.36","NF-33":"1.84","NF-PHZ-23":"2.68","NF-PHZ-33":"2.13","NF-PHZ-43":"2.46","NFC-PHZ-13":"3.19","NFC-PHZ-23":"3.47"},{"Metabolite":"Fatty Acid C24:0 Lignoceric acid","4629 PB1-PHZ":"0.125","4630 PB1-PHZ":"0.127","4632 PB1":"0.137","4633 PB1":"0.665","4629 BM1-PHZ":"0.329","4630 BM1-PHZ":"0.383","4632 BM1":"0.322","4633 BM1":"0.301","4629 PB2-PHZ":"0.168","4630 PB2-PHZ":"0.152","4632 PB2":"0.143","4633 PB2":"0.665","4629 BM2-PHZ":"0.285","4630 BM2-PHZ":"0.415","4632 BM2":"0.354","4633 BM2":"0.32","VAD1-11":"0.128","VAD1-21":"0.153","VAD1-31":"0.116","VAD1-41":"0.121","VAD-PHZ1-11":"0.113","VAD-PHZ1-21":"0.119","VAD-PHZ1-31":"0.125","VAD-PHZ1-41":"0.113","VAD1-12":"0.114","VAD1-22":"0.114","VAD1-32":"0.109","VAD1-42":"0.101","VAD-PHZ1-12":"0.114","VAD-PHZ1-22":"0.099","VAD-PHZ1-32":"0.1","VAD-PHZ1-42":"0.102","VADC-1":"0.117","VADC-2":"0.111","VADC-3":"0.0976","VADC-4":"0.135","VADC-PHZ-1":"0.167","VADC-PHZ-2":"0.167","VADC-PHZ-3":"0.113","VADC-PHZ-4":"0.215","VADC-PHZ-5":"0.105","NF-1":"0.111","NF-2":"0.134","NF-3":"0.0923","NF-11":"0.0914","NF-21":"0.0947","NF-31":"0.0824","NF-PHZ-21":"0.11","NF-PHZ-31":"0.0848","NF-PHZ-41":"0.111","NFC-PHZ-11":"0.194","NFC-PHZ-21":"0.176","NF-12":"0.0842","NF-22":"0.102","NF-32":"0.0827","NF-PHZ-22":"0.125","NF-PHZ-32":"0.103","NF-PHZ-42":"0.121","NFC-PHZ-12":"0.193","NFC-PHZ-22":"0.211","NF-13":"0.0917","NF-23":"0.107","NF-33":"0.117","NF-PHZ-23":"0.129","NF-PHZ-33":"0.0913","NF-PHZ-43":"0.119","NFC-PHZ-13":"0.244","NFC-PHZ-23":"0.248"},{"Metabolite":"Fatty Acid C24:1","4629 PB1-PHZ":"0.137","4630 PB1-PHZ":"0.234","4632 PB1":"0.135","4633 PB1":"0.208","4629 BM1-PHZ":"0.361","4630 BM1-PHZ":"0.516","4632 BM1":"0.427","4633 BM1":"0.363","4629 PB2-PHZ":"0.138","4630 PB2-PHZ":"0.213","4632 PB2":"0.138","4633 PB2":"0.207","4629 BM2-PHZ":"0.318","4630 BM2-PHZ":"0.502","4632 BM2":"0.451","4633 BM2":"0.348","VAD1-11":"0.0893","VAD1-21":"0.0859","VAD1-31":"0.0876","VAD1-41":"0.0856","VAD-PHZ1-11":"0.0867","VAD-PHZ1-21":"0.117","VAD-PHZ1-31":"0.0908","VAD-PHZ1-41":"0.0971","VAD1-12":"0.0792","VAD1-22":"0.0882","VAD1-32":"0.0745","VAD1-42":"0.0896","VAD-PHZ1-12":"0.0828","VAD-PHZ1-22":"0.11","VAD-PHZ1-32":"0.0879","VAD-PHZ1-42":"0.0886","VADC-1":"0.109","VADC-2":"0.126","VADC-3":"0.105","VADC-4":"0.116","VADC-PHZ-1":"0.114","VADC-PHZ-2":"0.103","VADC-PHZ-3":"0.0954","VADC-PHZ-4":"0.105","VADC-PHZ-5":"0.0888","NF-1":"0.393","NF-2":"0.426","NF-3":"0.435","NF-11":"0.365","NF-21":"0.376","NF-31":"0.39","NF-PHZ-21":"0.335","NF-PHZ-31":"0.289","NF-PHZ-41":"0.352","NFC-PHZ-11":"0.537","NFC-PHZ-21":"0.489","NF-12":"0.368","NF-22":"0.427","NF-32":"0.385","NF-PHZ-22":"0.391","NF-PHZ-32":"0.308","NF-PHZ-42":"0.401","NFC-PHZ-12":"0.587","NFC-PHZ-22":"0.567","NF-13":"0.327","NF-23":"0.428","NF-33":"0.43","NF-PHZ-23":"0.345","NF-PHZ-33":"0.349","NF-PHZ-43":"0.406","NFC-PHZ-13":"0.575","NFC-PHZ-23":"0.611"},{"Metabolite":"Fatty Acid C24:2","4629 PB1-PHZ":"0.0326","4630 PB1-PHZ":"0.0693","4632 PB1":"0.0204","4633 PB1":"0.0269","4629 BM1-PHZ":"0.196","4630 BM1-PHZ":"0.286","4632 BM1":"0.245","4633 BM1":"0.233","4629 PB2-PHZ":"0.0336","4630 PB2-PHZ":"0.0644","4632 PB2":"0.0189","4633 PB2":"0.0282","4629 BM2-PHZ":"0.182","4630 BM2-PHZ":"0.286","4632 BM2":"0.264","4633 BM2":"0.251","VAD1-11":"0.0143","VAD1-21":"0.0127","VAD1-31":"0.0121","VAD1-41":"0.0151","VAD-PHZ1-11":"0.0194","VAD-PHZ1-21":"0.0233","VAD-PHZ1-31":"0.0232","VAD-PHZ1-41":"0.0211","VAD1-12":"0.0111","VAD1-22":"0.0154","VAD1-32":"0.0118","VAD1-42":"0.0126","VAD-PHZ1-12":"0.0206","VAD-PHZ1-22":"0.0266","VAD-PHZ1-32":"0.0206","VAD-PHZ1-42":"0.0189","VADC-1":"0.0162","VADC-2":"0.0143","VADC-3":"0.0135","VADC-4":"0.0138","VADC-PHZ-1":"0.0186","VADC-PHZ-2":"0.0174","VADC-PHZ-3":"0.0166","VADC-PHZ-4":"0.0203","VADC-PHZ-5":"0.0175","NF-1":"0.0116","NF-2":"0.0103","NF-3":"0.013","NF-11":"0.0145","NF-21":"0.0104","NF-31":"0.0106","NF-PHZ-21":"0.0142","NF-PHZ-31":"0.0127","NF-PHZ-41":"0.0155","NFC-PHZ-11":"0.0341","NFC-PHZ-21":"0.0347","NF-12":"0.0117","NF-22":"0.0135","NF-32":"0.0139","NF-PHZ-22":"0.0171","NF-PHZ-32":"0.014","NF-PHZ-42":"0.0171","NFC-PHZ-12":"0.0296","NFC-PHZ-22":"0.0333","NF-13":"0.0111","NF-23":"0.0146","NF-33":"0.0142","NF-PHZ-23":"0.016","NF-PHZ-33":"0.0139","NF-PHZ-43":"0.0177","NFC-PHZ-13":"0.031","NFC-PHZ-23":"0.0402"},{"Metabolite":"Fatty Acid C24:3","4629 PB1-PHZ":"0.00244","4630 PB1-PHZ":"0.00487","4632 PB1":"0.00184","4633 PB1":"0.00415","4629 BM1-PHZ":"0.0117","4630 BM1-PHZ":"0.0171","4632 BM1":"0.0102","4633 BM1":"0.00829","4629 PB2-PHZ":"0.00245","4630 PB2-PHZ":"0.00381","4632 PB2":"0.00192","4633 PB2":"0.00368","4629 BM2-PHZ":"0.00979","4630 BM2-PHZ":"0.019","4632 BM2":"0.0106","4633 BM2":"0.00814","VAD1-11":"0.00254","VAD1-21":"0.00228","VAD1-31":"0.00262","VAD1-41":"0.00298","VAD-PHZ1-11":"0.00408","VAD-PHZ1-21":"0.00231","VAD-PHZ1-31":"0.00279","VAD-PHZ1-41":"0.00301","VAD1-12":"0.00216","VAD1-22":"0.00203","VAD1-32":"0.00245","VAD1-42":"0.00388","VAD-PHZ1-12":"0.00384","VAD-PHZ1-22":"0.00237","VAD-PHZ1-32":"0.00323","VAD-PHZ1-42":"0.00346","VADC-1":"0.00364","VADC-2":"0.00382","VADC-3":"0.00259","VADC-4":"0.00299","VADC-PHZ-1":"0.00389","VADC-PHZ-2":"0.00311","VADC-PHZ-3":"0.00342","VADC-PHZ-4":"0.00259","VADC-PHZ-5":"0.00328","NF-1":"0.0244","NF-2":"0.0249","NF-3":"0.0165","NF-11":"0.0251","NF-21":"0.0232","NF-31":"0.018","NF-PHZ-21":"0.0116","NF-PHZ-31":"0.0141","NF-PHZ-41":"0.00963","NFC-PHZ-11":"0.0176","NFC-PHZ-21":"0.0204","NF-12":"0.0207","NF-22":"0.0241","NF-32":"0.0164","NF-PHZ-22":"0.0132","NF-PHZ-32":"0.0133","NF-PHZ-42":"0.0108","NFC-PHZ-12":"0.0213","NFC-PHZ-22":"0.0206","NF-13":"0.0219","NF-23":"0.0256","NF-33":"0.0192","NF-PHZ-23":"0.0133","NF-PHZ-33":"0.0149","NF-PHZ-43":"0.0116","NFC-PHZ-13":"0.0215","NFC-PHZ-23":"0.025"},{"Metabolite":"Fatty Acid C24:4","4629 PB1-PHZ":"0.0117","4630 PB1-PHZ":"0.0328","4632 PB1":"0.00601","4633 PB1":"0.00494","4629 BM1-PHZ":"0.0234","4630 BM1-PHZ":"0.0775","4632 BM1":"0.0248","4633 BM1":"0.0167","4629 PB2-PHZ":"0.014","4630 PB2-PHZ":"0.033","4632 PB2":"0.00493","4633 PB2":"0.00461","4629 BM2-PHZ":"0.0216","4630 BM2-PHZ":"0.077","4632 BM2":"0.0265","4633 BM2":"0.0177","VAD1-11":"0.0392","VAD1-21":"0.034","VAD1-31":"0.0323","VAD1-41":"0.0333","VAD-PHZ1-11":"0.0497","VAD-PHZ1-21":"0.0645","VAD-PHZ1-31":"0.0421","VAD-PHZ1-41":"0.0479","VAD1-12":"0.0349","VAD1-22":"0.0328","VAD1-32":"0.0309","VAD1-42":"0.0322","VAD-PHZ1-12":"0.0563","VAD-PHZ1-22":"0.0678","VAD-PHZ1-32":"0.0376","VAD-PHZ1-42":"0.0496","VADC-1":"0.0343","VADC-2":"0.033","VADC-3":"0.0373","VADC-4":"0.0371","VADC-PHZ-1":"0.079","VADC-PHZ-2":"0.0922","VADC-PHZ-3":"0.065","VADC-PHZ-4":"0.0874","VADC-PHZ-5":"0.0688","NF-1":"0.00137","NF-2":"0.0124","NF-3":"0.00818","NF-11":"0.00919","NF-21":"0.0127","NF-31":"0.0075","NF-PHZ-21":"0.0115","NF-PHZ-31":"0.0123","NF-PHZ-41":"0.0172","NFC-PHZ-11":"0.0434","NFC-PHZ-21":"0.0485","NF-12":"0.00865","NF-22":"0.0108","NF-32":"0.00592","NF-PHZ-22":"0.0133","NF-PHZ-32":"0.0108","NF-PHZ-42":"0.0182","NFC-PHZ-12":"0.053","NFC-PHZ-22":"0.048","NF-13":"0.0101","NF-23":"0.0196","NF-33":"0.00765","NF-PHZ-23":"0.0149","NF-PHZ-33":"0.0127","NF-PHZ-43":"0.0204","NFC-PHZ-13":"0.0552","NFC-PHZ-23":"0.0637"},{"Metabolite":"Fatty Acid C24:5","4629 PB1-PHZ":"0.0491","4630 PB1-PHZ":"0.078","4632 PB1":"0.0158","4633 PB1":"0.0139","4629 BM1-PHZ":"0.0141","4630 BM1-PHZ":"0.0467","4632 BM1":"0.0195","4633 BM1":"0.0128","4629 PB2-PHZ":"0.049","4630 PB2-PHZ":"0.077","4632 PB2":"0.0134","4633 PB2":"0.013","4629 BM2-PHZ":"0.0136","4630 BM2-PHZ":"0.0492","4632 BM2":"0.0205","4633 BM2":"0.0114","VAD1-11":"0.035","VAD1-21":"0.0317","VAD1-31":"0.0267","VAD1-41":"0.0332","VAD-PHZ1-11":"0.119","VAD-PHZ1-21":"0.0427","VAD-PHZ1-31":"0.0561","VAD-PHZ1-41":"0.0515","VAD1-12":"0.0363","VAD1-22":"0.0317","VAD1-32":"0.0272","VAD1-42":"0.0314","VAD-PHZ1-12":"0.123","VAD-PHZ1-22":"0.0399","VAD-PHZ1-32":"0.0507","VAD-PHZ1-42":"0.0507","VADC-1":"0.0281","VADC-2":"0.0257","VADC-3":"0.024","VADC-4":"0.031","VADC-PHZ-1":"0.108","VADC-PHZ-2":"0.128","VADC-PHZ-3":"0.1","VADC-PHZ-4":"0.112","VADC-PHZ-5":"0.103","NF-1":"0.0247","NF-2":"0.0272","NF-3":"0.0141","NF-11":"0.0265","NF-21":"0.0269","NF-31":"0.0155","NF-PHZ-21":"0.0421","NF-PHZ-31":"0.0394","NF-PHZ-41":"0.0559","NFC-PHZ-11":"0.128","NFC-PHZ-21":"0.117","NF-12":"0.0278","NF-22":"0.0279","NF-32":"0.018","NF-PHZ-22":"0.0454","NF-PHZ-32":"0.032","NF-PHZ-42":"0.0562","NFC-PHZ-12":"0.133","NFC-PHZ-22":"0.114","NF-13":"0.0316","NF-23":"0.0293","NF-33":"0.0161","NF-PHZ-23":"0.0477","NF-PHZ-33":"0.0363","NF-PHZ-43":"0.0594","NFC-PHZ-13":"0.129","NFC-PHZ-23":"0.136"},{"Metabolite":"Fatty Acid C24:6","4629 PB1-PHZ":"0.0578","4630 PB1-PHZ":"0.0319","4632 PB1":"0.0282","4633 PB1":"0.0259","4629 BM1-PHZ":"0.0139","4630 BM1-PHZ":"0.0486","4632 BM1":"0.0237","4633 BM1":"0.0126","4629 PB2-PHZ":"0.0558","4630 PB2-PHZ":"0.0321","4632 PB2":"0.0282","4633 PB2":"0.0288","4629 BM2-PHZ":"0.0124","4630 BM2-PHZ":"0.0487","4632 BM2":"0.0241","4633 BM2":"0.012","VAD1-11":"0.00182","VAD1-21":"0.00224","VAD1-31":"0.00272","VAD1-41":"0.00173","VAD-PHZ1-11":"0.00368","VAD-PHZ1-21":"0.00199","VAD-PHZ1-31":"0.00372","VAD-PHZ1-41":"0.00394","VAD1-12":"0.00232","VAD1-22":"0.00207","VAD1-32":"0.00227","VAD1-42":"0.00233","VAD-PHZ1-12":"0.00423","VAD-PHZ1-22":"0.00231","VAD-PHZ1-32":"0.00382","VAD-PHZ1-42":"0.00296","VADC-1":"0.00179","VADC-2":"0.00171","VADC-3":"0.00184","VADC-4":"0.00261","VADC-PHZ-1":"0.0066","VADC-PHZ-2":"0.0124","VADC-PHZ-3":"0.00911","VADC-PHZ-4":"0.0125","VADC-PHZ-5":"0.0048","NF-1":"0.0293","NF-2":"0.0197","NF-3":"0.0137","NF-11":"0.0288","NF-21":"0.0222","NF-31":"0.0128","NF-PHZ-21":"0.0394","NF-PHZ-31":"0.0257","NF-PHZ-41":"0.048","NFC-PHZ-11":"0.0282","NFC-PHZ-21":"0.0334","NF-12":"0.0285","NF-22":"0.0234","NF-32":"0.0137","NF-PHZ-22":"0.0422","NF-PHZ-32":"0.0271","NF-PHZ-42":"0.0506","NFC-PHZ-12":"0.0268","NFC-PHZ-22":"0.0328","NF-13":"0.0298","NF-23":"0.0223","NF-33":"0.0127","NF-PHZ-23":"0.0414","NF-PHZ-33":"0.0283","NF-PHZ-43":"0.0504","NFC-PHZ-13":"0.0261","NFC-PHZ-23":"0.0327"},{"Metabolite":"Fatty Acid C26:0 Cerotic acid","4629 PB1-PHZ":"0.0563","4630 PB1-PHZ":"0.0541","4632 PB1":"0.0622","4633 PB1":"0.403","4629 BM1-PHZ":"0.119","4630 BM1-PHZ":"0.108","4632 BM1":"0.103","4633 BM1":"0.12","4629 PB2-PHZ":"0.0831","4630 PB2-PHZ":"0.0705","4632 PB2":"0.0689","4633 PB2":"0.425","4629 BM2-PHZ":"0.114","4630 BM2-PHZ":"0.113","4632 BM2":"0.126","4633 BM2":"0.13","VAD1-11":"0.0775","VAD1-21":"0.0758","VAD1-31":"0.0603","VAD1-41":"0.0549","VAD-PHZ1-11":"0.0651","VAD-PHZ1-21":"0.0672","VAD-PHZ1-31":"0.076","VAD-PHZ1-41":"0.0607","VAD1-12":"0.0602","VAD1-22":"0.0658","VAD1-32":"0.0565","VAD1-42":"0.0498","VAD-PHZ1-12":"0.0526","VAD-PHZ1-22":"0.0519","VAD-PHZ1-32":"0.0551","VAD-PHZ1-42":"0.0563","VADC-1":"0.0728","VADC-2":"0.0585","VADC-3":"0.0535","VADC-4":"0.075","VADC-PHZ-1":"0.0822","VADC-PHZ-2":"0.0711","VADC-PHZ-3":"0.0669","VADC-PHZ-4":"0.108","VADC-PHZ-5":"0.0656","NF-1":"0.0158","NF-2":"0.0198","NF-3":"0.014","NF-11":"0.0138","NF-21":"0.013","NF-31":"0.013","NF-PHZ-21":"0.0121","NF-PHZ-31":"0.0112","NF-PHZ-41":"0.0134","NFC-PHZ-11":"0.0201","NFC-PHZ-21":"0.0197","NF-12":"0.0141","NF-22":"0.0125","NF-32":"0.0122","NF-PHZ-22":"0.0129","NF-PHZ-32":"0.0117","NF-PHZ-42":"0.0134","NFC-PHZ-12":"0.0242","NFC-PHZ-22":"0.0234","NF-13":"0.0133","NF-23":"0.0147","NF-33":"0.0156","NF-PHZ-23":"0.0164","NF-PHZ-33":"0.0133","NF-PHZ-43":"0.0166","NFC-PHZ-13":"0.0314","NFC-PHZ-23":"0.0289"},{"Metabolite":"Fatty Acid C26:1","4629 PB1-PHZ":"0.00581","4630 PB1-PHZ":"0.00346","4632 PB1":"0.00398","4633 PB1":"0.0782","4629 BM1-PHZ":"0.018","4630 BM1-PHZ":"0.0199","4632 BM1":"0.0129","4633 BM1":"0.0115","4629 PB2-PHZ":"0.00747","4630 PB2-PHZ":"0.00386","4632 PB2":"0.00505","4633 PB2":"0.0759","4629 BM2-PHZ":"0.0166","4630 BM2-PHZ":"0.0225","4632 BM2":"0.015","4633 BM2":"0.0121","VAD1-11":"0.000399","VAD1-21":"0.000163","VAD1-31":"0.000418","VAD1-41":"0.000169","VAD-PHZ1-11":"0.000399","VAD-PHZ1-21":"0.000412","VAD-PHZ1-31":"0.000221","VAD-PHZ1-41":"0.00041","VAD1-12":"0.000445","VAD1-22":"0.00016","VAD1-32":"0.000289","VAD1-42":"0.000219","VAD-PHZ1-12":"0.000613","VAD-PHZ1-22":"0.000531","VAD-PHZ1-32":"0.000126","VAD-PHZ1-42":"0.000158","VADC-1":"0.000432","VADC-2":"0.00087","VADC-3":"0.000462","VADC-4":"0.000409","VADC-PHZ-1":"0.000315","VADC-PHZ-2":"0.000209","VADC-PHZ-3":"0.000484","VADC-PHZ-4":"0.000216","VADC-PHZ-5":"0.000321","NF-1":"0.00497","NF-2":"0.00861","NF-3":"0.00768","NF-11":"0.00463","NF-21":"0.0062","NF-31":"0.00676","NF-PHZ-21":"0.00872","NF-PHZ-31":"0.00443","NF-PHZ-41":"0.00838","NFC-PHZ-11":"0.0192","NFC-PHZ-21":"0.016","NF-12":"0.00502","NF-22":"0.00754","NF-32":"0.00544","NF-PHZ-22":"0.0091","NF-PHZ-32":"0.00513","NF-PHZ-42":"0.00857","NFC-PHZ-12":"0.0194","NFC-PHZ-22":"0.0202","NF-13":"0.00451","NF-23":"0.00718","NF-33":"0.00617","NF-PHZ-23":"0.00914","NF-PHZ-33":"0.00627","NF-PHZ-43":"0.00985","NFC-PHZ-13":"0.0235","NFC-PHZ-23":"0.0247"},{"Metabolite":"Fatty Acid C26:2","4629 PB1-PHZ":"0.00131","4630 PB1-PHZ":"0.0014","4632 PB1":"0.000756","4633 PB1":"0.00399","4629 BM1-PHZ":"0.0127","4630 BM1-PHZ":"0.0201","4632 BM1":"0.00707","4633 BM1":"0.00716","4629 PB2-PHZ":"0.00133","4630 PB2-PHZ":"0.00175","4632 PB2":"0.000525","4633 PB2":"0.00397","4629 BM2-PHZ":"0.0108","4630 BM2-PHZ":"0.0206","4632 BM2":"0.00723","4633 BM2":"0.00687","VAD1-11":"0.000222","VAD1-21":"0.000111","VAD1-31":"0.000151","VAD1-41":"0.000196","VAD-PHZ1-11":"0.00014","VAD-PHZ1-21":"0.0000725","VAD-PHZ1-31":"0.0000676","VAD-PHZ1-41":"0.000236","VAD1-12":"0.000302","VAD1-22":"0.00016","VAD1-32":"0.000384","VAD1-42":"0.000172","VAD-PHZ1-12":"0.0002","VAD-PHZ1-22":"0.000081","VAD-PHZ1-32":"0.000118","VAD-PHZ1-42":"0.000158","VADC-1":"0.000138","VADC-2":"0.00011","VADC-3":"0.000293","VADC-4":"0.000189","VADC-PHZ-1":"0.000249","VADC-PHZ-2":"0.000235","VADC-PHZ-3":"0.00013","VADC-PHZ-4":"0.000102","VADC-PHZ-5":"0.0000563","NF-1":"0.000744","NF-2":"0.000928","NF-3":"0.000529","NF-11":"0.000486","NF-21":"0.000716","NF-31":"0.000887","NF-PHZ-21":"0.00111","NF-PHZ-31":"0.000862","NF-PHZ-41":"0.000863","NFC-PHZ-11":"0.00155","NFC-PHZ-21":"0.00235","NF-12":"0.00079","NF-22":"0.000764","NF-32":"0.000528","NF-PHZ-22":"0.0016","NF-PHZ-32":"0.000629","NF-PHZ-42":"0.000912","NFC-PHZ-12":"0.00158","NFC-PHZ-22":"0.00256","NF-13":"0.000877","NF-23":"0.000952","NF-33":"0.000924","NF-PHZ-23":"0.0012","NF-PHZ-33":"0.000858","NF-PHZ-43":"0.0012","NFC-PHZ-13":"0.0017","NFC-PHZ-23":"0.00289"},{"Metabolite":"Fatty Acid C26:3","4629 PB1-PHZ":"0.000697","4630 PB1-PHZ":"0.000897","4632 PB1":"0.000421","4633 PB1":"0.00131","4629 BM1-PHZ":"0.00271","4630 BM1-PHZ":"0.0039","4632 BM1":"0.000875","4633 BM1":"0.00097","4629 PB2-PHZ":"0.000463","4630 PB2-PHZ":"0.000788","4632 PB2":"0.000535","4633 PB2":"0.00101","4629 BM2-PHZ":"0.00242","4630 BM2-PHZ":"0.00431","4632 BM2":"0.00123","4633 BM2":"0.000895","VAD1-11":"0.0000544","VAD1-21":"0.0000343","VAD1-31":"0.0000578","VAD1-41":"0.0000534","VAD-PHZ1-11":"0.0000933","VAD-PHZ1-21":"0.0000725","VAD-PHZ1-31":"0.0000271","VAD-PHZ1-41":"0.0000802","VAD1-12":"0.0000526","VAD1-22":"0.0000867","VAD1-32":"0.0000777","VAD1-42":"0.0000171","VAD-PHZ1-12":"0.0000799","VAD-PHZ1-22":"0.000117","VAD-PHZ1-32":"0","VAD-PHZ1-42":"0.000145","VADC-1":"0.0000134","VADC-2":"0.0000722","VADC-3":"0.000115","VADC-4":"0.000121","VADC-PHZ-1":"0.0000525","VADC-PHZ-2":"0.0000305","VADC-PHZ-3":"0.000143","VADC-PHZ-4":"0.0000424","VADC-PHZ-5":"0.0000477","NF-1":"0.0011","NF-2":"0.00103","NF-3":"0.000681","NF-11":"0.000614","NF-21":"0.00066","NF-31":"0.000347","NF-PHZ-21":"0.000765","NF-PHZ-31":"0.00095","NF-PHZ-41":"0.000617","NFC-PHZ-11":"0.000559","NFC-PHZ-21":"0.00124","NF-12":"0.000724","NF-22":"0.000732","NF-32":"0.000642","NF-PHZ-22":"0.000699","NF-PHZ-32":"0.000316","NF-PHZ-42":"0.000348","NFC-PHZ-12":"0.000808","NFC-PHZ-22":"0.00101","NF-13":"0.00103","NF-23":"0.000708","NF-33":"0.000443","NF-PHZ-23":"0.000898","NF-PHZ-33":"0.000328","NF-PHZ-43":"0.000662","NFC-PHZ-13":"0.00102","NFC-PHZ-23":"0.00158"},{"Metabolite":"Fatty Acid C26:4","4629 PB1-PHZ":"0.000734","4630 PB1-PHZ":"0.00134","4632 PB1":"0.000304","4633 PB1":"0.000488","4629 BM1-PHZ":"0.00177","4630 BM1-PHZ":"0.00748","4632 BM1":"0.00191","4633 BM1":"0.00139","4629 PB2-PHZ":"0.000692","4630 PB2-PHZ":"0.00149","4632 PB2":"0.000404","4633 PB2":"0.000786","4629 BM2-PHZ":"0.00172","4630 BM2-PHZ":"0.0085","4632 BM2":"0.00223","4633 BM2":"0.00166","VAD1-11":"0.000132","VAD1-21":"0.00015","VAD1-31":"0.0000489","VAD1-41":"0.0000712","VAD-PHZ1-11":"0.000301","VAD-PHZ1-21":"0.000199","VAD-PHZ1-31":"0.000131","VAD-PHZ1-41":"0.000098","VAD1-12":"0.000166","VAD1-22":"0.000221","VAD1-32":"0.000376","VAD1-42":"0.000253","VAD-PHZ1-12":"0.000155","VAD-PHZ1-22":"0.000176","VAD-PHZ1-32":"0.0000421","VAD-PHZ1-42":"0.000145","VADC-1":"0.000129","VADC-2":"0.000102","VADC-3":"0.000102","VADC-4":"0.0000989","VADC-PHZ-1":"0.000105","VADC-PHZ-2":"0.000118","VADC-PHZ-3":"0.000104","VADC-PHZ-4":"0.000166","VADC-PHZ-5":"0.000113","NF-1":"0.000842","NF-2":"0.000793","NF-3":"0.000972","NF-11":"0.000722","NF-21":"0.00129","NF-31":"0.00114","NF-PHZ-21":"0.00109","NF-PHZ-31":"0.000849","NF-PHZ-41":"0.000665","NFC-PHZ-11":"0.00135","NFC-PHZ-21":"0.00195","NF-12":"0.00122","NF-22":"0.000918","NF-32":"0.000962","NF-PHZ-22":"0.000924","NF-PHZ-32":"0.000701","NF-PHZ-42":"0.000635","NFC-PHZ-12":"0.00186","NFC-PHZ-22":"0.00256","NF-13":"0.00111","NF-23":"0.000899","NF-33":"0.000793","NF-PHZ-23":"0.000919","NF-PHZ-33":"0.000796","NF-PHZ-43":"0.000748","NFC-PHZ-13":"0.00209","NFC-PHZ-23":"0.00338"}],
+
+"Metabolites":[{"Metabolite":"Fatty Acid C18:3 α-Linoleic acid","retention index":"","quantified m/z":"363.2","PubChem ID":"5280934","KEGG ID":"","CAS Number":"463-40-1"},{"Metabolite":"Fatty Acid C20:2 Eicosadienoic acid","retention index":"","quantified m/z":"393.3","PubChem ID":"6439848","KEGG ID":"","CAS Number":"2091-39-6"},{"Metabolite":"Fatty Acid C20:3 Mead acid","retention index":"","quantified m/z":"391.3","PubChem ID":"5312531","KEGG ID":"","CAS Number":"20590-32-3"},{"Metabolite":"Fatty Acid C20:5","retention index":"","quantified m/z":"387.3","PubChem ID":"","KEGG ID":"","CAS Number":""},{"Metabolite":"Fatty Acid C22:0 Behenic acid","retention index":"","quantified m/z":"425.3","PubChem ID":"8215","KEGG ID":"","CAS Number":"112-85-6"},{"Metabolite":"Fatty Acid C22:1 Erucic acid","retention index":"","quantified m/z":"423.3","PubChem ID":"5281116","KEGG ID":"","CAS Number":"112-86-7"},{"Metabolite":"Fatty Acid C22:2 Docosadienoic acid","retention index":"","quantified m/z":"421.3","PubChem ID":"5312554","KEGG ID":"","CAS Number":"7370-49-2"},{"Metabolite":"Fatty Acid C22:3","retention index":"","quantified m/z":"419.3","PubChem ID":"","KEGG ID":"","CAS Number":""},{"Metabolite":"Fatty Acid C22:4 Docosateraenoic acid","retention index":"","quantified m/z":"417.3","PubChem ID":"5497181","KEGG ID":"","CAS Number":"5561-99-9"},{"Metabolite":"Fatty Acid C22:5","retention index":"","quantified m/z":"415.3","PubChem ID":"","KEGG ID":"","CAS Number":""},{"Metabolite":"Fatty Acid C22:6 Docosahexaenoic acid","retention index":"","quantified m/z":"413.3","PubChem ID":"445580","KEGG ID":"","CAS Number":"28874-58-0"},{"Metabolite":"Fatty Acid C24:0 Lignoceric acid","retention index":"","quantified m/z":"453.3","PubChem ID":"11197","KEGG ID":"","CAS Number":"557-59-5"},{"Metabolite":"Fatty Acid C24:1","retention index":"","quantified m/z":"451.3","PubChem ID":"","KEGG ID":"","CAS Number":""},{"Metabolite":"Fatty Acid C24:2","retention index":"","quantified m/z":"449.3","PubChem ID":"","KEGG ID":"","CAS Number":""},{"Metabolite":"Fatty Acid C24:3","retention index":"","quantified m/z":"447.3","PubChem ID":"","KEGG ID":"","CAS Number":""},{"Metabolite":"Fatty Acid C24:4","retention index":"","quantified m/z":"445.3","PubChem ID":"","KEGG ID":"","CAS Number":""},{"Metabolite":"Fatty Acid C24:5","retention index":"","quantified m/z":"443.3","PubChem ID":"","KEGG ID":"","CAS Number":""},{"Metabolite":"Fatty Acid C24:6","retention index":"","quantified m/z":"441.3","PubChem ID":"","KEGG ID":"","CAS Number":""},{"Metabolite":"Fatty Acid C26:0 Cerotic acid","retention index":"","quantified m/z":"481.3","PubChem ID":"10469","KEGG ID":"","CAS Number":"506-46-7"},{"Metabolite":"Fatty Acid C26:1","retention index":"","quantified m/z":"479.3","PubChem ID":"","KEGG ID":"","CAS Number":""},{"Metabolite":"Fatty Acid C26:2","retention index":"","quantified m/z":"477.3","PubChem ID":"","KEGG ID":"","CAS Number":""},{"Metabolite":"Fatty Acid C26:3","retention index":"","quantified m/z":"475.3","PubChem ID":"","KEGG ID":"","CAS Number":""},{"Metabolite":"Fatty Acid C26:4","retention index":"","quantified m/z":"473.3","PubChem ID":"","KEGG ID":"","CAS Number":""}]
+}
+
+}
+

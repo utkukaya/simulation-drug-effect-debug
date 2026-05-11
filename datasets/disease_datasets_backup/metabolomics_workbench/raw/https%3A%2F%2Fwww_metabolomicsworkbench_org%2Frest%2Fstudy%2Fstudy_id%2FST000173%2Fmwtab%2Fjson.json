@@ -1,0 +1,102 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000173","ANALYSIS_ID":"AN000267","VERSION":"1","CREATED_ON":"2016-09-17"},
+
+"PROJECT":{"PROJECT_TITLE":"Evolutionary-genomics approach for elucidating and improving complex phenotypes","PROJECT_SUMMARY":"Genome evolution and engineering to study isobutanol tolerance in E. coli","INSTITUTE":"University of Michigan","DEPARTMENT":"Chemical Engineering","LABORATORY":"Lin Lab","LAST_NAME":"Lin","FIRST_NAME":"Nina","ADDRESS":"Ann Arbor, MI","EMAIL":"ninalin@umich.edu","PHONE":"734-647-8026"},
+
+"STUDY":{"STUDY_TITLE":"WT and iButOH tolerant E. coli","STUDY_TYPE":"Comparative metabolomics study of WT and iButOH tolerant E. coli","STUDY_SUMMARY":"This study aims to elucidate metabolic mechanisms of tolerance to isobutanol in coli. Two strains are utilized: WT parental strain EcHW24, and isobutanol strain 38-20-4 created via multiplex genome engineering. The metabolic response growth with isobutanol (0.7% w/v) and without (0% w/v) on NG50 minimal media be compared for each strain. 3 replicates for each strain/iButOH concentration been submitted, excpet for WT/0.7%; we have observed high growth phenotype for this combination, and have corresponding submitted 5x replicates. Strain contains mutations in the TCA cycle (gltA SNP) and amino acid metabolism indels in glnE, gltD, and tnaA), thus our hypothesis is that tolerance arises rewiring of TCA cycle and amino acid metabolism, possibly resulting in intracellular ratio of glutamine:glutamate","INSTITUTE":"University of Michigan","DEPARTMENT":"Biomedical Research Core Facilities","LABORATORY":"Metabolomics core","LAST_NAME":"Kachman","FIRST_NAME":"Maureen","ADDRESS":"6300 Brehm Tower, 1000 Wall Street, Ann Arbor, MI 48105-5714","EMAIL":"mkachman@umich.edu","PHONE":"-","NUM_GROUPS":"4","TOTAL_SUBJECTS":"14"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Cells","SUBJECT_SPECIES":"Escherichia coli","TAXONOMY_ID":"562"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"SU0003750",
+"Sample ID":"S00014363",
+"Factors":{"Strain":"iButOH tol mutant","iButOH concentration":"0.7% (w/v)"}
+},
+{
+"Subject ID":"SU0003750",
+"Sample ID":"S00014364",
+"Factors":{"Strain":"iButOH tol mutant","iButOH concentration":"0.7% (w/v)"}
+},
+{
+"Subject ID":"SU0003750",
+"Sample ID":"S00014365",
+"Factors":{"Strain":"iButOH tol mutant","iButOH concentration":"0.7% (w/v)"}
+},
+{
+"Subject ID":"SU0003751",
+"Sample ID":"S00014369",
+"Factors":{"Strain":"iButOH tol mutant","iButOH concentration":"0% (w/v)"}
+},
+{
+"Subject ID":"SU0003751",
+"Sample ID":"S00014370",
+"Factors":{"Strain":"iButOH tol mutant","iButOH concentration":"0% (w/v)"}
+},
+{
+"Subject ID":"SU0003751",
+"Sample ID":"S00014371",
+"Factors":{"Strain":"iButOH tol mutant","iButOH concentration":"0% (w/v)"}
+},
+{
+"Subject ID":"SU0003749",
+"Sample ID":"S00014358",
+"Factors":{"Strain":"WT","iButOH concentration":"0.7% (w/v)"}
+},
+{
+"Subject ID":"SU0003749",
+"Sample ID":"S00014359",
+"Factors":{"Strain":"WT","iButOH concentration":"0.7% (w/v)"}
+},
+{
+"Subject ID":"SU0003749",
+"Sample ID":"S00014360",
+"Factors":{"Strain":"WT","iButOH concentration":"0.7% (w/v)"}
+},
+{
+"Subject ID":"SU0003749",
+"Sample ID":"S00014361",
+"Factors":{"Strain":"WT","iButOH concentration":"0.7% (w/v)"}
+},
+{
+"Subject ID":"SU0003749",
+"Sample ID":"S00014362",
+"Factors":{"Strain":"WT","iButOH concentration":"0.7% (w/v)"}
+},
+{
+"Subject ID":"SU0003750",
+"Sample ID":"S00014366",
+"Factors":{"Strain":"WT","iButOH concentration":"0% (w/v)"}
+},
+{
+"Subject ID":"SU0003750",
+"Sample ID":"S00014367",
+"Factors":{"Strain":"WT","iButOH concentration":"0% (w/v)"}
+},
+{
+"Subject ID":"SU0003750",
+"Sample ID":"S00014368",
+"Factors":{"Strain":"WT","iButOH concentration":"0% (w/v)"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"-","SAMPLE_TYPE":"Cells"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"-"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"-","SAMPLEPREP_PROTOCOL_FILENAME":"Gly-TCA-nucleotides_analysis_protocol-2015-03-09.docx"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"HILIC","INSTRUMENT_NAME":"Agilent 1260","COLUMN_NAME":"Phenomenex Luna NH2 (150 x 1mm, 3um)","METHODS_ID":"AQM020","METHODS_FILENAME":"QTOF-002-HILIC-35min-1mm-No_Insert.m.zip"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","LABORATORY_NAME":"MRC2 (University of Michigan)","ACQUISITION_PARAMETERS_FILE":"QTOF-002-HILIC-35min-1mm-No_Insert.m.zip","PROCESSING_PARAMETERS_FILE":"EX00268-MassHunterQuant-GlyTCA-LCMS-DataAnalysis-Method.m.zip"},
+
+"MS":{"MS_COMMENTS":"-","INSTRUMENT_NAME":"Agilent 6520 QTOF","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"NEGATIVE"},
+
+"MS_METABOLITE_DATA":{
+"Units":"pmol/µg protein",
+
+"Data":[{"Metabolite":"2 or 3-phosphoglycerate_2PG/3PG","S00014363":"14.6231","S00014364":"15.0675","S00014365":"19.9326","S00014369":"23.9388","S00014370":"27.6402","S00014371":"21.1007","S00014358":"18.2216","S00014359":"17.2047","S00014360":"15.0237","S00014361":"3.9067","S00014362":"21.4089","S00014366":"18.1798","S00014367":"39.5745","S00014368":"11.3409"},{"Metabolite":"6-Phosphogluconate","S00014363":"13.9444","S00014364":"17.2882","S00014365":"23.6233","S00014369":"19.9348","S00014370":"23.8832","S00014371":"19.8617","S00014358":"18.4697","S00014359":"16.8741","S00014360":"13.8920","S00014361":"35.6731","S00014362":"23.1444","S00014366":"19.7346","S00014367":"35.6786","S00014368":"12.2426"},{"Metabolite":"Acetyl-CoA","S00014363":"101.2717","S00014364":"69.9782","S00014365":"30.3327","S00014369":"28.6623","S00014370":"83.8354","S00014371":"19.0556","S00014358":"19.4181","S00014359":"15.2324","S00014360":"25.4247","S00014361":"11.2779","S00014362":"20.5402","S00014366":"10.2365","S00014367":"34.7388","S00014368":"19.7278"},{"Metabolite":"ADP","S00014363":"59.8609","S00014364":"45.4350","S00014365":"32.6725","S00014369":"47.3993","S00014370":"53.9194","S00014371":"46.9707","S00014358":"56.5382","S00014359":"40.7714","S00014360":"48.9466","S00014361":"32.1336","S00014362":"42.5048","S00014366":"33.1767","S00014367":"82.6093","S00014368":"32.4458"},{"Metabolite":"AMP","S00014363":"468.6528","S00014364":"640.0592","S00014365":"548.2236","S00014369":"179.3753","S00014370":"131.6597","S00014371":"190.7570","S00014358":"510.0472","S00014359":"224.7394","S00014360":"303.2559","S00014361":"360.6920","S00014362":"276.3876","S00014366":"162.2454","S00014367":"273.2725","S00014368":"116.0689"},{"Metabolite":"ATP","S00014363":"31.5363","S00014364":"18.7255","S00014365":"16.1269","S00014369":"197.8798","S00014370":"184.2821","S00014371":"176.2550","S00014358":"46.6419","S00014359":"31.3991","S00014360":"35.4084","S00014361":"18.9544","S00014362":"32.7698","S00014366":"95.5592","S00014367":"396.0803","S00014368":"84.9824"},{"Metabolite":"Citrate or Isocitrate","S00014363":"31.7825","S00014364":"19.8295","S00014365":"34.4473","S00014369":"64.1118","S00014370":"337.4923","S00014371":"64.0393","S00014358":"54.1606","S00014359":"43.3294","S00014360":"43.7871","S00014361":"39.4770","S00014362":"53.8658","S00014366":"60.4637","S00014367":"146.6198","S00014368":"27.6021"},{"Metabolite":"flavin adenine dinucleotide","S00014363":"7.4301","S00014364":"6.2109","S00014365":"3.5280","S00014369":"2.9901","S00014370":"7.2957","S00014371":"2.3115","S00014358":"6.7033","S00014359":"5.1204","S00014360":"5.8737","S00014361":"3.8732","S00014362":"5.4551","S00014366":"0.8256","S00014367":"4.7134","S00014368":"1.0834"},{"Metabolite":"Fructose 1_6-bisphosphate","S00014363":"191.8273","S00014364":"168.0143","S00014365":"65.8361","S00014369":"1062.8595","S00014370":"1811.5182","S00014371":"803.5714","S00014358":"57.4799","S00014359":"32.9218","S00014360":"42.9384","S00014361":"99.1063","S00014362":"50.5504","S00014366":"333.0973","S00014367":"691.6452","S00014368":"207.9252"},{"Metabolite":"Glucose 6-phosphate or fructose-6-phosphate","S00014363":"32.1766","S00014364":"24.9929","S00014365":"22.9404","S00014369":"31.7818","S00014370":"125.5306","S00014371":"39.5274","S00014358":"47.5659","S00014359":"34.1695","S00014360":"43.7118","S00014361":"24.2825","S00014362":"33.7526","S00014366":"61.5747","S00014367":"142.3570","S00014368":"23.9117"},{"Metabolite":"Malate","S00014363":"15.9873","S00014364":"4.2361","S00014365":"9.6528","S00014369":"73.0902","S00014370":"23.7694","S00014371":"97.9414","S00014358":"68.5973","S00014359":"50.3800","S00014360":"66.3604","S00014361":"38.9266","S00014362":"90.7737","S00014366":"138.2056","S00014367":"205.1752","S00014368":"41.5968"},{"Metabolite":"Nicotinamide Adenine Dinucleotide oxidized","S00014363":"38.7360","S00014364":"26.4255","S00014365":"20.1809","S00014369":"46.5887","S00014370":"77.1859","S00014371":"45.4301","S00014358":"33.1771","S00014359":"24.6665","S00014360":"32.1135","S00014361":"13.8631","S00014362":"24.9433","S00014366":"48.3238","S00014367":"102.1010","S00014368":"23.4921"},{"Metabolite":"nicotinamide adenine dinucleotide phosphate oxidized","S00014363":"51.5576","S00014364":"43.0065","S00014365":"35.7741","S00014369":"34.8033","S00014370":"41.1653","S00014371":"38.7304","S00014358":"32.1572","S00014359":"30.8799","S00014360":"25.5053","S00014361":"23.4901","S00014362":"28.7286","S00014366":"30.7262","S00014367":"66.3856","S00014368":"18.1886"},{"Metabolite":"nicotinamide adenine dinucleotide phosphate reduced","S00014363":"0.0000","S00014364":"0.0000","S00014365":"0.0000","S00014369":"0.0000","S00014370":"0.0000","S00014371":"1.1191","S00014358":"0.0000","S00014359":"0.0000","S00014360":"0.0000","S00014361":"0.0000","S00014362":"0.0000","S00014366":"0.0000","S00014367":"0.0000","S00014368":"0.0000"},{"Metabolite":"Nicotinamide Adenine Dinucleotide reduced","S00014363":"0.0000","S00014364":"0.0000","S00014365":"0.0000","S00014369":"0.0000","S00014370":"0.0000","S00014371":"0.0000","S00014358":"0.0000","S00014359":"0.0000","S00014360":"0.0000","S00014361":"0.0000","S00014362":"0.0000","S00014366":"0.0000","S00014367":"0.0000","S00014368":"0.0000"},{"Metabolite":"Phosphoenolpyruvate","S00014363":"4.9730","S00014364":"0.0000","S00014365":"0.0000","S00014369":"0.0000","S00014370":"11.8220","S00014371":"0.0000","S00014358":"4.8906","S00014359":"0.0000","S00014360":"2.6533","S00014361":"0.0000","S00014362":"0.0000","S00014366":"0.0000","S00014367":"0.0000","S00014368":"0.0000"},{"Metabolite":"Sucrose","S00014363":"32.0448","S00014364":"39.1860","S00014365":"36.0973","S00014369":"41.0328","S00014370":"121.4753","S00014371":"39.2094","S00014358":"51.4235","S00014359":"27.0913","S00014360":"47.0851","S00014361":"50.9168","S00014362":"38.9965","S00014366":"30.7294","S00014367":"63.9595","S00014368":"19.6622"}],
+
+"Metabolites":[{"Metabolite":"2 or 3-phosphoglycerate_2PG/3PG","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"724","inchi_key":"","kegg_id":"","other_id":"2PG/3PG","other_id_type":"UM_Target_ID"},{"Metabolite":"6-Phosphogluconate","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"91493","inchi_key":"","kegg_id":"","other_id":"6PG","other_id_type":"UM_Target_ID"},{"Metabolite":"Acetyl-CoA","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"444493","inchi_key":"","kegg_id":"","other_id":"aCoA","other_id_type":"UM_Target_ID"},{"Metabolite":"ADP","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"6022","inchi_key":"","kegg_id":"","other_id":"ADP","other_id_type":"UM_Target_ID"},{"Metabolite":"AMP","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"6083","inchi_key":"","kegg_id":"","other_id":"AMP","other_id_type":"UM_Target_ID"},{"Metabolite":"ATP","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5957","inchi_key":"","kegg_id":"","other_id":"ATP","other_id_type":"UM_Target_ID"},{"Metabolite":"Citrate or Isocitrate","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"311","inchi_key":"","kegg_id":"","other_id":"CIT/ICIT","other_id_type":"UM_Target_ID"},{"Metabolite":"flavin adenine dinucleotide","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"46906035","inchi_key":"","kegg_id":"","other_id":"FAD","other_id_type":"UM_Target_ID"},{"Metabolite":"Fructose 1,6-bisphosphate","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"21125049","inchi_key":"","kegg_id":"","other_id":"FBP","other_id_type":"UM_Target_ID"},{"Metabolite":"Glucose 6-phosphate or fructose-6-phosphate","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5958","inchi_key":"","kegg_id":"","other_id":"G6P/F6P","other_id_type":"UM_Target_ID"},{"Metabolite":"Malate","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"525","inchi_key":"","kegg_id":"","other_id":"MAL","other_id_type":"UM_Target_ID"},{"Metabolite":"Nicotinamide Adenine Dinucleotide oxidized","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"15938971","inchi_key":"","kegg_id":"","other_id":"NAD","other_id_type":"UM_Target_ID"},{"Metabolite":"nicotinamide adenine dinucleotide phosphate oxidized","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"15938972","inchi_key":"","kegg_id":"","other_id":"NADP","other_id_type":"UM_Target_ID"},{"Metabolite":"nicotinamide adenine dinucleotide phosphate reduced","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"22833512","inchi_key":"","kegg_id":"","other_id":"NADPH","other_id_type":"UM_Target_ID"},{"Metabolite":"Nicotinamide Adenine Dinucleotide reduced","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"439153","inchi_key":"","kegg_id":"","other_id":"NADH","other_id_type":"UM_Target_ID"},{"Metabolite":"Phosphoenolpyruvate","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"1005","inchi_key":"","kegg_id":"","other_id":"PEP","other_id_type":"UM_Target_ID"},{"Metabolite":"Sucrose","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5988","inchi_key":"","kegg_id":"","other_id":"SUC","other_id_type":"UM_Target_ID"}]
+}
+
+}
+

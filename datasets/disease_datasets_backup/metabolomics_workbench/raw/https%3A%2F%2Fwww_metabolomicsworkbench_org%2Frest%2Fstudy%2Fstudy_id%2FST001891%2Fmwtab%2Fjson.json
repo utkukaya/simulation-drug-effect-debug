@@ -1,0 +1,1512 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST001891","ANALYSIS_ID":"AN003070","VERSION":"1","CREATED_ON":"August 2, 2021, 12:17 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Small molecule signatures of mice lacking T-cell p38 alternate activation, a model for immunosuppression conditions, after exposure to total body radiation","PROJECT_SUMMARY":"Introduction Novel biodosimetry assays are needed in the event of radiological/nuclear emergencies for both immediate triage and identifying delayed effects of acute radiation exposure. Genetically engineered mouse models are used to assess how genotypic variation in the general population may affect post-irradiation classification performance. Here, we used a mouse model that lacks the T-cell receptor specific alternative p38 pathway (p38αβY323F, double knock-in [DKI] mice) to determine how attenuated autoimmune and inflammatory responses may affect dose reconstruction. Objectives To determine if deficient alternative p38 activation differentially affects biofluid metabolic signatures post-irradiation compared to wild-type (WT). Methods Untargeted global metabolomics was used to assess biofluid signatures between WT and DKI mice (8 – 10 weeks old) after exposure to total body radiation (0, 2, or 7 Gy). Urine was analyzed in the first week (1, 3, and 7 d) and serum at 1 d. Spectral features of interest were identified using the machine learning algorithm Random Forests and MetaboLyzer. Validated metabolite panels were constructed and classification performance was assessed by determining the area under the receiver operating characteristic curve (AUROC). Results A multidimensional scaling plot showed excellent separation of IR exposed groups in WT with slightly dampened responses in DKI mice. For both urine and serum, excellent sensitivity and specificity (AUROC &gt; 0.90) was observed for 0 Gy vs. 7 Gy groups irrespective of genotype using identical metabolite panels. Similarly, excellent to fair classification (AUROC &gt; 0.75) was observed for ≤ 2 Gy vs. 7 Gy post-irradiation mice for both genotypes, however, model performance declined (AUROC &lt; 0.75) between genotypes post-irradiation. Conclusion Overall, these results suggest less influence of the alternative p38 activation pathway for dose reconstruction compared to other radiosensitive genotypes.","INSTITUTE":"Georgetown University","LAST_NAME":"Pannkuk","FIRST_NAME":"Evan","ADDRESS":"3970 Reservoir Rd, NW New Research Building E504","EMAIL":"elp44@georgetown.edu","PHONE":"2026875650"},
+
+"STUDY":{"STUDY_TITLE":"Small molecule signatures of mice lacking T-cell p38 alternate activation, a model for immunosuppression conditions, after exposure to total body radiation (part I)","STUDY_SUMMARY":"Introduction Novel biodosimetry assays are needed in the event of radiological/nuclear emergencies for both immediate triage and identifying delayed effects of acute radiation exposure. Genetically engineered mouse models are used to assess how genotypic variation in the general population may affect post-irradiation classification performance. Here, we used a mouse model that lacks the T-cell receptor specific alternative p38 pathway (p38αβY323F, double knock-in [DKI] mice) to determine how attenuated autoimmune and inflammatory responses may affect dose reconstruction. Objectives To determine if deficient alternative p38 activation differentially affects biofluid metabolic signatures post-irradiation compared to wild-type (WT). Methods Untargeted global metabolomics was used to assess biofluid signatures between WT and DKI mice (8 – 10 weeks old) after exposure to total body radiation (0, 2, or 7 Gy). Urine was analyzed in the first week (1, 3, and 7 d) and serum at 1 d. Spectral features of interest were identified using the machine learning algorithm Random Forests and MetaboLyzer. Validated metabolite panels were constructed and classification performance was assessed by determining the area under the receiver operating characteristic curve (AUROC). Results A multidimensional scaling plot showed excellent separation of IR exposed groups in WT with slightly dampened responses in DKI mice. For both urine and serum, excellent sensitivity and specificity (AUROC &gt; 0.90) was observed for 0 Gy vs. 7 Gy groups irrespective of genotype using identical metabolite panels. Similarly, excellent to fair classification (AUROC &gt; 0.75) was observed for ≤ 2 Gy vs. 7 Gy post-irradiation mice for both genotypes, however, model performance declined (AUROC &lt; 0.75) between genotypes post-irradiation. Conclusion Overall, these results suggest less influence of the alternative p38 activation pathway for dose reconstruction compared to other radiosensitive genotypes.","INSTITUTE":"Georgetown University","LAST_NAME":"Pannkuk","FIRST_NAME":"Evan","ADDRESS":"3970 Reservoir Rd, NW New Research Building E504","EMAIL":"elp44@georgetown.edu","PHONE":"2026875650"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mammal","SUBJECT_SPECIES":"Mus musculus","TAXONOMY_ID":"10090","GENDER":"Male"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"260",
+"Sample ID":"9",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_015"}
+},
+{
+"Subject ID":"126",
+"Sample ID":"10",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_016"}
+},
+{
+"Subject ID":"183",
+"Sample ID":"12",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_019"}
+},
+{
+"Subject ID":"121",
+"Sample ID":"13",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_020"}
+},
+{
+"Subject ID":"123",
+"Sample ID":"14",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_021"}
+},
+{
+"Subject ID":"182",
+"Sample ID":"15",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_022"}
+},
+{
+"Subject ID":"316",
+"Sample ID":"16",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_023"}
+},
+{
+"Subject ID":"316",
+"Sample ID":"20",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_027"}
+},
+{
+"Subject ID":"127",
+"Sample ID":"21",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_029"}
+},
+{
+"Subject ID":"260",
+"Sample ID":"25",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_033"}
+},
+{
+"Subject ID":"183",
+"Sample ID":"26",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_034"}
+},
+{
+"Subject ID":"128",
+"Sample ID":"29",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_037"}
+},
+{
+"Subject ID":"130",
+"Sample ID":"30",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_038"}
+},
+{
+"Subject ID":"379",
+"Sample ID":"31",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_040"}
+},
+{
+"Subject ID":"726",
+"Sample ID":"32",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_041"}
+},
+{
+"Subject ID":"728",
+"Sample ID":"33",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_042"}
+},
+{
+"Subject ID":"183",
+"Sample ID":"34",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_043"}
+},
+{
+"Subject ID":"317",
+"Sample ID":"41",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_051"}
+},
+{
+"Subject ID":"314",
+"Sample ID":"42",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_052"}
+},
+{
+"Subject ID":"123",
+"Sample ID":"46",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_056"}
+},
+{
+"Subject ID":"260",
+"Sample ID":"48",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_058"}
+},
+{
+"Subject ID":"316",
+"Sample ID":"49",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_059"}
+},
+{
+"Subject ID":"183",
+"Sample ID":"50",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_060"}
+},
+{
+"Subject ID":"123",
+"Sample ID":"51",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_062"}
+},
+{
+"Subject ID":"182",
+"Sample ID":"62",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_074"}
+},
+{
+"Subject ID":"314",
+"Sample ID":"63",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_075"}
+},
+{
+"Subject ID":"327",
+"Sample ID":"64",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_076"}
+},
+{
+"Subject ID":"122",
+"Sample ID":"66",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_078"}
+},
+{
+"Subject ID":"125",
+"Sample ID":"67",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_079"}
+},
+{
+"Subject ID":"130",
+"Sample ID":"68",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_080"}
+},
+{
+"Subject ID":"726",
+"Sample ID":"69",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_081"}
+},
+{
+"Subject ID":"379",
+"Sample ID":"72",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_085"}
+},
+{
+"Subject ID":"122",
+"Sample ID":"75",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_088"}
+},
+{
+"Subject ID":"126",
+"Sample ID":"80",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_093"}
+},
+{
+"Subject ID":"123",
+"Sample ID":"83",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_097"}
+},
+{
+"Subject ID":"125",
+"Sample ID":"87",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_101"}
+},
+{
+"Subject ID":"732",
+"Sample ID":"88",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_102"}
+},
+{
+"Subject ID":"728",
+"Sample ID":"90",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_104"}
+},
+{
+"Subject ID":"182",
+"Sample ID":"93",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_108"}
+},
+{
+"Subject ID":"194",
+"Sample ID":"94",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_109"}
+},
+{
+"Subject ID":"317",
+"Sample ID":"95",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_110"}
+},
+{
+"Subject ID":"314",
+"Sample ID":"96",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_111"}
+},
+{
+"Subject ID":"121",
+"Sample ID":"99",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_114"}
+},
+{
+"Subject ID":"121",
+"Sample ID":"112",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_129"}
+},
+{
+"Subject ID":"326",
+"Sample ID":"114",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_131"}
+},
+{
+"Subject ID":"328",
+"Sample ID":"115",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_132"}
+},
+{
+"Subject ID":"260",
+"Sample ID":"116",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_133"}
+},
+{
+"Subject ID":"182",
+"Sample ID":"117",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_134"}
+},
+{
+"Subject ID":"194",
+"Sample ID":"118",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_135"}
+},
+{
+"Subject ID":"315",
+"Sample ID":"119",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_136"}
+},
+{
+"Subject ID":"316",
+"Sample ID":"120",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_137"}
+},
+{
+"Subject ID":"327",
+"Sample ID":"121",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_139"}
+},
+{
+"Subject ID":"121",
+"Sample ID":"126",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_144"}
+},
+{
+"Subject ID":"124",
+"Sample ID":"127",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_145"}
+},
+{
+"Subject ID":"731",
+"Sample ID":"128",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_146"}
+},
+{
+"Subject ID":"125",
+"Sample ID":"130",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_148"}
+},
+{
+"Subject ID":"126",
+"Sample ID":"131",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_150"}
+},
+{
+"Subject ID":"726",
+"Sample ID":"132",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_151"}
+},
+{
+"Subject ID":"126",
+"Sample ID":"137",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_156"}
+},
+{
+"Subject ID":"726",
+"Sample ID":"138",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_157"}
+},
+{
+"Subject ID":"728",
+"Sample ID":"139",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_158"}
+},
+{
+"Subject ID":"127",
+"Sample ID":"142",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_162"}
+},
+{
+"Subject ID":"315",
+"Sample ID":"145",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_165"}
+},
+{
+"Subject ID":"122",
+"Sample ID":"148",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_168"}
+},
+{
+"Subject ID":"129",
+"Sample ID":"149",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_169"}
+},
+{
+"Subject ID":"731",
+"Sample ID":"150",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_170"}
+},
+{
+"Subject ID":"317",
+"Sample ID":"152",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_173"}
+},
+{
+"Subject ID":"318",
+"Sample ID":"153",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_174"}
+},
+{
+"Subject ID":"331",
+"Sample ID":"154",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_175"}
+},
+{
+"Subject ID":"129",
+"Sample ID":"158",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_179"}
+},
+{
+"Subject ID":"379",
+"Sample ID":"159",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_180"}
+},
+{
+"Subject ID":"194",
+"Sample ID":"163",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_185"}
+},
+{
+"Subject ID":"315",
+"Sample ID":"164",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_186"}
+},
+{
+"Subject ID":"324",
+"Sample ID":"165",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_187"}
+},
+{
+"Subject ID":"327",
+"Sample ID":"166",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_188"}
+},
+{
+"Subject ID":"331",
+"Sample ID":"167",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_189"}
+},
+{
+"Subject ID":"130",
+"Sample ID":"172",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_195"}
+},
+{
+"Subject ID":"731",
+"Sample ID":"173",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_196"}
+},
+{
+"Subject ID":"315",
+"Sample ID":"174",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_197"}
+},
+{
+"Subject ID":"318",
+"Sample ID":"175",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_198"}
+},
+{
+"Subject ID":"327",
+"Sample ID":"176",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_199"}
+},
+{
+"Subject ID":"331",
+"Sample ID":"177",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_200"}
+},
+{
+"Subject ID":"124",
+"Sample ID":"184",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_208"}
+},
+{
+"Subject ID":"125",
+"Sample ID":"185",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_209"}
+},
+{
+"Subject ID":"194",
+"Sample ID":"205",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_231"}
+},
+{
+"Subject ID":"318",
+"Sample ID":"206",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_232"}
+},
+{
+"Subject ID":"325",
+"Sample ID":"207",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_233"}
+},
+{
+"Subject ID":"184",
+"Sample ID":"208",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_234"}
+},
+{
+"Subject ID":"326",
+"Sample ID":"213",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_240"}
+},
+{
+"Subject ID":"328",
+"Sample ID":"214",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_241"}
+},
+{
+"Subject ID":"128",
+"Sample ID":"221",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_249"}
+},
+{
+"Subject ID":"732",
+"Sample ID":"222",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_250"}
+},
+{
+"Subject ID":"326",
+"Sample ID":"223",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_251"}
+},
+{
+"Subject ID":"127",
+"Sample ID":"224",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_252"}
+},
+{
+"Subject ID":"325",
+"Sample ID":"226",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_254"}
+},
+{
+"Subject ID":"732",
+"Sample ID":"230",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_258"}
+},
+{
+"Subject ID":"184",
+"Sample ID":"235",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_264"}
+},
+{
+"Subject ID":"122",
+"Sample ID":"236",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_265"}
+},
+{
+"Subject ID":"324",
+"Sample ID":"239",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_268"}
+},
+{
+"Subject ID":"124",
+"Sample ID":"244",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_274"}
+},
+{
+"Subject ID":"314",
+"Sample ID":"245",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_275"}
+},
+{
+"Subject ID":"324",
+"Sample ID":"246",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_276"}
+},
+{
+"Subject ID":"325",
+"Sample ID":"247",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_277"}
+},
+{
+"Subject ID":"328",
+"Sample ID":"254",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_285"}
+},
+{
+"Subject ID":"732",
+"Sample ID":"261",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_293"}
+},
+{
+"Subject ID":"331",
+"Sample ID":"281",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_315"}
+},
+{
+"Subject ID":"328",
+"Sample ID":"283",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_317"}
+},
+{
+"Subject ID":"731",
+"Sample ID":"284",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_318"}
+},
+{
+"Subject ID":"317",
+"Sample ID":"285",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_319"}
+},
+{
+"Subject ID":"325",
+"Sample ID":"294",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_329"}
+},
+{
+"Subject ID":"124",
+"Sample ID":"296",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_331"}
+},
+{
+"Subject ID":"129",
+"Sample ID":"297",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_332"}
+},
+{
+"Subject ID":"379",
+"Sample ID":"301",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_337"}
+},
+{
+"Subject ID":"318",
+"Sample ID":"321",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_359"}
+},
+{
+"Subject ID":"128",
+"Sample ID":"327",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_365"}
+},
+{
+"Subject ID":"324",
+"Sample ID":"328",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_366"}
+},
+{
+"Subject ID":"326",
+"Sample ID":"329",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_367"}
+},
+{
+"Subject ID":"128",
+"Sample ID":"332",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_371"}
+},
+{
+"Subject ID":"130",
+"Sample ID":"333",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_372"}
+},
+{
+"Subject ID":"728",
+"Sample ID":"341",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_381"}
+},
+{
+"Subject ID":"127",
+"Sample ID":"346",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_386"}
+},
+{
+"Subject ID":"129",
+"Sample ID":"348",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_388"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Urine was collected after irradiation","SAMPLE_TYPE":"Urine"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"WT C57Bl/6 mice (C57BL/6NCrl strain code #027) were obtained from Charles River Laboratories (Frederick, MD) and DKI mice were kindly provided by the Laboratory of Immune Cell Biology, National Cancer Institute (P.I. Jonathan D. Ashwell, M.D.) (Jirmanova et al. 2011). Animals were bred/irradiated (12 h light / 12 h dark cycle conditions) at Georgetown University and water and food (PicoLab Rodent Diet 20 #5053) were provided ad libitum according to Georgetown University Institutional Animal Care and Use Committee (GUACUC) protocols (2016-1152). Before irradiation and biofluid collection the mice were acclimated to metabolic cages for 24 h. Male mice that were 8 – 10 weeks old were exposed to a total body ionization (TBI) x-ray dose (~1.67 Gy/min; X-Rad 320, Precision X-Ray Inc, Branford, CT; filter, 0.75 mm tin/ 0.25 mm copper/1.5 mm aluminum) of 0, 2, or 7 Gy. All urine samples were collected over a 24 h period in a metabolic cage pre-irradiation and at days 1, 3, and 7 d post-irradiation (Figure S1). Blood for metabolomics was collected at 1 d via cheek bleed from the submandibular vein and serum was separated in a BD microtainer serum separator tube and centrifuged for 10 min (10,000 x g, 4°C). Serum samples from sham-irradiated mice were used as a control (Figure S1). All biofluids were flash frozen and stored at -80°C until further use. Seven days post-irradiation, blood was collected in a dipotassium EDTA Tube (BD Cat #365974) via the facial vein from each animal and subjected to a complete blood count by VRL Diagnostics (Gaithersburg, MD, http://www.vrlsat.com/) (Figure S2)."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Biofluids were prepared as previously described (Pannkuk et al. 2018;2020). Urine (20 μl) was deproteinated with 50% acetonitrile (80 μl) containing internal standards (2 μM debrisoquine sulfate, 30 μM 4-nitrobenzoic acid), incubated on ice for 10 min, vortexed for 30 seconds, and centrifuged for 10 min (10,000 x g, 4°C). Serum (5 μl) was prepared as above but was deproteinated with 66% acetonitrile (195 μl). A quality control (QC) sample was prepared by mixing 1 μl from each sample and prepared as above.","PROCESSING_STORAGE_CONDITIONS":"-80℃"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"Mobile phases consisted of the following: solvent A (water/0.1% formic acid [FA]), solvent B (ACN/0.1% FA), solvent C (isopropanol [IPA]/ACN (90:10)/0.1% FA). The gradient for urine was (solvent A and B) 4.0 min 5% B, 4.0 min 20% B, 5.1 min 95% B, and 1.9 min 5% B at a flow rate of 0.5 ml/min. The gradient for serum was (solvent A, B, and C) 4.0 min 98:2 A:B, 4.0 min 40:60 A:B, 1.5 min 2:98 A:B, 2.0 min 2:98 A:C, 0.5 min 50:50 A:C, and 1.0 min 98:2 A:B at a flow rate of 0.5 ml/min.","CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Waters Acquity","COLUMN_NAME":"Waters Acquity BEH C18 (50 x 2.1mm, 1.7 um)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Waters Synapt G2 QTOF","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"Negative and positive electrospray ionization (ESI) data-independent modes were used for data acquisition with leucine enkephalin ([M+H]+ = 556.2771, [M-H]- = 554.2615) as Lock-Spray®. Operating conditions for ESI were: capillary voltage 2.75 kV, cone voltage 30 V, desolvation temperature 500°C, desolvation gas flow 1000 L/Hr.","MS_RESULTS_FILE":"ST001891_AN003070_Results.txt UNITS:peak area Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST001891","ANALYSIS_ID":"AN003071","VERSION":"1","CREATED_ON":"August 2, 2021, 12:17 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Small molecule signatures of mice lacking T-cell p38 alternate activation, a model for immunosuppression conditions, after exposure to total body radiation","PROJECT_SUMMARY":"Introduction Novel biodosimetry assays are needed in the event of radiological/nuclear emergencies for both immediate triage and identifying delayed effects of acute radiation exposure. Genetically engineered mouse models are used to assess how genotypic variation in the general population may affect post-irradiation classification performance. Here, we used a mouse model that lacks the T-cell receptor specific alternative p38 pathway (p38αβY323F, double knock-in [DKI] mice) to determine how attenuated autoimmune and inflammatory responses may affect dose reconstruction. Objectives To determine if deficient alternative p38 activation differentially affects biofluid metabolic signatures post-irradiation compared to wild-type (WT). Methods Untargeted global metabolomics was used to assess biofluid signatures between WT and DKI mice (8 – 10 weeks old) after exposure to total body radiation (0, 2, or 7 Gy). Urine was analyzed in the first week (1, 3, and 7 d) and serum at 1 d. Spectral features of interest were identified using the machine learning algorithm Random Forests and MetaboLyzer. Validated metabolite panels were constructed and classification performance was assessed by determining the area under the receiver operating characteristic curve (AUROC). Results A multidimensional scaling plot showed excellent separation of IR exposed groups in WT with slightly dampened responses in DKI mice. For both urine and serum, excellent sensitivity and specificity (AUROC &gt; 0.90) was observed for 0 Gy vs. 7 Gy groups irrespective of genotype using identical metabolite panels. Similarly, excellent to fair classification (AUROC &gt; 0.75) was observed for ≤ 2 Gy vs. 7 Gy post-irradiation mice for both genotypes, however, model performance declined (AUROC &lt; 0.75) between genotypes post-irradiation. Conclusion Overall, these results suggest less influence of the alternative p38 activation pathway for dose reconstruction compared to other radiosensitive genotypes.","INSTITUTE":"Georgetown University","LAST_NAME":"Pannkuk","FIRST_NAME":"Evan","ADDRESS":"3970 Reservoir Rd, NW New Research Building E504","EMAIL":"elp44@georgetown.edu","PHONE":"2026875650"},
+
+"STUDY":{"STUDY_TITLE":"Small molecule signatures of mice lacking T-cell p38 alternate activation, a model for immunosuppression conditions, after exposure to total body radiation (part I)","STUDY_SUMMARY":"Introduction Novel biodosimetry assays are needed in the event of radiological/nuclear emergencies for both immediate triage and identifying delayed effects of acute radiation exposure. Genetically engineered mouse models are used to assess how genotypic variation in the general population may affect post-irradiation classification performance. Here, we used a mouse model that lacks the T-cell receptor specific alternative p38 pathway (p38αβY323F, double knock-in [DKI] mice) to determine how attenuated autoimmune and inflammatory responses may affect dose reconstruction. Objectives To determine if deficient alternative p38 activation differentially affects biofluid metabolic signatures post-irradiation compared to wild-type (WT). Methods Untargeted global metabolomics was used to assess biofluid signatures between WT and DKI mice (8 – 10 weeks old) after exposure to total body radiation (0, 2, or 7 Gy). Urine was analyzed in the first week (1, 3, and 7 d) and serum at 1 d. Spectral features of interest were identified using the machine learning algorithm Random Forests and MetaboLyzer. Validated metabolite panels were constructed and classification performance was assessed by determining the area under the receiver operating characteristic curve (AUROC). Results A multidimensional scaling plot showed excellent separation of IR exposed groups in WT with slightly dampened responses in DKI mice. For both urine and serum, excellent sensitivity and specificity (AUROC &gt; 0.90) was observed for 0 Gy vs. 7 Gy groups irrespective of genotype using identical metabolite panels. Similarly, excellent to fair classification (AUROC &gt; 0.75) was observed for ≤ 2 Gy vs. 7 Gy post-irradiation mice for both genotypes, however, model performance declined (AUROC &lt; 0.75) between genotypes post-irradiation. Conclusion Overall, these results suggest less influence of the alternative p38 activation pathway for dose reconstruction compared to other radiosensitive genotypes.","INSTITUTE":"Georgetown University","LAST_NAME":"Pannkuk","FIRST_NAME":"Evan","ADDRESS":"3970 Reservoir Rd, NW New Research Building E504","EMAIL":"elp44@georgetown.edu","PHONE":"2026875650"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mammal","SUBJECT_SPECIES":"Mus musculus","TAXONOMY_ID":"10090","GENDER":"Male"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"260",
+"Sample ID":"9",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_015"}
+},
+{
+"Subject ID":"126",
+"Sample ID":"10",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_016"}
+},
+{
+"Subject ID":"183",
+"Sample ID":"12",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_019"}
+},
+{
+"Subject ID":"121",
+"Sample ID":"13",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_020"}
+},
+{
+"Subject ID":"123",
+"Sample ID":"14",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_021"}
+},
+{
+"Subject ID":"182",
+"Sample ID":"15",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_022"}
+},
+{
+"Subject ID":"316",
+"Sample ID":"16",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_023"}
+},
+{
+"Subject ID":"316",
+"Sample ID":"20",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_027"}
+},
+{
+"Subject ID":"127",
+"Sample ID":"21",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_029"}
+},
+{
+"Subject ID":"260",
+"Sample ID":"25",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_033"}
+},
+{
+"Subject ID":"183",
+"Sample ID":"26",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_034"}
+},
+{
+"Subject ID":"128",
+"Sample ID":"29",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_037"}
+},
+{
+"Subject ID":"130",
+"Sample ID":"30",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_038"}
+},
+{
+"Subject ID":"379",
+"Sample ID":"31",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_040"}
+},
+{
+"Subject ID":"726",
+"Sample ID":"32",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_041"}
+},
+{
+"Subject ID":"728",
+"Sample ID":"33",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_042"}
+},
+{
+"Subject ID":"183",
+"Sample ID":"34",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_043"}
+},
+{
+"Subject ID":"317",
+"Sample ID":"41",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_051"}
+},
+{
+"Subject ID":"314",
+"Sample ID":"42",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_052"}
+},
+{
+"Subject ID":"123",
+"Sample ID":"46",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_056"}
+},
+{
+"Subject ID":"260",
+"Sample ID":"48",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_058"}
+},
+{
+"Subject ID":"316",
+"Sample ID":"49",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_059"}
+},
+{
+"Subject ID":"183",
+"Sample ID":"50",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_060"}
+},
+{
+"Subject ID":"123",
+"Sample ID":"51",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_062"}
+},
+{
+"Subject ID":"182",
+"Sample ID":"62",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_074"}
+},
+{
+"Subject ID":"314",
+"Sample ID":"63",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_075"}
+},
+{
+"Subject ID":"327",
+"Sample ID":"64",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_076"}
+},
+{
+"Subject ID":"122",
+"Sample ID":"66",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_078"}
+},
+{
+"Subject ID":"125",
+"Sample ID":"67",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_079"}
+},
+{
+"Subject ID":"130",
+"Sample ID":"68",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_080"}
+},
+{
+"Subject ID":"726",
+"Sample ID":"69",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_081"}
+},
+{
+"Subject ID":"379",
+"Sample ID":"72",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_085"}
+},
+{
+"Subject ID":"122",
+"Sample ID":"75",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_088"}
+},
+{
+"Subject ID":"126",
+"Sample ID":"80",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_093"}
+},
+{
+"Subject ID":"123",
+"Sample ID":"83",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_097"}
+},
+{
+"Subject ID":"125",
+"Sample ID":"87",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_101"}
+},
+{
+"Subject ID":"732",
+"Sample ID":"88",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_102"}
+},
+{
+"Subject ID":"728",
+"Sample ID":"90",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_104"}
+},
+{
+"Subject ID":"182",
+"Sample ID":"93",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_108"}
+},
+{
+"Subject ID":"194",
+"Sample ID":"94",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_109"}
+},
+{
+"Subject ID":"317",
+"Sample ID":"95",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_110"}
+},
+{
+"Subject ID":"314",
+"Sample ID":"96",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_111"}
+},
+{
+"Subject ID":"121",
+"Sample ID":"99",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_114"}
+},
+{
+"Subject ID":"121",
+"Sample ID":"112",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_129"}
+},
+{
+"Subject ID":"326",
+"Sample ID":"114",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_131"}
+},
+{
+"Subject ID":"328",
+"Sample ID":"115",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_132"}
+},
+{
+"Subject ID":"260",
+"Sample ID":"116",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_133"}
+},
+{
+"Subject ID":"182",
+"Sample ID":"117",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_134"}
+},
+{
+"Subject ID":"194",
+"Sample ID":"118",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_135"}
+},
+{
+"Subject ID":"315",
+"Sample ID":"119",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_136"}
+},
+{
+"Subject ID":"316",
+"Sample ID":"120",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_137"}
+},
+{
+"Subject ID":"327",
+"Sample ID":"121",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_139"}
+},
+{
+"Subject ID":"121",
+"Sample ID":"126",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_144"}
+},
+{
+"Subject ID":"124",
+"Sample ID":"127",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_145"}
+},
+{
+"Subject ID":"731",
+"Sample ID":"128",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_146"}
+},
+{
+"Subject ID":"125",
+"Sample ID":"130",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_148"}
+},
+{
+"Subject ID":"126",
+"Sample ID":"131",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_150"}
+},
+{
+"Subject ID":"726",
+"Sample ID":"132",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_151"}
+},
+{
+"Subject ID":"126",
+"Sample ID":"137",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_156"}
+},
+{
+"Subject ID":"726",
+"Sample ID":"138",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_157"}
+},
+{
+"Subject ID":"728",
+"Sample ID":"139",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_158"}
+},
+{
+"Subject ID":"127",
+"Sample ID":"142",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_162"}
+},
+{
+"Subject ID":"315",
+"Sample ID":"145",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_165"}
+},
+{
+"Subject ID":"122",
+"Sample ID":"148",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_168"}
+},
+{
+"Subject ID":"129",
+"Sample ID":"149",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_169"}
+},
+{
+"Subject ID":"731",
+"Sample ID":"150",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_170"}
+},
+{
+"Subject ID":"317",
+"Sample ID":"152",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_173"}
+},
+{
+"Subject ID":"318",
+"Sample ID":"153",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_174"}
+},
+{
+"Subject ID":"331",
+"Sample ID":"154",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_175"}
+},
+{
+"Subject ID":"129",
+"Sample ID":"158",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_179"}
+},
+{
+"Subject ID":"379",
+"Sample ID":"159",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_180"}
+},
+{
+"Subject ID":"194",
+"Sample ID":"163",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_185"}
+},
+{
+"Subject ID":"315",
+"Sample ID":"164",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_186"}
+},
+{
+"Subject ID":"324",
+"Sample ID":"165",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_187"}
+},
+{
+"Subject ID":"327",
+"Sample ID":"166",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_188"}
+},
+{
+"Subject ID":"331",
+"Sample ID":"167",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_189"}
+},
+{
+"Subject ID":"130",
+"Sample ID":"172",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_195"}
+},
+{
+"Subject ID":"731",
+"Sample ID":"173",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_196"}
+},
+{
+"Subject ID":"315",
+"Sample ID":"174",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_197"}
+},
+{
+"Subject ID":"318",
+"Sample ID":"175",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_198"}
+},
+{
+"Subject ID":"327",
+"Sample ID":"176",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_199"}
+},
+{
+"Subject ID":"331",
+"Sample ID":"177",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_200"}
+},
+{
+"Subject ID":"124",
+"Sample ID":"184",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_208"}
+},
+{
+"Subject ID":"125",
+"Sample ID":"185",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_209"}
+},
+{
+"Subject ID":"194",
+"Sample ID":"205",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_231"}
+},
+{
+"Subject ID":"318",
+"Sample ID":"206",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_232"}
+},
+{
+"Subject ID":"325",
+"Sample ID":"207",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_233"}
+},
+{
+"Subject ID":"184",
+"Sample ID":"208",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_234"}
+},
+{
+"Subject ID":"326",
+"Sample ID":"213",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_240"}
+},
+{
+"Subject ID":"328",
+"Sample ID":"214",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_241"}
+},
+{
+"Subject ID":"128",
+"Sample ID":"221",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_249"}
+},
+{
+"Subject ID":"732",
+"Sample ID":"222",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_250"}
+},
+{
+"Subject ID":"326",
+"Sample ID":"223",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_251"}
+},
+{
+"Subject ID":"127",
+"Sample ID":"224",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_252"}
+},
+{
+"Subject ID":"325",
+"Sample ID":"226",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_254"}
+},
+{
+"Subject ID":"732",
+"Sample ID":"230",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_258"}
+},
+{
+"Subject ID":"184",
+"Sample ID":"235",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_264"}
+},
+{
+"Subject ID":"122",
+"Sample ID":"236",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_265"}
+},
+{
+"Subject ID":"324",
+"Sample ID":"239",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_268"}
+},
+{
+"Subject ID":"124",
+"Sample ID":"244",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_274"}
+},
+{
+"Subject ID":"314",
+"Sample ID":"245",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_275"}
+},
+{
+"Subject ID":"324",
+"Sample ID":"246",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_276"}
+},
+{
+"Subject ID":"325",
+"Sample ID":"247",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"1d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_277"}
+},
+{
+"Subject ID":"328",
+"Sample ID":"254",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_285"}
+},
+{
+"Subject ID":"732",
+"Sample ID":"261",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_293"}
+},
+{
+"Subject ID":"331",
+"Sample ID":"281",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_315"}
+},
+{
+"Subject ID":"328",
+"Sample ID":"283",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_317"}
+},
+{
+"Subject ID":"731",
+"Sample ID":"284",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_318"}
+},
+{
+"Subject ID":"317",
+"Sample ID":"285",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"pre"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_319"}
+},
+{
+"Subject ID":"325",
+"Sample ID":"294",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_329"}
+},
+{
+"Subject ID":"124",
+"Sample ID":"296",
+"Factors":{"Irradiation":"2Gy","Genotype":"WT","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_331"}
+},
+{
+"Subject ID":"129",
+"Sample ID":"297",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_332"}
+},
+{
+"Subject ID":"379",
+"Sample ID":"301",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_337"}
+},
+{
+"Subject ID":"318",
+"Sample ID":"321",
+"Factors":{"Irradiation":"2Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_359"}
+},
+{
+"Subject ID":"128",
+"Sample ID":"327",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_365"}
+},
+{
+"Subject ID":"324",
+"Sample ID":"328",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_366"}
+},
+{
+"Subject ID":"326",
+"Sample ID":"329",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_367"}
+},
+{
+"Subject ID":"128",
+"Sample ID":"332",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_371"}
+},
+{
+"Subject ID":"130",
+"Sample ID":"333",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_372"}
+},
+{
+"Subject ID":"728",
+"Sample ID":"341",
+"Factors":{"Irradiation":"7Gy","Genotype":"p38","Collection_time":"3d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_381"}
+},
+{
+"Subject ID":"127",
+"Sample ID":"346",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_386"}
+},
+{
+"Subject ID":"129",
+"Sample ID":"348",
+"Factors":{"Irradiation":"7Gy","Genotype":"WT","Collection_time":"7d"},
+"Additional sample data":{"RAW_FILE_NAME":"POS_388"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Urine was collected after irradiation","SAMPLE_TYPE":"Urine"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"WT C57Bl/6 mice (C57BL/6NCrl strain code #027) were obtained from Charles River Laboratories (Frederick, MD) and DKI mice were kindly provided by the Laboratory of Immune Cell Biology, National Cancer Institute (P.I. Jonathan D. Ashwell, M.D.) (Jirmanova et al. 2011). Animals were bred/irradiated (12 h light / 12 h dark cycle conditions) at Georgetown University and water and food (PicoLab Rodent Diet 20 #5053) were provided ad libitum according to Georgetown University Institutional Animal Care and Use Committee (GUACUC) protocols (2016-1152). Before irradiation and biofluid collection the mice were acclimated to metabolic cages for 24 h. Male mice that were 8 – 10 weeks old were exposed to a total body ionization (TBI) x-ray dose (~1.67 Gy/min; X-Rad 320, Precision X-Ray Inc, Branford, CT; filter, 0.75 mm tin/ 0.25 mm copper/1.5 mm aluminum) of 0, 2, or 7 Gy. All urine samples were collected over a 24 h period in a metabolic cage pre-irradiation and at days 1, 3, and 7 d post-irradiation (Figure S1). Blood for metabolomics was collected at 1 d via cheek bleed from the submandibular vein and serum was separated in a BD microtainer serum separator tube and centrifuged for 10 min (10,000 x g, 4°C). Serum samples from sham-irradiated mice were used as a control (Figure S1). All biofluids were flash frozen and stored at -80°C until further use. Seven days post-irradiation, blood was collected in a dipotassium EDTA Tube (BD Cat #365974) via the facial vein from each animal and subjected to a complete blood count by VRL Diagnostics (Gaithersburg, MD, http://www.vrlsat.com/) (Figure S2)."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Biofluids were prepared as previously described (Pannkuk et al. 2018;2020). Urine (20 μl) was deproteinated with 50% acetonitrile (80 μl) containing internal standards (2 μM debrisoquine sulfate, 30 μM 4-nitrobenzoic acid), incubated on ice for 10 min, vortexed for 30 seconds, and centrifuged for 10 min (10,000 x g, 4°C). Serum (5 μl) was prepared as above but was deproteinated with 66% acetonitrile (195 μl). A quality control (QC) sample was prepared by mixing 1 μl from each sample and prepared as above.","PROCESSING_STORAGE_CONDITIONS":"-80℃"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"Mobile phases consisted of the following: solvent A (water/0.1% formic acid [FA]), solvent B (ACN/0.1% FA), solvent C (isopropanol [IPA]/ACN (90:10)/0.1% FA). The gradient for urine was (solvent A and B) 4.0 min 5% B, 4.0 min 20% B, 5.1 min 95% B, and 1.9 min 5% B at a flow rate of 0.5 ml/min. The gradient for serum was (solvent A, B, and C) 4.0 min 98:2 A:B, 4.0 min 40:60 A:B, 1.5 min 2:98 A:B, 2.0 min 2:98 A:C, 0.5 min 50:50 A:C, and 1.0 min 98:2 A:B at a flow rate of 0.5 ml/min.","CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Waters Acquity","COLUMN_NAME":"Waters Acquity BEH C18 (50 x 2.1mm, 1.7 um)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Waters Synapt G2 QTOF","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"Negative and positive electrospray ionization (ESI) data-independent modes were used for data acquisition with leucine enkephalin ([M+H]+ = 556.2771, [M-H]- = 554.2615) as Lock-Spray®. Operating conditions for ESI were: capillary voltage 2.75 kV, cone voltage 30 V, desolvation temperature 500°C, desolvation gas flow 1000 L/Hr.","MS_RESULTS_FILE":"ST001891_AN003071_Results.txt UNITS:peak area Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+

@@ -1,0 +1,618 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST001806","ANALYSIS_ID":"AN002928","VERSION":"1","CREATED_ON":"May 24, 2021, 9:34 am"},
+
+"PROJECT":{"PROJECT_SUMMARY":"An important component of ionizing radiation (IR) exposure after a radiological incident may include low-dose rate (LDR) exposures either externally or internally, such as from 137Cs deposition. LDR exposures can have different effects compared to acute high-dose rate exposures from a health and biodosimetry perspective. In this study, a novel irradiation system, VAriable Dose-rate External 137Cs irradiatoR (VADER), was used to expose male and female mice to a variable LDR over a 30-day time span to cumulative doses of 1 (only in males), 2, 2.8, 4.1, 8.8 (only in males), or 9.7 Gy to simulate fall-out type exposures. Urine and serum from mice exposed to an acute dose (~0.8 Gy/min) of x-rays were collected in parallel. Radiation markers were identified by global mass spectrometry based metabolomics and the machine learning algorithm Random Forests.","INSTITUTE":"Georgetown University","FIRST_NAME":"Evan","ADDRESS":"3970 Reservoir Rd, NW New Research Building E504","EMAIL":"elp44@georgetown.edu","PHONE":"2026875650","PROJECT_TITLE":"Effect of external low-dose rate radiation on mouse biofluid metabolomics","LAST_NAME":"Pannkuk"},
+
+"STUDY":{"STUDY_TITLE":"Effect of external low-dose rate radiation on mouse biofluid metabolomic signatures (part V)","STUDY_SUMMARY":"An important component of ionizing radiation (IR) exposure after a radiological incident may include low-dose rate (LDR) exposures either externally or internally, such as from 137Cs deposition. LDR exposures can have different effects compared to acute high-dose rate exposures from a health and biodosimetry perspective. In this study, a novel irradiation system, VAriable Dose-rate External 137Cs irradiatoR (VADER), was used to expose male and female mice to a variable LDR over a 30-day time span to cumulative doses of 1 (only in males), 2, 2.8, 4.1, 8.8 (only in males), or 9.7 Gy to simulate fall-out type exposures. Urine and serum from mice exposed to an acute dose (~0.8 Gy/min) of x-rays were collected in parallel. Radiation markers were identified by global mass spectrometry based metabolomics and the machine learning algorithm Random Forests.","INSTITUTE":"Georgetown University","LAST_NAME":"Pannkuk","FIRST_NAME":"Evan","ADDRESS":"3970 Reservoir Rd, NW New Research Building E504","EMAIL":"elp44@georgetown.edu","PHONE":"2026875650"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mammal","SUBJECT_SPECIES":"Mus musculus","TAXONOMY_ID":"10090","GENDER":"Male"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"1",
+"Sample ID":"114V",
+"Factors":{"Factor":"LDR","Factor":"D5"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_012"}
+},
+{
+"Subject ID":"3",
+"Sample ID":"93A",
+"Factors":{"Factor":"Control","Factor":"D3"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_013"}
+},
+{
+"Subject ID":"4",
+"Sample ID":"63A",
+"Factors":{"Factor":"HDR","Factor":"D1"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_014"}
+},
+{
+"Subject ID":"5",
+"Sample ID":"113V",
+"Factors":{"Factor":"LDR","Factor":"D5"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_015"}
+},
+{
+"Subject ID":"6",
+"Sample ID":"123V",
+"Factors":{"Factor":"LDR","Factor":"D20"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_016"}
+},
+{
+"Subject ID":"9",
+"Sample ID":"159V",
+"Factors":{"Factor":"Control","Factor":"D30"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_019"}
+},
+{
+"Subject ID":"11",
+"Sample ID":"99A",
+"Factors":{"Factor":"Control","Factor":"D5"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_020"}
+},
+{
+"Subject ID":"13",
+"Sample ID":"153V",
+"Factors":{"Factor":"Control","Factor":"D20"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_021"}
+},
+{
+"Subject ID":"14",
+"Sample ID":"151V",
+"Factors":{"Factor":"Control","Factor":"D20"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_022"}
+},
+{
+"Subject ID":"16",
+"Sample ID":"89A",
+"Factors":{"Factor":"Control","Factor":"D2"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_023"}
+},
+{
+"Subject ID":"17",
+"Sample ID":"87A",
+"Factors":{"Factor":"Control","Factor":"D2"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_029"}
+},
+{
+"Subject ID":"18",
+"Sample ID":"90A",
+"Factors":{"Factor":"Control","Factor":"D2"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_030"}
+},
+{
+"Subject ID":"20",
+"Sample ID":"115V",
+"Factors":{"Factor":"LDR","Factor":"D5"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_031"}
+},
+{
+"Subject ID":"21",
+"Sample ID":"72A",
+"Factors":{"Factor":"HDR","Factor":"D3"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_032"}
+},
+{
+"Subject ID":"22",
+"Sample ID":"186V",
+"Factors":{"Factor":"Control","Factor":"D3"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_033"}
+},
+{
+"Subject ID":"23",
+"Sample ID":"77A",
+"Factors":{"Factor":"HDR","Factor":"D5"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_036"}
+},
+{
+"Subject ID":"25",
+"Sample ID":"100A",
+"Factors":{"Factor":"Control","Factor":"D5"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_037"}
+},
+{
+"Subject ID":"27",
+"Sample ID":"172V",
+"Factors":{"Factor":"LDR","Factor":"D2"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_038"}
+},
+{
+"Subject ID":"30",
+"Sample ID":"130V",
+"Factors":{"Factor":"LDR","Factor":"D30"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_039"}
+},
+{
+"Subject ID":"31",
+"Sample ID":"126V",
+"Factors":{"Factor":"LDR","Factor":"D30"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_040"}
+},
+{
+"Subject ID":"33",
+"Sample ID":"75A",
+"Factors":{"Factor":"HDR","Factor":"D3"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_046"}
+},
+{
+"Subject ID":"34",
+"Sample ID":"171V",
+"Factors":{"Factor":"LDR","Factor":"D2"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_047"}
+},
+{
+"Subject ID":"37",
+"Sample ID":"158V",
+"Factors":{"Factor":"Control","Factor":"D30"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_048"}
+},
+{
+"Subject ID":"38",
+"Sample ID":"176V",
+"Factors":{"Factor":"Control","Factor":"D2"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_049"}
+},
+{
+"Subject ID":"39",
+"Sample ID":"156V",
+"Factors":{"Factor":"Control","Factor":"D30"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_050"}
+},
+{
+"Subject ID":"40",
+"Sample ID":"152V",
+"Factors":{"Factor":"Control","Factor":"D20"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_053"}
+},
+{
+"Subject ID":"42",
+"Sample ID":"70A",
+"Factors":{"Factor":"HDR","Factor":"D2"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_054"}
+},
+{
+"Subject ID":"44",
+"Sample ID":"95A",
+"Factors":{"Factor":"Control","Factor":"D3"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_055"}
+},
+{
+"Subject ID":"45",
+"Sample ID":"157V",
+"Factors":{"Factor":"Control","Factor":"D30"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_056"}
+},
+{
+"Subject ID":"47",
+"Sample ID":"5V",
+"Factors":{"Factor":"LDR","Factor":"D1"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_057"}
+},
+{
+"Subject ID":"48",
+"Sample ID":"178V",
+"Factors":{"Factor":"Control","Factor":"D2"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_063"}
+},
+{
+"Subject ID":"49",
+"Sample ID":"67A",
+"Factors":{"Factor":"HDR","Factor":"D2"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_064"}
+},
+{
+"Subject ID":"50",
+"Sample ID":"112V",
+"Factors":{"Factor":"LDR","Factor":"D5"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_065"}
+},
+{
+"Subject ID":"51",
+"Sample ID":"2V",
+"Factors":{"Factor":"LDR","Factor":"D1"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_066"}
+},
+{
+"Subject ID":"52",
+"Sample ID":"96A",
+"Factors":{"Factor":"Control","Factor":"D5"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_067"}
+},
+{
+"Subject ID":"53",
+"Sample ID":"160V",
+"Factors":{"Factor":"Control","Factor":"D30"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_070"}
+},
+{
+"Subject ID":"55",
+"Sample ID":"97A",
+"Factors":{"Factor":"Control","Factor":"D5"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_071"}
+},
+{
+"Subject ID":"58",
+"Sample ID":"84A",
+"Factors":{"Factor":"Control","Factor":"D1"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_072"}
+},
+{
+"Subject ID":"59",
+"Sample ID":"122V",
+"Factors":{"Factor":"LDR","Factor":"D20"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_073"}
+},
+{
+"Subject ID":"61",
+"Sample ID":"174V",
+"Factors":{"Factor":"LDR","Factor":"D2"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_074"}
+},
+{
+"Subject ID":"63",
+"Sample ID":"88A",
+"Factors":{"Factor":"Control","Factor":"D2"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_080"}
+},
+{
+"Subject ID":"65",
+"Sample ID":"173V",
+"Factors":{"Factor":"LDR","Factor":"D2"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_081"}
+},
+{
+"Subject ID":"66",
+"Sample ID":"69A",
+"Factors":{"Factor":"HDR","Factor":"D2"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_082"}
+},
+{
+"Subject ID":"69",
+"Sample ID":"154V",
+"Factors":{"Factor":"Control","Factor":"D20"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_083"}
+},
+{
+"Subject ID":"70",
+"Sample ID":"82A",
+"Factors":{"Factor":"Control","Factor":"D1"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_084"}
+},
+{
+"Subject ID":"71",
+"Sample ID":"68A",
+"Factors":{"Factor":"HDR","Factor":"D2"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_087"}
+},
+{
+"Subject ID":"72",
+"Sample ID":"71A",
+"Factors":{"Factor":"HDR","Factor":"D3"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_088"}
+},
+{
+"Subject ID":"73",
+"Sample ID":"183V",
+"Factors":{"Factor":"LDR","Factor":"D3"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_089"}
+},
+{
+"Subject ID":"74",
+"Sample ID":"3V",
+"Factors":{"Factor":"LDR","Factor":"D1"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_090"}
+},
+{
+"Subject ID":"75",
+"Sample ID":"155V",
+"Factors":{"Factor":"Control","Factor":"D20"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_091"}
+},
+{
+"Subject ID":"76",
+"Sample ID":"175V",
+"Factors":{"Factor":"LDR","Factor":"D2"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_097"}
+},
+{
+"Subject ID":"78",
+"Sample ID":"62A",
+"Factors":{"Factor":"HDR","Factor":"D1"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_098"}
+},
+{
+"Subject ID":"79",
+"Sample ID":"190V",
+"Factors":{"Factor":"Control","Factor":"D3"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_099"}
+},
+{
+"Subject ID":"80",
+"Sample ID":"141V",
+"Factors":{"Factor":"Control","Factor":"D5"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_100"}
+},
+{
+"Subject ID":"81",
+"Sample ID":"85A",
+"Factors":{"Factor":"Control","Factor":"D1"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_101"}
+},
+{
+"Subject ID":"82",
+"Sample ID":"177V",
+"Factors":{"Factor":"Control","Factor":"D2"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_104"}
+},
+{
+"Subject ID":"83",
+"Sample ID":"78A",
+"Factors":{"Factor":"HDR","Factor":"D5"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_105"}
+},
+{
+"Subject ID":"84",
+"Sample ID":"64A",
+"Factors":{"Factor":"HDR","Factor":"D1"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_106"}
+},
+{
+"Subject ID":"85",
+"Sample ID":"184V",
+"Factors":{"Factor":"LDR","Factor":"D3"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_107"}
+},
+{
+"Subject ID":"89",
+"Sample ID":"143V",
+"Factors":{"Factor":"Control","Factor":"D5"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_108"}
+},
+{
+"Subject ID":"90",
+"Sample ID":"94A",
+"Factors":{"Factor":"Control","Factor":"D3"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_114"}
+},
+{
+"Subject ID":"91",
+"Sample ID":"4V",
+"Factors":{"Factor":"LDR","Factor":"D1"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_115"}
+},
+{
+"Subject ID":"92",
+"Sample ID":"180V",
+"Factors":{"Factor":"Control","Factor":"D2"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_116"}
+},
+{
+"Subject ID":"93",
+"Sample ID":"80A",
+"Factors":{"Factor":"HDR","Factor":"D5"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_117"}
+},
+{
+"Subject ID":"95",
+"Sample ID":"121V",
+"Factors":{"Factor":"LDR","Factor":"D20"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_118"}
+},
+{
+"Subject ID":"96",
+"Sample ID":"66A",
+"Factors":{"Factor":"HDR","Factor":"D2"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_121"}
+},
+{
+"Subject ID":"97",
+"Sample ID":"187V",
+"Factors":{"Factor":"Control","Factor":"D3"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_122"}
+},
+{
+"Subject ID":"101",
+"Sample ID":"86A",
+"Factors":{"Factor":"Control","Factor":"D2"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_123"}
+},
+{
+"Subject ID":"104",
+"Sample ID":"92A",
+"Factors":{"Factor":"Control","Factor":"D3"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_124"}
+},
+{
+"Subject ID":"105",
+"Sample ID":"185V",
+"Factors":{"Factor":"LDR","Factor":"D3"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_125"}
+},
+{
+"Subject ID":"106",
+"Sample ID":"179V",
+"Factors":{"Factor":"Control","Factor":"D2"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_131"}
+},
+{
+"Subject ID":"110",
+"Sample ID":"144V",
+"Factors":{"Factor":"Control","Factor":"D5"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_132"}
+},
+{
+"Subject ID":"111",
+"Sample ID":"189V",
+"Factors":{"Factor":"Control","Factor":"D3"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_133"}
+},
+{
+"Subject ID":"112",
+"Sample ID":"124V",
+"Factors":{"Factor":"LDR","Factor":"D20"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_134"}
+},
+{
+"Subject ID":"113",
+"Sample ID":"33V",
+"Factors":{"Factor":"Control","Factor":"D1"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_135"}
+},
+{
+"Subject ID":"114",
+"Sample ID":"73A",
+"Factors":{"Factor":"HDR","Factor":"D3"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_138"}
+},
+{
+"Subject ID":"117",
+"Sample ID":"81A",
+"Factors":{"Factor":"Control","Factor":"D1"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_139"}
+},
+{
+"Subject ID":"118",
+"Sample ID":"128V",
+"Factors":{"Factor":"LDR","Factor":"D30"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_140"}
+},
+{
+"Subject ID":"119",
+"Sample ID":"127V",
+"Factors":{"Factor":"LDR","Factor":"D30"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_141"}
+},
+{
+"Subject ID":"120",
+"Sample ID":"111V",
+"Factors":{"Factor":"LDR","Factor":"D5"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_142"}
+},
+{
+"Subject ID":"121",
+"Sample ID":"65A",
+"Factors":{"Factor":"HDR","Factor":"D1"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_148"}
+},
+{
+"Subject ID":"123",
+"Sample ID":"1V",
+"Factors":{"Factor":"LDR","Factor":"D1"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_149"}
+},
+{
+"Subject ID":"126",
+"Sample ID":"181V",
+"Factors":{"Factor":"LDR","Factor":"D3"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_150"}
+},
+{
+"Subject ID":"127",
+"Sample ID":"142V",
+"Factors":{"Factor":"Control","Factor":"D5"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_151"}
+},
+{
+"Subject ID":"130",
+"Sample ID":"182V",
+"Factors":{"Factor":"LDR","Factor":"D3"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_152"}
+},
+{
+"Subject ID":"131",
+"Sample ID":"188V",
+"Factors":{"Factor":"Control","Factor":"D3"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_155"}
+},
+{
+"Subject ID":"133",
+"Sample ID":"145V",
+"Factors":{"Factor":"Control","Factor":"D5"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_156"}
+},
+{
+"Subject ID":"134",
+"Sample ID":"83A",
+"Factors":{"Factor":"Control","Factor":"D1"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_157"}
+},
+{
+"Subject ID":"135",
+"Sample ID":"76A",
+"Factors":{"Factor":"HDR","Factor":"D5"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_158"}
+},
+{
+"Subject ID":"136",
+"Sample ID":"129V",
+"Factors":{"Factor":"LDR","Factor":"D30"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_159"}
+},
+{
+"Subject ID":"137",
+"Sample ID":"34V",
+"Factors":{"Factor":"Control","Factor":"D1"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_165"}
+},
+{
+"Subject ID":"139",
+"Sample ID":"61A",
+"Factors":{"Factor":"HDR","Factor":"D1"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_166"}
+},
+{
+"Subject ID":"141",
+"Sample ID":"125V",
+"Factors":{"Factor":"LDR","Factor":"D20"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_167"}
+},
+{
+"Subject ID":"143",
+"Sample ID":"91A",
+"Factors":{"Factor":"Control","Factor":"D3"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_168"}
+},
+{
+"Subject ID":"144",
+"Sample ID":"32V",
+"Factors":{"Factor":"Control","Factor":"D1"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_169"}
+},
+{
+"Subject ID":"145",
+"Sample ID":"79A",
+"Factors":{"Factor":"HDR","Factor":"D5"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_172"}
+},
+{
+"Subject ID":"146",
+"Sample ID":"35V",
+"Factors":{"Factor":"Control","Factor":"D1"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_173"}
+},
+{
+"Subject ID":"147",
+"Sample ID":"98A",
+"Factors":{"Factor":"Control","Factor":"D5"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_174"}
+},
+{
+"Subject ID":"149",
+"Sample ID":"74A",
+"Factors":{"Factor":"HDR","Factor":"D3"},
+"Additional sample data":{"RAW_FILE_NAME":"NEG_175"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Serum was collected after irradiation","SAMPLE_TYPE":"Blood (serum)"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"The VADER was designed to deliver controlled dose rates in the range 0.1 – 1 Gy/day to a cohort of up to 15 mice. The VADER uses ~0.5 Ci of retired 137Cs brachytherapy seeds that are arranged in two platters placed above and below a “mouse hotel”. The platters can be placed ~0.5 – 60 cm above and below the mouse hotel allowing implementation of time-variable dose rates. Offline dosimetry of the VADER was performed annually using a NIST traceable 10x6-6 ionization chamber (Radcal Corp., Monrovia, CA). Dose uniformity across the surface was measured using EBT3 film (Ashland, Covington, KY, USA) and the variation was 15% across the hotel. A lead and high-density concrete brick shield ensured minimal radiation doses to occupationally exposed personnel (operators) inside (&lt; 0.1 mGy/wk) and outside the room (&lt; 0.02 mGy/wk). The mouse hotel consists of an acrylic box (35 x 35 x 12 cm) allowing housing of ≤ 15 mice with bedding material and food/water ad libitum. Temperature (20 – 25°C), humidity (40 – 60%), airflow and lighting were fully controlled to required animal care standards (temperature/humidity sensor, HWg HTemp, TruePath Technologies Victor, NY). Environmental controls and monitoring were integrated into the mouse hotel for easy replacement in case of radiation damage. Mice were monitored in real time using a 180° fisheye ELP USB camera (Amazon)."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Samples were prepared and analyzed as previously described.18, 19 Briefly, serum (5 μl) was deproteinized (195 μl 66% cold acetonitrile [ACN]) with internal standards (2 μM debrisoquine [M+H]+ = 176.1188; 30 μM 4-nitrobenzoic acid [M-H]- = 166.0141), vortexed, incubated on ice (10 min), and centrifuged for 10 min (max speed, 4 °C).","PROCESSING_STORAGE_CONDITIONS":"-80℃"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"Mobile phases consisted of the following: solvent A (water/0.1% formic acid [FA]), solvent B (ACN/0.1% FA), solvent C (isopropanol [IPA]/ACN (90:10)/0.1% FA). The gradient for urine was (solvent A and B) 4.0 min 5% B, 4.0 min 20% B, 5.1 min 95% B, and 1.9 min 5% B at a flow rate of 0.5 ml/min. The gradient for serum was (solvent A, B, and C) 4.0 min 98:2 A:B, 4.0 min 40:60 A:B, 1.5 min 2:98 A:B, 2.0 min 2:98 A:C, 0.5 min 50:50 A:C, and 1.0 min 98:2 A:B at a flow rate of 0.5 ml/min.","CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Waters Acquity","COLUMN_NAME":"Waters Acquity BEH C18 (50 x 2.1mm, 1.7 um)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Waters Synapt G2 S QTOF","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"Negative and positive electrospray ionization (ESI) data-independent modes were used for data acquisition with leucine enkephalin ([M+H]+ = 556.2771, [M-H]- = 554.2615) as Lock-Spray®. Operating conditions for ESI were: capillary voltage 2.75 kV, cone voltage 30 V, desolvation temperature 500°C, desolvation gas flow 1000 L/Hr.","MS_RESULTS_FILE":"ST001806_AN002928_Results.txt UNITS:peak area Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+

@@ -1,0 +1,600 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003564","ANALYSIS_ID":"AN005855","VERSION":"1","CREATED_ON":"11-07-2024"},
+
+"PROJECT":{"PROJECT_TITLE":"Metabolomics of Papanicolaou Tests for the Discovery of Ovarian Cancer Biomarkers","PROJECT_TYPE":"Untargeted Metabolomics","PROJECT_SUMMARY":"Ovarian cancer (OC) remains one of the most lethal cancers among female populations due to the vast majority of cases going undiagnosed until later stages (stage III, IV). Early detection and treatment of this malignancy provides the best prognosis, but the lack of accurate and sensitive screening tools combined with the presence of ambiguous symptoms hinders these diagnoses. In contrast, screening for cervical cancer via Papanicolaou (Pap) tests is a widespread practice with use spanning the past several decades, reducing this cancerâs morbidity and mortality rates. Two types of Pap smear tests exist: a conventional method where cells from the ectocervix are stained on a glass slide and a liquid-based cytology method. Interestingly, previous studies show evidence of OC cells in Pap tests, suggesting that lipids shed from ovarian tumors may end up in the cervix. The goal of this study is to evaluate the practicality of using liquid-based Pap tests as biospecimens for OC screening-related metabolic studies. Cell pellets from liquid-based Pap tests from 29 healthy women were analyzed via ultra-high performance liquid chromatography mass spectrometry (UHPLC-MS). This approach facilitated the detection and annotation of 453 unique lipids across 20 lipid subclasses, including ceramides, triacylglycerols, and hexosylceramides. These results demonstrated the feasibility of using an MS-based approach to analyze residual Pap test samples for the discovery of OC-related lipid biomarkers with the goal of detecting OC at early stages of the disease.","INSTITUTE":"Georgia Institute of Technology","DEPARTMENT":"Chemistry and Biochemistry","LABORATORY":"Fernandez Lab","LAST_NAME":"Schwiebert","FIRST_NAME":"Elisabeth","ADDRESS":"311 Ferst Dr NW, Atlanta, Georgia, 30318, USA","EMAIL":"eschwiebert3@gatech.edu","PHONE":"4043854432","FUNDING_SOURCE":"National Institutes of Health's National Center for Advancing Translational Sciences","DOI":"http://dx.doi.org/10.21228/M8HC23"},
+
+"STUDY":{"STUDY_TITLE":"Metabolomics of Papanicolaou Tests for the Discovery of Ovarian Cancer Biomarkers","STUDY_TYPE":"Metabolomics Studies on Papanicolaou Tests","STUDY_SUMMARY":"Ovarian cancer (OC) remains one of the most lethal cancers among female populations due to the vast majority of cases going undiagnosed until later stages (stage III, IV). Early detection and treatment of this malignancy provides the best prognosis, but the lack of accurate and sensitive screening tools combined with the presence of ambiguous symptoms hinders these diagnoses. In contrast, screening for cervical cancer via Papanicolaou (Pap) tests is a widespread practice with use spanning the past several decades, reducing this cancerâs morbidity and mortality rates. Two types of Pap smear tests exist: a conventional method where cells from the ectocervix are stained on a glass slide and a liquid-based cytology method. Interestingly, previous studies show evidence of OC cells in Pap tests, suggesting that lipids shed from ovarian tumors may end up in the cervix. The goal of this study is to evaluate the practicality of using liquid-based Pap tests as biospecimens for OC screening-related metabolic studies. Cell pellets, extracted from residual Pap test fluid (RPF), from liquid-based Pap tests from 29 healthy women were analyzed via ultra-high performance liquid chromatography mass spectrometry (UHPLC-MS). This approach facilitated the detection and annotation of 453 unique lipids across 20 lipid subclasses, including ceramides, triacylglycerols, and hexosylceramides. These results demonstrated the feasibility of using an MS-based approach to analyze residual Pap test samples for the discovery of OC-related lipid biomarkers with the goal of detecting OC at early stages of the disease.","INSTITUTE":"Georgia Institute of Technology","DEPARTMENT":"Chemistry and Biochemistry","LABORATORY":"Fernandez Lab","LAST_NAME":"Schwiebert","FIRST_NAME":"Elisabeth","ADDRESS":"311 Ferst Dr NW, Atlanta, Georgia, 30318, USA","EMAIL":"eschwiebert3@gatech.edu","PHONE":"4043854432","SUBMIT_DATE":"2024-10-07"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","AGE_OR_AGE_RANGE":"50+","GENDER":"Female"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"Blank-01",
+"Sample ID":"blank1",
+"Factors":{"Sample source":"Blank","Sample Type":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"blank1.mzML"}
+},
+{
+"Subject ID":"Blank-02",
+"Sample ID":"blank2",
+"Factors":{"Sample source":"Blank","Sample Type":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"blank2.mzML"}
+},
+{
+"Subject ID":"Blank-03",
+"Sample ID":"blank3",
+"Factors":{"Sample source":"Blank","Sample Type":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"blank3.mzML"}
+},
+{
+"Subject ID":"Blank-04",
+"Sample ID":"blank4",
+"Factors":{"Sample source":"Blank","Sample Type":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"blank4.mzML"}
+},
+{
+"Subject ID":"Pellet-10",
+"Sample ID":"10",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"10.mzML"}
+},
+{
+"Subject ID":"Pellet-101",
+"Sample ID":"101",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"101.mzML"}
+},
+{
+"Subject ID":"Pellet-105",
+"Sample ID":"105",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"105.mzML"}
+},
+{
+"Subject ID":"Pellet-111",
+"Sample ID":"111",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"111.mzML"}
+},
+{
+"Subject ID":"Pellet-113",
+"Sample ID":"113",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"113.mzML"}
+},
+{
+"Subject ID":"Pellet-119",
+"Sample ID":"119",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"119.mzML"}
+},
+{
+"Subject ID":"Pellet-132",
+"Sample ID":"132",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"132.mzML"}
+},
+{
+"Subject ID":"Pellet-14",
+"Sample ID":"14",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"14.mzML"}
+},
+{
+"Subject ID":"Pellet-151",
+"Sample ID":"151",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"151.mzML"}
+},
+{
+"Subject ID":"Pellet-154",
+"Sample ID":"154",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"154.mzML"}
+},
+{
+"Subject ID":"Pellet-160",
+"Sample ID":"160",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"160.mzML"}
+},
+{
+"Subject ID":"Pellet-18",
+"Sample ID":"18",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"18.mzML"}
+},
+{
+"Subject ID":"Pellet-20",
+"Sample ID":"20",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"20.mzML"}
+},
+{
+"Subject ID":"Pellet-26",
+"Sample ID":"26",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"26.mzML"}
+},
+{
+"Subject ID":"Pellet-34",
+"Sample ID":"34",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"34.mzML"}
+},
+{
+"Subject ID":"Pellet-35",
+"Sample ID":"35",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"35.mzML"}
+},
+{
+"Subject ID":"Pellet-43",
+"Sample ID":"43",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"43.mzML"}
+},
+{
+"Subject ID":"Pellet-49",
+"Sample ID":"49",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"49.mzML"}
+},
+{
+"Subject ID":"Pellet-06",
+"Sample ID":"6",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"6.mzML"}
+},
+{
+"Subject ID":"Pellet-61",
+"Sample ID":"61",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"61.mzML"}
+},
+{
+"Subject ID":"Pellet-69",
+"Sample ID":"69",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"69.mzML"}
+},
+{
+"Subject ID":"Pellet-73",
+"Sample ID":"73",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"73.mzML"}
+},
+{
+"Subject ID":"Pellet-74",
+"Sample ID":"74",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"74.mzML"}
+},
+{
+"Subject ID":"Pellet-76",
+"Sample ID":"76",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"76.mzML"}
+},
+{
+"Subject ID":"Pellet-77",
+"Sample ID":"77",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"77.mzML"}
+},
+{
+"Subject ID":"Pellet-84",
+"Sample ID":"84",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"84.mzML"}
+},
+{
+"Subject ID":"Pellet-93",
+"Sample ID":"93",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"93.mzML"}
+},
+{
+"Subject ID":"Pellet-96",
+"Sample ID":"96",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"96.mzML"}
+},
+{
+"Subject ID":"Pellet-99",
+"Sample ID":"99",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"99.mzML"}
+},
+{
+"Subject ID":"QC0",
+"Sample ID":"QC0",
+"Factors":{"Sample source":"QC","Sample Type":"Pool"},
+"Additional sample data":{"RAW_FILE_NAME":"QC0.mzML"}
+},
+{
+"Subject ID":"QC00",
+"Sample ID":"QC00",
+"Factors":{"Sample source":"QC","Sample Type":"Pool"},
+"Additional sample data":{"RAW_FILE_NAME":"QC00.mzML"}
+},
+{
+"Subject ID":"QC1",
+"Sample ID":"QC1",
+"Factors":{"Sample source":"QC","Sample Type":"Pool"},
+"Additional sample data":{"RAW_FILE_NAME":"QC1.mzML"}
+},
+{
+"Subject ID":"QC2",
+"Sample ID":"QC2",
+"Factors":{"Sample source":"QC","Sample Type":"Pool"},
+"Additional sample data":{"RAW_FILE_NAME":"QC2.mzML"}
+},
+{
+"Subject ID":"QC3",
+"Sample ID":"QC3",
+"Factors":{"Sample source":"QC","Sample Type":"Pool"},
+"Additional sample data":{"RAW_FILE_NAME":"QC3.mzML"}
+},
+{
+"Subject ID":"QC4",
+"Sample ID":"QC4",
+"Factors":{"Sample source":"QC","Sample Type":"Pool"},
+"Additional sample data":{"RAW_FILE_NAME":"QC4.mzML"}
+},
+{
+"Subject ID":"QC5",
+"Sample ID":"QC5",
+"Factors":{"Sample source":"QC","Sample Type":"Pool"},
+"Additional sample data":{"RAW_FILE_NAME":"QC5.mzML"}
+},
+{
+"Subject ID":"Supernatent-27-01",
+"Sample ID":"27-01",
+"Factors":{"Sample source":"Supernatant (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"Supernatent-27-01.mzML"}
+},
+{
+"Subject ID":"Supernatent-27-02",
+"Sample ID":"27-02",
+"Factors":{"Sample source":"Supernatant (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"Supernatent-27-02.mzML"}
+},
+{
+"Subject ID":"Supernatent-27-03",
+"Sample ID":"27-03",
+"Factors":{"Sample source":"Supernatant (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"Supernatent-27-03.mzML"}
+},
+{
+"Subject ID":"Supernatent-45-01",
+"Sample ID":"45-01",
+"Factors":{"Sample source":"Supernatant (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"Supernatent-45-01.mzML"}
+},
+{
+"Subject ID":"Supernatent-45-02",
+"Sample ID":"45-02",
+"Factors":{"Sample source":"Supernatant (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"Supernatent-45-02.mzML"}
+},
+{
+"Subject ID":"Supernatent-45-03",
+"Sample ID":"45-03",
+"Factors":{"Sample source":"Supernatant (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"Supernatent-45-03.mzML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Samples were vortexed and centrifuged to separate samples' cell pellet and supernatant layers before undergoing separate extraction methods. The residual BD SurePathTM liquid-based Pap test samples (~2 mL each) were transferred to 2 mL microcentrifuge tubes. Samples were vortexed for 10s followed by centrifugation at approximately 7,130 x g (5000 rpm) for 5 minutes to pellet the cells. Supernatants were removed and saved for further analysis.","SAMPLE_TYPE":"Supernatants and cell pellets extracted from residual Pap test fluid"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Residual Papanicolaou tests were obtained from the University of Minnesota BioNext Tissue Procurement Facility and stored at 4-5C prior to analysis."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Cell pellets, extracted from residual Pap test fluid, were dried in a SpeedVac and weighed. Six hundred ÂµL of IPA and 0.2 grams of 500 Âµm glass beads were then added to each cell pellet, followed by homogenization in a Tissuelyser. Samples were then re-dried in a SpeedVac, and the metabolites were extracted with a biphasic solution comprised of 600 ÂµL chloroform, 600 ÂµL methanol, and 300 ÂµL water. Extracts were sonicated for 5 minutes and then centrifuged at 21,100 x g (14,800 rpm) for 7 minutes. The chloroform extract from each sample was transferred to a 1.5 mL microcentrifuge tube and dried in the SpeedVac. An extraction mixture was prepared by mixing 50 ÂµL of the isotopically labeled internal standards mixture with 3000 ÂµL of IPA. Eighty microliters of this mixture were added to each of the dried chloroform extracts. After IPA extraction, samples underwent a second cycle of sonication for 5 minutes and centrifugation at 21,100 x g (14,800 rpm) for 7 minutes. Cell pellet extracts and supernatant extracts were then transferred to LC-vials for UHPLC-MS analysis. A blank sample was prepared with LC-MS grade IPA and underwent the same preparation process as the samples. A pooled quality control (QC) sample was prepared by mixing 3 ÂµL aliquots of each of the sample extracts. Samples were stored at 4-5 ÂºC until analysis."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"Positive Ion Mode; Solvent A: Ammonium Formate in Water/Acetonitrile (40:60 v/v) with 0.1% Formic Acid; Solvent B: 10 mM Ammonium Formate in 2-Isopropanol/Acetonitrile (90:10 v/v) with 0.1% Formic Acid","METHODS_FILENAME":"Pap_Positive_MS1.pdf","INSTRUMENT_NAME":"Thermo Vanquish","COLUMN_NAME":"Thermo Accucore C30 (150 x 2.1mm,2.6um)","COLUMN_TEMPERATURE":"50","FLOW_GRADIENT":"0 min: 20% B, 0-1 min: 20% B, 1-5 min: 60% B, 5-5.5 min: 70% B, 5.5-8 min: 85% B, 8-8.2: 90% B, 8.2-10.5: 100% B, 10.5-10.7: 100% B, 10.7-12: 20% B","FLOW_RATE":"0.400 mL/min","SOLVENT_A":"40% water/60% acetonitrile; 10 mM Ammonium Formate; 0.1% Formic Acid","SOLVENT_B":"90% 2-Isopropanol/10% Acetonitrile; 10 mM Ammonium Formate; 0.1% Formic Acid","CHROMATOGRAPHY_TYPE":"Reversed phase"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","ACQUISITION_PARAMETERS_FILE":"Pap_Positive_MS1.pdf; Pap_Positive_MS2.pdf"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Orbitrap ID-X Tribrid","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","MS_COMMENTS":"MS1 Analysis. Raw data files were processed using Compound Discoverer v3.3.","ION_MODE":"POSITIVE","MS_RESULTS_FILE":"ST003564_AN005855_Results.txt UNITS:Peak area Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003564","ANALYSIS_ID":"AN005856","VERSION":"1","CREATED_ON":"11-07-2024"},
+
+"PROJECT":{"PROJECT_TITLE":"Metabolomics of Papanicolaou Tests for the Discovery of Ovarian Cancer Biomarkers","PROJECT_TYPE":"Untargeted Metabolomics","PROJECT_SUMMARY":"Ovarian cancer (OC) remains one of the most lethal cancers among female populations due to the vast majority of cases going undiagnosed until later stages (stage III, IV). Early detection and treatment of this malignancy provides the best prognosis, but the lack of accurate and sensitive screening tools combined with the presence of ambiguous symptoms hinders these diagnoses. In contrast, screening for cervical cancer via Papanicolaou (Pap) tests is a widespread practice with use spanning the past several decades, reducing this cancerâs morbidity and mortality rates. Two types of Pap smear tests exist: a conventional method where cells from the ectocervix are stained on a glass slide and a liquid-based cytology method. Interestingly, previous studies show evidence of OC cells in Pap tests, suggesting that lipids shed from ovarian tumors may end up in the cervix. The goal of this study is to evaluate the practicality of using liquid-based Pap tests as biospecimens for OC screening-related metabolic studies. Cell pellets from liquid-based Pap tests from 29 healthy women were analyzed via ultra-high performance liquid chromatography mass spectrometry (UHPLC-MS). This approach facilitated the detection and annotation of 453 unique lipids across 20 lipid subclasses, including ceramides, triacylglycerols, and hexosylceramides. These results demonstrated the feasibility of using an MS-based approach to analyze residual Pap test samples for the discovery of OC-related lipid biomarkers with the goal of detecting OC at early stages of the disease.","INSTITUTE":"Georgia Institute of Technology","DEPARTMENT":"Chemistry and Biochemistry","LABORATORY":"Fernandez Lab","LAST_NAME":"Schwiebert","FIRST_NAME":"Elisabeth","ADDRESS":"311 Ferst Dr NW, Atlanta, Georgia, 30318, USA","EMAIL":"eschwiebert3@gatech.edu","PHONE":"4043854432","FUNDING_SOURCE":"National Institutes of Health's National Center for Advancing Translational Sciences","DOI":"http://dx.doi.org/10.21228/M8HC23"},
+
+"STUDY":{"STUDY_TITLE":"Metabolomics of Papanicolaou Tests for the Discovery of Ovarian Cancer Biomarkers","STUDY_TYPE":"Metabolomics Studies on Papanicolaou Tests","STUDY_SUMMARY":"Ovarian cancer (OC) remains one of the most lethal cancers among female populations due to the vast majority of cases going undiagnosed until later stages (stage III, IV). Early detection and treatment of this malignancy provides the best prognosis, but the lack of accurate and sensitive screening tools combined with the presence of ambiguous symptoms hinders these diagnoses. In contrast, screening for cervical cancer via Papanicolaou (Pap) tests is a widespread practice with use spanning the past several decades, reducing this cancerâs morbidity and mortality rates. Two types of Pap smear tests exist: a conventional method where cells from the ectocervix are stained on a glass slide and a liquid-based cytology method. Interestingly, previous studies show evidence of OC cells in Pap tests, suggesting that lipids shed from ovarian tumors may end up in the cervix. The goal of this study is to evaluate the practicality of using liquid-based Pap tests as biospecimens for OC screening-related metabolic studies. Cell pellets, extracted from residual Pap test fluid (RPF), from liquid-based Pap tests from 29 healthy women were analyzed via ultra-high performance liquid chromatography mass spectrometry (UHPLC-MS). This approach facilitated the detection and annotation of 453 unique lipids across 20 lipid subclasses, including ceramides, triacylglycerols, and hexosylceramides. These results demonstrated the feasibility of using an MS-based approach to analyze residual Pap test samples for the discovery of OC-related lipid biomarkers with the goal of detecting OC at early stages of the disease.","INSTITUTE":"Georgia Institute of Technology","DEPARTMENT":"Chemistry and Biochemistry","LABORATORY":"Fernandez Lab","LAST_NAME":"Schwiebert","FIRST_NAME":"Elisabeth","ADDRESS":"311 Ferst Dr NW, Atlanta, Georgia, 30318, USA","EMAIL":"eschwiebert3@gatech.edu","PHONE":"4043854432","SUBMIT_DATE":"2024-10-07"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","AGE_OR_AGE_RANGE":"50+","GENDER":"Female"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"Blank-01",
+"Sample ID":"blank1",
+"Factors":{"Sample source":"Blank","Sample Type":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"blank1.mzML"}
+},
+{
+"Subject ID":"Blank-02",
+"Sample ID":"blank2",
+"Factors":{"Sample source":"Blank","Sample Type":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"blank2.mzML"}
+},
+{
+"Subject ID":"Blank-03",
+"Sample ID":"blank3",
+"Factors":{"Sample source":"Blank","Sample Type":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"blank3.mzML"}
+},
+{
+"Subject ID":"Blank-04",
+"Sample ID":"blank4",
+"Factors":{"Sample source":"Blank","Sample Type":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"blank4.mzML"}
+},
+{
+"Subject ID":"Pellet-10",
+"Sample ID":"10",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"10.mzML"}
+},
+{
+"Subject ID":"Pellet-101",
+"Sample ID":"101",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"101.mzML"}
+},
+{
+"Subject ID":"Pellet-105",
+"Sample ID":"105",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"105.mzML"}
+},
+{
+"Subject ID":"Pellet-111",
+"Sample ID":"111",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"111.mzML"}
+},
+{
+"Subject ID":"Pellet-113",
+"Sample ID":"113",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"113.mzML"}
+},
+{
+"Subject ID":"Pellet-119",
+"Sample ID":"119",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"119.mzML"}
+},
+{
+"Subject ID":"Pellet-132",
+"Sample ID":"132",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"132.mzML"}
+},
+{
+"Subject ID":"Pellet-14",
+"Sample ID":"14",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"14.mzML"}
+},
+{
+"Subject ID":"Pellet-151",
+"Sample ID":"151",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"151.mzML"}
+},
+{
+"Subject ID":"Pellet-154",
+"Sample ID":"154",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"154.mzML"}
+},
+{
+"Subject ID":"Pellet-160",
+"Sample ID":"160",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"160.mzML"}
+},
+{
+"Subject ID":"Pellet-18",
+"Sample ID":"18",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"18.mzML"}
+},
+{
+"Subject ID":"Pellet-20",
+"Sample ID":"20",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"20.mzML"}
+},
+{
+"Subject ID":"Pellet-26",
+"Sample ID":"26",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"26.mzML"}
+},
+{
+"Subject ID":"Pellet-34",
+"Sample ID":"34",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"34.mzML"}
+},
+{
+"Subject ID":"Pellet-35",
+"Sample ID":"35",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"35.mzML"}
+},
+{
+"Subject ID":"Pellet-43",
+"Sample ID":"43",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"43.mzML"}
+},
+{
+"Subject ID":"Pellet-49",
+"Sample ID":"49",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"49.mzML"}
+},
+{
+"Subject ID":"Pellet-06",
+"Sample ID":"6",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"6.mzML"}
+},
+{
+"Subject ID":"Pellet-61",
+"Sample ID":"61",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"61.mzML"}
+},
+{
+"Subject ID":"Pellet-69",
+"Sample ID":"69",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"69.mzML"}
+},
+{
+"Subject ID":"Pellet-73",
+"Sample ID":"73",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"73.mzML"}
+},
+{
+"Subject ID":"Pellet-74",
+"Sample ID":"74",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"74.mzML"}
+},
+{
+"Subject ID":"Pellet-76",
+"Sample ID":"76",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"76.mzML"}
+},
+{
+"Subject ID":"Pellet-77",
+"Sample ID":"77",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"77.mzML"}
+},
+{
+"Subject ID":"Pellet-84",
+"Sample ID":"84",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"84.mzML"}
+},
+{
+"Subject ID":"Pellet-93",
+"Sample ID":"93",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"93.mzML"}
+},
+{
+"Subject ID":"Pellet-96",
+"Sample ID":"96",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"96.mzML"}
+},
+{
+"Subject ID":"Pellet-99",
+"Sample ID":"99",
+"Factors":{"Sample source":"Cell Pellet (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"99.mzML"}
+},
+{
+"Subject ID":"QC0",
+"Sample ID":"QC0",
+"Factors":{"Sample source":"QC","Sample Type":"Pool"},
+"Additional sample data":{"RAW_FILE_NAME":"QC0.mzML"}
+},
+{
+"Subject ID":"QC00",
+"Sample ID":"QC00",
+"Factors":{"Sample source":"QC","Sample Type":"Pool"},
+"Additional sample data":{"RAW_FILE_NAME":"QC00.mzML"}
+},
+{
+"Subject ID":"QC1",
+"Sample ID":"QC1",
+"Factors":{"Sample source":"QC","Sample Type":"Pool"},
+"Additional sample data":{"RAW_FILE_NAME":"QC1.mzML"}
+},
+{
+"Subject ID":"QC2",
+"Sample ID":"QC2",
+"Factors":{"Sample source":"QC","Sample Type":"Pool"},
+"Additional sample data":{"RAW_FILE_NAME":"QC2.mzML"}
+},
+{
+"Subject ID":"QC3",
+"Sample ID":"QC3",
+"Factors":{"Sample source":"QC","Sample Type":"Pool"},
+"Additional sample data":{"RAW_FILE_NAME":"QC3.mzML"}
+},
+{
+"Subject ID":"QC4",
+"Sample ID":"QC4",
+"Factors":{"Sample source":"QC","Sample Type":"Pool"},
+"Additional sample data":{"RAW_FILE_NAME":"QC4.mzML"}
+},
+{
+"Subject ID":"QC5",
+"Sample ID":"QC5",
+"Factors":{"Sample source":"QC","Sample Type":"Pool"},
+"Additional sample data":{"RAW_FILE_NAME":"QC5.mzML"}
+},
+{
+"Subject ID":"Supernatent-27-01",
+"Sample ID":"27-01",
+"Factors":{"Sample source":"Supernatant (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"Supernatent-27-01.mzML"}
+},
+{
+"Subject ID":"Supernatent-27-02",
+"Sample ID":"27-02",
+"Factors":{"Sample source":"Supernatant (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"Supernatent-27-02.mzML"}
+},
+{
+"Subject ID":"Supernatent-27-03",
+"Sample ID":"27-03",
+"Factors":{"Sample source":"Supernatant (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"Supernatent-27-03.mzML"}
+},
+{
+"Subject ID":"Supernatent-45-01",
+"Sample ID":"45-01",
+"Factors":{"Sample source":"Supernatant (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"Supernatent-45-01.mzML"}
+},
+{
+"Subject ID":"Supernatent-45-02",
+"Sample ID":"45-02",
+"Factors":{"Sample source":"Supernatant (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"Supernatent-45-02.mzML"}
+},
+{
+"Subject ID":"Supernatent-45-03",
+"Sample ID":"45-03",
+"Factors":{"Sample source":"Supernatant (extracted from RPF)","Sample Type":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"Supernatent-45-03.mzML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Samples were vortexed and centrifuged to separate samples' cell pellet and supernatant layers before undergoing separate extraction methods. The residual BD SurePathTM liquid-based Pap test samples (~2 mL each) were transferred to 2 mL microcentrifuge tubes. Samples were vortexed for 10s followed by centrifugation at approximately 7,130 x g (5000 rpm) for 5 minutes to pellet the cells. Supernatants were removed and saved for further analysis.","SAMPLE_TYPE":"Supernatants and cell pellets extracted from residual Pap test fluid"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Residual Papanicolaou tests were obtained from the University of Minnesota BioNext Tissue Procurement Facility and stored at 4-5C prior to analysis."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Cell pellets, extracted from residual Pap test fluid, were dried in a SpeedVac and weighed. Six hundred ÂµL of IPA and 0.2 grams of 500 Âµm glass beads were then added to each cell pellet, followed by homogenization in a Tissuelyser. Samples were then re-dried in a SpeedVac, and the metabolites were extracted with a biphasic solution comprised of 600 ÂµL chloroform, 600 ÂµL methanol, and 300 ÂµL water. Extracts were sonicated for 5 minutes and then centrifuged at 21,100 x g (14,800 rpm) for 7 minutes. The chloroform extract from each sample was transferred to a 1.5 mL microcentrifuge tube and dried in the SpeedVac. An extraction mixture was prepared by mixing 50 ÂµL of the isotopically labeled internal standards mixture with 3000 ÂµL of IPA. Eighty microliters of this mixture were added to each of the dried chloroform extracts. After IPA extraction, samples underwent a second cycle of sonication for 5 minutes and centrifugation at 21,100 x g (14,800 rpm) for 7 minutes. Cell pellet extracts and supernatant extracts were then transferred to LC-vials for UHPLC-MS analysis. A blank sample was prepared with LC-MS grade IPA and underwent the same preparation process as the samples. A pooled quality control (QC) sample was prepared by mixing 3 ÂµL aliquots of each of the sample extracts. Samples were stored at 4-5 ÂºC until analysis."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"Negative Ion Mode; Solvent A: 10 mM Ammonium Acetate in Water/Acetonitrile (40:60 v/v); Solvent B: 10 mM Ammonium Acetate in 2-Isopropanol/Acetonitrile (90:10 v/v)","METHODS_FILENAME":"Pap_Negative_MS1.pdf","INSTRUMENT_NAME":"Thermo Vanquish","COLUMN_NAME":"Thermo Accucore C30 (150 x 2.1mm,2.6um)","COLUMN_TEMPERATURE":"50","FLOW_GRADIENT":"0 min: 20% B, 0-1 min: 20% B, 1-5 min: 60% B, 5-5.5 min: 70% B, 5.5-8 min: 85% B, 8-8.2: 90% B, 8.2-10.5: 100% B, 10.5-10.7: 100% B, 10.7-12: 20% B","FLOW_RATE":"0.400 mL/min","SOLVENT_A":"40% Water/60% Acetonitrile; 10 mM Ammonium Acetate in","SOLVENT_B":"90% 2-Isopropanol/10% Acetonitrile; 10 mM Ammonium Acetate","CHROMATOGRAPHY_TYPE":"Reversed phase"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","ACQUISITION_PARAMETERS_FILE":"Pap_Negative_MS1.pdf; Pap_Negative_MS2.pdf"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Orbitrap ID-X Tribrid","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","MS_COMMENTS":"MS1 Analysis. Raw data files were processed using Compound Discoverer v3.3.","ION_MODE":"NEGATIVE","MS_RESULTS_FILE":"ST003564_AN005856_Results.txt UNITS:Peak area Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+

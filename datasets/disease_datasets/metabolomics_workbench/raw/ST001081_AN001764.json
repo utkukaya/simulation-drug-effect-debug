@@ -1,0 +1,863 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST001081","ANALYSIS_ID":"AN001764","VERSION":"1","CREATED_ON":"October 29, 2018, 12:05 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Preoperative Metabolic Signatures of Prostate Cancer Recurrence Following Radical Prostatectomy","PROJECT_SUMMARY":"Prostate cancer patient serum was analyzed using HILIC and RP LC/MS and NMR.","INSTITUTE":"Georgia Institute of Technology","LAST_NAME":"Fernandez","FIRST_NAME":"Facundo","ADDRESS":"901 Atlantic Dr NE, Atlanta, GA, 30332, USA","EMAIL":"fernandez@gatech.edu","PHONE":"404-385-4432"},
+
+"STUDY":{"STUDY_TITLE":"Combined NMR and MS Analysis of PC patient serum","STUDY_SUMMARY":"Serum of two groups of patients were analyzed using MS and NMR to find predictive markers of recurrence","INSTITUTE":"Georgia Institute of Technology","DEPARTMENT":"Department of Chemistry","LABORATORY":"Fernandez","LAST_NAME":"Fernandez","FIRST_NAME":"Facundo","ADDRESS":"901 Atlantic Dr NE, Atlanta, GA, 30332, USA","EMAIL":"fernandez@gatech.edu","PHONE":"404-385-4432","NUM_GROUPS":"2","TOTAL_SUBJECTS":"80","NUM_MALES":"80"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","AGE_OR_AGE_RANGE":"44-70","GENDER":"Male","HUMAN_INCLUSION_CRITERIA":"Prostatectomy patients"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"b1_2",
+"Factors":{"Sample Type":"Blank"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"b3",
+"Factors":{"Sample Type":"Blank"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"sb_f",
+"Factors":{"Sample Type":"Blank"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"sb1",
+"Factors":{"Sample Type":"Blank"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P1",
+"Factors":{"Sample Type":"Pooled"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P1_2",
+"Factors":{"Sample Type":"Pooled"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2",
+"Factors":{"Sample Type":"Pooled"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"P2_2",
+"Factors":{"Sample Type":"Pooled"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S10_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S10_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S15_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S15_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S25_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S25_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S34_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S34_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S35_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S35_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S37_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S37_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S39_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S39_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S45_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S45_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S48_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S48_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S49_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S49_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S50_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S50_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S51_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S51_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S52_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S52_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S53_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S53_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S54_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S54_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S57_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S57_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S58_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S58_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S59_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S59_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S60_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S60_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S61_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S61_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S62_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S62_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S63_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S63_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S64_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S64_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S65_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S65_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S68_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S68_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S69_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S69_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S71_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S71_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S73_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S73_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S74_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S74_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S75_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S75_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S76_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S76_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S78_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S78_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S79_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S79_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S80_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S80_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S81_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S81_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S82_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S82_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S83_1",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S83_2",
+"Factors":{"Sample Type":"Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S1_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S1_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S2_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S2_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S3_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S3_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S4_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S4_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S5_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S5_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S6_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S6_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S7_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S7_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S8_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S8_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S9_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S9_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S11_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S11_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S12_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S12_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S13_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S13_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S14_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S14_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S16_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S16_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S17_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S17_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S18_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S18_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S19_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S19_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S20_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S20_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S21_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S21_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S22_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S22_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S23_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S23_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S24_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S24_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S26_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S26_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S27_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S27_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S28_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S28_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S29_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S29_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S30_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S30_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S31_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S31_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S32_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S32_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S33_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S33_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S36_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S36_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S38_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S38_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S41_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S41_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S42_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S42_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S43_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S43_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S44_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S44_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S46_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S46_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S47_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S47_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S66_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S66_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S67_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S67_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S70_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S70_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S72_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S72_2",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S77_1",
+"Factors":{"Sample Type":"No Recurrence"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"S77_2",
+"Factors":{"Sample Type":"No Recurrence"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"After Emory Institutional Review Board (IRB) approval, patients were consented and blood collected in SST Serum Separation Tubes: Hemogard (Fisher Scientific). Serum was separated by centrifugation at 1300 rcf for 20 min at 4 °C. Serum aliquots were stored long term in liquid nitrogen until removed for analysis.","SAMPLE_TYPE":"Blood (serum)","COLLECTION_LOCATION":"Emory University","COLLECTION_FREQUENCY":"Pre-operative","STORAGE_CONDITIONS":"Described in summary"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"These patients underwent prostatectomy after serum was collected."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Proteins were precipitated from serum samples using either MeOH (for HILIC LC/MS and NMR) or Isopropanol (for RP LC/MS). Samples stored in -80 until analyzed","EXTRACT_STORAGE":"-80℃"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Thermo Q Exactive HF hybrid Orbitrap","COLUMN_NAME":"Waters Acquity BEH C18 (50 x 2.1mm, 1.7um)","FLOW_GRADIENT":"0-1 min 55% A: 1-1.1 min. 50% A; 1.1-5.0 min 45% A; 5.0-5.1 min 30% A; 5.1-8.0 min 1%A; 8.0-8.1 min 60% A; and 8.1-9.5 min held at 60% A","FLOW_RATE":"400 µL min-1","COLUMN_TEMPERATURE":"40","SOLVENT_A":"60% ACN: 40% 10 mM NH4HCO2 in H2O with 0.1% H2CO2","SOLVENT_B":"0% ACN: 90% IPA 10 mM NH4HCO2 with 0.1% H2CO2","ANALYTICAL_TIME":"9.5 min"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"MS_COMMENTS":"-","INSTRUMENT_NAME":"Thermo Q Exactive HF hybrid Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_RESULTS_FILE":"ST001081_AN001764_Results.txt UNITS:Relative abundance"}
+
+}

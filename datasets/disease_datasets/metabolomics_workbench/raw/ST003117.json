@@ -1,0 +1,1938 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003117","ANALYSIS_ID":"AN005177","VERSION":"1","CREATED_ON":"April 2, 2024, 11:37 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Metabolomics of patients with Plasmodium vivax malaria","PROJECT_SUMMARY":"Background: Malaria is the leading parasitic disease worldwide, with P. vivax being a major challenge for its control. Several studies have indicated metabolomics as a promising tool for combating the disease. Objective: The study evaluated plasma metabolomic profiles of patients with recurrent and non-recurrent P. vivax malaria in the Brazilian Amazon. Methods: Metabolites extracted from the plasma of P. vivax-infected patients were subjected to LC-MS analysis. Untargeted metabolomics was applied to investigate the metabolic profile of the plasma in the two groups. Results: Overall, 51 recurrent and 59 non-recurrent patients were included in the study. Longitudinal metabolomic analysis revealed 52 and 37 significant metabolite features from the recurrent and non-recurrent participants, respectively. Recurrence was associated with disturbances in eicosanoid metabolism. Comparison between groups suggest alterations in vitamin B6 (pyridoxine) metabolism, tyrosine metabolism, 3-oxo-10-octadecatrienoate β-oxidation, and alkaloid biosynthesis II. Integrative network analysis revealed enrichment of other metabolic pathways for the recurrent phenotype, including the butanoate metabolism, aspartate and asparagine metabolism, and N-glycan biosynthesis. Conclusion: The metabolites and metabolic pathways predicted in our study suggest potential biomarkers of recurrence and provide insights into targets for antimalarial development against P. vivax.","INSTITUTE":"University of Sao Paulo","LAST_NAME":"Gardinassi","FIRST_NAME":"Luiz Gustavo","ADDRESS":"Av. dos Bandeirantes, 3900, Campus Unviversitário, Ribeirão Preto, SP, Brazil","EMAIL":"gardinassi@eerp.usp.br","PHONE":"55 16 3315-3395"},
+
+"STUDY":{"STUDY_TITLE":"Metabolomics of patients with Plasmodium vivax malaria","STUDY_SUMMARY":"Background: Malaria is the leading parasitic disease worldwide, with P. vivax being a major challenge for its control. Several studies have indicated metabolomics as a promising tool for combating the disease. Objective: The study evaluated plasma metabolomic profiles of patients with recurrent and non-recurrent P. vivax malaria in the Brazilian Amazon. Methods: Metabolites extracted from the plasma of P. vivax-infected patients were subjected to LC-MS analysis. Untargeted metabolomics was applied to investigate the metabolic profile of the plasma in the two groups. Results: Overall, 51 recurrent and 59 non-recurrent patients were included in the study. Longitudinal metabolomic analysis revealed 52 and 37 significant metabolite features from the recurrent and non-recurrent participants, respectively. Recurrence was associated with disturbances in eicosanoid metabolism. Comparison between groups suggest alterations in vitamin B6 (pyridoxine) metabolism, tyrosine metabolism, 3-oxo-10-octadecatrienoate β-oxidation, and alkaloid biosynthesis II. Integrative network analysis revealed enrichment of other metabolic pathways for the recurrent phenotype, including the butanoate metabolism, aspartate and asparagine metabolism, and N-glycan biosynthesis. Conclusion: The metabolites and metabolic pathways predicted in our study suggest potential biomarkers of recurrence and provide insights into targets for antimalarial development against P. vivax.","INSTITUTE":"University of Sao Paulo","LAST_NAME":"Gardinassi","FIRST_NAME":"Luiz Gustavo","ADDRESS":"Av. dos Bandeirantes, 3900, Campus Universitário, Ribeirão Preto, SP, Brazil","EMAIL":"gardinassi@eerp.usp.br","PHONE":"55 16 3315-3395"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","GENDER":"Male and female"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"P217",
+"Sample ID":"ID_1",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_1.mzML"}
+},
+{
+"Subject ID":"P143",
+"Sample ID":"ID_2",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_2.mzML"}
+},
+{
+"Subject ID":"P191",
+"Sample ID":"ID_3",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_3.mzML"}
+},
+{
+"Subject ID":"P271",
+"Sample ID":"ID_4",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_4.mzML"}
+},
+{
+"Subject ID":"P151",
+"Sample ID":"ID_5",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_5.mzML"}
+},
+{
+"Subject ID":"P134",
+"Sample ID":"ID_6",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_6.mzML"}
+},
+{
+"Subject ID":"P131",
+"Sample ID":"ID_7",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_7.mzML"}
+},
+{
+"Subject ID":"P396",
+"Sample ID":"ID_8",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_8.mzML"}
+},
+{
+"Subject ID":"P035",
+"Sample ID":"ID_9",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_9.mzML"}
+},
+{
+"Subject ID":"P166",
+"Sample ID":"ID_10",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_10.mzML"}
+},
+{
+"Subject ID":"P274",
+"Sample ID":"ID_11",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_11.mzML"}
+},
+{
+"Subject ID":"P214",
+"Sample ID":"ID_12",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_12.mzML"}
+},
+{
+"Subject ID":"P429",
+"Sample ID":"ID_13",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_13.mzML"}
+},
+{
+"Subject ID":"P351",
+"Sample ID":"ID_14",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_14.mzML"}
+},
+{
+"Subject ID":"P092",
+"Sample ID":"ID_15",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_15.mzML"}
+},
+{
+"Subject ID":"P311",
+"Sample ID":"ID_16",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_16.mzML"}
+},
+{
+"Subject ID":"P111",
+"Sample ID":"ID_17",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_17.mzML"}
+},
+{
+"Subject ID":"P380",
+"Sample ID":"ID_18",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_18.mzML"}
+},
+{
+"Subject ID":"P123",
+"Sample ID":"ID_19",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_19.mzML"}
+},
+{
+"Subject ID":"P176",
+"Sample ID":"ID_20",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_20.mzML"}
+},
+{
+"Subject ID":"P276",
+"Sample ID":"ID_21",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_21.mzML"}
+},
+{
+"Subject ID":"P084",
+"Sample ID":"ID_22",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_22.mzML"}
+},
+{
+"Subject ID":"P217",
+"Sample ID":"ID_23",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_23.mzML"}
+},
+{
+"Subject ID":"P258",
+"Sample ID":"ID_24",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_24.mzML"}
+},
+{
+"Subject ID":"P197",
+"Sample ID":"ID_25",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_25.mzML"}
+},
+{
+"Subject ID":"P225",
+"Sample ID":"ID_26",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_26.mzML"}
+},
+{
+"Subject ID":"P296",
+"Sample ID":"ID_27",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_27.mzML"}
+},
+{
+"Subject ID":"P044",
+"Sample ID":"ID_28",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_28.mzML"}
+},
+{
+"Subject ID":"P005",
+"Sample ID":"ID_29",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_29.mzML"}
+},
+{
+"Subject ID":"P234",
+"Sample ID":"ID_30",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_30.mzML"}
+},
+{
+"Subject ID":"P095",
+"Sample ID":"ID_31",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_31.mzML"}
+},
+{
+"Subject ID":"P351",
+"Sample ID":"ID_32",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_32.mzML"}
+},
+{
+"Subject ID":"P030",
+"Sample ID":"ID_33",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_33.mzML"}
+},
+{
+"Subject ID":"P244",
+"Sample ID":"ID_34",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_34.mzML"}
+},
+{
+"Subject ID":"P181",
+"Sample ID":"ID_35",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_35.mzML"}
+},
+{
+"Subject ID":"P186",
+"Sample ID":"ID_36",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_36.mzML"}
+},
+{
+"Subject ID":"P443",
+"Sample ID":"ID_37",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_37.mzML"}
+},
+{
+"Subject ID":"P018",
+"Sample ID":"ID_38",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_38.mzML"}
+},
+{
+"Subject ID":"P322",
+"Sample ID":"ID_39",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_39.mzML"}
+},
+{
+"Subject ID":"P364",
+"Sample ID":"ID_40",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_40.mzML"}
+},
+{
+"Subject ID":"P427",
+"Sample ID":"ID_41",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_41.mzML"}
+},
+{
+"Subject ID":"P323",
+"Sample ID":"ID_42",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_42.mzML"}
+},
+{
+"Subject ID":"P355",
+"Sample ID":"ID_43",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_43.mzML"}
+},
+{
+"Subject ID":"P096",
+"Sample ID":"ID_44",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_44.mzML"}
+},
+{
+"Subject ID":"P042",
+"Sample ID":"ID_45",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_45.mzML"}
+},
+{
+"Subject ID":"P155",
+"Sample ID":"ID_46",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_46.mzML"}
+},
+{
+"Subject ID":"P033",
+"Sample ID":"ID_47",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_47.mzML"}
+},
+{
+"Subject ID":"P157",
+"Sample ID":"ID_48",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_48.mzML"}
+},
+{
+"Subject ID":"P284",
+"Sample ID":"ID_49",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_49.mzML"}
+},
+{
+"Subject ID":"P147",
+"Sample ID":"ID_50",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_50.mzML"}
+},
+{
+"Subject ID":"P151",
+"Sample ID":"ID_51",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_51.mzML"}
+},
+{
+"Subject ID":"P096",
+"Sample ID":"ID_52",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_52.mzML"}
+},
+{
+"Subject ID":"P042",
+"Sample ID":"ID_53",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_53.mzML"}
+},
+{
+"Subject ID":"P317",
+"Sample ID":"ID_54",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_54.mzML"}
+},
+{
+"Subject ID":"P443",
+"Sample ID":"ID_55",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_55.mzML"}
+},
+{
+"Subject ID":"P188",
+"Sample ID":"ID_56",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_56.mzML"}
+},
+{
+"Subject ID":"P207",
+"Sample ID":"ID_57",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_57.mzML"}
+},
+{
+"Subject ID":"P240",
+"Sample ID":"ID_58",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_58.mzML"}
+},
+{
+"Subject ID":"P145",
+"Sample ID":"ID_59",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_59.mzML"}
+},
+{
+"Subject ID":"P285",
+"Sample ID":"ID_60",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_60.mzML"}
+},
+{
+"Subject ID":"P143",
+"Sample ID":"ID_61",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_61.mzML"}
+},
+{
+"Subject ID":"P113",
+"Sample ID":"ID_62",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_62.mzML"}
+},
+{
+"Subject ID":"P019",
+"Sample ID":"ID_63",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_63.mzML"}
+},
+{
+"Subject ID":"P016",
+"Sample ID":"ID_64",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_64.mzML"}
+},
+{
+"Subject ID":"P053",
+"Sample ID":"ID_65",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_65.mzML"}
+},
+{
+"Subject ID":"P360",
+"Sample ID":"ID_66",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_66.mzML"}
+},
+{
+"Subject ID":"P005",
+"Sample ID":"ID_67",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_67.mzML"}
+},
+{
+"Subject ID":"P169",
+"Sample ID":"ID_68",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_68.mzML"}
+},
+{
+"Subject ID":"P084",
+"Sample ID":"ID_69",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_69.mzML"}
+},
+{
+"Subject ID":"P015",
+"Sample ID":"ID_70",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_70.mzML"}
+},
+{
+"Subject ID":"P061",
+"Sample ID":"ID_71",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_71.mzML"}
+},
+{
+"Subject ID":"P265",
+"Sample ID":"ID_72",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_72.mzML"}
+},
+{
+"Subject ID":"P357",
+"Sample ID":"ID_73",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_73.mzML"}
+},
+{
+"Subject ID":"P258",
+"Sample ID":"ID_74",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_74.mzML"}
+},
+{
+"Subject ID":"P171",
+"Sample ID":"ID_75",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_75.mzML"}
+},
+{
+"Subject ID":"P083",
+"Sample ID":"ID_76",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_76.mzML"}
+},
+{
+"Subject ID":"P243",
+"Sample ID":"ID_77",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_77.mzML"}
+},
+{
+"Subject ID":"P021",
+"Sample ID":"ID_78",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_78.mzML"}
+},
+{
+"Subject ID":"P166",
+"Sample ID":"ID_79",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_79.mzML"}
+},
+{
+"Subject ID":"P274",
+"Sample ID":"ID_80",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_80.mzML"}
+},
+{
+"Subject ID":"P360",
+"Sample ID":"ID_81",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_81.mzML"}
+},
+{
+"Subject ID":"P053",
+"Sample ID":"ID_82",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_82.mzML"}
+},
+{
+"Subject ID":"P317",
+"Sample ID":"ID_83",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_83.mzML"}
+},
+{
+"Subject ID":"P184",
+"Sample ID":"ID_84",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_84.mzML"}
+},
+{
+"Subject ID":"P296",
+"Sample ID":"ID_86",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_86.mzML"}
+},
+{
+"Subject ID":"P163",
+"Sample ID":"ID_87",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_87.mzML"}
+},
+{
+"Subject ID":"P277",
+"Sample ID":"ID_88",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_88.mzML"}
+},
+{
+"Subject ID":"P197",
+"Sample ID":"ID_89",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_89.mzML"}
+},
+{
+"Subject ID":"P322",
+"Sample ID":"ID_90",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_90.mzML"}
+},
+{
+"Subject ID":"P343",
+"Sample ID":"ID_91",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_91.mzML"}
+},
+{
+"Subject ID":"P131",
+"Sample ID":"ID_92",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_92.mzML"}
+},
+{
+"Subject ID":"P021",
+"Sample ID":"ID_93",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_93.mzML"}
+},
+{
+"Subject ID":"P323",
+"Sample ID":"ID_94",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_94.mzML"}
+},
+{
+"Subject ID":"P277",
+"Sample ID":"ID_95",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_95.mzML"}
+},
+{
+"Subject ID":"P337",
+"Sample ID":"ID_96",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_96.mzML"}
+},
+{
+"Subject ID":"P111",
+"Sample ID":"ID_97",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_97.mzML"}
+},
+{
+"Subject ID":"P357",
+"Sample ID":"ID_98",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_98.mzML"}
+},
+{
+"Subject ID":"P018",
+"Sample ID":"ID_99",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_99.mzML"}
+},
+{
+"Subject ID":"P353",
+"Sample ID":"ID_100",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_100.mzML"}
+},
+{
+"Subject ID":"P384",
+"Sample ID":"ID_101",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_101.mzML"}
+},
+{
+"Subject ID":"P188",
+"Sample ID":"ID_102",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_102.mzML"}
+},
+{
+"Subject ID":"P063",
+"Sample ID":"ID_103",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_103.mzML"}
+},
+{
+"Subject ID":"P360",
+"Sample ID":"ID_104",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_104.mzML"}
+},
+{
+"Subject ID":"P256",
+"Sample ID":"ID_105",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_105.mzML"}
+},
+{
+"Subject ID":"P024",
+"Sample ID":"ID_106",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_106.mzML"}
+},
+{
+"Subject ID":"P296",
+"Sample ID":"ID_108",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_108.mzML"}
+},
+{
+"Subject ID":"P145",
+"Sample ID":"ID_109",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_109.mzML"}
+},
+{
+"Subject ID":"P010",
+"Sample ID":"ID_110",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_110.mzML"}
+},
+{
+"Subject ID":"P015",
+"Sample ID":"ID_111",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_111.mzML"}
+},
+{
+"Subject ID":"P243",
+"Sample ID":"ID_112",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_112.mzML"}
+},
+{
+"Subject ID":"P343",
+"Sample ID":"ID_113",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_113.mzML"}
+},
+{
+"Subject ID":"P061",
+"Sample ID":"ID_114",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_114.mzML"}
+},
+{
+"Subject ID":"P042",
+"Sample ID":"ID_115",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_115.mzML"}
+},
+{
+"Subject ID":"P257",
+"Sample ID":"ID_116",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_116.mzML"}
+},
+{
+"Subject ID":"P343",
+"Sample ID":"ID_117",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_117.mzML"}
+},
+{
+"Subject ID":"P203",
+"Sample ID":"ID_118",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_118.mzML"}
+},
+{
+"Subject ID":"P176",
+"Sample ID":"ID_119",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_119.mzML"}
+},
+{
+"Subject ID":"P220",
+"Sample ID":"ID_120",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_120.mzML"}
+},
+{
+"Subject ID":"P134",
+"Sample ID":"ID_121",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_121.mzML"}
+},
+{
+"Subject ID":"P018",
+"Sample ID":"ID_122",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_122.mzML"}
+},
+{
+"Subject ID":"P257",
+"Sample ID":"ID_123",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_123.mzML"}
+},
+{
+"Subject ID":"P217",
+"Sample ID":"ID_124",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_124.mzML"}
+},
+{
+"Subject ID":"P214",
+"Sample ID":"ID_125",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_125.mzML"}
+},
+{
+"Subject ID":"P184",
+"Sample ID":"ID_126",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_126.mzML"}
+},
+{
+"Subject ID":"P188",
+"Sample ID":"ID_127",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_127.mzML"}
+},
+{
+"Subject ID":"P031",
+"Sample ID":"ID_128",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_128.mzML"}
+},
+{
+"Subject ID":"P396",
+"Sample ID":"ID_129",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_129.mzML"}
+},
+{
+"Subject ID":"P030",
+"Sample ID":"ID_130",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_130.mzML"}
+},
+{
+"Subject ID":"P096",
+"Sample ID":"ID_131",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_131.mzML"}
+},
+{
+"Subject ID":"P205",
+"Sample ID":"ID_132",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_132.mzML"}
+},
+{
+"Subject ID":"P281",
+"Sample ID":"ID_133",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_133.mzML"}
+},
+{
+"Subject ID":"P220",
+"Sample ID":"ID_134",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_134.mzML"}
+},
+{
+"Subject ID":"P355",
+"Sample ID":"ID_135",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_135.mzML"}
+},
+{
+"Subject ID":"P258",
+"Sample ID":"ID_136",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_136.mzML"}
+},
+{
+"Subject ID":"P120",
+"Sample ID":"ID_137",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_137.mzML"}
+},
+{
+"Subject ID":"P172",
+"Sample ID":"ID_138",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_138.mzML"}
+},
+{
+"Subject ID":"P079",
+"Sample ID":"ID_139",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_139.mzML"}
+},
+{
+"Subject ID":"P124",
+"Sample ID":"ID_140",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_140.mzML"}
+},
+{
+"Subject ID":"P259",
+"Sample ID":"ID_141",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_141.mzML"}
+},
+{
+"Subject ID":"P328",
+"Sample ID":"ID_142",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_142.mzML"}
+},
+{
+"Subject ID":"P311",
+"Sample ID":"ID_143",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_143.mzML"}
+},
+{
+"Subject ID":"P211",
+"Sample ID":"ID_144",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_144.mzML"}
+},
+{
+"Subject ID":"P020",
+"Sample ID":"ID_145",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_145.mzML"}
+},
+{
+"Subject ID":"P429",
+"Sample ID":"ID_146",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_146.mzML"}
+},
+{
+"Subject ID":"P192",
+"Sample ID":"ID_147",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_147.mzML"}
+},
+{
+"Subject ID":"P207",
+"Sample ID":"ID_148",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_148.mzML"}
+},
+{
+"Subject ID":"P120",
+"Sample ID":"ID_149",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_149.mzML"}
+},
+{
+"Subject ID":"P084",
+"Sample ID":"ID_150",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_150.mzML"}
+},
+{
+"Subject ID":"P239",
+"Sample ID":"ID_151",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_151.mzML"}
+},
+{
+"Subject ID":"P134",
+"Sample ID":"ID_152",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_152.mzML"}
+},
+{
+"Subject ID":"P009",
+"Sample ID":"ID_153",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_153.mzML"}
+},
+{
+"Subject ID":"P203",
+"Sample ID":"ID_154",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_154.mzML"}
+},
+{
+"Subject ID":"P024",
+"Sample ID":"ID_155",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_155.mzML"}
+},
+{
+"Subject ID":"P251",
+"Sample ID":"ID_156",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_156.mzML"}
+},
+{
+"Subject ID":"P155",
+"Sample ID":"ID_157",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_157.mzML"}
+},
+{
+"Subject ID":"P311",
+"Sample ID":"ID_158",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_158.mzML"}
+},
+{
+"Subject ID":"P277",
+"Sample ID":"ID_159",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_159.mzML"}
+},
+{
+"Subject ID":"P285",
+"Sample ID":"ID_160",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_160.mzML"}
+},
+{
+"Subject ID":"P176",
+"Sample ID":"ID_161",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_161.mzML"}
+},
+{
+"Subject ID":"P244",
+"Sample ID":"ID_162",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_162.mzML"}
+},
+{
+"Subject ID":"P353",
+"Sample ID":"ID_163",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_163.mzML"}
+},
+{
+"Subject ID":"P177",
+"Sample ID":"ID_164",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_164.mzML"}
+},
+{
+"Subject ID":"P020",
+"Sample ID":"ID_165",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_165.mzML"}
+},
+{
+"Subject ID":"P116",
+"Sample ID":"ID_166",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_166.mzML"}
+},
+{
+"Subject ID":"P031",
+"Sample ID":"ID_167",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_167.mzML"}
+},
+{
+"Subject ID":"P284",
+"Sample ID":"ID_168",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_168.mzML"}
+},
+{
+"Subject ID":"P145",
+"Sample ID":"ID_169",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_169.mzML"}
+},
+{
+"Subject ID":"P140",
+"Sample ID":"ID_170",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_170.mzML"}
+},
+{
+"Subject ID":"P199",
+"Sample ID":"ID_171",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_171.mzML"}
+},
+{
+"Subject ID":"P092",
+"Sample ID":"ID_172",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_172.mzML"}
+},
+{
+"Subject ID":"P035",
+"Sample ID":"ID_173",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_173.mzML"}
+},
+{
+"Subject ID":"P157",
+"Sample ID":"ID_174",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_174.mzML"}
+},
+{
+"Subject ID":"P147",
+"Sample ID":"ID_175",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_175.mzML"}
+},
+{
+"Subject ID":"P281",
+"Sample ID":"ID_176",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_176.mzML"}
+},
+{
+"Subject ID":"P443",
+"Sample ID":"ID_177",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_177.mzML"}
+},
+{
+"Subject ID":"P113",
+"Sample ID":"ID_178",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_178.mzML"}
+},
+{
+"Subject ID":"P337",
+"Sample ID":"ID_179",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_179.mzML"}
+},
+{
+"Subject ID":"P177",
+"Sample ID":"ID_180",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_180.mzML"}
+},
+{
+"Subject ID":"P351",
+"Sample ID":"ID_181",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_181.mzML"}
+},
+{
+"Subject ID":"P353",
+"Sample ID":"ID_182",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_182.mzML"}
+},
+{
+"Subject ID":"P212",
+"Sample ID":"ID_183",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_183.mzML"}
+},
+{
+"Subject ID":"P123",
+"Sample ID":"ID_184",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_184.mzML"}
+},
+{
+"Subject ID":"P016",
+"Sample ID":"ID_185",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_185.mzML"}
+},
+{
+"Subject ID":"P020",
+"Sample ID":"ID_186",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_186.mzML"}
+},
+{
+"Subject ID":"P199",
+"Sample ID":"ID_187",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_187.mzML"}
+},
+{
+"Subject ID":"P063",
+"Sample ID":"ID_188",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_188.mzML"}
+},
+{
+"Subject ID":"P388",
+"Sample ID":"ID_189",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_189.mzML"}
+},
+{
+"Subject ID":"P256",
+"Sample ID":"ID_190",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_190.mzML"}
+},
+{
+"Subject ID":"P009",
+"Sample ID":"ID_191",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_191.mzML"}
+},
+{
+"Subject ID":"P113",
+"Sample ID":"ID_192",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_192.mzML"}
+},
+{
+"Subject ID":"P010",
+"Sample ID":"ID_193",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_193.mzML"}
+},
+{
+"Subject ID":"P396",
+"Sample ID":"ID_194",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_194.mzML"}
+},
+{
+"Subject ID":"P299",
+"Sample ID":"ID_195",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_195.mzML"}
+},
+{
+"Subject ID":"P234",
+"Sample ID":"ID_196",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_196.mzML"}
+},
+{
+"Subject ID":"P083",
+"Sample ID":"ID_197",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_197.mzML"}
+},
+{
+"Subject ID":"P281",
+"Sample ID":"ID_198",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_198.mzML"}
+},
+{
+"Subject ID":"P143",
+"Sample ID":"ID_199",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_199.mzML"}
+},
+{
+"Subject ID":"P115",
+"Sample ID":"ID_200",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_200.mzML"}
+},
+{
+"Subject ID":"P338",
+"Sample ID":"ID_201",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_201.mzML"}
+},
+{
+"Subject ID":"P203",
+"Sample ID":"ID_202",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_202.mzML"}
+},
+{
+"Subject ID":"P384",
+"Sample ID":"ID_203",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_203.mzML"}
+},
+{
+"Subject ID":"P033",
+"Sample ID":"ID_204",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_204.mzML"}
+},
+{
+"Subject ID":"P207",
+"Sample ID":"ID_205",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_205.mzML"}
+},
+{
+"Subject ID":"P240",
+"Sample ID":"ID_206",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_206.mzML"}
+},
+{
+"Subject ID":"P083",
+"Sample ID":"ID_207",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_207.mzML"}
+},
+{
+"Subject ID":"P079",
+"Sample ID":"ID_208",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_208.mzML"}
+},
+{
+"Subject ID":"P038",
+"Sample ID":"ID_209",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_209.mzML"}
+},
+{
+"Subject ID":"P036",
+"Sample ID":"ID_210",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_210.mzML"}
+},
+{
+"Subject ID":"P323",
+"Sample ID":"ID_211",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_211.mzML"}
+},
+{
+"Subject ID":"P214",
+"Sample ID":"ID_212",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_212.mzML"}
+},
+{
+"Subject ID":"P380",
+"Sample ID":"ID_213",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_213.mzML"}
+},
+{
+"Subject ID":"P033",
+"Sample ID":"ID_214",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_214.mzML"}
+},
+{
+"Subject ID":"P323",
+"Sample ID":"ID_215",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_215.mzML"}
+},
+{
+"Subject ID":"P328",
+"Sample ID":"ID_216",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_216.mzML"}
+},
+{
+"Subject ID":"P427",
+"Sample ID":"ID_217",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_217.mzML"}
+},
+{
+"Subject ID":"P240",
+"Sample ID":"ID_218",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_218.mzML"}
+},
+{
+"Subject ID":"P234",
+"Sample ID":"ID_219",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_219.mzML"}
+},
+{
+"Subject ID":"P364",
+"Sample ID":"ID_220",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_220.mzML"}
+},
+{
+"Subject ID":"P157",
+"Sample ID":"ID_221",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_221.mzML"}
+},
+{
+"Subject ID":"P036",
+"Sample ID":"ID_222",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_222.mzML"}
+},
+{
+"Subject ID":"P009",
+"Sample ID":"ID_223",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_223.mzML"}
+},
+{
+"Subject ID":"P355",
+"Sample ID":"ID_224",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_224.mzML"}
+},
+{
+"Subject ID":"P243",
+"Sample ID":"ID_225",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_225.mzML"}
+},
+{
+"Subject ID":"P120",
+"Sample ID":"ID_226",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_226.mzML"}
+},
+{
+"Subject ID":"P251",
+"Sample ID":"ID_227",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_227.mzML"}
+},
+{
+"Subject ID":"P166",
+"Sample ID":"ID_228",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_228.mzML"}
+},
+{
+"Subject ID":"P192",
+"Sample ID":"ID_229",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_229.mzML"}
+},
+{
+"Subject ID":"P317",
+"Sample ID":"ID_230",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_230.mzML"}
+},
+{
+"Subject ID":"P284",
+"Sample ID":"ID_231",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_231.mzML"}
+},
+{
+"Subject ID":"P030",
+"Sample ID":"ID_232",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_232.mzML"}
+},
+{
+"Subject ID":"P380",
+"Sample ID":"ID_233",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_233.mzML"}
+},
+{
+"Subject ID":"P225",
+"Sample ID":"ID_234",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_234.mzML"}
+},
+{
+"Subject ID":"P015",
+"Sample ID":"ID_235",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_235.mzML"}
+},
+{
+"Subject ID":"P225",
+"Sample ID":"ID_236",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_236.mzML"}
+},
+{
+"Subject ID":"P271",
+"Sample ID":"ID_237",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_237.mzML"}
+},
+{
+"Subject ID":"P095",
+"Sample ID":"ID_238",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_238.mzML"}
+},
+{
+"Subject ID":"P199",
+"Sample ID":"ID_239",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_239.mzML"}
+},
+{
+"Subject ID":"P251",
+"Sample ID":"ID_240",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_240.mzML"}
+},
+{
+"Subject ID":"P155",
+"Sample ID":"ID_241",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_241.mzML"}
+},
+{
+"Subject ID":"P010",
+"Sample ID":"ID_242",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_242.mzML"}
+},
+{
+"Subject ID":"P274",
+"Sample ID":"ID_243",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_243.mzML"}
+},
+{
+"Subject ID":"P005",
+"Sample ID":"ID_244",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_244.mzML"}
+},
+{
+"Subject ID":"P181",
+"Sample ID":"ID_245",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_245.mzML"}
+},
+{
+"Subject ID":"P205",
+"Sample ID":"ID_246",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_246.mzML"}
+},
+{
+"Subject ID":"P211",
+"Sample ID":"ID_247",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_247.mzML"}
+},
+{
+"Subject ID":"P299",
+"Sample ID":"ID_248",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_248.mzML"}
+},
+{
+"Subject ID":"P115",
+"Sample ID":"ID_249",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_249.mzML"}
+},
+{
+"Subject ID":"P256",
+"Sample ID":"ID_250",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_250.mzML"}
+},
+{
+"Subject ID":"P429",
+"Sample ID":"ID_251",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_251.mzML"}
+},
+{
+"Subject ID":"P191",
+"Sample ID":"ID_252",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_252.mzML"}
+},
+{
+"Subject ID":"P259",
+"Sample ID":"ID_253",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_253.mzML"}
+},
+{
+"Subject ID":"P328",
+"Sample ID":"ID_254",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_254.mzML"}
+},
+{
+"Subject ID":"P019",
+"Sample ID":"ID_255",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_255.mzML"}
+},
+{
+"Subject ID":"P240",
+"Sample ID":"ID_256",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_256.mzML"}
+},
+{
+"Subject ID":"P169",
+"Sample ID":"ID_257",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_257.mzML"}
+},
+{
+"Subject ID":"P172",
+"Sample ID":"ID_258",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_258.mzML"}
+},
+{
+"Subject ID":"P140",
+"Sample ID":"ID_259",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_259.mzML"}
+},
+{
+"Subject ID":"P124",
+"Sample ID":"ID_260",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_260.mzML"}
+},
+{
+"Subject ID":"P239",
+"Sample ID":"ID_261",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_261.mzML"}
+},
+{
+"Subject ID":"P140",
+"Sample ID":"ID_262",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_262.mzML"}
+},
+{
+"Subject ID":"P239",
+"Sample ID":"ID_263",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_263.mzML"}
+},
+{
+"Subject ID":"P338",
+"Sample ID":"ID_264",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_264.mzML"}
+},
+{
+"Subject ID":"P240",
+"Sample ID":"ID_265",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_265.mzML"}
+},
+{
+"Subject ID":"P370",
+"Sample ID":"ID_266",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_266.mzML"}
+},
+{
+"Subject ID":"P079",
+"Sample ID":"ID_267",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_267.mzML"}
+},
+{
+"Subject ID":"P124",
+"Sample ID":"ID_268",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_268.mzML"}
+},
+{
+"Subject ID":"P265",
+"Sample ID":"ID_269",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_269.mzML"}
+},
+{
+"Subject ID":"P092",
+"Sample ID":"ID_270",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_270.mzML"}
+},
+{
+"Subject ID":"P244",
+"Sample ID":"ID_271",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_271.mzML"}
+},
+{
+"Subject ID":"P116",
+"Sample ID":"ID_272",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_272.mzML"}
+},
+{
+"Subject ID":"P063",
+"Sample ID":"ID_273",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_273.mzML"}
+},
+{
+"Subject ID":"P271",
+"Sample ID":"ID_274",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_274.mzML"}
+},
+{
+"Subject ID":"P205",
+"Sample ID":"ID_275",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_275.mzML"}
+},
+{
+"Subject ID":"P285",
+"Sample ID":"ID_276",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_276.mzML"}
+},
+{
+"Subject ID":"P035",
+"Sample ID":"ID_277",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_277.mzML"}
+},
+{
+"Subject ID":"P095",
+"Sample ID":"ID_278",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_278.mzML"}
+},
+{
+"Subject ID":"P276",
+"Sample ID":"ID_279",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_279.mzML"}
+},
+{
+"Subject ID":"P031",
+"Sample ID":"ID_280",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_280.mzML"}
+},
+{
+"Subject ID":"P212",
+"Sample ID":"ID_281",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_281.mzML"}
+},
+{
+"Subject ID":"P021",
+"Sample ID":"ID_282",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_282.mzML"}
+},
+{
+"Subject ID":"P370",
+"Sample ID":"ID_283",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_283.mzML"}
+},
+{
+"Subject ID":"P257",
+"Sample ID":"ID_284",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_284.mzML"}
+},
+{
+"Subject ID":"P276",
+"Sample ID":"ID_285",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_285.mzML"}
+},
+{
+"Subject ID":"P337",
+"Sample ID":"ID_286",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_286.mzML"}
+},
+{
+"Subject ID":"P147",
+"Sample ID":"ID_287",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_287.mzML"}
+},
+{
+"Subject ID":"P115",
+"Sample ID":"ID_288",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_288.mzML"}
+},
+{
+"Subject ID":"P061",
+"Sample ID":"ID_289",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_289.mzML"}
+},
+{
+"Subject ID":"P265",
+"Sample ID":"ID_290",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_290.mzML"}
+},
+{
+"Subject ID":"P111",
+"Sample ID":"ID_291",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_291.mzML"}
+},
+{
+"Subject ID":"P163",
+"Sample ID":"ID_292",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_292.mzML"}
+},
+{
+"Subject ID":"P171",
+"Sample ID":"ID_293",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_293.mzML"}
+},
+{
+"Subject ID":"P181",
+"Sample ID":"ID_294",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_294.mzML"}
+},
+{
+"Subject ID":"P131",
+"Sample ID":"ID_295",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_295.mzML"}
+},
+{
+"Subject ID":"P019",
+"Sample ID":"ID_296",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_296.mzML"}
+},
+{
+"Subject ID":"P172",
+"Sample ID":"ID_297",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_297.mzML"}
+},
+{
+"Subject ID":"P186",
+"Sample ID":"ID_298",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_298.mzML"}
+},
+{
+"Subject ID":"P145",
+"Sample ID":"ID_299",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_299.mzML"}
+},
+{
+"Subject ID":"P038",
+"Sample ID":"ID_300",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_300.mzML"}
+},
+{
+"Subject ID":"P145",
+"Sample ID":"ID_301",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_301.mzML"}
+},
+{
+"Subject ID":"P163",
+"Sample ID":"ID_302",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_302.mzML"}
+},
+{
+"Subject ID":"P197",
+"Sample ID":"ID_303",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_303.mzML"}
+},
+{
+"Subject ID":"P116",
+"Sample ID":"ID_304",
+"Factors":{"Class":"recurrence","Day":"R","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_304.mzML"}
+},
+{
+"Subject ID":"P044",
+"Sample ID":"ID_305",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_305.mzML"}
+},
+{
+"Subject ID":"P364",
+"Sample ID":"ID_306",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_306.mzML"}
+},
+{
+"Subject ID":"P177",
+"Sample ID":"ID_307",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_307.mzML"}
+},
+{
+"Subject ID":"P123",
+"Sample ID":"ID_308",
+"Factors":{"Class":"recurrence","Day":"0","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_308.mzML"}
+},
+{
+"Subject ID":"P212",
+"Sample ID":"ID_309",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_309.mzML"}
+},
+{
+"Subject ID":"P171",
+"Sample ID":"ID_310",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"DHA+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_310.mzML"}
+},
+{
+"Subject ID":"P016",
+"Sample ID":"ID_311",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_311.mzML"}
+},
+{
+"Subject ID":"P184",
+"Sample ID":"ID_312",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_312.mzML"}
+},
+{
+"Subject ID":"P192",
+"Sample ID":"ID_313",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_313.mzML"}
+},
+{
+"Subject ID":"P220",
+"Sample ID":"ID_314",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_314.mzML"}
+},
+{
+"Subject ID":"P357",
+"Sample ID":"ID_315",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_315.mzML"}
+},
+{
+"Subject ID":"P191",
+"Sample ID":"ID_316",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"DHA+PQ42","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_316.mzML"}
+},
+{
+"Subject ID":"P038",
+"Sample ID":"ID_317",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_317.mzML"}
+},
+{
+"Subject ID":"P044",
+"Sample ID":"ID_318",
+"Factors":{"Class":"non-recurrence","Day":"0","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_318.mzML"}
+},
+{
+"Subject ID":"P370",
+"Sample ID":"ID_319",
+"Factors":{"Class":"non-recurrence","Day":"90","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_319.mzML"}
+},
+{
+"Subject ID":"P384",
+"Sample ID":"ID_320",
+"Factors":{"Class":"recurrence","Day":"6","Treatment":"CQ+PQDHA+PQ422","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_320.mzML"}
+},
+{
+"Subject ID":"P024",
+"Sample ID":"ID_321",
+"Factors":{"Class":"non-recurrence","Day":"6","Treatment":"CQ+PQ","Sample source":"Plasma"},
+"Additional sample data":{"RAW_FILE_NAME(RawFileName)":"ID_321.mzML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Individuals with P. vivax were admitted at the Fundação de Medicina Tropical Dr. Heitor Vieira Dourado (FMT-HVD), a reference center for infectious diseases located in Manaus, Western Brazilian Amazon. At inclusion into the CURAVIVAX study, patient socio-demographic data including sex, age, weight, body-mass index and ethnicity was captured. Laboratory analyses were done at pre-treatment through the treatment days and follow-up including the day of recurrence. Patients of both sexes, aged &gt; 6 months, body weight ≥ 5 kg, with symptomatic P. vivax monoinfection, parasite density between 100 and 100,000 parasites/ µL were included. Exclusion criteria included the use of antimalarials in the last 60 days, mixed Plasmodium infections especially P. falciparum, pregnancy, or lactation and concomitant or underlying diseases. Patients with dengue and other febrile diseases were excluded during screening. After confirmation of malaria vivax by thick blood smears, whole blood and plasma samples were collected, aliquoted and stored at -80OC until needed for analysis. Plasma samples for day of inclusion and before treatment (D0), day six (D6), day ninety (D90) and recurrence day (DR) were used for this study.","SAMPLE_TYPE":"Blood (plasma)","STORAGE_CONDITIONS":"-80℃"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Patients were randomly assigned to one of four treatment groups: Group1- chloroquine (CQ) for 3 days + primaquine (PQ) for 14 days (0.50mg/kg/day) concurrently. Group 2 - dihydroartemisinin/piperaquine (DHA/PPQ) for 3 days + PQ for 14 days (0.50mg/kg/day) concurrently, Group 3 - CQ for 3 days + PQ for 14 days (0.50mg/kg/day) starting on day 42 after the initial CQ, and Group 4 - DHA/PPQ for 3 days + PQ for 14 days (0.50mg/kg/day) starting on day 42 after the initial DHA/PPQ."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Metabolites were extracted from 150 µL of sample (plasma EDTA), which was mixed with acetonitrile (2:1, v/v; -5 °C) and centrifuged at 15,000 rpm for 15 min to remove proteins. Stable isotopes caffeine-¹³C3, tyrosine-15N and progesterone-d9 were used as internal standards."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"The binary mobile phases were water 0.5% formic acid with 5 mM of ammonium formate (A), and acetonitrile (B). Their gradient elution started with 20% (B) for 5 min, then linearly increased to 100% (B) in 30 min and kept constant for 8 min in 100% (B). The eluent was restored to the initial conditions in 4 minutes to re-equilibrate the column and held for the remaining 8 minutes. The flow rate was kept at 0.5 mL min-1. The injection volume for analysis was 3 μL, and the column temperature was set at 35 °C.","CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Agilent 1220 Infinity","COLUMN_NAME":"Agilent ZORBAX Eclipse Plus C18 (100 x 4.6mm,3.5um)","SOLVENT_A":"100% water; 0.5% formic acid; 5 mM of ammonium formate","SOLVENT_B":"100% acetonitrile","FLOW_GRADIENT":"gradient elution started with 20% (B) for 5 min, then linearly increased to 100% (B) in 30 min and kept constant for 8 min in 100% (B). The eluent was restored to the initial conditions in 4 minutes to re-equilibrate the column and held for the remaining 8 minutes.","FLOW_RATE":"0.5 mL/min","COLUMN_TEMPERATURE":"35"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"The electrospray ionization was operating with the following settings: spray voltage 3.5 kV; capillary temperature: 269 °C; S-lens RF level 50 V; sheath gas flow rate at 53 L min-1; aux gas flow rate at 14 L min-1; sweep gas flow rate 3 L min-1. The high-resolution mass-spectrometry was obtained under full MS/dd-MS2 mode. The mass range in the full MS scanning experiments was m/z 80-1200. The max IT was set at 200 ms, and AGC target was set at 1 x 106. Resolving power was set at 140,000.","MS_RESULTS_FILE":"ST003117_AN005177_Results.txt UNITS:normalized intensity Has m/z:Yes Has RT:Yes RT units:Seconds"}
+
+}
+

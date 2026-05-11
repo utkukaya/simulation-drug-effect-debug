@@ -1,0 +1,808 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003698","ANALYSIS_ID":"AN006068","PROJECT_ID":"PR002295","VERSION":"1","CREATED_ON":"January 30, 2025, 8:51 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Impact of High Fat diet-induced MASLD on Heart, Kidney and Skeletal Muscle Metabolomes in Wild-type Mice","PROJECT_TYPE":"1H NMR metabolomics to study the effects high-fat diet-induced MASLD on extrahepatic tissues metabolomes, namely the heart, kidney and skeletal muscle, in C57BL6J wild-type mice.","PROJECT_SUMMARY":"Excessive caloric intake is a primary driver of metabolic dysfunction-associated steatotic liver disease (MASLD), and this has been recapitulated in mice fed a high-fat diet. In 2023, the global prevalence of MASLD was estimated at 30%, with high incidences affecting wealthy urbanised countries. This implication of hypercaloric diets can also perturb metabolism and function of extrahepatic tissues such as heart, kidney and skeletal muscle. These effects that can take place in extrahepatic tissues are still poorly understood in terms of metabolic alterations and physiology, and represent an important point of improvement in the knowledge gap that connects early stage MASLD with other obesity related comorbidities, such as type 2 diabetes, insulin resistance, cardiovascular and renal complications, and overall, with the so known metabolic syndrome. In this study, we aimed to evaluate the potential of using metabolomics to unravel the effects and interactions taking place in a diet-induced MASLD model related to the development of the disorder. Black-6 mice were subjected to either a control diet or a high-fat diet for 18 weeks, from which at the end their heart, kidney and skeletal muscle metabolites were extracted. The metabolites, divided into aqueous and lipophilic fractions, were acquired by 1H-NMR, and then processed using a untargeted Metabolomics and Lipidomics analysis approach, to identify key changes occurring between control and high-fat diet in these models. These results added important information to better understand the link between early onset MASLD and the Metabolic Syndrome and its comorbidities, though several metabolic changes in the extrahepatic tissues, namely in ectopic fat deposition and alterations to Randle cycle and gut microbiota activity.","INSTITUTE":"Center for Innovative Biomedicine and Biotechnology (CIBB UC)","DEPARTMENT":"Institute of Interdisciplinary Research","LAST_NAME":"Silva","FIRST_NAME":"João","ADDRESS":"Rua Larga - Faculdade de Medicina, 1ºandar - POLO I Universidade de Coimbra","EMAIL":"jgsilva@cnc.uc.pt","PHONE":"(+351) 239 820 190","PROJECT_COMMENTS":"Full NMR sample preparation and analysis procedures are available in the accompanying document entitled 1. MASLD Extrahepatic Metabolomics experimental procedure. The normalized data that was used in uni- and multivariate analysis is available in the accompanying files: 4. MASLD Extrahepatic Metabolomics results data.txt The raw fid as well as 1r file can be found in 5. MASLD Extrahepatic Metabolomics 1H NMR Raw Data.zip"},
+
+"STUDY":{"STUDY_TITLE":"Impact of High Fat diet-induced metabolic dysfunction-associated steatotic liver disease (MASLD) on Heart, Kidney and Skeletal Muscle Metabolomes in Wild-type Mice","STUDY_TYPE":"1H NMR metabolomics to study the effects high-fat diet-induced MASLD on extrahepatic tissues metabolomes, namely the heart, kidney and skeletal muscle, in C57BL6J wild-type mice.","STUDY_SUMMARY":"Excessive caloric intake is a primary driver of metabolic dysfunction-associated steatotic liver disease (MASLD), and this has been recapitulated in mice fed a high-fat diet. In 2023, the global prevalence of MASLD was estimated at 30%, with high incidences affecting wealthy urbanised countries. This implication of hypercaloric diets can also perturb metabolism and function of extrahepatic tissues such as heart, kidney and skeletal muscle. These effects that can take place in extrahepatic tissues are still poorly understood in terms of metabolic alterations and physiology, and represent an important point of improvement in the knowledge gap that connects early stage MASLD with other obesity related comorbidities, such as type 2 diabetes, insulin resistance, cardiovascular and renal complications, and overall, with the so known metabolic syndrome. In this study, we aimed to evaluate the potential of using metabolomics to unravel the effects and interactions taking place in a diet-induced MASLD model related to the development of the disorder. Black-6 mice were subjected to either a control diet or a high-fat diet for 18 weeks, from which at the end their heart, kidney and skeletal muscle metabolites were extracted. The metabolites, divided into aqueous and lipophilic fractions, were acquired by 1H-NMR, and then processed using a untargeted Metabolomics and Lipidomics analysis approach, to identify key changes occurring between control and high-fat diet in these models. These results added important information to better understand the link between early onset MASLD and the Metabolic Syndrome and its comorbidities, though several metabolic changes in the extrahepatic tissues, namely in ectopic fat deposition and alterations to Randle cycle and gut microbiota activity.","INSTITUTE":"Center for Innovative Biomedicine and Biotechnology (CIBB UC)","DEPARTMENT":"Institute of Interdisciplinary Research","LABORATORY":"Metabolic Modelling and Systems Biology","LAST_NAME":"Silva","FIRST_NAME":"João","ADDRESS":"Rua Larga - Faculdade de Medicina, 1ºandar - POLO I Universidade de Coimbra","EMAIL":"jgsilva@cnc.uc.pt","PHONE":"(+351) 239 820 190","NUM_GROUPS":"2","TOTAL_SUBJECTS":"23","NUM_MALES":"23","STUDY_COMMENTS":"Full NMR sample preparation and analysis procedures are available in the accompanying document entitled 1. MASLD Extrahepatic Metabolomics experimental procedure. The normalized data that was used in uni- and multivariate analysis is available in the accompanying files: 4. MASLD Extrahepatic Metabolomics results data.txt The raw fid as well as 1r file can be found in 5. MASLD Extrahepatic Metabolomics 1H NMR Raw Data.zip"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mammal","SUBJECT_SPECIES":"Mus musculus","TAXONOMY_ID":"10090","GENOTYPE_STRAIN":"C57BL6J","AGE_OR_AGE_RANGE":"10 weeks","WEIGHT_OR_WEIGHT_RANGE":"Average 25g","GENDER":"Male","ANIMAL_ANIMAL_SUPPLIER":"Charles River Labs (Barcelona, Spain. RRID: IMSR_JAX:000664)","ANIMAL_HOUSING":"Twenty-four adult male C57BL6J mice obtained from Charles River Labs (Barcelona, Spain. RRID: IMSR_JAX:000664) at 8 weeks of age were housed at the University of Coimbra UC Biotech Bioterium. The mice were kept in a well-ventilated environment with a 12-hour light/dark cycle. Upon arrival to the Bioterium, mice were randomly assigned into cages with four mice per cage and given a two-week adaptation period with free access to water and standard chow.","ANIMAL_LIGHT_CYCLE":"12-hour light/dark cycle","ANIMAL_FEED":"After acclimatisation, twelve of the mice were provided with high-fat chow (41% carbohydrate, 30% fat, 25% protein and 4% ash) (HF group), while the remaining mice were kept on standard chow (73% carbohydrate, 4% fat, 19% protein and 4% ash) (SC group) during the following 18 weeks.","ANIMAL_WATER":"Normal water"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"AQ_H_SC_A1",
+"Factors":{"Diet Group":"SC","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_H_SC_A1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_H_SC_A2",
+"Factors":{"Diet Group":"SC","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_H_SC_A2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_H_SC_A3",
+"Factors":{"Diet Group":"SC","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_H_SC_A3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_H_SC_A4",
+"Factors":{"Diet Group":"SC","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_H_SC_A4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_H_SC_B1",
+"Factors":{"Diet Group":"SC","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_H_SC_B1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_H_SC_B2",
+"Factors":{"Diet Group":"SC","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_H_SC_B2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_H_SC_B3",
+"Factors":{"Diet Group":"SC","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_H_SC_B3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_H_SC_B4",
+"Factors":{"Diet Group":"SC","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_H_SC_B4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_H_SC_C1",
+"Factors":{"Diet Group":"SC","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_H_SC_C1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_H_SC_C2",
+"Factors":{"Diet Group":"SC","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_H_SC_C2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_H_SC_C3",
+"Factors":{"Diet Group":"SC","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_H_SC_C3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_H_SC_C4",
+"Factors":{"Diet Group":"SC","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_H_SC_C4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_H_HF_A1",
+"Factors":{"Diet Group":"HF","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_H_HF_A1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_H_HF_A2",
+"Factors":{"Diet Group":"HF","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_H_HF_A2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_H_HF_A3",
+"Factors":{"Diet Group":"HF","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_H_HF_A3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_H_HF_B1",
+"Factors":{"Diet Group":"HF","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_H_HF_B1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_H_HF_B2",
+"Factors":{"Diet Group":"HF","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_H_HF_B2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_H_HF_B3",
+"Factors":{"Diet Group":"HF","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_H_HF_B3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_H_HF_B4",
+"Factors":{"Diet Group":"HF","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_H_HF_B4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_H_HF_C1",
+"Factors":{"Diet Group":"HF","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_H_HF_C1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_H_HF_C2",
+"Factors":{"Diet Group":"HF","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_H_HF_C2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_H_HF_C3",
+"Factors":{"Diet Group":"HF","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_H_HF_C3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_K_SC_A1",
+"Factors":{"Diet Group":"SC","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_K_SC_A1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_K_SC_A2",
+"Factors":{"Diet Group":"SC","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_K_SC_A2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_K_SC_A3",
+"Factors":{"Diet Group":"SC","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_K_SC_A3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_K_SC_A4",
+"Factors":{"Diet Group":"SC","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_K_SC_A4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_K_SC_B1",
+"Factors":{"Diet Group":"SC","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_K_SC_B1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_K_SC_B2",
+"Factors":{"Diet Group":"SC","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_K_SC_B2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_K_SC_B3",
+"Factors":{"Diet Group":"SC","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_K_SC_B3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_K_SC_B4",
+"Factors":{"Diet Group":"SC","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_K_SC_B4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_K_SC_C1",
+"Factors":{"Diet Group":"SC","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_K_SC_C1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_K_SC_C2",
+"Factors":{"Diet Group":"SC","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_K_SC_C2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_K_SC_C3",
+"Factors":{"Diet Group":"SC","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_K_SC_C3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_K_SC_C4",
+"Factors":{"Diet Group":"SC","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_K_SC_C4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_K_HF_A1",
+"Factors":{"Diet Group":"HF","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_K_HF_A1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_K_HF_A2",
+"Factors":{"Diet Group":"HF","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_K_HF_A2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_K_HF_A3",
+"Factors":{"Diet Group":"HF","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_K_HF_A3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_K_HF_A4",
+"Factors":{"Diet Group":"HF","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_K_HF_A4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_K_HF_B1",
+"Factors":{"Diet Group":"HF","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_K_HF_B1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_K_HF_B2",
+"Factors":{"Diet Group":"HF","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_K_HF_B2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_K_HF_B3",
+"Factors":{"Diet Group":"HF","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_K_HF_B3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_K_HF_B4",
+"Factors":{"Diet Group":"HF","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_K_HF_B4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_K_HF_C1",
+"Factors":{"Diet Group":"HF","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_K_HF_C1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_K_HF_C2",
+"Factors":{"Diet Group":"HF","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_K_HF_C2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_K_HF_C3",
+"Factors":{"Diet Group":"HF","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_K_HF_C3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_M_SC_A1",
+"Factors":{"Diet Group":"SC","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_M_SC_A1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_M_SC_A2",
+"Factors":{"Diet Group":"SC","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_M_SC_A2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_M_SC_A3",
+"Factors":{"Diet Group":"SC","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_M_SC_A3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_M_SC_A4",
+"Factors":{"Diet Group":"SC","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_M_SC_A4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_M_SC_B1",
+"Factors":{"Diet Group":"SC","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_M_SC_B1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_M_SC_B2",
+"Factors":{"Diet Group":"SC","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_M_SC_B2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_M_SC_C1",
+"Factors":{"Diet Group":"SC","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_M_SC_C1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_M_SC_C3",
+"Factors":{"Diet Group":"SC","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_M_SC_C3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_M_SC_C4",
+"Factors":{"Diet Group":"SC","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_M_SC_C4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_M_HF_A1",
+"Factors":{"Diet Group":"HF","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_M_HF_A1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_M_HF_A2",
+"Factors":{"Diet Group":"HF","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_M_HF_A2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_M_HF_A3",
+"Factors":{"Diet Group":"HF","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_M_HF_A3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_M_HF_A4",
+"Factors":{"Diet Group":"HF","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_M_HF_A4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_M_HF_B1",
+"Factors":{"Diet Group":"HF","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_M_HF_B1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_M_HF_B2",
+"Factors":{"Diet Group":"HF","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_M_HF_B2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_M_HF_B3",
+"Factors":{"Diet Group":"HF","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_M_HF_B3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_M_HF_B4",
+"Factors":{"Diet Group":"HF","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_M_HF_B4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_M_HF_C2",
+"Factors":{"Diet Group":"HF","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_M_HF_C2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"AQ_M_HF_C3",
+"Factors":{"Diet Group":"HF","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Aqueous","RAW_FILE_NAME(Raw file name)":"JGS_AQ_M_HF_C3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_H_SC_A1",
+"Factors":{"Diet Group":"SC","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_H_SC_A1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_H_SC_A2",
+"Factors":{"Diet Group":"SC","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_H_SC_A2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_H_SC_A3",
+"Factors":{"Diet Group":"SC","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_H_SC_A3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_H_SC_A4",
+"Factors":{"Diet Group":"SC","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_H_SC_A4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_H_SC_B1",
+"Factors":{"Diet Group":"SC","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_H_SC_B1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_H_SC_B2",
+"Factors":{"Diet Group":"SC","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_H_SC_B2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_H_SC_B3",
+"Factors":{"Diet Group":"SC","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_H_SC_B3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_H_SC_B4",
+"Factors":{"Diet Group":"SC","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_H_SC_B4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_H_SC_C1",
+"Factors":{"Diet Group":"SC","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_H_SC_C1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_H_SC_C2",
+"Factors":{"Diet Group":"SC","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_H_SC_C2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_H_SC_C3",
+"Factors":{"Diet Group":"SC","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_H_SC_C3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_H_SC_C4",
+"Factors":{"Diet Group":"SC","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_H_SC_C4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_H_HF_A1",
+"Factors":{"Diet Group":"HF","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_H_HF_A1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_H_HF_A2",
+"Factors":{"Diet Group":"HF","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_H_HF_A2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_H_HF_A3",
+"Factors":{"Diet Group":"HF","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_H_HF_A3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_H_HF_B1",
+"Factors":{"Diet Group":"HF","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_H_HF_B1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_H_HF_B2",
+"Factors":{"Diet Group":"HF","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_H_HF_B2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_H_HF_B3",
+"Factors":{"Diet Group":"HF","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_H_HF_B3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_H_HF_B4",
+"Factors":{"Diet Group":"HF","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_H_HF_B4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_H_HF_C1",
+"Factors":{"Diet Group":"HF","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_H_HF_C1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_H_HF_C2",
+"Factors":{"Diet Group":"HF","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_H_HF_C2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_H_HF_C3",
+"Factors":{"Diet Group":"HF","Sample source":"Heart","Tissue":"Heart"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_H_HF_C3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_K_SC_A1",
+"Factors":{"Diet Group":"SC","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_K_SC_A1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_K_SC_A2",
+"Factors":{"Diet Group":"SC","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_K_SC_A2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_K_SC_A3",
+"Factors":{"Diet Group":"SC","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_K_SC_A3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_K_SC_A4",
+"Factors":{"Diet Group":"SC","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_K_SC_A4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_K_SC_B1",
+"Factors":{"Diet Group":"SC","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_K_SC_B1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_K_SC_B2",
+"Factors":{"Diet Group":"SC","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_K_SC_B2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_K_SC_B3",
+"Factors":{"Diet Group":"SC","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_K_SC_B3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_K_SC_B4",
+"Factors":{"Diet Group":"SC","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_K_SC_B4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_K_SC_C1",
+"Factors":{"Diet Group":"SC","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_K_SC_C1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_K_SC_C2",
+"Factors":{"Diet Group":"SC","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_K_SC_C2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_K_SC_C3",
+"Factors":{"Diet Group":"SC","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_K_SC_C3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_K_SC_C4",
+"Factors":{"Diet Group":"SC","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_K_SC_C4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_K_HF_A1",
+"Factors":{"Diet Group":"HF","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_K_HF_A1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_K_HF_A2",
+"Factors":{"Diet Group":"HF","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_K_HF_A2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_K_HF_A3",
+"Factors":{"Diet Group":"HF","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_K_HF_A3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_K_HF_A4",
+"Factors":{"Diet Group":"HF","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_K_HF_A4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_K_HF_B1",
+"Factors":{"Diet Group":"HF","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_K_HF_B1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_K_HF_B2",
+"Factors":{"Diet Group":"HF","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_K_HF_B2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_K_HF_B3",
+"Factors":{"Diet Group":"HF","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_K_HF_B3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_K_HF_B4",
+"Factors":{"Diet Group":"HF","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_K_HF_B4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_K_HF_C1",
+"Factors":{"Diet Group":"HF","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_K_HF_C1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_K_HF_C2",
+"Factors":{"Diet Group":"HF","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_K_HF_C2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_K_HF_C3",
+"Factors":{"Diet Group":"HF","Sample source":"Kidney","Tissue":"Kidney"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_K_HF_C3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_M_SC_A1",
+"Factors":{"Diet Group":"SC","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_M_SC_A1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_M_SC_A2",
+"Factors":{"Diet Group":"SC","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_M_SC_A2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_M_SC_A3",
+"Factors":{"Diet Group":"SC","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_M_SC_A3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_M_SC_A4",
+"Factors":{"Diet Group":"SC","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_M_SC_A4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_M_SC_B1",
+"Factors":{"Diet Group":"SC","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_M_SC_B1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_M_SC_B2",
+"Factors":{"Diet Group":"SC","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_M_SC_B2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_M_SC_B3",
+"Factors":{"Diet Group":"SC","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_M_SC_B3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_M_SC_B4",
+"Factors":{"Diet Group":"SC","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_M_SC_B4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_M_SC_C1",
+"Factors":{"Diet Group":"SC","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_M_SC_C1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_M_SC_C2",
+"Factors":{"Diet Group":"SC","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_M_SC_C2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_M_SC_C3",
+"Factors":{"Diet Group":"SC","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_M_SC_C3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_M_SC_C4",
+"Factors":{"Diet Group":"SC","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_M_SC_C4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_M_HF_A1",
+"Factors":{"Diet Group":"HF","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_M_HF_A1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_M_HF_A2",
+"Factors":{"Diet Group":"HF","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_M_HF_A2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_M_HF_A3",
+"Factors":{"Diet Group":"HF","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_M_HF_A3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_M_HF_A4",
+"Factors":{"Diet Group":"HF","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_M_HF_A4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_M_HF_B1",
+"Factors":{"Diet Group":"HF","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_M_HF_B1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_M_HF_B2",
+"Factors":{"Diet Group":"HF","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_M_HF_B2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_M_HF_B3",
+"Factors":{"Diet Group":"HF","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_M_HF_B3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_M_HF_B4",
+"Factors":{"Diet Group":"HF","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_M_HF_B4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_M_HF_C1",
+"Factors":{"Diet Group":"HF","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_M_HF_C1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"LE_M_HF_C2",
+"Factors":{"Diet Group":"HF","Sample source":"Skeletal Muscle","Tissue":"Skeletal Muscle"},
+"Additional sample data":{"Extract type":"Lipophilic","RAW_FILE_NAME(Raw file name)":"JGS_LE_M_HF_C2"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"All mice were deeply anesthetized with ketamine/xylazine and sacrificed by cardiac puncture. Whole livers, hearts, kidneys, and hind limb skeletal muscles were freeze-clamped and stored at -80ºC until further analysis. The MASLD profile was characterized by liver histology as well as measurements of hepatic triglyceride content, and whole body adiposity.","COLLECTION_PROTOCOL_FILENAME":"MASLD_Extrahepatic_Metabolomics_Experimental_Procedure.pdf","SAMPLE_TYPE":"Tissues: Heart, Kidney, and Skeletal Muscle","VOLUMEORAMOUNT_COLLECTED":"Whole heart, Kidney and pieces of Hind limb skeletal muscle","STORAGE_CONDITIONS":"-80℃"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"After acclimatisation, twelve of the mice were provided with high-fat chow (41% carbohydrate, 30% fat, 25% protein and 4% ash) (HF group), while the remaining mice were kept on standard chow (73% carbohydrate, 4% fat, 19% protein and 4% ash) (SC group) during the following 18 weeks.","TREATMENT_PROTOCOL_FILENAME":"MASLD_Extrahepatic_Metabolomics_Experimental_Procedure.pdf","TREATMENT_COMPOUND":"Diet - Standard Chow vs High-fat Chow","TREATMENT_ROUTE":"Feed","TREATMENT_DOSE":"High-fat chow (41% carbohydrate, 30% fat, 25% protein and 4% ash) vs Standard chow (73% carbohydrate, 4% fat, 19% protein and 4% ash)","TREATMENT_DOSEDURATION":"18 weeks","TREATMENT_VEHICLE":"Feed","ANIMAL_ANESTHESIA":"Ketamine/xylazine","ANIMAL_ACCLIMATION_DURATION":"2 Weeks","ANIMAL_ENDP_EUTHANASIA":"Cardiac Puncture","ANIMAL_ENDP_TISSUE_COLL_LIST":"Heart, Kidney, Skeletal Muscle"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Whole hearts, whole kidneys, and sections of skeletal muscle, all maintained in dry ice, were submerged in 500 µL of ice-cold methanol, pulverized using a tissue homogenizer (IKA ULTRA-TURRAX), then kept on ice. Polar and non-polar metabolites were obtained using the methyl tert-butyl ether (MTBE) extraction protocol.To the homogenized tissue, 4.6 mL of ice-cold methanol/g wet weight was added followed by rigorous mixing by a vortex mixer. To this, 15.4 mL of MTBE/g wet weight was added and then vigorously mixed at room temperature. The mixture was then centrifuged for 10 min at 13000 g at room temperature followed by the addition of 4 mL of water/g wet weight to the supernatant. After resting for 10 min, the mixture was centrifuged at 1000 g for 10 minutes at room temperature and the lipophilic and aqueous layers were collected into different vials. The aqueous fractions were then lyophilized and stored at -80 ºC until NMR analysis, while the lipophilic fractions were kept from the light and dried in room air for 24 hours or until fully dried, followed by storage at -20 ºC until NMR analysis.","PROCESSING_STORAGE_CONDITIONS":"-80℃","EXTRACTION_METHOD":"Water/methanol/methyl tert-butyl ether (MTBE) extraction protocol as described in (V. Matyash et al., 2007) and (G. D. Belew et al 2019)","EXTRACT_STORAGE":"Described in summary","SAMPLE_RESUSPENSION":"For aqueous extracts, each sample was resuspended in 600 µL of 2H2O phosphate buffer (0.1 M Na2HPO4/NaH2PO4) with 0.1 mM sodium 3-(trimethylsilyl)propionate-2,2,3,3-d4 (TSP) and the pH adjusted to 7.4, using deuterated hydrochloric acid and deuterated potassium hydroxide. For lipophilic extracts, each sample was resuspended in 600 µL of 99.98% deuterated chloroform containing 0.24 mM of pyrazine. From each sample, a 500 µL aliquot was transferred to a 5 mm diameter NMR sample tube for analysis.","SAMPLE_SPIKING":"0.1 mM sodium 3-(trimethylsilyl)propionate-2,2,3,3-d4 (TSP) for aqueous samples, and 0.24 mM of pyrazine for lipophilic samples, as a chemical shift references."},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"NMR","ANALYSIS_PROTOCOL_FILE":"MASLD_Extrahepatic_Metabolomics_Experimental_Procedure.pdf","DATA_FORMAT":"fid, 1r"},
+
+"NM":{"INSTRUMENT_NAME":"Bruker AVANCE III 500 spectrometer","INSTRUMENT_TYPE":"FT-NMR","NMR_EXPERIMENT_TYPE":"1D-1H","SPECTROMETER_FREQUENCY":"500 MHz","NMR_PROBE":"TXI, BBI (only heart aqueous samples)","NMR_SOLVENT":"Sodium phosphate buffer (0.1 M in D2O, 99.96% D, pH 7.4, containing 0.1 mM sodium 3-(trimethylsilyl)propionate-2,2,3,3-d4 (TSP) chemical shift referencing) for aqueous samples. 99.98% deuterated chloroform containing 0.24 mM of pyrazine for lipophilic samples.","NMR_TUBE_SIZE":"5 mm NMR tubes","SHIMMING_METHOD":"Topshim","PULSE_SEQUENCE":"noesypr1d (aqueous samples), and zg (lipophilic samples)","WATER_SUPPRESSION":"presat","PULSE_WIDTH":"90-degree","RECEIVER_GAIN":"203","OFFSET_FREQUENCY":"2352 Hz","CHEMICAL_SHIFT_REF_CPD":"0.1 mM sodium 3-(trimethylsilyl)propionate-2,2,3,3-d4 (TSP)/ pyrazine","TEMPERATURE":"298 K","NUMBER_OF_SCANS":"256 scans","DUMMY_SCANS":"8","ACQUISITION_TIME":"2.33 s","RELAXATION_DELAY":"4 s","SPECTRAL_WIDTH":"7,002.8 Hz","NUM_DATA_POINTS_ACQUIRED":"32 k points","LINE_BROADENING":"0.3 Hz","ZERO_FILLING":"64 k points","APODIZATION":"Exponential","BASELINE_CORRECTION_METHOD":"Manual","CHEMICAL_SHIFT_REF_STD":"0 ppm for TSP, 8.6 ppm for Pyrazine","NMR_RESULTS_FILE":"MASLD_Extrahepatic_Metabolomics_results_data.txt UNITS:PPM"}
+
+}
+

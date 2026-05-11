@@ -1,0 +1,92 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003097","ANALYSIS_ID":"AN005068","VERSION":"1","CREATED_ON":"February 18, 2024, 2:16 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Probiotic intervention of FMT mice","PROJECT_SUMMARY":"L. plantarum intervention of gestational fecal microbiome transplant germ-free mice","INSTITUTE":"Beijing Sanyuan Foods Co. Ltd","LAST_NAME":"Bin","FIRST_NAME":"Liu","ADDRESS":"8th yingchang street, yinghai distric","EMAIL":"liubin@sanyuan.com.cn","PHONE":"01056306594"},
+
+"STUDY":{"STUDY_TITLE":"probiotic on gestational health of FMT GF mice","STUDY_SUMMARY":"probiotic L.plantarum intervention gestational on FMT GF mice","INSTITUTE":"Beijing Sanyuan Foods Co. Ltd","LAST_NAME":"Liu","FIRST_NAME":"Bin","ADDRESS":"8th yingchang street, yinghai distric","EMAIL":"liubin@sanyuan.com.cn","PHONE":"01056306594"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mammal","SUBJECT_SPECIES":"Mus musculus","TAXONOMY_ID":"10090","GENDER":"Female"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"908MN",
+"Factors":{"Sample source":"cecum content","Factor":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"Wangyaru-P220801102.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"188MN",
+"Factors":{"Sample source":"cecum content","Factor":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"Wangyaru-P220801103.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"909MN",
+"Factors":{"Sample source":"cecum content","Factor":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"Wangyaru-P220801104.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"185MN",
+"Factors":{"Sample source":"cecum content","Factor":"control"},
+"Additional sample data":{"RAW_FILE_NAME":"Wangyaru-P220801105.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"180MN",
+"Factors":{"Sample source":"cecum content","Factor":"intervention"},
+"Additional sample data":{"RAW_FILE_NAME":"Wangyaru-P220801106.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"907MN",
+"Factors":{"Sample source":"cecum content","Factor":"intervention"},
+"Additional sample data":{"RAW_FILE_NAME":"Wangyaru-P220801107.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"81MN",
+"Factors":{"Sample source":"cecum content","Factor":"intervention"},
+"Additional sample data":{"RAW_FILE_NAME":"Wangyaru-P220801108.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"107MN",
+"Factors":{"Sample source":"cecum content","Factor":"intervention"},
+"Additional sample data":{"RAW_FILE_NAME":"Wangyaru-P220801109.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"120MN",
+"Factors":{"Sample source":"cecum content","Factor":"intervention"},
+"Additional sample data":{"RAW_FILE_NAME":"Wangyaru-P220801110.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"122MN",
+"Factors":{"Sample source":"cecum content","Factor":"intervention"},
+"Additional sample data":{"RAW_FILE_NAME":"Wangyaru-P220801111.mzML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"cecum content sample was collected and stored at -80°C environment","SAMPLE_TYPE":"Cecum","STORAGE_CONDITIONS":"-80℃"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"mice were randomly assigned into two experimental groups, named control and intervention groups, receiving standard chow feeding, and standard chow + L. plantarum"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"sample was extracted in 400 μL of methanol, and were centrifuged at 4 °C for 10 min at 12000 rpm after vortexing for 10 min and the supernatant was resolved in water and filtered and then transferred into the vial","PROCESSING_STORAGE_CONDITIONS":"4℃","EXTRACT_STORAGE":"-80℃"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"LC","INSTRUMENT_NAME":"Shimmadzu LC-30","COLUMN_NAME":"Waters ACQUITY UPLC BEH C18 (100 x 2.1mm,1.7um)","SOLVENT_A":"formic acid in water","SOLVENT_B":"acetonitrile","FLOW_GRADIENT":"30% B; 9~14 min, 30~36% B; 14~18 min,36~38% B; 18~24 min, 38~50% B; 24~32 min, 50~75% B; 32~33 min, 75~90% B; 33~35.5 min, 90~30% B","FLOW_RATE":"0.25 mL/min","COLUMN_TEMPERATURE":"40"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"ABI Sciex 6500+","INSTRUMENT_TYPE":"Single quadrupole","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"Single ion monitoring (SIM) mode was used with the electron energy of 70 eV.MS Convert software (Proteowizard, v3.0.8789) was applied to convert “.raw” format raw data to “.mzML” format, which would be used for downstream analysis."},
+
+"MS_METABOLITE_DATA":{
+"Units":"μg/g",
+
+"Data":[{"Metabolite":"alloLCA","908MN":"0.788304094","188MN":"1.033333333","909MN":"0.920158103","185MN":"0.936820926","180MN":"1.113253012","907MN":"0.918058252","81MN":"1.183366337","107MN":"1.304738155","120MN":"1.024242424","122MN":"1.024505929"},{"Metabolite":"LCA","908MN":"47.48538012","188MN":"50.71428571","909MN":"50.27667984","185MN":"34.52716298","180MN":"47.71084337","907MN":"46.36893204","81MN":"40.63366337","107MN":"42.19451372","120MN":"16.81818182","122MN":"32.96442688"},{"Metabolite":"isoLCA","908MN":"4.397660819","188MN":"4.833333333","909MN":"3.960474308","185MN":"3.766599598","180MN":"4.337349398","907MN":"4.147572816","81MN":"3.84950495","107MN":"4.578553616","120MN":"2.333333333","122MN":"3.960474308"},{"Metabolite":"NorDCA","908MN":"0.8","188MN":"1.419047619","909MN":"1.892490119","185MN":"1.009255533","180MN":"2.33253012","907MN":"2.069126214","81MN":"1.024158416","107MN":"2.426932668","120MN":"1.512121212","122MN":"0.509881423"},{"Metabolite":"S7ketoLCA","908MN":"0.624561404","188MN":"0.376190476","909MN":"3.035573123","185MN":"0.927162978","180MN":"1.759036145","907MN":"0.288932039","81MN":"0.774653465","107MN":"0.204987531","120MN":"0.172727273","122MN":"0.13826087"},{"Metabolite":"S12ketoLCA","908MN":"40.23391813","188MN":"46.9047619","909MN":"62.13438735","185MN":"54.80885312","180MN":"43.85542169","907MN":"66.40776699","81MN":"58.69306931","107MN":"38.3042394","120MN":"27.51515152","122MN":"40.79051383"},{"Metabolite":"betaUDCA","908MN":"0.881871345","188MN":"0.769047619","909MN":"1.909090909","185MN":"0.832997988","180MN":"1.590361446","907MN":"0.477669903","81MN":"1.226138614","107MN":"0.353117207","120MN":"0.108484848","122MN":"0.160316206"},{"Metabolite":"DCA","908MN":"200","188MN":"219.2857143","909MN":"296.4426877","185MN":"185.6740443","180MN":"286.746988","907MN":"205.5145631","81MN":"266.1386139","107MN":"196.0099751","120MN":"99.39393939","122MN":"113.8339921"},{"Metabolite":"CDCA","908MN":"2.85380117","188MN":"0.714285714","909MN":"4.861660079","185MN":"3.307847082","180MN":"5.325301205","907MN":"0.377475728","81MN":"0.624950495","107MN":"0.643391521","120MN":"0.409090909","122MN":"0.28458498"},{"Metabolite":"HDCA","908MN":"3.859649123","188MN":"12.16666667","909MN":"6.592885375","185MN":"3.38028169","180MN":"15.20481928","907MN":"4.100970874","81MN":"10.19405941","107MN":"6.224438903","120MN":"5","122MN":"7.470355731"},{"Metabolite":"NorCA","908MN":"6.269005848","188MN":"24.76190476","909MN":"11.31225296","185MN":"4.152917505","180MN":"27.46987952","907MN":"18.82718447","81MN":"12.54653465","107MN":"25.55610973","120MN":"4.272727273","122MN":"2.418972332"},{"Metabolite":"S712diketoLCA","908MN":"1.284210526","188MN":"1.076190476","909MN":"4.055335968","185MN":"1.878470825","180MN":"1.587951807","907MN":"1.08815534","81MN":"1.558811881","107MN":"1.379551122","120MN":"1.1","122MN":"0.86798419"},{"Metabolite":"S67diketoLCA","908MN":"","188MN":"","909MN":"0.479051383","185MN":"","180MN":"0.448192771","907MN":"","81MN":"0.259009901","107MN":"","120MN":"","122MN":""},{"Metabolite":"alphaMCA","908MN":"57.07602339","188MN":"57.38095238","909MN":"139.2094862","185MN":"54.32595573","180MN":"122.6506024","907MN":"64.0776699","81MN":"91.00990099","107MN":"46.08478803","120MN":"17.51515152","122MN":"24.90118577"},{"Metabolite":"UCA","908MN":"1.447953216","188MN":"2.142857143","909MN":"3.936758893","185MN":"1.885714286","180MN":"3.277108434","907MN":"2.563106796","81MN":"3.231683168","107MN":"3.261845387","120MN":"1.642424242","122MN":"1.038735178"},{"Metabolite":"betaMCA","908MN":"626.9005848","188MN":"569.047619","909MN":"1024.505929","185MN":"671.2273642","180MN":"1096.385542","907MN":"710.6796117","81MN":"812.6732673","107MN":"568.5785536","120MN":"387.8787879","122MN":"495.6521739"},{"Metabolite":"CA","908MN":"7.485380117","188MN":"12.4047619","909MN":"144.9011858","185MN":"37.90744467","180MN":"237.8313253","907MN":"3.937864078","81MN":"27.32673267","107MN":"8.049875312","120MN":"1.981818182","122MN":"1.524901186"},{"Metabolite":"ACA","908MN":"20.46783626","188MN":"30.23809524","909MN":"78.49802372","185MN":"23.39637827","180MN":"94.45783133","907MN":"39.37864078","81MN":"43.96039604","107MN":"40.69825436","120MN":"16.03030303","122MN":"11.14624506"},{"Metabolite":"GDCA","908MN":"0.423391813","188MN":"0.380952381","909MN":"0.415019763","185MN":"","180MN":"0.402409639","907MN":"0.405436893","81MN":"0.444356436","107MN":"","120MN":"","122MN":""},{"Metabolite":"LCA3S","908MN":"3.298245614","188MN":"2.547619048","909MN":"4.079051383","185MN":"3.09054326","180MN":"2.554216867","907MN":"2.772815534","81MN":"","107MN":"4.458852868","120MN":"3.242424242","122MN":"2.584980237"},{"Metabolite":"GCA","908MN":"","188MN":"","909MN":"0.310671937","185MN":"","180MN":"0.426506024","907MN":"","81MN":"","107MN":"","120MN":"","122MN":""},{"Metabolite":"TLCA","908MN":"0.397660819","188MN":"","909MN":"0.415019763","185MN":"0.379074447","180MN":"0.431325301","907MN":"","81MN":"","107MN":"","120MN":"","122MN":""},{"Metabolite":"THDCATUDCA","908MN":"0.183625731","188MN":"0.044285714","909MN":"0.329644269","185MN":"0.092716298","180MN":"0.862650602","907MN":"0.033320388","81MN":"0.135920792","107MN":"0.065835411","120MN":"","122MN":""},{"Metabolite":"TDCA","908MN":"1.511111111","188MN":"0.464285714","909MN":"4.079051383","185MN":"1.142052314","180MN":"3.686746988","907MN":"0.66407767","81MN":"1.287920792","107MN":"0.619451372","120MN":"0.5","122MN":"0.33201581"},{"Metabolite":"TCDCA","908MN":"3.134502924","188MN":"0.388095238","909MN":"0.626086957","185MN":"0.444265594","180MN":"0.542168675","907MN":"0.417087379","81MN":"0.320792079","107MN":"0.514713217","120MN":"0.433333333","122MN":"0.42687747"},{"Metabolite":"TCA","908MN":"1.684210526","188MN":"0.830952381","909MN":"2.395256917","185MN":"1.076861167","180MN":"3.879518072","907MN":"0.813203883","81MN":"0.924356436","107MN":"1.427431421","120MN":"1.318181818","122MN":"0.585770751"},{"Metabolite":"TalphaMCA","908MN":"0.90994152","188MN":"0.266666667","909MN":"2.490118577","185MN":"0.651911469","180MN":"2.387951807","907MN":"0.298252427","81MN":"0.537029703","107MN":"0.311221945","120MN":"0.193636364","122MN":"0.162924901"},{"Metabolite":"THCA","908MN":"","188MN":"","909MN":"0.374703557","185MN":"","180MN":"0.173012048","907MN":"","81MN":"","107MN":"","120MN":"","122MN":""},{"Metabolite":"TbetaMCA","908MN":"15.0877193","188MN":"5.523809524","909MN":"41.26482213","185MN":"12.84507042","180MN":"101.9277108","907MN":"7.339805825","81MN":"11.23960396","107MN":"6.074812968","120MN":"3.212121212","122MN":"3.960474308"}],
+
+"Metabolites":[{"Metabolite":"alloLCA","retention index":"31.1","quantified m/z":"375.302","PubChem ID":"94228","KEGG ID":"0"},{"Metabolite":"LCA","retention index":"32.9","quantified m/z":"375.3","PubChem ID":"9903","KEGG ID":"C03990"},{"Metabolite":"isoLCA","retention index":"31.4","quantified m/z":"375.288","PubChem ID":"164853?","KEGG ID":"C17658"},{"Metabolite":"NorDCA","retention index":"25.7","quantified m/z":"377.301","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"S7ketoLCA","retention index":"30","quantified m/z":"389.3","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"S12ketoLCA","retention index":"25.7","quantified m/z":"389.314","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"betaUDCA","retention index":"20.7","quantified m/z":"391.311","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"DCA","retention index":"28.5","quantified m/z":"391.3","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"CDCA","retention index":"27.9","quantified m/z":"391.301","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"HDCA","retention index":"23.2","quantified m/z":"391.303","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"NorCA","retention index":"16","quantified m/z":"393.211","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"S712diketoLCA","retention index":"11.7","quantified m/z":"403.25","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"S67diketoLCA","retention index":"25.3","quantified m/z":"403.3","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"alphaMCA","retention index":"15.6","quantified m/z":"407.3","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"UCA","retention index":"10.9","quantified m/z":"407.301","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"betaMCA","retention index":"16.6","quantified m/z":"407.302","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"CA","retention index":"22.1","quantified m/z":"407.303","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"ACA","retention index":"21.6","quantified m/z":"407.304","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"GDCA","retention index":"24.1","quantified m/z":"448.279","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"LCA3S","retention index":"31.7","quantified m/z":"455.196","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"GCA","retention index":"15.4","quantified m/z":"464.281","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"TLCA","retention index":"29.9","quantified m/z":"482.223","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"THDCATUDCA","retention index":"12.9","quantified m/z":"498.411","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"TDCA","retention index":"23.3","quantified m/z":"498.35","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"TCDCA","retention index":"21.7","quantified m/z":"498.357","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"TCA","retention index":"14","quantified m/z":"514.332","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"TalphaMCA","retention index":"5.67","quantified m/z":"514.311","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"THCA","retention index":"9.09","quantified m/z":"514.3","PubChem ID":"0","KEGG ID":"0"},{"Metabolite":"TbetaMCA","retention index":"6.02","quantified m/z":"514.287","PubChem ID":"0","KEGG ID":"0"}]
+}
+
+}
+

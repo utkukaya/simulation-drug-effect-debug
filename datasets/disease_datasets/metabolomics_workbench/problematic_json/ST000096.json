@@ -1,0 +1,888 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000096","ANALYSIS_ID":"AN000152","VERSION":"1","CREATED_ON":"02-08-2024"},
+
+"PROJECT":{"PROJECT_TITLE":"A study of changes in lipid metabolism of ovarian cancer cells co-cultured with adipocytes","PROJECT_TYPE":"timecourse study","PROJECT_SUMMARY":"A study of changes in lipid metabolism of ovarian cancer cells co-cultured with adipocytestimecourse studyThis West Coast Metabolomics Center pilot and feasibility project was granted to Ernst Lengyel  (University of Chicago). The biology of ovarian cancer (OvCa) is clearly distinct from that of most epithelial tumors, in that hematogenous metastases are rare, and ovarian tumors remain confined to the peritoneal cavity. The omentum, a large pad of fat tissue (20x13x3cm) covering the bowel, is the most common site of OvCa metastasis. It consists primarily of adipocytes, which become the principal microenvironment for the OvCa cells. The underlying hypothesis for this application is that, in the presence of adipocytes, the metabolism of OvCa cells is reprogramed and shifts towards lipid utilization, which provides energy that facilitates tumor growth and metastasis. Preliminary results suggest that primary human omental adipocytes secrete cytokines which promote the metastasis of OvCa cells to the omentum and their subsequent invasion. Once metastasis has occurred, OvCa cells induce lipolysis in omental adipocytes, and use the energy derived from these lipids to proliferate. To study the metabolic changes in the tumor microenvironment we have established a 3D organotypic culture of the human omentum using primary human cells established from patient tissue. Metabolic studies will be performed on adipocytes and OvCa cells individually, on conditioned media and on adipocytes and OvCa cells co-cultured in our 3D model, with the goal of arriving at a comprehensive analysis of primary metabolites and lipids in the tumor microenvironment. In the current investigation, untargeted analysis of primary metabolites and complex lipids were conducted on adipocytes and OvCa cells individually, on conditioned media and on adipocytes and OvCa cells co-cultured in our 3D model. Analysis of oxylipins was conducted on conditioned media. To gain better understanding of the dynamic regulation of metabolic pathways we will also perform metabolic flux analysis using labeled cells (13C-glucose, 13C-glutamine) in the 3D culture model. The primary objective of this study is to gain insight into the dynamic interactions between OvCa cells and human adipocytes with the anticipation of elucidating targets of therapeutic intervention.","INSTITUTE":"University of California, Davis","DEPARTMENT":"Genome and Biomedical Sciences Facility","LABORATORY":"WCMC Metabolomics Core","LAST_NAME":"Fiehn","FIRST_NAME":"Oliver","ADDRESS":"1315 Genome and Biomedical Sciences Facility,451 Health Sciences Drive, Davis, CA 95616","EMAIL":"ofiehn@ucdavis.edu","PHONE":"(530) 754-8258","FUNDING_SOURCE":"NIH U24DK097154","DOI":"http://dx.doi.org/10.21228/M82S3K"},
+
+"STUDY":{"STUDY_TITLE":"A study of changes in lipid metabolism of ovarian cancer cells co-cultured with adipocytes: UPLC-QTRAP MS analysis","STUDY_TYPE":"Timecourse","STUDY_SUMMARY":"The study investigated the interaction between omental adipocytes and OvCa cells, as a follow up to preliminary data indicating this leads to reprograming of metabolic (especially lipid) profiles in both adipocytes and OvCa cells as ovarian cancer cells (OvCa) readily metastasize to the omental fat pad in the abdomen and stimulate the release of fatty acids. In order to mimic the interaction between OvCa and omental adipocytes during metastasis, a coculture system was used that employed OvCa cells and primary human adipocytes isolated from omentum. Human primary adipocytes were isolated from omental explants from patients undergoing surgery for benign conditions. After surgical removal, omental tissue was digested with collagenase I, and primary cultures of adipocytes were established, characterized, and incorporated into the co-culture. The primary adipocytes were isolated and co-cultured with the OvCa cell line Skov3ip1. In this current submission, the the samples will be collected at 4, 18 and 24 hour time points post co-culture to determine the time dependent effect on lipid mediators, including oxylipins and ceramides. The study results included in this DRCC submission were the 18 hour time point data for oxylipins and ceramides from targeted metabolomic analysis of lipid mediators performed by the Newman lab.","INSTITUTE":"University of California, Davis","DEPARTMENT":"U.S.D.A. Western Human Nutrition Research Center","LABORATORY":"Newman","LAST_NAME":"Newman","FIRST_NAME":"John","ADDRESS":"430 W. Health Sciences Dr., Davis, CA 95616","EMAIL":"john.newman@ars.usda.gov","PHONE":"+1-530-752-1009","SUBMIT_DATE":"2014-07-24"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human cells","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","CELL_STRAIN_DETAILS":"SKOV3ip1","SUBJECT_COMMENTS":"p80, p85, p86, p89","CELL_PASSAGE_NUMBER":"p80, p85, p86, p89","CELL_COUNTS":"p80, p85, p86, p89","SPECIES_GROUP":"Human"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"Patient_1218",
+"Sample ID":"S29A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p94","Patient":"1218","JWN ID":"LNG-22","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-22.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-22.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-22.mzML"}
+},
+{
+"Subject ID":"Patient_1222",
+"Sample ID":"S30A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p96","Patient":"1222","JWN ID":"LNG-16","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-16.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-16.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-16.mzML"}
+},
+{
+"Subject ID":"Patient_1223",
+"Sample ID":"S31A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p96","Patient":"1223","JWN ID":"LNG-12","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-12.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-12.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-12.mzML"}
+},
+{
+"Subject ID":"Patient_1229",
+"Sample ID":"S32A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p98","Patient":"1229","JWN ID":"LNG-17","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-17.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-17.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-17.mzML"}
+},
+{
+"Subject ID":"Patient_1230",
+"Sample ID":"S33A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p81","Patient":"1230","JWN ID":"LNG-24","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-24.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-24.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-24.mzML"}
+},
+{
+"Subject ID":"Patient_1238",
+"Sample ID":"S34A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p100","Patient":"1238","JWN ID":"LNG-25","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-25.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-25.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-25.mzML"}
+},
+{
+"Subject ID":"Patient_1237",
+"Sample ID":"S35A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p80","Patient":"1237","JWN ID":"LNG-15","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-15.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-15.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-15.mzML"}
+},
+{
+"Subject ID":"Patient_1171",
+"Sample ID":"S17A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p80","Patient":"#1171","JWN_ID":"A4-S17A","RAW_FILE_NAME":"Lengyal Pilot Oxys2-A4-S17A.mzML"}
+},
+{
+"Subject ID":"Patient_1181",
+"Sample ID":"S19A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p86","Patient":"#1181","JWN_ID":"A7-S19A","RAW_FILE_NAME":"Lengyal Pilot Oxys-A7-S19A.mzML"}
+},
+{
+"Subject ID":"Patient_1182",
+"Sample ID":"S20A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p86","Patient":"#1182","JWN_ID":"A11-S20A","RAW_FILE_NAME":"Lengyal Pilot Oxys2-A11-S20A.mzML"}
+},
+{
+"Subject ID":"Patient_1193",
+"Sample ID":"S23A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1193","JWN_ID":"B3-S23A","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B3-S23A.mzML"}
+},
+{
+"Subject ID":"Patient_1194",
+"Sample ID":"S24A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p85","Patient":"#1194","JWN_ID":"B6-S24A","RAW_FILE_NAME":"Lengyal Pilot Oxys-B6-S24A.mzML"}
+},
+{
+"Subject ID":"Patient_1197",
+"Sample ID":"S25A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1197","JWN_ID":"B9-S25A","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B9-S25A.mzML"}
+},
+{
+"Subject ID":"Patient_1198",
+"Sample ID":"S26A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1198","JWN_ID":"B12-S26A","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B12-S26A.mzML"}
+},
+{
+"Subject ID":"Patient_1218",
+"Sample ID":"S29C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p94","Patient":"1218","JWN ID":"LNG-18 LNG-19","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-18.mzML Lengyal 18 hr Pilot Oxys r-LNG-19.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-18.mzML Lengyal 18 hr Pilot Endos-LNG-19.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-18.mzML Lengyal 18 hr Pilot Cer-LNG-19.mzML"}
+},
+{
+"Subject ID":"Patient_1222",
+"Sample ID":"S30C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p96","Patient":"1222","JWN ID":"LNG-14","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-14.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-14.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-14.mzML"}
+},
+{
+"Subject ID":"Patient_1223",
+"Sample ID":"S31C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p96","Patient":"1223","JWN ID":"LNG-21","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-21.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-21.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-21.mzML"}
+},
+{
+"Subject ID":"Patient_1229",
+"Sample ID":"S32C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p98","Patient":"1229","JWN ID":"LNG-28","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-28.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-28.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-28.mzML"}
+},
+{
+"Subject ID":"Patient_1230",
+"Sample ID":"S33C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p81","Patient":"1230","JWN ID":"LNG-9 LNG-10","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-9.mzML Lengyal 18 hr Pilot Oxys r-LNG-10.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-9.mzML Lengyal 18 hr Pilot Endos-LNG-10.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-9.mzML Lengyal 18 hr Pilot Cer-LNG-10.mzML"}
+},
+{
+"Subject ID":"Patient_1238",
+"Sample ID":"S34C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p100","Patient":"1238","JWN ID":"LNG-6","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-6.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-6.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-6.mzML"}
+},
+{
+"Subject ID":"Patient_1237",
+"Sample ID":"S35C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p80","Patient":"1237","JWN ID":"LNG-27","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-27.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-27.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-27.mzML"}
+},
+{
+"Subject ID":"Patient_1171",
+"Sample ID":"S17C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p80","Patient":"#1171","JWN_ID":"A6-S17C","RAW_FILE_NAME":"Lengyal Pilot Oxys2-A6-S17C.mzML"}
+},
+{
+"Subject ID":"Patient_1181",
+"Sample ID":"S19C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p86","Patient":"#1181","JWN_ID":"A9-S19C-1","RAW_FILE_NAME":"Lengyal Pilot Oxys-A9-S19C-1.mzML"}
+},
+{
+"Subject ID":"Patient_1182",
+"Sample ID":"S20C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p86","Patient":"#1182","JWN_ID":"A13-S20C-1","RAW_FILE_NAME":"Lengyal Pilot Oxys2-A13-S20-C-1.mzML"}
+},
+{
+"Subject ID":"Patient_1193",
+"Sample ID":"S23C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1193","JWN_ID":"B5-S23C","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B5-S23C.mzML"}
+},
+{
+"Subject ID":"Patient_1194",
+"Sample ID":"S24C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p85","Patient":"#1194","JWN_ID":"B8-S24C","RAW_FILE_NAME":"Lengyal Pilot Oxys-B8-S24C.mzML"}
+},
+{
+"Subject ID":"Patient_1197",
+"Sample ID":"S25C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1197","JWN_ID":"B11-S25C","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B11-S25C.mzML"}
+},
+{
+"Subject ID":"Patient_1198",
+"Sample ID":"S26C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1198","JWN_ID":"B14-S26C-1","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B14-S26C-1.mzML"}
+},
+{
+"Subject ID":"Patient_1218",
+"Sample ID":"S29B",
+"Factors":{"Sample Type":"Control","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p94","Patient":"1218","JWN ID":"LNG-20","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-20.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-20.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-20.mzML"}
+},
+{
+"Subject ID":"Patient_1222",
+"Sample ID":"S30B",
+"Factors":{"Sample Type":"Control","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p96","Patient":"1222","JWN ID":"LNG-23","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-23.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-23.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-23.mzML"}
+},
+{
+"Subject ID":"Patient_1223",
+"Sample ID":"S31B",
+"Factors":{"Sample Type":"Control","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p96","Patient":"1223","JWN ID":"LNG-13","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-13.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-13.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-13.mzML"}
+},
+{
+"Subject ID":"Patient_1229",
+"Sample ID":"S32B",
+"Factors":{"Sample Type":"Control","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p98","Patient":"1229","JWN ID":"LNG-26","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-26.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-26.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-26.mzML"}
+},
+{
+"Subject ID":"Patient_1230",
+"Sample ID":"S33B",
+"Factors":{"Sample Type":"Control","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p81","Patient":"1230","JWN ID":"LNG-11","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-11.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-11.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-11.mzML"}
+},
+{
+"Subject ID":"Patient_1238",
+"Sample ID":"S34B",
+"Factors":{"Sample Type":"Control","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p100","Patient":"1238","JWN ID":"LNG-7","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-7.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-7.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-7.mzML"}
+},
+{
+"Subject ID":"Patient_1237",
+"Sample ID":"S35B",
+"Factors":{"Sample Type":"Control","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p80","Patient":"1237","JWN ID":"LNG-8","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-8.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-8.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-8.mzML"}
+},
+{
+"Subject ID":"Patient_1171",
+"Sample ID":"S17B",
+"Factors":{"Sample Type":"Control","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p80","Patient":"#1171","JWN_ID":"A5-S17B","RAW_FILE_NAME":"Lengyal Pilot Oxys-A5-S17B.mzML"}
+},
+{
+"Subject ID":"Patient_1181",
+"Sample ID":"S19B",
+"Factors":{"Sample Type":"Control","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p86","Patient":"#1181","JWN_ID":"A8-S19B","RAW_FILE_NAME":"Lengyal Pilot Oxys2-A8-S19B.mzML"}
+},
+{
+"Subject ID":"Patient_1182",
+"Sample ID":"S20B",
+"Factors":{"Sample Type":"Control","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p86","Patient":"#1182","JWN_ID":"A12-S20B","RAW_FILE_NAME":"Lengyal Pilot Oxys2-A12-S20B.mzML"}
+},
+{
+"Subject ID":"Patient_1193",
+"Sample ID":"S23B",
+"Factors":{"Sample Type":"Control","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1193","JWN_ID":"B4-S23B","RAW_FILE_NAME":"Lengyal Pilot Oxys-B4-S23B.mzML"}
+},
+{
+"Subject ID":"Patient_1194",
+"Sample ID":"S24B",
+"Factors":{"Sample Type":"Control","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p85","Patient":"#1194","JWN_ID":"B7-S24B","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B7-S24B.mzML"}
+},
+{
+"Subject ID":"Patient_1197",
+"Sample ID":"S25B",
+"Factors":{"Sample Type":"Control","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1197","JWN_ID":"B10-S25B","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B10-S25B.mzML"}
+},
+{
+"Subject ID":"Patient_1198",
+"Sample ID":"S26B",
+"Factors":{"Sample Type":"Control","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1198","JWN_ID":"B13-S26B","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B13-S26B.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Media blank",
+"Factors":{"Sample Type":"Media blank","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"Media blank","Patient":"Media blank","JWN_ID":"Media blank","RAW_FILE_NAME":"Lengyal Pilot Oxys-A3-Blank Med.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Blank media",
+"Factors":{"Sample Type":"Media blank","Timepoint":"NA"},
+"Additional sample data":{"SKOV3ip1 passage":"-","Patient":"-","JWN ID":"LNG-3 LNG-4 LNG-5","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-3.mzML Lengyal 18 hr Pilot Oxys r-LNG-4.mzML Lengyal 18 hr Pilot Oxys r-LNG-5.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-3.mzML Lengyal 18 hr Pilot Endos-LNG-4.mzML Lengyal 18 hr Pilot Endos-LNG-5.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-3.mzML Lengyal 18 hr Pilot Cer-LNG-4.mzML Lengyal 18 hr Pilot Cer-LNG-5.mzML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Samples were collected at 18 hours post co-culture","COLLECTION_PROTOCOL_FILENAME":"Newman_Lab_Oxylipin_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Ceramide_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Enpdfannabinoid_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Oxylipin_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_4hr.pdf;Newman_Lab_Ceramide_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_4hr.pdf","SAMPLE_TYPE":"Media","STORAGE_CONDITIONS":"-80 C"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"The study investigated the interaction between omental adipocytes and OvCa cells, as a follow up to preliminary data indicating this leads to reprograming of metabolic (especially lipid) profiles in both adipocytes and OvCa cells as ovarian cancer cells (OvCa) readily metastasize to the omental fat pad in the abdomen and stimulate the release of fatty acids. In order to mimic the interaction between OvCa and omental adipocytes during metastasis, a coculture system was used that employed OvCa cells and primary human adipocytes isolated from omentum. Human primary adipocytes were isolated from omental explants from patients undergoing surgery for benign conditions. After surgical removal, omental tissue was digested with collagenase I, and primary cultures of adipocytes were established, characterized, and incorporated into the co-culture. The primary adipocytes were isolated and co-cultured with the OvCa cell line Skov3ip1. In this current submission, the the samples will be collected at 4, 18 and 24 hour time points post co-culture to determine the time dependent effect on lipid mediators, including oxylipins and ceramides. The study results included in this DRCC submission were the 18 hour time point data for oxylipins and ceramides.","TREATMENT_PROTOCOL_FILENAME":"Newman_Lab_Oxylipin_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Ceramide_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Enpdfannabinoid_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Oxylipin_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_4hr.pdf;Newman_Lab_Ceramide_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_4hr.pdf","CELL_STORAGE":"-80 C"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"See sample prep protocol file","SAMPLEPREP_PROTOCOL_FILENAME":"Newman_Lab_Oxylipin_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Ceramide_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Enpdfannabinoid_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Oxylipin_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_4hr.pdf;Newman_Lab_Ceramide_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_4hr.pdf","PROCESSING_STORAGE_CONDITIONS":"- 20 °C","EXTRACTION_METHOD":"SPE","EXTRACT_CLEANUP":"SPE","EXTRACT_STORAGE":"- 20 °C","SAMPLE_RESUSPENSION":"100 µL","SAMPLE_SPIKING":"See sample prep protocol file"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"Oxylipin analysis","METHODS_FILENAME":"Newman_Lab_Oxylipin_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Oxylipin_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_4hr.pdf","COLUMN_TEMPERATURE":"60 C","FLOW_GRADIENT":"See protocol/methods file","FLOW_RATE":"0.25","INTERNAL_STANDARD":"See protocol/methods file","RETENTION_TIME":"See protocol/methods file","SAMPLE_INJECTION":"5 L","SOLVENT_A":"100% water; 0.1% acetic acid","SOLVENT_B":"90% acetonitrile/ 10% isopropanol","ANALYTICAL_TIME":"16 min","WEAK_WASH_SOLVENT_NAME":"20% methanol, 10% isopropanol","WEAK_WASH_VOLUME":"600 L","STRONG_WASH_SOLVENT_NAME":"50:50 Acetonitrile:Methanol","STRONG_WASH_VOLUME":"600 L","SAMPLE_LOOP_SIZE":"17 L"},
+
+"ANALYSIS":{"LABORATORY_NAME":"Newman","ANALYSIS_TYPE":"MS","ANALYSIS_COMMENTS":"Oxylipins analysis","ACQUISITION_DATE":"41732","ACQUISITION_TIME":"16 min","SOFTWARE_VERSION":"AB Sciex Analyst version 1.6.2","OPERATOR_NAME":"Michael La Frano","DETECTOR_TYPE":"API 4000 QTrap (AB Sciex, Framingham, MA, USA)","DATA_FORMAT":".mzML"},
+
+"MS":{"INSTRUMENT_NAME":"ABI Sciex API 4000 QTrap","INSTRUMENT_TYPE":"Triple quadrupole","MS_TYPE":"ESI","MS_COMMENTS":"Oxylipins analysis","ION_MODE":"NEGATIVE","ION_SOURCE_TEMPERATURE":"See protocol/methods file","ION_SPRAY_VOLTAGE":"See protocol/methods file"},
+
+"MS_METABOLITE_DATA":{
+"Units":"nM",
+
+"Data":[{"Metabolite":"11_12_15-THET","S29A":"3.1000","S30A":"2.9100","S31A":"","S32A":"","S33A":"2.9700","S34A":"2.4800","S35A":"2.8800","S17A":"","S19A":"","S20A":"0.1010","S23A":"0.2970","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"11_12-DiHETrE","S29A":"0.2640","S30A":"0.2700","S31A":"","S32A":"","S33A":"0.0928","S34A":"0.1100","S35A":"0.2590","S17A":"","S19A":"","S20A":"0.0095","S23A":"0.0133","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"11(12)-EpETE","S29A":"","S30A":"","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S17A":"","S19A":"","S20A":"","S23A":"","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"11(12)-EpETrE","S29A":"0.1590","S30A":"0.2540","S31A":"0.6480","S32A":"0.1472","S33A":"0.0126","S34A":"0.0031","S35A":"0.0234","S17A":"0.0273","S19A":"0.1076","S20A":"0.0178","S23A":"0.0033","S24A":"","S25A":"0.0728","S26A":"0.0394","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"11-HETE","S29A":"0.7520","S30A":"1.2200","S31A":"0.9760","S32A":"0.2040","S33A":"0.0896","S34A":"0.0508","S35A":"0.0832","S17A":"0.0164","S19A":"0.3656","S20A":"0.0136","S23A":"0.0186","S24A":"0.1588","S25A":"0.1644","S26A":"0.3340","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"12_13-DiHODE","S29A":"","S30A":"","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S17A":"","S19A":"","S20A":"","S23A":"","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"12_13-DiHOME","S29A":"4.9600","S30A":"1.3200","S31A":"0.4840","S32A":"0.6080","S33A":"0.2450","S34A":"0.1480","S35A":"0.3660","S17A":"0.0406","S19A":"0.3536","S20A":"0.0284","S23A":"0.0300","S24A":"0.0476","S25A":"0.0436","S26A":"0.1384","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"12(13)-Ep-9-KODE","S29A":"8.0800","S30A":"5.6400","S31A":"1.6760","S32A":"1.2760","S33A":"3.4700","S34A":"0.7640","S35A":"2.2200","S17A":"0.7080","S19A":"2.5240","S20A":"0.0632","S23A":"0.1880","S24A":"0.1768","S25A":"0.1820","S26A":"0.5760","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"12(13)-EpODE","S29A":"0.5600","S30A":"0.1250","S31A":"","S32A":"","S33A":"0.0128","S34A":"0.0047","S35A":"0.0221","S17A":"","S19A":"","S20A":"0.0081","S23A":"0.0024","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"12(13)-EpOME","S29A":"8.4000","S30A":"2.4500","S31A":"3.3880","S32A":"1.5840","S33A":"0.1990","S34A":"0.1800","S35A":"0.1010","S17A":"0.1382","S19A":"0.4920","S20A":"0.1170","S23A":"0.0179","S24A":"0.1836","S25A":"0.0416","S26A":"0.2148","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"12-HEPE","S29A":"0.3140","S30A":"0.1710","S31A":"","S32A":"","S33A":"0.0608","S34A":"0.0572","S35A":"0.0668","S17A":"","S19A":"","S20A":"0.0628","S23A":"0.0608","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"12-HETE","S29A":"4.1600","S30A":"3.0000","S31A":"15.1200","S32A":"1.0280","S33A":"0.1390","S34A":"0.2300","S35A":"0.4280","S17A":"0.0802","S19A":"1.4560","S20A":"0.0464","S23A":"0.1050","S24A":"0.2856","S25A":"0.2900","S26A":"0.9440","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"12-HpETE","S29A":"","S30A":"12.8000","S31A":"4.9000","S32A":"","S33A":"","S34A":"115.6000","S35A":"75.2000","S17A":"108.0000","S19A":"36.6800","S20A":"","S23A":"2.8700","S24A":"","S25A":"2.3800","S26A":"2.2800","S29C":"","S30C":"","S31C":"91.6000","S32C":"10.2000","S33C":"","S34C":"","S35C":"0.0150","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"130.8000","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"13-HODE","S29A":"150.0000","S30A":"48.0000","S31A":"165.6000","S32A":"9.2400","S33A":"3.7600","S34A":"2.3100","S35A":"4.8800","S17A":"1.7620","S19A":"20.7600","S20A":"0.2500","S23A":"0.0299","S24A":"3.4960","S25A":"2.1120","S26A":"7.4000","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"13-HOTE","S29A":"8.2400","S30A":"1.2800","S31A":"","S32A":"","S33A":"0.0369","S34A":"0.0382","S35A":"0.0560","S17A":"","S19A":"","S20A":"0.0106","S23A":"0.0051","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"13-HpODE","S29A":"4.8100","S30A":"24.5000","S31A":"","S32A":"9.7100","S33A":"436.0000","S34A":"","S35A":"","S17A":"","S19A":"100.4000","S20A":"0.7830","S23A":"","S24A":"","S25A":"0.4550","S26A":"","S29C":"","S30C":"","S31C":"364.4000","S32C":"","S33C":"0.9650","S34C":"0.7280","S35C":"","S17C":"0.7920","S19C":"","S20C":"59.6000","S23C":"112.0000","S24C":"","S25C":"","S26C":"101.2000","S29B":"0.7430","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"13-KODE","S29A":"10.2000","S30A":"4.3200","S31A":"4.3200","S32A":"0.9640","S33A":"0.6220","S34A":"0.5520","S35A":"0.5440","S17A":"0.4322","S19A":"0.4960","S20A":"0.0082","S23A":"0.0312","S24A":"0.4920","S25A":"0.5080","S26A":"0.6840","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"14_15-DiHETE","S29A":"0.2960","S30A":"0.2100","S31A":"","S32A":"","S33A":"0.1280","S34A":"0.0988","S35A":"0.0876","S17A":"","S19A":"","S20A":"0.0536","S23A":"0.0708","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"14_15-DiHETrE","S29A":"0.3670","S30A":"0.2600","S31A":"","S32A":"","S33A":"0.0287","S34A":"0.0500","S35A":"0.1080","S17A":"","S19A":"","S20A":"","S23A":"0.0107","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"14(15)-EpETE","S29A":"0.0282","S30A":"0.0269","S31A":"","S32A":"","S33A":"0.0935","S34A":"0.0274","S35A":"0.0346","S17A":"","S19A":"","S20A":"0.1490","S23A":"0.1150","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"14(15)-EpETrE","S29A":"0.0816","S30A":"0.1320","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S17A":"","S19A":"","S20A":"","S23A":"","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"14-HDoHE","S29A":"0.8640","S30A":"0.2100","S31A":"","S32A":"","S33A":"0.0562","S34A":"0.0824","S35A":"0.0358","S17A":"","S19A":"","S20A":"0.0636","S23A":"0.0332","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"15_16-DiHODE","S29A":"7.4400","S30A":"1.7800","S31A":"","S32A":"","S33A":"0.2700","S34A":"0.2560","S35A":"1.2900","S17A":"","S19A":"","S20A":"0.0282","S23A":"0.0369","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"15(16)-EpODE","S29A":"2.0400","S30A":"0.3850","S31A":"","S32A":"","S33A":"0.0250","S34A":"0.0278","S35A":"0.0330","S17A":"","S19A":"","S20A":"0.0180","S23A":"0.0046","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"15-deoxy PGJ2","S29A":"0.0600","S30A":"0.0804","S31A":"","S32A":"","S33A":"0.1540","S34A":"0.1220","S35A":"0.0820","S17A":"","S19A":"","S20A":"0.0448","S23A":"0.0480","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"15-HEPE","S29A":"0.6120","S30A":"0.3770","S31A":"1.5400","S32A":"0.1332","S33A":"0.0981","S34A":"0.1250","S35A":"0.1340","S17A":"0.0355","S19A":"0.3268","S20A":"0.1120","S23A":"0.1140","S24A":"0.0844","S25A":"0.0584","S26A":"0.1584","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"15-HETE","S29A":"7.0000","S30A":"7.9200","S31A":"39.9200","S32A":"1.8360","S33A":"0.3100","S34A":"0.1860","S35A":"0.3940","S17A":"0.1498","S19A":"2.0840","S20A":"0.0496","S23A":"0.0460","S24A":"0.2432","S25A":"0.1796","S26A":"0.7760","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"15-HETrE","S29A":"8.3600","S30A":"4.3200","S31A":"4.2800","S32A":"0.6320","S33A":"0.0751","S34A":"0.1840","S35A":"0.3880","S17A":"0.1070","S19A":"0.7360","S20A":"0.0318","S23A":"0.0159","S24A":"0.0764","S25A":"0.0608","S26A":"0.2044","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"15-HpETE","S29A":"11.5000","S30A":"3.5300","S31A":"2.5900","S32A":"19.8000","S33A":"484.0000","S34A":"","S35A":"122.0000","S17A":"","S19A":"107.2000","S20A":"3.4500","S23A":"","S24A":"","S25A":"","S26A":"","S29C":"254.6000","S30C":"77.8000","S31C":"","S32C":"209.6000","S33C":"0.2840","S34C":"5.5300","S35C":"","S17C":"2.0500","S19C":"","S20C":"99.6000","S23C":"180.8000","S24C":"64.0000","S25C":"","S26C":"","S29B":"1.3800","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"15-KETE","S29A":"0.2950","S30A":"0.3310","S31A":"","S32A":"","S33A":"0.1950","S34A":"0.1450","S35A":"0.1560","S17A":"","S19A":"","S20A":"0.0644","S23A":"","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"16(17)-EpDPE","S29A":"","S30A":"","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S17A":"","S19A":"","S20A":"","S23A":"","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"17_18-DiHETE","S29A":"0.3640","S30A":"0.1540","S31A":"","S32A":"","S33A":"0.1200","S34A":"0.5720","S35A":"0.5720","S17A":"","S19A":"","S20A":"0.3190","S23A":"0.2470","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"17(18)-EpETE","S29A":"","S30A":"","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S17A":"","S19A":"","S20A":"","S23A":"","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"17-HDoHE","S29A":"0.9840","S30A":"0.8760","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"0.0304","S17A":"","S19A":"","S20A":"0.0272","S23A":"0.0084","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"19_20-DiHDoPA","S29A":"0.0484","S30A":"0.0385","S31A":"","S32A":"","S33A":"0.0239","S34A":"0.0468","S35A":"0.0744","S17A":"","S19A":"","S20A":"0.0456","S23A":"0.0408","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"19(20)-EpDPE","S29A":"","S30A":"","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S17A":"","S19A":"","S20A":"","S23A":"","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"20-carboxy-LTB4","S29A":"","S30A":"","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S17A":"","S19A":"","S20A":"","S23A":"","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"20-HETE","S29A":"","S30A":"","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S17A":"","S19A":"","S20A":"","S23A":"","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"20-hydroxy-LTB4","S29A":"","S30A":"","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S17A":"","S19A":"","S20A":"","S23A":"","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"4-HDoHE","S29A":"","S30A":"","S31A":"0.1396","S32A":"0.0524","S33A":"","S34A":"","S35A":"","S17A":"0.1402","S19A":"0.8560","S20A":"","S23A":"","S24A":"0.1916","S25A":"0.2476","S26A":"0.5320","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"5_15-DiHETE","S29A":"0.1220","S30A":"0.1700","S31A":"","S32A":"","S33A":"0.0334","S34A":"0.0166","S35A":"0.0220","S17A":"","S19A":"","S20A":"","S23A":"0.0120","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"5_6-DiHETrE","S29A":"0.1800","S30A":"0.1870","S31A":"","S32A":"","S33A":"0.0030","S34A":"","S35A":"0.0073","S17A":"","S19A":"","S20A":"0.0093","S23A":"0.0028","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"5-HEPE","S29A":"0.1420","S30A":"0.2780","S31A":"","S32A":"","S33A":"0.0596","S34A":"0.0608","S35A":"0.0724","S17A":"","S19A":"","S20A":"0.0752","S23A":"0.0444","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"5-HETE","S29A":"2.1600","S30A":"5.2000","S31A":"1.4280","S32A":"0.5400","S33A":"0.2600","S34A":"0.2340","S35A":"0.5400","S17A":"0.1848","S19A":"1.9240","S20A":"0.0828","S23A":"0.1260","S24A":"0.8720","S25A":"1.3360","S26A":"1.2880","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"5-HpETE","S29A":"3.0900","S30A":"6.2300","S31A":"","S32A":"","S33A":"4.5000","S34A":"4.8700","S35A":"2.1900","S17A":"","S19A":"","S20A":"7.0900","S23A":"6.7600","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"5-KETE","S29A":"0.3820","S30A":"0.7560","S31A":"0.4440","S32A":"0.1344","S33A":"0.0668","S34A":"0.0408","S35A":"0.0660","S17A":"0.0638","S19A":"0.4400","S20A":"0.0146","S23A":"0.0048","S24A":"0.0812","S25A":"0.1772","S26A":"0.2104","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"6-keto PGF1a","S29A":"2.9000","S30A":"4.2000","S31A":"1.2960","S32A":"1.4040","S33A":"4.8600","S34A":"0.0696","S35A":"0.7480","S17A":"0.1388","S19A":"1.0360","S20A":"","S23A":"","S24A":"0.0331","S25A":"0.0028","S26A":"0.1272","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"6-trans-LTB4","S29A":"0.1950","S30A":"0.1320","S31A":"","S32A":"","S33A":"0.1500","S34A":"0.1280","S35A":"0.1480","S17A":"","S19A":"","S20A":"0.1450","S23A":"0.1390","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"8_15-DiHETE","S29A":"","S30A":"","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S17A":"","S19A":"","S20A":"","S23A":"","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"8_9-DiHETrE","S29A":"0.2800","S30A":"0.1800","S31A":"","S32A":"","S33A":"0.0188","S34A":"0.0544","S35A":"0.0379","S17A":"","S19A":"","S20A":"","S23A":"0.0504","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"8(9)-EpETrE","S29A":"","S30A":"0.0628","S31A":"","S32A":"","S33A":"0.0778","S34A":"","S35A":"0.0079","S17A":"","S19A":"","S20A":"","S23A":"0.0398","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"8-HETE","S29A":"0.5600","S30A":"0.6440","S31A":"0.3204","S32A":"0.1312","S33A":"0.0085","S34A":"","S35A":"0.2020","S17A":"0.0720","S19A":"0.5200","S20A":"0.0291","S23A":"0.0069","S24A":"0.0668","S25A":"0.1416","S26A":"0.4080","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"9_10-13-TriHOME","S29A":"64.4000","S30A":"72.4000","S31A":"2.9360","S32A":"5.9600","S33A":"93.0000","S34A":"74.0000","S35A":"180.0000","S17A":"3.2240","S19A":"57.6000","S20A":"2.8000","S23A":"3.4500","S24A":"0.6480","S25A":"0.9760","S26A":"2.6960","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"9_10-DiHODE","S29A":"0.3040","S30A":"0.0648","S31A":"","S32A":"","S33A":"0.0151","S34A":"0.0062","S35A":"0.0101","S17A":"","S19A":"","S20A":"0.0072","S23A":"0.0047","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"9_10-DiHOME","S29A":"31.7000","S30A":"13.0000","S31A":"8.3200","S32A":"5.6000","S33A":"2.2200","S34A":"0.8640","S35A":"2.4300","S17A":"0.4132","S19A":"1.3960","S20A":"0.2460","S23A":"0.3270","S24A":"0.5360","S25A":"0.2524","S26A":"1.3880","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"9(10)-EpODE","S29A":"2.0100","S30A":"0.3920","S31A":"","S32A":"","S33A":"0.0359","S34A":"0.0319","S35A":"0.0210","S17A":"","S19A":"","S20A":"0.0084","S23A":"0.0258","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"9(10)-EpOME","S29A":"7.5200","S30A":"2.2200","S31A":"2.7480","S32A":"1.2800","S33A":"0.2040","S34A":"0.1260","S35A":"0.1760","S17A":"0.1768","S19A":"0.3900","S20A":"0.0289","S23A":"0.0256","S24A":"0.1224","S25A":"0.0172","S26A":"0.0572","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"9_12_13-TriHOME","S29A":"17.8000","S30A":"18.9000","S31A":"0.9160","S32A":"2.0160","S33A":"26.1000","S34A":"19.2000","S35A":"45.2000","S17A":"0.9680","S19A":"12.9600","S20A":"0.7800","S23A":"0.8840","S24A":"0.2196","S25A":"0.2308","S26A":"0.7840","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"9-HEPE","S29A":"","S30A":"","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S17A":"","S19A":"","S20A":"","S23A":"","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"9-HETE","S29A":"0.2240","S30A":"0.3170","S31A":"0.2364","S32A":"0.1056","S33A":"0.0266","S34A":"0.0540","S35A":"0.0680","S17A":"0.0708","S19A":"0.5880","S20A":"0.0316","S23A":"0.0464","S24A":"0.1216","S25A":"0.2268","S26A":"0.4440","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"9-HODE","S29A":"45.6000","S30A":"17.2000","S31A":"10.5600","S32A":"2.6240","S33A":"0.9610","S34A":"0.1570","S35A":"0.8240","S17A":"0.6282","S19A":"1.7240","S20A":"","S23A":"","S24A":"1.3720","S25A":"0.9480","S26A":"2.3600","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"9-HOTE","S29A":"2.6400","S30A":"0.4240","S31A":"","S32A":"","S33A":"0.0328","S34A":"0.0312","S35A":"0.0337","S17A":"","S19A":"","S20A":"","S23A":"","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"9-HpODE","S29A":"","S30A":"","S31A":"3.1700","S32A":"","S33A":"","S34A":"","S35A":"1028.0000","S17A":"","S19A":"","S20A":"0.9280","S23A":"6.4100","S24A":"0.7750","S25A":"0.1560","S26A":"0.9290","S29C":"","S30C":"","S31C":"234.4000","S32C":"616.0000","S33C":"","S34C":"","S35C":"0.4210","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"120.0000","S26C":"324.4000","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"9-KODE","S29A":"10.8000","S30A":"5.5600","S31A":"3.0600","S32A":"1.5280","S33A":"0.7460","S34A":"0.1500","S35A":"0.7000","S17A":"0.2220","S19A":"0.6560","S20A":"0.1480","S23A":"0.1530","S24A":"0.2552","S25A":"0.0624","S26A":"0.9520","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"Lipoxin A4","S29A":"1.2200","S30A":"4.6000","S31A":"","S32A":"","S33A":"0.6440","S34A":"0.3250","S35A":"1.9600","S17A":"","S19A":"","S20A":"0.0860","S23A":"0.1070","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"LTB4","S29A":"","S30A":"","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S17A":"","S19A":"","S20A":"","S23A":"","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"LTB5","S29A":"","S30A":"","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S17A":"","S19A":"","S20A":"","S23A":"","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"PGD2","S29A":"0.7760","S30A":"1.2600","S31A":"0.2568","S32A":"0.1336","S33A":"3.1600","S34A":"1.5900","S35A":"1.9800","S17A":"0.0742","S19A":"0.5080","S20A":"0.2940","S23A":"0.5040","S24A":"0.0400","S25A":"0.0684","S26A":"0.1156","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"PGE1","S29A":"0.5320","S30A":"0.3600","S31A":"","S32A":"","S33A":"0.4600","S34A":"0.2330","S35A":"0.3000","S17A":"","S19A":"","S20A":"0.1060","S23A":"0.1460","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"PGE2","S29A":"3.1000","S30A":"2.4200","S31A":"0.8680","S32A":"0.2956","S33A":"5.7200","S34A":"0.4480","S35A":"0.8000","S17A":"0.3510","S19A":"0.5760","S20A":"0.3710","S23A":"0.3810","S24A":"0.1508","S25A":"0.1676","S26A":"0.2160","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"PGE3","S29A":"0.0215","S30A":"0.0275","S31A":"","S32A":"","S33A":"0.0206","S34A":"0.0748","S35A":"0.0520","S17A":"","S19A":"","S20A":"0.0448","S23A":"0.0420","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"PGF2a","S29A":"1.1800","S30A":"2.4800","S31A":"0.1632","S32A":"0.1304","S33A":"1.4100","S34A":"0.4680","S35A":"0.6760","S17A":"0.0351","S19A":"0.1256","S20A":"0.1300","S23A":"0.2440","S24A":"0.0302","S25A":"0.0648","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"PGJ2/ d 12-PGJ2","S29A":"0.1550","S30A":"0.2930","S31A":"","S32A":"","S33A":"0.1160","S34A":"0.0924","S35A":"0.1320","S17A":"","S19A":"","S20A":"0.0456","S23A":"0.0552","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"Resolvin D1","S29A":"","S30A":"","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S17A":"","S19A":"","S20A":"","S23A":"","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"Resolvin E1","S29A":"","S30A":"","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S17A":"","S19A":"","S20A":"","S23A":"","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"TXB2","S29A":"1.1300","S30A":"0.5880","S31A":"","S32A":"","S33A":"0.5160","S34A":"0.1280","S35A":"0.2460","S17A":"","S19A":"","S20A":"0.0161","S23A":"0.0079","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""}],
+
+"Metabolites":[{"Metabolite":"11,12,15-THET","pubchem_id":"","inchi_key":"","kegg_id":"","other_id":"","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"11,12-DiHETrE","pubchem_id":"5283146","inchi_key":"","kegg_id":"C14774","other_id":"HMDB02314","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"11(12)-EpETE","pubchem_id":"16061087","inchi_key":"","kegg_id":"","other_id":"","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"11(12)-EpETrE","pubchem_id":"5283204","inchi_key":"","kegg_id":"C14770","other_id":"HMDB10409","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"11-HETE","pubchem_id":"14123410","inchi_key":"","kegg_id":"","other_id":"HMDB04682","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"12,13-DiHODE","pubchem_id":"16061067","inchi_key":"","kegg_id":"C14829","other_id":"HMDB10201","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"12,13-DiHOME","pubchem_id":"10236635","inchi_key":"","kegg_id":"C14829","other_id":"HMDB04705","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"12(13)-Ep-9-KODE","pubchem_id":"5283007","inchi_key":"","kegg_id":"","other_id":"HMDB13623","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"12(13)-EpODE","pubchem_id":"16061054","inchi_key":"","kegg_id":"","other_id":"HMDB10200","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"12(13)-EpOME","pubchem_id":"5356421","inchi_key":"","kegg_id":"C14826","other_id":"HMDB04702","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"12-HEPE","pubchem_id":"10041593","inchi_key":"","kegg_id":"","other_id":"HMDB10202","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"12-HETE","pubchem_id":"13786989","inchi_key":"","kegg_id":"C14777","other_id":"HMDB06111","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"12-HpETE","pubchem_id":"5280892","inchi_key":"","kegg_id":"C05965","other_id":"HMDB04243","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"13-HODE","pubchem_id":"5282948","inchi_key":"","kegg_id":"","other_id":"HMDB04667","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"13-HOTE","pubchem_id":"10469728","inchi_key":"","kegg_id":"","other_id":"HMDB10203","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"13-HpODE","pubchem_id":"1426","inchi_key":"","kegg_id":"","other_id":"HMDB03871","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"13-KODE","pubchem_id":"6446027","inchi_key":"","kegg_id":"C14765","other_id":"HMDB04668","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"14,15-DiHETE","pubchem_id":"16061119","inchi_key":"","kegg_id":"","other_id":"HMDB10204","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"14,15-DiHETrE","pubchem_id":"5283147","inchi_key":"","kegg_id":"C14775","other_id":"HMDB02265","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"14(15)-EpETE","pubchem_id":"16061088","inchi_key":"","kegg_id":"","other_id":"HMDB10205","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"14(15)-EpETrE","pubchem_id":"11954058","inchi_key":"","kegg_id":"C14771","other_id":"HMDB04693","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"14-HDoHE","pubchem_id":"11566378","inchi_key":"","kegg_id":"","other_id":"HMDB60044","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"15,16-DiHODE","pubchem_id":"16061068","inchi_key":"","kegg_id":"","other_id":"HMDB10208","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"15(16)-EpODE","pubchem_id":"16061062","inchi_key":"","kegg_id":"","other_id":"HMDB10206","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"15-deoxy PGJ2","pubchem_id":"5311211","inchi_key":"","kegg_id":"C14717","other_id":"HMDB05079","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"15-HEPE","pubchem_id":"53480357","inchi_key":"","kegg_id":"","other_id":"HMDB10209","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"15-HETE","pubchem_id":"9966861","inchi_key":"","kegg_id":"C04742","other_id":"HMDB03876","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"15-HETrE","pubchem_id":"44322431","inchi_key":"","kegg_id":"","other_id":"HMDB10410","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"15-HpETE","pubchem_id":"5280893","inchi_key":"","kegg_id":"C05966","other_id":"HMDB04244","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"15-KETE","pubchem_id":"5280701","inchi_key":"","kegg_id":"C04577","other_id":"HMDB10210","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"16(17)-EpDPE","pubchem_id":"14392758","inchi_key":"","kegg_id":"","other_id":"HMDB13621","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"17,18-DiHETE","pubchem_id":"16061120","inchi_key":"","kegg_id":"","other_id":"HMDB10211","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"17(18)-EpETE","pubchem_id":"16061089","inchi_key":"","kegg_id":"C13843","other_id":"HMDB10212","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"17-HDoHE","pubchem_id":"6439179","inchi_key":"","kegg_id":"","other_id":"HMDB10213","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"19,20-DiHDoPA","pubchem_id":"16061148","inchi_key":"","kegg_id":"","other_id":"HMDB10214","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"19(20)-EpDPE","pubchem_id":"11631565","inchi_key":"","kegg_id":"","other_id":"HMDB13620","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"20-carboxy-LTB4","pubchem_id":"5280877","inchi_key":"","kegg_id":"C05950","other_id":"HMDB06059","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"20-HETE","pubchem_id":"5283157","inchi_key":"","kegg_id":"C14748","other_id":"HMDB05998","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"20-hydroxy-LTB4","pubchem_id":"5280745","inchi_key":"","kegg_id":"C04853","other_id":"HMDB01509","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"4-HDoHE","pubchem_id":"14429109","inchi_key":"","kegg_id":"","other_id":"HMDB60049","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"5,15-DiHETE","pubchem_id":"59878863","inchi_key":"","kegg_id":"","other_id":"HMDB10216","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"5,6-DiHETrE","pubchem_id":"5283142","inchi_key":"","kegg_id":"C14772","other_id":"HMDB02343","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"5-HEPE","pubchem_id":"6439678","inchi_key":"","kegg_id":"","other_id":"HMDB05081","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"5-HETE","pubchem_id":"9862886","inchi_key":"","kegg_id":"C04805","other_id":"HMDB11134","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"5-HpETE","pubchem_id":"5280778","inchi_key":"","kegg_id":"C05356","other_id":"HMDB11135","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"5-KETE","pubchem_id":"5283159","inchi_key":"","kegg_id":"C14732","other_id":"HMDB10217","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"6-keto PGF1a","pubchem_id":"5280888","inchi_key":"","kegg_id":"C05961","other_id":"HMDB02886","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"6-trans-LTB4","pubchem_id":"5283128","inchi_key":"","kegg_id":"","other_id":"HMDB05087","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"8,15-DiHETE","pubchem_id":"53480358","inchi_key":"","kegg_id":"","other_id":"HMDB10219","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"8,9-DiHETrE","pubchem_id":"5283144","inchi_key":"","kegg_id":"C14773","other_id":"HMDB02311","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"8(9)-EpETrE","pubchem_id":"5353364","inchi_key":"","kegg_id":"","other_id":"HMDB02232","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"8-HETE","pubchem_id":"11976122","inchi_key":"","kegg_id":"C14776","other_id":"HMDB04679","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"9,10-13-TriHOME","pubchem_id":"5282965","inchi_key":"","kegg_id":"C14835","other_id":"HMDB04710","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"9,10-DiHODE","pubchem_id":"16061066","inchi_key":"","kegg_id":"","other_id":"HMDB10221","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"9,10-DiHOME","pubchem_id":"9966640","inchi_key":"","kegg_id":"C14828","other_id":"HMDB04704","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"9(10)-EpODE","pubchem_id":"16061060","inchi_key":"","kegg_id":"","other_id":"HMDB10220","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"9(10)-EpOME","pubchem_id":"6246154","inchi_key":"","kegg_id":"C14825","other_id":"HMDB04704","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"9,12,13-TriHOME","pubchem_id":"9858729","inchi_key":"","kegg_id":"C14833","other_id":"HMDB04708","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"9-HEPE","pubchem_id":"16061129","inchi_key":"","kegg_id":"","other_id":"","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"9-HETE","pubchem_id":"14123398","inchi_key":"","kegg_id":"","other_id":"HMDB10222","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"9-HODE","pubchem_id":"5282944","inchi_key":"","kegg_id":"","other_id":"HMDB10223","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"9-HOTE","pubchem_id":"53480359","inchi_key":"","kegg_id":"","other_id":"HMDB10224","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"9-HpODE","pubchem_id":"9548877","inchi_key":"","kegg_id":"C14827","other_id":"HMDB06940","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"9-KODE","pubchem_id":"9839084","inchi_key":"","kegg_id":"C14766","other_id":"HMDB04669","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"Lipoxin A4","pubchem_id":"5280914","inchi_key":"","kegg_id":"C06314","other_id":"HMDB04385","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"LTB4","pubchem_id":"5280492","inchi_key":"","kegg_id":"C02165","other_id":"HMDB02886","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"LTB5","pubchem_id":"5283125","inchi_key":"","kegg_id":"","other_id":"HMDB05073","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"PGD2","pubchem_id":"448457","inchi_key":"","kegg_id":"C00696","other_id":"HMDB01403","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"PGE1","pubchem_id":"5280723","inchi_key":"","kegg_id":"C04741","other_id":"HMDB01442","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"PGE2","pubchem_id":"5280360","inchi_key":"","kegg_id":"C00584","other_id":"HMDB01220","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"PGE3","pubchem_id":"5280937","inchi_key":"","kegg_id":"C06439","other_id":"HMDB02664","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"PGF2a","pubchem_id":"5283078","inchi_key":"","kegg_id":"C00639","other_id":"HMDB01139","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"PGJ2/ d 12-PGJ2","pubchem_id":"","inchi_key":"","kegg_id":"","other_id":"HMDB04238","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"Resolvin D1","pubchem_id":"44251266","inchi_key":"","kegg_id":"C18178","other_id":"HMDB03733","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"Resolvin E1","pubchem_id":"10473088","inchi_key":"","kegg_id":"C18171","other_id":"HMDB10410","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"TXB2","pubchem_id":"5283137","inchi_key":"","kegg_id":"C05963","other_id":"HMDB03252","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""}]
+}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000096","ANALYSIS_ID":"AN000153","VERSION":"1","CREATED_ON":"02-08-2024"},
+
+"PROJECT":{"PROJECT_TITLE":"A study of changes in lipid metabolism of ovarian cancer cells co-cultured with adipocytes","PROJECT_TYPE":"timecourse study","PROJECT_SUMMARY":"A study of changes in lipid metabolism of ovarian cancer cells co-cultured with adipocytestimecourse studyThis West Coast Metabolomics Center pilot and feasibility project was granted to Ernst Lengyel  (University of Chicago). The biology of ovarian cancer (OvCa) is clearly distinct from that of most epithelial tumors, in that hematogenous metastases are rare, and ovarian tumors remain confined to the peritoneal cavity. The omentum, a large pad of fat tissue (20x13x3cm) covering the bowel, is the most common site of OvCa metastasis. It consists primarily of adipocytes, which become the principal microenvironment for the OvCa cells. The underlying hypothesis for this application is that, in the presence of adipocytes, the metabolism of OvCa cells is reprogramed and shifts towards lipid utilization, which provides energy that facilitates tumor growth and metastasis. Preliminary results suggest that primary human omental adipocytes secrete cytokines which promote the metastasis of OvCa cells to the omentum and their subsequent invasion. Once metastasis has occurred, OvCa cells induce lipolysis in omental adipocytes, and use the energy derived from these lipids to proliferate. To study the metabolic changes in the tumor microenvironment we have established a 3D organotypic culture of the human omentum using primary human cells established from patient tissue. Metabolic studies will be performed on adipocytes and OvCa cells individually, on conditioned media and on adipocytes and OvCa cells co-cultured in our 3D model, with the goal of arriving at a comprehensive analysis of primary metabolites and lipids in the tumor microenvironment. In the current investigation, untargeted analysis of primary metabolites and complex lipids were conducted on adipocytes and OvCa cells individually, on conditioned media and on adipocytes and OvCa cells co-cultured in our 3D model. Analysis of oxylipins was conducted on conditioned media. To gain better understanding of the dynamic regulation of metabolic pathways we will also perform metabolic flux analysis using labeled cells (13C-glucose, 13C-glutamine) in the 3D culture model. The primary objective of this study is to gain insight into the dynamic interactions between OvCa cells and human adipocytes with the anticipation of elucidating targets of therapeutic intervention.","INSTITUTE":"University of California, Davis","DEPARTMENT":"Genome and Biomedical Sciences Facility","LABORATORY":"WCMC Metabolomics Core","LAST_NAME":"Fiehn","FIRST_NAME":"Oliver","ADDRESS":"1315 Genome and Biomedical Sciences Facility,451 Health Sciences Drive, Davis, CA 95616","EMAIL":"ofiehn@ucdavis.edu","PHONE":"(530) 754-8258","FUNDING_SOURCE":"NIH U24DK097154","DOI":"http://dx.doi.org/10.21228/M82S3K"},
+
+"STUDY":{"STUDY_TITLE":"A study of changes in lipid metabolism of ovarian cancer cells co-cultured with adipocytes: UPLC-QTRAP MS analysis","STUDY_TYPE":"Timecourse","STUDY_SUMMARY":"The study investigated the interaction between omental adipocytes and OvCa cells, as a follow up to preliminary data indicating this leads to reprograming of metabolic (especially lipid) profiles in both adipocytes and OvCa cells as ovarian cancer cells (OvCa) readily metastasize to the omental fat pad in the abdomen and stimulate the release of fatty acids. In order to mimic the interaction between OvCa and omental adipocytes during metastasis, a coculture system was used that employed OvCa cells and primary human adipocytes isolated from omentum. Human primary adipocytes were isolated from omental explants from patients undergoing surgery for benign conditions. After surgical removal, omental tissue was digested with collagenase I, and primary cultures of adipocytes were established, characterized, and incorporated into the co-culture. The primary adipocytes were isolated and co-cultured with the OvCa cell line Skov3ip1. In this current submission, the the samples will be collected at 4, 18 and 24 hour time points post co-culture to determine the time dependent effect on lipid mediators, including oxylipins and ceramides. The study results included in this DRCC submission were the 18 hour time point data for oxylipins and ceramides from targeted metabolomic analysis of lipid mediators performed by the Newman lab.","INSTITUTE":"University of California, Davis","DEPARTMENT":"U.S.D.A. Western Human Nutrition Research Center","LABORATORY":"Newman","LAST_NAME":"Newman","FIRST_NAME":"John","ADDRESS":"430 W. Health Sciences Dr., Davis, CA 95616","EMAIL":"john.newman@ars.usda.gov","PHONE":"+1-530-752-1009","SUBMIT_DATE":"2014-07-24"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human cells","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","CELL_STRAIN_DETAILS":"SKOV3ip1","SUBJECT_COMMENTS":"p80, p85, p86, p89","CELL_PASSAGE_NUMBER":"p80, p85, p86, p89","CELL_COUNTS":"p80, p85, p86, p89","SPECIES_GROUP":"Human"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"Patient_1218",
+"Sample ID":"S29A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p94","Patient":"1218","JWN ID":"LNG-22","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-22.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-22.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-22.mzML"}
+},
+{
+"Subject ID":"Patient_1222",
+"Sample ID":"S30A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p96","Patient":"1222","JWN ID":"LNG-16","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-16.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-16.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-16.mzML"}
+},
+{
+"Subject ID":"Patient_1223",
+"Sample ID":"S31A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p96","Patient":"1223","JWN ID":"LNG-12","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-12.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-12.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-12.mzML"}
+},
+{
+"Subject ID":"Patient_1229",
+"Sample ID":"S32A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p98","Patient":"1229","JWN ID":"LNG-17","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-17.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-17.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-17.mzML"}
+},
+{
+"Subject ID":"Patient_1230",
+"Sample ID":"S33A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p81","Patient":"1230","JWN ID":"LNG-24","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-24.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-24.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-24.mzML"}
+},
+{
+"Subject ID":"Patient_1238",
+"Sample ID":"S34A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p100","Patient":"1238","JWN ID":"LNG-25","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-25.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-25.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-25.mzML"}
+},
+{
+"Subject ID":"Patient_1237",
+"Sample ID":"S35A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p80","Patient":"1237","JWN ID":"LNG-15","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-15.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-15.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-15.mzML"}
+},
+{
+"Subject ID":"Patient_1171",
+"Sample ID":"S17A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p80","Patient":"#1171","JWN_ID":"A4-S17A","RAW_FILE_NAME":"Lengyal Pilot Oxys2-A4-S17A.mzML"}
+},
+{
+"Subject ID":"Patient_1181",
+"Sample ID":"S19A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p86","Patient":"#1181","JWN_ID":"A7-S19A","RAW_FILE_NAME":"Lengyal Pilot Oxys-A7-S19A.mzML"}
+},
+{
+"Subject ID":"Patient_1182",
+"Sample ID":"S20A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p86","Patient":"#1182","JWN_ID":"A11-S20A","RAW_FILE_NAME":"Lengyal Pilot Oxys2-A11-S20A.mzML"}
+},
+{
+"Subject ID":"Patient_1193",
+"Sample ID":"S23A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1193","JWN_ID":"B3-S23A","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B3-S23A.mzML"}
+},
+{
+"Subject ID":"Patient_1194",
+"Sample ID":"S24A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p85","Patient":"#1194","JWN_ID":"B6-S24A","RAW_FILE_NAME":"Lengyal Pilot Oxys-B6-S24A.mzML"}
+},
+{
+"Subject ID":"Patient_1197",
+"Sample ID":"S25A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1197","JWN_ID":"B9-S25A","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B9-S25A.mzML"}
+},
+{
+"Subject ID":"Patient_1198",
+"Sample ID":"S26A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1198","JWN_ID":"B12-S26A","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B12-S26A.mzML"}
+},
+{
+"Subject ID":"Patient_1218",
+"Sample ID":"S29C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p94","Patient":"1218","JWN ID":"LNG-18 LNG-19","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-18.mzML Lengyal 18 hr Pilot Oxys r-LNG-19.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-18.mzML Lengyal 18 hr Pilot Endos-LNG-19.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-18.mzML Lengyal 18 hr Pilot Cer-LNG-19.mzML"}
+},
+{
+"Subject ID":"Patient_1222",
+"Sample ID":"S30C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p96","Patient":"1222","JWN ID":"LNG-14","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-14.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-14.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-14.mzML"}
+},
+{
+"Subject ID":"Patient_1223",
+"Sample ID":"S31C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p96","Patient":"1223","JWN ID":"LNG-21","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-21.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-21.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-21.mzML"}
+},
+{
+"Subject ID":"Patient_1229",
+"Sample ID":"S32C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p98","Patient":"1229","JWN ID":"LNG-28","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-28.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-28.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-28.mzML"}
+},
+{
+"Subject ID":"Patient_1230",
+"Sample ID":"S33C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p81","Patient":"1230","JWN ID":"LNG-9 LNG-10","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-9.mzML Lengyal 18 hr Pilot Oxys r-LNG-10.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-9.mzML Lengyal 18 hr Pilot Endos-LNG-10.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-9.mzML Lengyal 18 hr Pilot Cer-LNG-10.mzML"}
+},
+{
+"Subject ID":"Patient_1238",
+"Sample ID":"S34C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p100","Patient":"1238","JWN ID":"LNG-6","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-6.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-6.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-6.mzML"}
+},
+{
+"Subject ID":"Patient_1237",
+"Sample ID":"S35C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p80","Patient":"1237","JWN ID":"LNG-27","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-27.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-27.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-27.mzML"}
+},
+{
+"Subject ID":"Patient_1171",
+"Sample ID":"S17C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p80","Patient":"#1171","JWN_ID":"A6-S17C","RAW_FILE_NAME":"Lengyal Pilot Oxys2-A6-S17C.mzML"}
+},
+{
+"Subject ID":"Patient_1181",
+"Sample ID":"S19C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p86","Patient":"#1181","JWN_ID":"A9-S19C-1","RAW_FILE_NAME":"Lengyal Pilot Oxys-A9-S19C-1.mzML"}
+},
+{
+"Subject ID":"Patient_1182",
+"Sample ID":"S20C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p86","Patient":"#1182","JWN_ID":"A13-S20C-1","RAW_FILE_NAME":"Lengyal Pilot Oxys2-A13-S20-C-1.mzML"}
+},
+{
+"Subject ID":"Patient_1193",
+"Sample ID":"S23C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1193","JWN_ID":"B5-S23C","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B5-S23C.mzML"}
+},
+{
+"Subject ID":"Patient_1194",
+"Sample ID":"S24C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p85","Patient":"#1194","JWN_ID":"B8-S24C","RAW_FILE_NAME":"Lengyal Pilot Oxys-B8-S24C.mzML"}
+},
+{
+"Subject ID":"Patient_1197",
+"Sample ID":"S25C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1197","JWN_ID":"B11-S25C","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B11-S25C.mzML"}
+},
+{
+"Subject ID":"Patient_1198",
+"Sample ID":"S26C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1198","JWN_ID":"B14-S26C-1","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B14-S26C-1.mzML"}
+},
+{
+"Subject ID":"Patient_1218",
+"Sample ID":"S29B",
+"Factors":{"Sample Type":"Control","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p94","Patient":"1218","JWN ID":"LNG-20","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-20.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-20.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-20.mzML"}
+},
+{
+"Subject ID":"Patient_1222",
+"Sample ID":"S30B",
+"Factors":{"Sample Type":"Control","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p96","Patient":"1222","JWN ID":"LNG-23","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-23.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-23.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-23.mzML"}
+},
+{
+"Subject ID":"Patient_1223",
+"Sample ID":"S31B",
+"Factors":{"Sample Type":"Control","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p96","Patient":"1223","JWN ID":"LNG-13","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-13.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-13.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-13.mzML"}
+},
+{
+"Subject ID":"Patient_1229",
+"Sample ID":"S32B",
+"Factors":{"Sample Type":"Control","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p98","Patient":"1229","JWN ID":"LNG-26","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-26.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-26.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-26.mzML"}
+},
+{
+"Subject ID":"Patient_1230",
+"Sample ID":"S33B",
+"Factors":{"Sample Type":"Control","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p81","Patient":"1230","JWN ID":"LNG-11","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-11.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-11.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-11.mzML"}
+},
+{
+"Subject ID":"Patient_1238",
+"Sample ID":"S34B",
+"Factors":{"Sample Type":"Control","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p100","Patient":"1238","JWN ID":"LNG-7","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-7.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-7.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-7.mzML"}
+},
+{
+"Subject ID":"Patient_1237",
+"Sample ID":"S35B",
+"Factors":{"Sample Type":"Control","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p80","Patient":"1237","JWN ID":"LNG-8","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-8.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-8.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-8.mzML"}
+},
+{
+"Subject ID":"Patient_1171",
+"Sample ID":"S17B",
+"Factors":{"Sample Type":"Control","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p80","Patient":"#1171","JWN_ID":"A5-S17B","RAW_FILE_NAME":"Lengyal Pilot Oxys-A5-S17B.mzML"}
+},
+{
+"Subject ID":"Patient_1181",
+"Sample ID":"S19B",
+"Factors":{"Sample Type":"Control","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p86","Patient":"#1181","JWN_ID":"A8-S19B","RAW_FILE_NAME":"Lengyal Pilot Oxys2-A8-S19B.mzML"}
+},
+{
+"Subject ID":"Patient_1182",
+"Sample ID":"S20B",
+"Factors":{"Sample Type":"Control","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p86","Patient":"#1182","JWN_ID":"A12-S20B","RAW_FILE_NAME":"Lengyal Pilot Oxys2-A12-S20B.mzML"}
+},
+{
+"Subject ID":"Patient_1193",
+"Sample ID":"S23B",
+"Factors":{"Sample Type":"Control","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1193","JWN_ID":"B4-S23B","RAW_FILE_NAME":"Lengyal Pilot Oxys-B4-S23B.mzML"}
+},
+{
+"Subject ID":"Patient_1194",
+"Sample ID":"S24B",
+"Factors":{"Sample Type":"Control","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p85","Patient":"#1194","JWN_ID":"B7-S24B","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B7-S24B.mzML"}
+},
+{
+"Subject ID":"Patient_1197",
+"Sample ID":"S25B",
+"Factors":{"Sample Type":"Control","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1197","JWN_ID":"B10-S25B","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B10-S25B.mzML"}
+},
+{
+"Subject ID":"Patient_1198",
+"Sample ID":"S26B",
+"Factors":{"Sample Type":"Control","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1198","JWN_ID":"B13-S26B","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B13-S26B.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Media blank",
+"Factors":{"Sample Type":"Media blank","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"Media blank","Patient":"Media blank","JWN_ID":"Media blank","RAW_FILE_NAME":"Lengyal Pilot Oxys-A3-Blank Med.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Blank media",
+"Factors":{"Sample Type":"Media blank","Timepoint":"NA"},
+"Additional sample data":{"SKOV3ip1 passage":"-","Patient":"-","JWN ID":"LNG-3 LNG-4 LNG-5","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-3.mzML Lengyal 18 hr Pilot Oxys r-LNG-4.mzML Lengyal 18 hr Pilot Oxys r-LNG-5.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-3.mzML Lengyal 18 hr Pilot Endos-LNG-4.mzML Lengyal 18 hr Pilot Endos-LNG-5.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-3.mzML Lengyal 18 hr Pilot Cer-LNG-4.mzML Lengyal 18 hr Pilot Cer-LNG-5.mzML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Samples were collected at 18 hours post co-culture","COLLECTION_PROTOCOL_FILENAME":"Newman_Lab_Oxylipin_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Ceramide_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Enpdfannabinoid_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Oxylipin_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_4hr.pdf;Newman_Lab_Ceramide_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_4hr.pdf","SAMPLE_TYPE":"Media","STORAGE_CONDITIONS":"-80 C"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"The study investigated the interaction between omental adipocytes and OvCa cells, as a follow up to preliminary data indicating this leads to reprograming of metabolic (especially lipid) profiles in both adipocytes and OvCa cells as ovarian cancer cells (OvCa) readily metastasize to the omental fat pad in the abdomen and stimulate the release of fatty acids. In order to mimic the interaction between OvCa and omental adipocytes during metastasis, a coculture system was used that employed OvCa cells and primary human adipocytes isolated from omentum. Human primary adipocytes were isolated from omental explants from patients undergoing surgery for benign conditions. After surgical removal, omental tissue was digested with collagenase I, and primary cultures of adipocytes were established, characterized, and incorporated into the co-culture. The primary adipocytes were isolated and co-cultured with the OvCa cell line Skov3ip1. In this current submission, the the samples will be collected at 4, 18 and 24 hour time points post co-culture to determine the time dependent effect on lipid mediators, including oxylipins and ceramides. The study results included in this DRCC submission were the 18 hour time point data for oxylipins and ceramides.","TREATMENT_PROTOCOL_FILENAME":"Newman_Lab_Oxylipin_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Ceramide_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Enpdfannabinoid_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Oxylipin_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_4hr.pdf;Newman_Lab_Ceramide_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_4hr.pdf","CELL_STORAGE":"-80 C"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"See sample prep protocol file","SAMPLEPREP_PROTOCOL_FILENAME":"Newman_Lab_Oxylipin_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Ceramide_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Enpdfannabinoid_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Oxylipin_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_4hr.pdf;Newman_Lab_Ceramide_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_4hr.pdf","PROCESSING_STORAGE_CONDITIONS":"- 20 °C","EXTRACTION_METHOD":"SPE","EXTRACT_CLEANUP":"SPE","EXTRACT_STORAGE":"- 20 °C","SAMPLE_RESUSPENSION":"100 µL","SAMPLE_SPIKING":"See sample prep protocol file"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"Oxylipin analysis","METHODS_FILENAME":"Newman_Lab_Oxylipin_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Oxylipin_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_4hr.pdf","COLUMN_TEMPERATURE":"60 C","FLOW_GRADIENT":"See protocol/methods file","FLOW_RATE":"0.25","INTERNAL_STANDARD":"See protocol/methods file","RETENTION_TIME":"See protocol/methods file","SAMPLE_INJECTION":"5 L","SOLVENT_A":"100% water; 0.1% acetic acid","SOLVENT_B":"90% acetonitrile/ 10% isopropanol","ANALYTICAL_TIME":"16 min","WEAK_WASH_SOLVENT_NAME":"20% methanol, 10% isopropanol","WEAK_WASH_VOLUME":"600 L","STRONG_WASH_SOLVENT_NAME":"50:50 Acetonitrile:Methanol","STRONG_WASH_VOLUME":"600 L","SAMPLE_LOOP_SIZE":"17 L"},
+
+"ANALYSIS":{"LABORATORY_NAME":"Newman","ANALYSIS_TYPE":"MS","ANALYSIS_COMMENTS":"Ceramide analysis","ACQUISITION_DATE":"41732","ACQUISITION_TIME":"15 min","SOFTWARE_VERSION":"AB Sciex Analyst version 1.6.2","OPERATOR_NAME":"Michael La Frano","DETECTOR_TYPE":"API 4000 QTrap (AB Sciex, Framingham, MA, USA)","DATA_FORMAT":".mzML"},
+
+"MS":{"INSTRUMENT_NAME":"ABI Sciex API 4000 QTrap","INSTRUMENT_TYPE":"Triple quadrupole","MS_TYPE":"ESI","MS_COMMENTS":"Ceramide analysis","ION_MODE":"POSITIVE","ION_SOURCE_TEMPERATURE":"See protocol/methods file","ION_SPRAY_VOLTAGE":"See protocol/methods file"},
+
+"MS_METABOLITE_DATA":{
+"Units":"nM",
+
+"Data":[{"Metabolite":"18:0 Sphingosine-1P","S29A":"","S30A":"","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S17A":"","S19A":"","S20A":"","S23A":"","S24A":"","S25A":"","S26A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":""},{"Metabolite":"18:1 Sphingosine","S29A":"5.2000","S30A":"9.4800","S31A":"4.8800","S32A":"3.3300","S33A":"7.3200","S34A":"15.7000","S35A":"12.6000","S17A":"1.0640","S19A":"2.6400","S20A":"2.7600","S23A":"2.4560","S24A":"3.2560","S25A":"2.1840","S26A":"2.8360","S29C":"10.1000","S30C":"5.4800","S31C":"6.2800","S32C":"5.9200","S33C":"4.0200","S34C":"6.4800","S35C":"8.7600","S17C":"4.2000","S19C":"3.1860","S20C":"2.1900","S23C":"1.9800","S24C":"3.5320","S25C":"3.2520","S26C":"1.6700","S29B":"2.8800","S30B":"3.5100","S31B":"2.6600","S32B":"3.1500","S33B":"3.3000","S34B":"2.0900","S35B":"2.1400","S17B":"1.2440","S19B":"2.2840","S20B":"0.8280","S23B":"0.9560","S24B":"1.7120","S25B":"0.8120","S26B":"1.2000","Media blank":"0.5680","Blank media":"3.2600"},{"Metabolite":"18:1 Sphingosine-1P","S29A":"0.2970","S30A":"0.1730","S31A":"1.2200","S32A":"0.3530","S33A":"0.1820","S34A":"0.3060","S35A":"0.2580","S17A":"","S19A":"","S20A":"","S23A":"","S24A":"","S25A":"","S26A":"","S29C":"0.5115","S30C":"0.5560","S31C":"0.5280","S32C":"0.1600","S33C":"0.5880","S34C":"1.1500","S35C":"0.0852","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"0.4160","S30B":"0.4880","S31B":"0.7480","S32B":"0.4560","S33B":"0.9320","S34B":"0.9160","S35B":"0.6520","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":"2.1867"},{"Metabolite":"C14 Ceramide","S29A":"2.7400","S30A":"1.1200","S31A":"1.9800","S32A":"1.1800","S33A":"2.0800","S34A":"4.5200","S35A":"1.6100","S17A":"0.4160","S19A":"1.1960","S20A":"0.7840","S23A":"0.7280","S24A":"1.7720","S25A":"0.8280","S26A":"3.0200","S29C":"4.4400","S30C":"1.8900","S31C":"4.4000","S32C":"2.3700","S33C":"2.5900","S34C":"4.1600","S35C":"2.3700","S17C":"0.8080","S19C":"0.9480","S20C":"0.5760","S23C":"1.0760","S24C":"1.6400","S25C":"2.0320","S26C":"1.7100","S29B":"0.3040","S30B":"0.4200","S31B":"0.2250","S32B":"0.2720","S33B":"0.2680","S34B":"0.2360","S35B":"0.1680","S17B":"0.0968","S19B":"0.1088","S20B":"0.0744","S23B":"0.0972","S24B":"0.0632","S25B":"0.0588","S26B":"0.1120","Media blank":"0.0251","Blank media":"0.1530"},{"Metabolite":"C16 Ceramide","S29A":"46.8000","S30A":"26.5000","S31A":"32.7000","S32A":"13.4000","S33A":"35.2000","S34A":"114.0000","S35A":"31.8000","S17A":"6.7200","S19A":"20.3200","S20A":"11.7600","S23A":"17.0400","S24A":"40.8000","S25A":"17.9200","S26A":"37.4800","S29C":"90.4000","S30C":"46.4000","S31C":"90.8000","S32C":"35.2000","S33C":"41.8000","S34C":"94.8000","S35C":"44.0000","S17C":"13.2400","S19C":"16.2400","S20C":"7.4400","S23C":"19.5600","S24C":"36.2000","S25C":"43.6000","S26C":"25.4200","S29B":"8.8400","S30B":"13.5000","S31B":"5.4000","S32B":"7.2400","S33B":"7.7200","S34B":"6.0000","S35B":"5.2400","S17B":"1.8040","S19B":"1.7920","S20B":"1.5200","S23B":"1.9040","S24B":"1.0440","S25B":"0.9320","S26B":"2.4120","Media blank":"0.6960","Blank media":"3.0400"},{"Metabolite":"C18:1 Ceramide","S29A":"1.5500","S30A":"1.5000","S31A":"1.3900","S32A":"0.8760","S33A":"1.0800","S34A":"4.0800","S35A":"1.8700","S17A":"0.3356","S19A":"1.5120","S20A":"1.0640","S23A":"0.9440","S24A":"2.6560","S25A":"0.5520","S26A":"1.7080","S29C":"2.6100","S30C":"1.9900","S31C":"4.3600","S32C":"1.9300","S33C":"1.2500","S34C":"2.9800","S35C":"2.3200","S17C":"0.6200","S19C":"1.2400","S20C":"0.5600","S23C":"1.0000","S24C":"2.8640","S25C":"1.2720","S26C":"1.0860","S29B":"0.4200","S30B":"0.5960","S31B":"0.2850","S32B":"0.4080","S33B":"0.2880","S34B":"0.2880","S35B":"0.1190","S17B":"0.0612","S19B":"0.0102","S20B":"0.0616","S23B":"0.0824","S24B":"0.0305","S25B":"0.0246","S26B":"0.0688","Media blank":"0.0336","Blank media":"0.1490"},{"Metabolite":"C18 Ceramide","S29A":"4.2400","S30A":"3.5700","S31A":"4.1200","S32A":"1.0000","S33A":"2.7500","S34A":"13.2000","S35A":"3.8200","S17A":"0.9480","S19A":"5.0000","S20A":"2.3080","S23A":"1.9720","S24A":"6.7200","S25A":"1.9000","S26A":"5.7200","S29C":"9.2600","S30C":"6.0800","S31C":"12.1000","S32C":"5.0000","S33C":"3.9900","S34C":"11.3000","S35C":"5.0800","S17C":"1.4960","S19C":"4.0500","S20C":"2.0980","S23C":"2.8040","S24C":"7.8800","S25C":"4.8800","S26C":"4.0160","S29B":"1.2600","S30B":"2.0500","S31B":"0.4440","S32B":"1.1200","S33B":"1.1400","S34B":"0.9200","S35B":"0.7280","S17B":"0.2556","S19B":"0.2472","S20B":"0.2768","S23B":"0.2992","S24B":"0.3560","S25B":"0.3248","S26B":"0.5800","Media blank":"0.1536","Blank media":"0.4180"},{"Metabolite":"C18 dihydroceramide","S29A":"0.1040","S30A":"0.1000","S31A":"0.0860","S32A":"","S33A":"","S34A":"1.0700","S35A":"","S17A":"0.1572","S19A":"0.6400","S20A":"0.2844","S23A":"0.1328","S24A":"0.7960","S25A":"0.3072","S26A":"0.7360","S29C":"0.6040","S30C":"0.2010","S31C":"0.7120","S32C":"0.0376","S33C":"0.1210","S34C":"1.1700","S35C":"0.1480","S17C":"0.2216","S19C":"0.3896","S20C":"0.1614","S23C":"0.2728","S24C":"0.8040","S25C":"0.7440","S26C":"0.5120","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","S17B":"0.0319","S19B":"0.0956","S20B":"0.0536","S23B":"0.0936","S24B":"0.0820","S25B":"0.0940","S26B":"0.0516","Media blank":"0.0488","Blank media":""},{"Metabolite":"C20 Ceramide","S29A":"3.6000","S30A":"3.2700","S31A":"2.9700","S32A":"1.4000","S33A":"2.6100","S34A":"13.0000","S35A":"5.1200","S17A":"1.1920","S19A":"4.0400","S20A":"2.2640","S23A":"2.7240","S24A":"3.4800","S25A":"2.0200","S26A":"4.2000","S29C":"6.3600","S30C":"3.6800","S31C":"6.9200","S32C":"2.6000","S33C":"3.0800","S34C":"8.2800","S35C":"4.9600","S17C":"1.6200","S19C":"3.3380","S20C":"1.6800","S23C":"3.1640","S24C":"5.2000","S25C":"5.0400","S26C":"2.7440","S29B":"0.1740","S30B":"0.4160","S31B":"0.1290","S32B":"0.4200","S33B":"0.1190","S34B":"0.1860","S35B":"0.1240","S17B":"0.1168","S19B":"0.1416","S20B":"0.1648","S23B":"0.1020","S24B":"0.1552","S25B":"0.1252","S26B":"0.3256","Media blank":"0.0704","Blank media":"0.0819"},{"Metabolite":"C24 Ceramide","S29A":"16.5000","S30A":"11.1000","S31A":"6.7200","S32A":"5.5200","S33A":"16.4000","S34A":"34.1000","S35A":"18.8000","S17A":"2.3840","S19A":"6.3200","S20A":"9.7600","S23A":"5.5600","S24A":"11.7600","S25A":"9.0400","S26A":"8.9200","S29C":"40.8000","S30C":"15.1000","S31C":"21.0000","S32C":"19.5000","S33C":"20.4000","S34C":"22.6000","S35C":"20.6000","S17C":"7.7200","S19C":"6.2800","S20C":"4.6000","S23C":"8.9600","S24C":"13.7600","S25C":"22.3600","S26C":"8.7400","S29B":"2.7900","S30B":"4.2000","S31B":"1.4600","S32B":"3.3500","S33B":"1.7100","S34B":"1.9800","S35B":"1.0600","S17B":"0.4400","S19B":"0.4120","S20B":"0.5000","S23B":"0.4200","S24B":"0.4800","S25B":"0.4640","S26B":"0.7480","Media blank":"","Blank media":"0.1820"},{"Metabolite":"C24 dihydroceramide","S29A":"0.2010","S30A":"0.1250","S31A":"0.0370","S32A":"0.1610","S33A":"0.0028","S34A":"0.4480","S35A":"0.1460","S17A":"","S19A":"","S20A":"","S23A":"","S24A":"","S25A":"","S26A":"","S29C":"0.6100","S30C":"0.0896","S31C":"0.1620","S32C":"0.3280","S33C":"0.1350","S34C":"0.1720","S35C":"0.1560","S17C":"","S19C":"","S20C":"","S23C":"","S24C":"","S25C":"","S26C":"","S29B":"0.0528","S30B":"","S31B":"0.0049","S32B":"0.1360","S33B":"0.0221","S34B":"0.0532","S35B":"","S17B":"","S19B":"","S20B":"","S23B":"","S24B":"","S25B":"","S26B":"","Media blank":"","Blank media":"0.0673"}],
+
+"Metabolites":[{"Metabolite":"18:0 Sphingosine-1P","pubchem_id":"644260","inchi_key":"","kegg_id":"C01120","other_id":"HMDB01383","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"18:1 Sphingosine","pubchem_id":"42608348","inchi_key":"","kegg_id":"C00319","other_id":"HMDB00252","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"18:1 Sphingosine-1P","pubchem_id":"5283560","inchi_key":"","kegg_id":"C06124","other_id":"HMDB00277","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"C14 Ceramide","pubchem_id":"5282310","inchi_key":"","kegg_id":"C13916","other_id":"","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"C16 Ceramide","pubchem_id":"5283564","inchi_key":"","kegg_id":"","other_id":"HMDB04949","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"C18:1 Ceramide","pubchem_id":"5283563","inchi_key":"","kegg_id":"","other_id":"HMDB04948","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"C18 Ceramide","pubchem_id":"5283565","inchi_key":"","kegg_id":"C00195","other_id":"HMDB04950","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"C18 dihydroceramide","pubchem_id":"5283573","inchi_key":"","kegg_id":"","other_id":"","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"C20 Ceramide","pubchem_id":"5283566","inchi_key":"","kegg_id":"","other_id":"HMDB04951","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"C24 Ceramide","pubchem_id":"5283571","inchi_key":"","kegg_id":"","other_id":"HMDB04956","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"C24 dihydroceramide","pubchem_id":"5283577","inchi_key":"","kegg_id":"","other_id":"HMDB11768","other_id_type":"UCDavis_Newman_ID","ri":"","ri_type":"","moverz_quant":"","":""}]
+}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000096","ANALYSIS_ID":"AN000154","VERSION":"1","CREATED_ON":"02-08-2024"},
+
+"PROJECT":{"PROJECT_TITLE":"A study of changes in lipid metabolism of ovarian cancer cells co-cultured with adipocytes","PROJECT_TYPE":"timecourse study","PROJECT_SUMMARY":"A study of changes in lipid metabolism of ovarian cancer cells co-cultured with adipocytestimecourse studyThis West Coast Metabolomics Center pilot and feasibility project was granted to Ernst Lengyel  (University of Chicago). The biology of ovarian cancer (OvCa) is clearly distinct from that of most epithelial tumors, in that hematogenous metastases are rare, and ovarian tumors remain confined to the peritoneal cavity. The omentum, a large pad of fat tissue (20x13x3cm) covering the bowel, is the most common site of OvCa metastasis. It consists primarily of adipocytes, which become the principal microenvironment for the OvCa cells. The underlying hypothesis for this application is that, in the presence of adipocytes, the metabolism of OvCa cells is reprogramed and shifts towards lipid utilization, which provides energy that facilitates tumor growth and metastasis. Preliminary results suggest that primary human omental adipocytes secrete cytokines which promote the metastasis of OvCa cells to the omentum and their subsequent invasion. Once metastasis has occurred, OvCa cells induce lipolysis in omental adipocytes, and use the energy derived from these lipids to proliferate. To study the metabolic changes in the tumor microenvironment we have established a 3D organotypic culture of the human omentum using primary human cells established from patient tissue. Metabolic studies will be performed on adipocytes and OvCa cells individually, on conditioned media and on adipocytes and OvCa cells co-cultured in our 3D model, with the goal of arriving at a comprehensive analysis of primary metabolites and lipids in the tumor microenvironment. In the current investigation, untargeted analysis of primary metabolites and complex lipids were conducted on adipocytes and OvCa cells individually, on conditioned media and on adipocytes and OvCa cells co-cultured in our 3D model. Analysis of oxylipins was conducted on conditioned media. To gain better understanding of the dynamic regulation of metabolic pathways we will also perform metabolic flux analysis using labeled cells (13C-glucose, 13C-glutamine) in the 3D culture model. The primary objective of this study is to gain insight into the dynamic interactions between OvCa cells and human adipocytes with the anticipation of elucidating targets of therapeutic intervention.","INSTITUTE":"University of California, Davis","DEPARTMENT":"Genome and Biomedical Sciences Facility","LABORATORY":"WCMC Metabolomics Core","LAST_NAME":"Fiehn","FIRST_NAME":"Oliver","ADDRESS":"1315 Genome and Biomedical Sciences Facility,451 Health Sciences Drive, Davis, CA 95616","EMAIL":"ofiehn@ucdavis.edu","PHONE":"(530) 754-8258","FUNDING_SOURCE":"NIH U24DK097154","DOI":"http://dx.doi.org/10.21228/M82S3K"},
+
+"STUDY":{"STUDY_TITLE":"A study of changes in lipid metabolism of ovarian cancer cells co-cultured with adipocytes: UPLC-QTRAP MS analysis","STUDY_TYPE":"Timecourse","STUDY_SUMMARY":"The study investigated the interaction between omental adipocytes and OvCa cells, as a follow up to preliminary data indicating this leads to reprograming of metabolic (especially lipid) profiles in both adipocytes and OvCa cells as ovarian cancer cells (OvCa) readily metastasize to the omental fat pad in the abdomen and stimulate the release of fatty acids. In order to mimic the interaction between OvCa and omental adipocytes during metastasis, a coculture system was used that employed OvCa cells and primary human adipocytes isolated from omentum. Human primary adipocytes were isolated from omental explants from patients undergoing surgery for benign conditions. After surgical removal, omental tissue was digested with collagenase I, and primary cultures of adipocytes were established, characterized, and incorporated into the co-culture. The primary adipocytes were isolated and co-cultured with the OvCa cell line Skov3ip1. In this current submission, the the samples will be collected at 4, 18 and 24 hour time points post co-culture to determine the time dependent effect on lipid mediators, including oxylipins and ceramides. The study results included in this DRCC submission were the 18 hour time point data for oxylipins and ceramides from targeted metabolomic analysis of lipid mediators performed by the Newman lab.","INSTITUTE":"University of California, Davis","DEPARTMENT":"U.S.D.A. Western Human Nutrition Research Center","LABORATORY":"Newman","LAST_NAME":"Newman","FIRST_NAME":"John","ADDRESS":"430 W. Health Sciences Dr., Davis, CA 95616","EMAIL":"john.newman@ars.usda.gov","PHONE":"+1-530-752-1009","SUBMIT_DATE":"2014-07-24"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human cells","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","CELL_STRAIN_DETAILS":"SKOV3ip1","SUBJECT_COMMENTS":"p80, p85, p86, p89","CELL_PASSAGE_NUMBER":"p80, p85, p86, p89","CELL_COUNTS":"p80, p85, p86, p89","SPECIES_GROUP":"Human"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"Patient_1218",
+"Sample ID":"S29A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p94","Patient":"1218","JWN ID":"LNG-22","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-22.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-22.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-22.mzML"}
+},
+{
+"Subject ID":"Patient_1222",
+"Sample ID":"S30A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p96","Patient":"1222","JWN ID":"LNG-16","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-16.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-16.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-16.mzML"}
+},
+{
+"Subject ID":"Patient_1223",
+"Sample ID":"S31A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p96","Patient":"1223","JWN ID":"LNG-12","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-12.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-12.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-12.mzML"}
+},
+{
+"Subject ID":"Patient_1229",
+"Sample ID":"S32A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p98","Patient":"1229","JWN ID":"LNG-17","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-17.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-17.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-17.mzML"}
+},
+{
+"Subject ID":"Patient_1230",
+"Sample ID":"S33A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p81","Patient":"1230","JWN ID":"LNG-24","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-24.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-24.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-24.mzML"}
+},
+{
+"Subject ID":"Patient_1238",
+"Sample ID":"S34A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p100","Patient":"1238","JWN ID":"LNG-25","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-25.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-25.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-25.mzML"}
+},
+{
+"Subject ID":"Patient_1237",
+"Sample ID":"S35A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p80","Patient":"1237","JWN ID":"LNG-15","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-15.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-15.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-15.mzML"}
+},
+{
+"Subject ID":"Patient_1171",
+"Sample ID":"S17A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p80","Patient":"#1171","JWN_ID":"A4-S17A","RAW_FILE_NAME":"Lengyal Pilot Oxys2-A4-S17A.mzML"}
+},
+{
+"Subject ID":"Patient_1181",
+"Sample ID":"S19A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p86","Patient":"#1181","JWN_ID":"A7-S19A","RAW_FILE_NAME":"Lengyal Pilot Oxys-A7-S19A.mzML"}
+},
+{
+"Subject ID":"Patient_1182",
+"Sample ID":"S20A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p86","Patient":"#1182","JWN_ID":"A11-S20A","RAW_FILE_NAME":"Lengyal Pilot Oxys2-A11-S20A.mzML"}
+},
+{
+"Subject ID":"Patient_1193",
+"Sample ID":"S23A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1193","JWN_ID":"B3-S23A","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B3-S23A.mzML"}
+},
+{
+"Subject ID":"Patient_1194",
+"Sample ID":"S24A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p85","Patient":"#1194","JWN_ID":"B6-S24A","RAW_FILE_NAME":"Lengyal Pilot Oxys-B6-S24A.mzML"}
+},
+{
+"Subject ID":"Patient_1197",
+"Sample ID":"S25A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1197","JWN_ID":"B9-S25A","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B9-S25A.mzML"}
+},
+{
+"Subject ID":"Patient_1198",
+"Sample ID":"S26A",
+"Factors":{"Sample Type":"Adipocyte","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1198","JWN_ID":"B12-S26A","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B12-S26A.mzML"}
+},
+{
+"Subject ID":"Patient_1218",
+"Sample ID":"S29C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p94","Patient":"1218","JWN ID":"LNG-18 LNG-19","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-18.mzML Lengyal 18 hr Pilot Oxys r-LNG-19.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-18.mzML Lengyal 18 hr Pilot Endos-LNG-19.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-18.mzML Lengyal 18 hr Pilot Cer-LNG-19.mzML"}
+},
+{
+"Subject ID":"Patient_1222",
+"Sample ID":"S30C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p96","Patient":"1222","JWN ID":"LNG-14","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-14.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-14.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-14.mzML"}
+},
+{
+"Subject ID":"Patient_1223",
+"Sample ID":"S31C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p96","Patient":"1223","JWN ID":"LNG-21","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-21.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-21.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-21.mzML"}
+},
+{
+"Subject ID":"Patient_1229",
+"Sample ID":"S32C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p98","Patient":"1229","JWN ID":"LNG-28","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-28.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-28.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-28.mzML"}
+},
+{
+"Subject ID":"Patient_1230",
+"Sample ID":"S33C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p81","Patient":"1230","JWN ID":"LNG-9 LNG-10","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-9.mzML Lengyal 18 hr Pilot Oxys r-LNG-10.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-9.mzML Lengyal 18 hr Pilot Endos-LNG-10.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-9.mzML Lengyal 18 hr Pilot Cer-LNG-10.mzML"}
+},
+{
+"Subject ID":"Patient_1238",
+"Sample ID":"S34C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p100","Patient":"1238","JWN ID":"LNG-6","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-6.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-6.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-6.mzML"}
+},
+{
+"Subject ID":"Patient_1237",
+"Sample ID":"S35C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p80","Patient":"1237","JWN ID":"LNG-27","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-27.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-27.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-27.mzML"}
+},
+{
+"Subject ID":"Patient_1171",
+"Sample ID":"S17C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p80","Patient":"#1171","JWN_ID":"A6-S17C","RAW_FILE_NAME":"Lengyal Pilot Oxys2-A6-S17C.mzML"}
+},
+{
+"Subject ID":"Patient_1181",
+"Sample ID":"S19C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p86","Patient":"#1181","JWN_ID":"A9-S19C-1","RAW_FILE_NAME":"Lengyal Pilot Oxys-A9-S19C-1.mzML"}
+},
+{
+"Subject ID":"Patient_1182",
+"Sample ID":"S20C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p86","Patient":"#1182","JWN_ID":"A13-S20C-1","RAW_FILE_NAME":"Lengyal Pilot Oxys2-A13-S20-C-1.mzML"}
+},
+{
+"Subject ID":"Patient_1193",
+"Sample ID":"S23C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1193","JWN_ID":"B5-S23C","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B5-S23C.mzML"}
+},
+{
+"Subject ID":"Patient_1194",
+"Sample ID":"S24C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p85","Patient":"#1194","JWN_ID":"B8-S24C","RAW_FILE_NAME":"Lengyal Pilot Oxys-B8-S24C.mzML"}
+},
+{
+"Subject ID":"Patient_1197",
+"Sample ID":"S25C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1197","JWN_ID":"B11-S25C","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B11-S25C.mzML"}
+},
+{
+"Subject ID":"Patient_1198",
+"Sample ID":"S26C",
+"Factors":{"Sample Type":"Co-culture","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1198","JWN_ID":"B14-S26C-1","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B14-S26C-1.mzML"}
+},
+{
+"Subject ID":"Patient_1218",
+"Sample ID":"S29B",
+"Factors":{"Sample Type":"Control","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p94","Patient":"1218","JWN ID":"LNG-20","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-20.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-20.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-20.mzML"}
+},
+{
+"Subject ID":"Patient_1222",
+"Sample ID":"S30B",
+"Factors":{"Sample Type":"Control","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p96","Patient":"1222","JWN ID":"LNG-23","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-23.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-23.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-23.mzML"}
+},
+{
+"Subject ID":"Patient_1223",
+"Sample ID":"S31B",
+"Factors":{"Sample Type":"Control","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p96","Patient":"1223","JWN ID":"LNG-13","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-13.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-13.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-13.mzML"}
+},
+{
+"Subject ID":"Patient_1229",
+"Sample ID":"S32B",
+"Factors":{"Sample Type":"Control","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p98","Patient":"1229","JWN ID":"LNG-26","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-26.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-26.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-26.mzML"}
+},
+{
+"Subject ID":"Patient_1230",
+"Sample ID":"S33B",
+"Factors":{"Sample Type":"Control","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p81","Patient":"1230","JWN ID":"LNG-11","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-11.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-11.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-11.mzML"}
+},
+{
+"Subject ID":"Patient_1238",
+"Sample ID":"S34B",
+"Factors":{"Sample Type":"Control","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p100","Patient":"1238","JWN ID":"LNG-7","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-7.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-7.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-7.mzML"}
+},
+{
+"Subject ID":"Patient_1237",
+"Sample ID":"S35B",
+"Factors":{"Sample Type":"Control","Timepoint":"18 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p80","Patient":"1237","JWN ID":"LNG-8","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-8.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-8.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-8.mzML"}
+},
+{
+"Subject ID":"Patient_1171",
+"Sample ID":"S17B",
+"Factors":{"Sample Type":"Control","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p80","Patient":"#1171","JWN_ID":"A5-S17B","RAW_FILE_NAME":"Lengyal Pilot Oxys-A5-S17B.mzML"}
+},
+{
+"Subject ID":"Patient_1181",
+"Sample ID":"S19B",
+"Factors":{"Sample Type":"Control","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p86","Patient":"#1181","JWN_ID":"A8-S19B","RAW_FILE_NAME":"Lengyal Pilot Oxys2-A8-S19B.mzML"}
+},
+{
+"Subject ID":"Patient_1182",
+"Sample ID":"S20B",
+"Factors":{"Sample Type":"Control","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p86","Patient":"#1182","JWN_ID":"A12-S20B","RAW_FILE_NAME":"Lengyal Pilot Oxys2-A12-S20B.mzML"}
+},
+{
+"Subject ID":"Patient_1193",
+"Sample ID":"S23B",
+"Factors":{"Sample Type":"Control","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1193","JWN_ID":"B4-S23B","RAW_FILE_NAME":"Lengyal Pilot Oxys-B4-S23B.mzML"}
+},
+{
+"Subject ID":"Patient_1194",
+"Sample ID":"S24B",
+"Factors":{"Sample Type":"Control","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p85","Patient":"#1194","JWN_ID":"B7-S24B","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B7-S24B.mzML"}
+},
+{
+"Subject ID":"Patient_1197",
+"Sample ID":"S25B",
+"Factors":{"Sample Type":"Control","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1197","JWN_ID":"B10-S25B","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B10-S25B.mzML"}
+},
+{
+"Subject ID":"Patient_1198",
+"Sample ID":"S26B",
+"Factors":{"Sample Type":"Control","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"p89","Patient":"#1198","JWN_ID":"B13-S26B","RAW_FILE_NAME":"Lengyal Pilot Oxys2-B13-S26B.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Media blank",
+"Factors":{"Sample Type":"Media blank","Timepoint":"4 hours"},
+"Additional sample data":{"SKOV3ip1 passage":"Media blank","Patient":"Media blank","JWN_ID":"Media blank","RAW_FILE_NAME":"Lengyal Pilot Oxys-A3-Blank Med.mzML"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Blank media",
+"Factors":{"Sample Type":"Media blank","Timepoint":"NA"},
+"Additional sample data":{"SKOV3ip1 passage":"-","Patient":"-","JWN ID":"LNG-3 LNG-4 LNG-5","RAW_FILE_NAME":"(Oxylipin data)Lengyal 18 hr Pilot Oxys r-LNG-3.mzML Lengyal 18 hr Pilot Oxys r-LNG-4.mzML Lengyal 18 hr Pilot Oxys r-LNG-5.mzML","File name (Ceramide data)":"Lengyal 18 hr Pilot Endos-LNG-3.mzML Lengyal 18 hr Pilot Endos-LNG-4.mzML Lengyal 18 hr Pilot Endos-LNG-5.mzML","File name (Endocannabinoid data)":"Lengyal 18 hr Pilot Cer-LNG-3.mzML Lengyal 18 hr Pilot Cer-LNG-4.mzML Lengyal 18 hr Pilot Cer-LNG-5.mzML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Samples were collected at 18 hours post co-culture","COLLECTION_PROTOCOL_FILENAME":"Newman_Lab_Oxylipin_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Ceramide_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Enpdfannabinoid_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Oxylipin_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_4hr.pdf;Newman_Lab_Ceramide_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_4hr.pdf","SAMPLE_TYPE":"Media","STORAGE_CONDITIONS":"-80 C"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"The study investigated the interaction between omental adipocytes and OvCa cells, as a follow up to preliminary data indicating this leads to reprograming of metabolic (especially lipid) profiles in both adipocytes and OvCa cells as ovarian cancer cells (OvCa) readily metastasize to the omental fat pad in the abdomen and stimulate the release of fatty acids. In order to mimic the interaction between OvCa and omental adipocytes during metastasis, a coculture system was used that employed OvCa cells and primary human adipocytes isolated from omentum. Human primary adipocytes were isolated from omental explants from patients undergoing surgery for benign conditions. After surgical removal, omental tissue was digested with collagenase I, and primary cultures of adipocytes were established, characterized, and incorporated into the co-culture. The primary adipocytes were isolated and co-cultured with the OvCa cell line Skov3ip1. In this current submission, the the samples will be collected at 4, 18 and 24 hour time points post co-culture to determine the time dependent effect on lipid mediators, including oxylipins and ceramides. The study results included in this DRCC submission were the 18 hour time point data for oxylipins and ceramides.","TREATMENT_PROTOCOL_FILENAME":"Newman_Lab_Oxylipin_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Ceramide_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Enpdfannabinoid_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Oxylipin_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_4hr.pdf;Newman_Lab_Ceramide_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_4hr.pdf","CELL_STORAGE":"-80 C"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"See sample prep protocol file","SAMPLEPREP_PROTOCOL_FILENAME":"Newman_Lab_Oxylipin_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Ceramide_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Enpdfannabinoid_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Oxylipin_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_4hr.pdf;Newman_Lab_Ceramide_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_4hr.pdf","PROCESSING_STORAGE_CONDITIONS":"- 20 °C","EXTRACTION_METHOD":"SPE","EXTRACT_CLEANUP":"SPE","EXTRACT_STORAGE":"- 20 °C","SAMPLE_RESUSPENSION":"100 µL","SAMPLE_SPIKING":"See sample prep protocol file"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"Oxylipin analysis","METHODS_FILENAME":"Newman_Lab_Oxylipin_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_18hr.pdf;Newman_Lab_Oxylipin_Extraction_&_Analysis_Protocol_Lengyel_WCMC_P&F_4hr.pdf","COLUMN_TEMPERATURE":"60 C","FLOW_GRADIENT":"See protocol/methods file","FLOW_RATE":"0.25","INTERNAL_STANDARD":"See protocol/methods file","RETENTION_TIME":"See protocol/methods file","SAMPLE_INJECTION":"5 L","SOLVENT_A":"100% water; 0.1% acetic acid","SOLVENT_B":"90% acetonitrile/ 10% isopropanol","ANALYTICAL_TIME":"16 min","WEAK_WASH_SOLVENT_NAME":"20% methanol, 10% isopropanol","WEAK_WASH_VOLUME":"600 L","STRONG_WASH_SOLVENT_NAME":"50:50 Acetonitrile:Methanol","STRONG_WASH_VOLUME":"600 L","SAMPLE_LOOP_SIZE":"17 L"},
+
+"ANALYSIS":{"LABORATORY_NAME":"Newman","ANALYSIS_TYPE":"MS","ANALYSIS_COMMENTS":"Endocannabinoid analysis","ACQUISITION_DATE":"41732","ACQUISITION_TIME":"15 min","SOFTWARE_VERSION":"AB Sciex Analyst version 1.6.2","OPERATOR_NAME":"Michael La Frano","DETECTOR_TYPE":"API 4000 QTrap (AB Sciex, Framingham, MA, USA)","DATA_FORMAT":".mzML"},
+
+"MS":{"INSTRUMENT_NAME":"ABI Sciex API 4000 QTrap","INSTRUMENT_TYPE":"Triple quadrupole","MS_TYPE":"ESI","MS_COMMENTS":"Endocannabinoid analysis","ION_MODE":"POSITIVE","ION_SOURCE_TEMPERATURE":"See protocol/methods file","ION_SPRAY_VOLTAGE":"See protocol/methods file"},
+
+"MS_METABOLITE_DATA":{
+"Units":"nM",
+
+"Data":[{"Metabolite":"11(12)-EpETre EA","S29A":"","S30A":"","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","Blank media":""},{"Metabolite":"15-HETE EA","S29A":"","S30A":"","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","Blank media":""},{"Metabolite":"1-AG b","S29A":"11.0000","S30A":"8.2000","S31A":"14.0000","S32A":"3.4900","S33A":"7.0000","S34A":"7.8000","S35A":"6.4400","S29C":"4.5500","S30C":"4.4800","S31C":"12.8000","S32C":"2.8500","S33C":"10.7000","S34C":"11.2000","S35C":"2.7200","S29B":"1.1400","S30B":"3.2900","S31B":"5.6000","S32B":"3.8200","S33B":"7.9200","S34B":"8.2000","S35B":"8.2800","Blank media":"8.3500"},{"Metabolite":"1-LG b","S29A":"69.6000","S30A":"67.6000","S31A":"102.0000","S32A":"68.4000","S33A":"54.0000","S34A":"50.8000","S35A":"32.6000","S29C":"35.0000","S30C":"60.8000","S31C":"73.2000","S32C":"36.2000","S33C":"118.0000","S34C":"42.4000","S35C":"19.4000","S29B":"20.0000","S30B":"1.2800","S31B":"11.5000","S32B":"19.2000","S33B":"13.2000","S34B":"11.7000","S35B":"12.9000","Blank media":"9.8000"},{"Metabolite":"1-OG b","S29A":"143.0000","S30A":"137.0000","S31A":"155.0000","S32A":"94.4000","S33A":"119.0000","S34A":"82.8000","S35A":"68.0000","S29C":"84.0000","S30C":"112.0000","S31C":"152.0000","S32C":"107.0000","S33C":"196.0000","S34C":"120.0000","S35C":"45.2000","S29B":"42.8000","S30B":"17.6000","S31B":"24.8000","S32B":"41.6000","S33B":"23.6000","S34B":"26.9000","S35B":"22.1000","Blank media":"25.6000"},{"Metabolite":"2-AG b","S29A":"3.9600","S30A":"0.8160","S31A":"5.5600","S32A":"0.9440","S33A":"2.4900","S34A":"4.8400","S35A":"3.2100","S29C":"12.6000","S30C":"5.2800","S31C":"31.3000","S32C":"5.3200","S33C":"6.8400","S34C":"15.0000","S35C":"2.2000","S29B":"2.0600","S30B":"1.3000","S31B":"2.9600","S32B":"3.9600","S33B":"2.5900","S34B":"3.9900","S35B":"3.2800","Blank media":"1.7400"},{"Metabolite":"2-LG b","S29A":"24.4000","S30A":"30.9000","S31A":"39.8000","S32A":"12.0000","S33A":"25.8000","S34A":"27.4000","S35A":"20.2000","S29C":"63.4000","S30C":"53.6000","S31C":"111.0000","S32C":"23.7000","S33C":"48.8000","S34C":"44.4000","S35C":"16.0000","S29B":"9.0800","S30B":"5.7600","S31B":"6.2400","S32B":"5.4400","S33B":"8.5600","S34B":"2.7400","S35B":"5.4000","Blank media":"7.1000"},{"Metabolite":"2-OG b","S29A":"33.7000","S30A":"24.4000","S31A":"45.2000","S32A":"15.4000","S33A":"30.0000","S34A":"24.6000","S35A":"17.2000","S29C":"125.0000","S30C":"55.6000","S31C":"161.0000","S32C":"66.0000","S33C":"75.2000","S34C":"88.8000","S35C":"22.8000","S29B":"25.8000","S30B":"19.1000","S31B":"11.1000","S32B":"41.6000","S33B":"26.8000","S34B":"14.6000","S35B":"6.7200","Blank media":"7.1800"},{"Metabolite":"AEA","S29A":"0.1460","S30A":"0.4400","S31A":"0.2090","S32A":"0.0780","S33A":"0.0448","S34A":"0.0964","S35A":"0.0652","S29C":"0.0542","S30C":"0.0696","S31C":"0.1170","S32C":"0.0216","S33C":"0.0386","S34C":"0.0512","S35C":"0.0370","S29B":"0.0311","S30B":"0.0284","S31B":"0.0420","S32B":"0.0311","S33B":"0.0504","S34B":"0.0321","S35B":"0.0392","Blank media":"0.0453"},{"Metabolite":"aLEA","S29A":"0.0190","S30A":"0.0552","S31A":"0.1000","S32A":"0.0222","S33A":"0.0131","S34A":"0.0277","S35A":"0.0291","S29C":"0.0130","S30C":"0.0024","S31C":"0.0500","S32C":"0.0028","S33C":"0.0043","S34C":"0.0073","S35C":"0.0056","S29B":"0.0058","S30B":"0.0040","S31B":"0.0014","S32B":"0.0040","S33B":"0.0042","S34B":"0.0032","S35B":"0.0040","Blank media":"0.0140"},{"Metabolite":"DEA","S29A":"","S30A":"","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","Blank media":""},{"Metabolite":"DHEA","S29A":"0.0119","S30A":"0.0744","S31A":"0.0123","S32A":"0.0227","S33A":"0.0066","S34A":"0.0130","S35A":"0.0660","S29C":"0.0181","S30C":"0.0162","S31C":"0.0246","S32C":"0.0220","S33C":"0.0088","S34C":"0.0150","S35C":"0.0130","S29B":"0.0070","S30B":"0.0043","S31B":"0.0057","S32B":"0.0040","S33B":"0.0063","S34B":"0.0167","S35B":"0.0144","Blank media":"0.0128"},{"Metabolite":"Dihomo GLA EA","S29A":"","S30A":"","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","Blank media":""},{"Metabolite":"LEA","S29A":"0.4040","S30A":"1.0800","S31A":"0.8800","S32A":"0.3000","S33A":"0.1350","S34A":"0.4000","S35A":"0.1580","S29C":"0.1590","S30C":"0.1200","S31C":"0.6960","S32C":"0.0652","S33C":"0.0528","S34C":"0.0788","S35C":"0.0524","S29B":"0.0428","S30B":"0.0302","S31B":"0.0207","S32B":"0.0448","S33B":"0.0143","S34B":"0.0250","S35B":"0.0158","Blank media":"0.0338"},{"Metabolite":"OEA","S29A":"0.3930","S30A":"0.5840","S31A":"0.6160","S32A":"0.3870","S33A":"0.1620","S34A":"0.3070","S35A":"0.1480","S29C":"0.1600","S30C":"0.0648","S31C":"0.6160","S32C":"0.1240","S33C":"0.0630","S34C":"0.1090","S35C":"0.0692","S29B":"0.0512","S30B":"0.0312","S31B":"0.0388","S32B":"0.0632","S33B":"0.0364","S34B":"0.0408","S35B":"0.0382","Blank media":"0.0418"},{"Metabolite":"PEA","S29A":"0.7600","S30A":"1.2700","S31A":"1.2400","S32A":"0.8120","S33A":"0.5680","S34A":"0.8840","S35A":"0.5240","S29C":"0.5020","S30C":"0.4400","S31C":"1.2800","S32C":"0.4720","S33C":"0.2640","S34C":"0.4960","S35C":"0.3170","S29B":"0.3790","S30B":"0.3800","S31B":"0.3740","S32B":"0.4240","S33B":"0.3980","S34B":"0.3450","S35B":"0.3170","Blank media":"0.3940"},{"Metabolite":"PGD2 EA","S29A":"","S30A":"","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","Blank media":""},{"Metabolite":"PGE2 1G","S29A":"","S30A":"","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","Blank media":""},{"Metabolite":"PGE2 EA","S29A":"","S30A":"","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","Blank media":""},{"Metabolite":"PGF2a 1G","S29A":"","S30A":"","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","Blank media":""},{"Metabolite":"PGF2a EA","S29A":"","S30A":"","S31A":"","S32A":"","S33A":"","S34A":"","S35A":"","S29C":"","S30C":"","S31C":"","S32C":"","S33C":"","S34C":"","S35C":"","S29B":"","S30B":"","S31B":"","S32B":"","S33B":"","S34B":"","S35B":"","Blank media":""},{"Metabolite":"SEA","S29A":"0.8600","S30A":"1.1700","S31A":"0.4080","S32A":"0.3800","S33A":"0.2940","S34A":"0.5240","S35A":"0.3500","S29C":"0.3300","S30C":"0.3330","S31C":"0.5160","S32C":"0.2980","S33C":"0.1590","S34C":"0.1910","S35C":"0.1580","S29B":"0.2040","S30B":"0.1740","S31B":"0.1650","S32B":"0.2100","S33B":"0.2770","S34B":"0.2070","S35B":"0.1660","Blank media":"0.2480"}],
+
+"Metabolites":[{"Metabolite":"11(12)-EpETre EA","pubchem_id":"16061183","inchi_key":"","kegg_id":"","other_id":"HMDB13652","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"15-HETE EA","pubchem_id":"44256595","inchi_key":"","kegg_id":"","other_id":"","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"1-AG b","pubchem_id":"","inchi_key":"","kegg_id":"","other_id":"HMDB11578","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"1-LG b","pubchem_id":"","inchi_key":"","kegg_id":"","other_id":"HMDB11568","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"1-OG b","pubchem_id":"","inchi_key":"","kegg_id":"","other_id":"HMDB11567","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"2-AG b","pubchem_id":"","inchi_key":"","kegg_id":"","other_id":"HMDB04666","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"2-LG b","pubchem_id":"","inchi_key":"","kegg_id":"","other_id":"HMDB11538","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"2-OG b","pubchem_id":"","inchi_key":"","kegg_id":"","other_id":"HMDB11537","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"AEA","pubchem_id":"5281969","inchi_key":"","kegg_id":"C11695","other_id":"HMDB04080","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"aLEA","pubchem_id":"5283449","inchi_key":"","kegg_id":"","other_id":"HMDB13624","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"DEA","pubchem_id":"2186","inchi_key":"","kegg_id":"","other_id":"HMDB13626","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"DHEA","pubchem_id":"5881","inchi_key":"","kegg_id":"C01227","other_id":"HMDB13627","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"Dihomo GLA EA","pubchem_id":"5282272","inchi_key":"","kegg_id":"C13828","other_id":"HMDB13625","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"LEA","pubchem_id":"5283446","inchi_key":"","kegg_id":"","other_id":"HMDB12252","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"OEA","pubchem_id":"5283454","inchi_key":"","kegg_id":"","other_id":"HMDB02088","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"PEA","pubchem_id":"1015","inchi_key":"","kegg_id":"C16512","other_id":"HMDB02100","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"PGD2 EA","pubchem_id":"5283120","inchi_key":"","kegg_id":"","other_id":"HMDB13629","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"PGE2 1G","pubchem_id":"52193688","inchi_key":"","kegg_id":"","other_id":"HMDB13043","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"PGE2 EA","pubchem_id":"5283119","inchi_key":"","kegg_id":"","other_id":"","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"PGF2a 1G","pubchem_id":"24778485","inchi_key":"","kegg_id":"","other_id":"","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"PGF2a EA","pubchem_id":"53481911","inchi_key":"","kegg_id":"","other_id":"HMDB13628","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""},{"Metabolite":"SEA","pubchem_id":"27902","inchi_key":"","kegg_id":"","other_id":"HMDB13078","other_id_type":"","ri":"","ri_type":"","moverz_quant":"","":""}]
+}
+
+}
+

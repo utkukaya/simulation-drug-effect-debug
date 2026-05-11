@@ -1,0 +1,528 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST002338","ANALYSIS_ID":"AN003820","VERSION":"1","CREATED_ON":"October 28, 2022, 9:24 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Interplay Between Cruciferous Vegetables and the Gut Microbiome: A Multi-Omic Approach","PROJECT_TYPE":"Untargeted Metabolomics","PROJECT_SUMMARY":"Untargeted metabolomics analysis of human fecal cultures following incubation with in vitro digested cruciferous vegetables. The goal of this study was to identify microbial- and plant-dervied metabolites of cruciferous vegetables. An ex vivo fecal incubation system reflecting the digestive metabolome was used. Accompanying 16S data can be retrieved in the NCBI SRA under BioProject PRJNA895102.","INSTITUTE":"Oregon State University","DEPARTMENT":"Linus Pauling Institute","LABORATORY":"Emily Ho","LAST_NAME":"Bouranis","FIRST_NAME":"John","ADDRESS":"371 Linus Pauling Science Center, 2900 SW Campus Way, Corvallis, OR, 97331, USA","EMAIL":"bouranij@oregonstate.edu","PHONE":"5417375049","FUNDING_SOURCE":"United States Department of Agriculture National Institute of Food and Agriculture (NI-FA-2020-67001-31214; NIFA-2022-67011-36576), National Institutes of Health (P30ES030287; S10RR027878), Oregon Agricultural Experimental Station (W4002; OR00735)"},
+
+"STUDY":{"STUDY_TITLE":"Interplay Between Cruciferous Vegetables and the Gut Microbiome: A Multi-Omic Approach","STUDY_TYPE":"Ex Vivo Fecal Incubation","STUDY_SUMMARY":"Cruciferous vegetable consumption has been associated with a decreased risk of multiple types of cancers, thus presenting a cost-effective, non-pharmacological approach to cancer prevention through dietary intervention. Broccoli sprouts and Brussels sprouts are among the leading cruciferous vegetables under study and contain some similar and some distinct phytochemicals which can activate different, but complementary, mechanisms to promote health. While the cancer-preventative effects of cruciferous vegetables are typically attributed to glucosinolates and their metabolic products, isothiocyanates and indoles, other components of cruciferous vegetables could play a synergistic role in conferring cancer-protective and health promoting effects. Additionally, metabolism of phytochemicals from cruciferous vegetables by the gut microbiome could further lead to the production, inactivation, or clearance of bioactive dietary components. The gut microbiome is essential to the production of bioactive compounds from various food sources. For example, with soy isoflavones and pomegranate urolithins, the presence or absence of specific microbial taxa directly dictates which metabolites are produced (resulting in a metabotype). A similar paradigm could be extended to cruciferous vegetables in which the gut microbiome may play an important role in driving inter-individual metabolism of glucosinolates and isothiocyanates. We recently reported (Bouranis et. al, 2021, Nutrients) that the gut microbiome composition can influence production of glucosinolate-derived nitriles from cruciferous vegetables, showing that the presence or absence of specific microbes can influence the abundance of a single metabolite. Thus, we sought to take an untargeted approach to investigate other phytochemicals from cruciferous vegetables which the gut microbiome could play a role in generating. To investigate plant- and microbe-derived metabolites of cruciferous vegetable digestion and capture information about the microbiome, we utilized an ex vivo fecal incubation system. Broccoli sprouts and Brussels sprouts were in vitro digested using an oral, gastric, and intestinal phase. For fecal bacterial cultivation a 20% fecal slurry (w/v) was made from fecal material from 10 healthy volunteers (6 female, and 4 male, age 17-51, Lee Biosolutions) and sterile PBS (0.1 M pH 7). 500 µL of fecal slurry was mixed with 10 mL of Brain Heart Infusion Broth (BHI) with hemin and vitamin K, per the manufacturer’s recommendation, and either 500 µl of filter sterilized in vitro digested broccoli sprouts (Broc), 500 µL of filter sterilized in vitro digested Brussels sprouts (Brus), 500 µL of Broc and 500 µL of Brus were added (Combo) or a negative control in vitro digestion (NC). NC contained reverse osmosis water, equivalent in volume to the water content of broccoli sprouts and underwent the same in vitro digestion procedure as described above with the same enzymes, chemicals and equipment. Broc and Brus digests were scaled to be equivalent in concentration to a human consuming ½ cup of broccoli or Brussels sprouts, or in the case of the combination, ½ cup of broccoli sprouts and ½ cup of Brussels sprouts. This combination was included as Broc and Brus contain many similar but also some distinct phytochemicals and thus by combining the vegetables we increased the dose and broadened the range of phytochemicals from cruciferous vegetables which can be achieved in the kitchen as a mixed vegetable dish. Fecal cultures were incubated at 37°C for 24 h in anaerobic conditions.","INSTITUTE":"Oregon State University","DEPARTMENT":"Linus Pauling Institute","LABORATORY":"Emily Ho","LAST_NAME":"Bouranis","FIRST_NAME":"John","ADDRESS":"371 Linus Pauling Science Center, 2900 SW Campus Way, Corvallis, OR, 97331, USA","EMAIL":"bouranij@oregonstate.edu","PHONE":"5417375049","NUM_GROUPS":"4","TOTAL_SUBJECTS":"10","NUM_MALES":"4","NUM_FEMALES":"6"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Cultured cells","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","AGE_OR_AGE_RANGE":"17-51","GENDER":"Male and female","CELL_BIOSOURCE_OR_SUPPLIER":"Lee Biosolutions","SUBJECT_COMMENTS":"Human fecal cultures"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"T6291",
+"Sample ID":"ms_51",
+"Factors":{"treatment":"combo","group":"E_Type"},
+"Additional sample data":{"16s_sample":"80","birth_year":"1985","biological_sex":"female","RAW_FILE_NAME":"neg_51.mzXML"}
+},
+{
+"Subject ID":"T6291",
+"Sample ID":"ms_50",
+"Factors":{"treatment":"brus","group":"E_Type"},
+"Additional sample data":{"16s_sample":"79","birth_year":"1985","biological_sex":"female","RAW_FILE_NAME":"neg_50.mzXML"}
+},
+{
+"Subject ID":"T6291",
+"Sample ID":"ms_49",
+"Factors":{"treatment":"broc","group":"E_Type"},
+"Additional sample data":{"16s_sample":"78","birth_year":"1985","biological_sex":"female","RAW_FILE_NAME":"neg_49.mzXML"}
+},
+{
+"Subject ID":"T6291",
+"Sample ID":"ms_48",
+"Factors":{"treatment":"NC","group":"E_Type"},
+"Additional sample data":{"16s_sample":"77","birth_year":"1985","biological_sex":"female","RAW_FILE_NAME":"neg_48.mzXML"}
+},
+{
+"Subject ID":"T1995",
+"Sample ID":"ms_47",
+"Factors":{"treatment":"combo","group":"C_Type"},
+"Additional sample data":{"16s_sample":"75","birth_year":"1986","biological_sex":"male","RAW_FILE_NAME":"neg_47.mzXML"}
+},
+{
+"Subject ID":"T1995",
+"Sample ID":"ms_46",
+"Factors":{"treatment":"brus","group":"C_Type"},
+"Additional sample data":{"16s_sample":"74","birth_year":"1986","biological_sex":"male","RAW_FILE_NAME":"neg_46.mzXML"}
+},
+{
+"Subject ID":"T1995",
+"Sample ID":"ms_45",
+"Factors":{"treatment":"broc","group":"C_Type"},
+"Additional sample data":{"16s_sample":"73","birth_year":"1986","biological_sex":"male","RAW_FILE_NAME":"neg_45.mzXML"}
+},
+{
+"Subject ID":"T1995",
+"Sample ID":"ms_44",
+"Factors":{"treatment":"NC","group":"C_Type"},
+"Additional sample data":{"16s_sample":"72","birth_year":"1986","biological_sex":"male","RAW_FILE_NAME":"neg_44.mzXML"}
+},
+{
+"Subject ID":"T5717",
+"Sample ID":"ms_43",
+"Factors":{"treatment":"combo","group":"C_Type"},
+"Additional sample data":{"16s_sample":"70","birth_year":"1978","biological_sex":"female","RAW_FILE_NAME":"neg_43.mzXML"}
+},
+{
+"Subject ID":"T5717",
+"Sample ID":"ms_42",
+"Factors":{"treatment":"brus","group":"C_Type"},
+"Additional sample data":{"16s_sample":"69","birth_year":"1978","biological_sex":"female","RAW_FILE_NAME":"neg_42.mzXML"}
+},
+{
+"Subject ID":"T5717",
+"Sample ID":"ms_41",
+"Factors":{"treatment":"broc","group":"C_Type"},
+"Additional sample data":{"16s_sample":"68","birth_year":"1978","biological_sex":"female","RAW_FILE_NAME":"neg_41.mzXML"}
+},
+{
+"Subject ID":"T5717",
+"Sample ID":"ms_40",
+"Factors":{"treatment":"NC","group":"C_Type"},
+"Additional sample data":{"16s_sample":"67","birth_year":"1978","biological_sex":"female","RAW_FILE_NAME":"neg_40.mzXML"}
+},
+{
+"Subject ID":"T5631",
+"Sample ID":"ms_39",
+"Factors":{"treatment":"combo","group":"E_Type"},
+"Additional sample data":{"16s_sample":"65","birth_year":"1999","biological_sex":"male","RAW_FILE_NAME":"neg_39.mzXML"}
+},
+{
+"Subject ID":"T5631",
+"Sample ID":"ms_38",
+"Factors":{"treatment":"brus","group":"E_Type"},
+"Additional sample data":{"16s_sample":"64","birth_year":"1999","biological_sex":"male","RAW_FILE_NAME":"neg_38.mzXML"}
+},
+{
+"Subject ID":"T5631",
+"Sample ID":"ms_37",
+"Factors":{"treatment":"broc","group":"E_Type"},
+"Additional sample data":{"16s_sample":"63","birth_year":"1999","biological_sex":"male","RAW_FILE_NAME":"neg_37.mzXML"}
+},
+{
+"Subject ID":"T5631",
+"Sample ID":"ms_36",
+"Factors":{"treatment":"NC","group":"E_Type"},
+"Additional sample data":{"16s_sample":"62","birth_year":"1999","biological_sex":"male","RAW_FILE_NAME":"neg_36.mzXML"}
+},
+{
+"Subject ID":"T5854",
+"Sample ID":"ms_35",
+"Factors":{"treatment":"combo","group":"C_Type"},
+"Additional sample data":{"16s_sample":"60","birth_year":"1984","biological_sex":"female","RAW_FILE_NAME":"neg_35.mzXML"}
+},
+{
+"Subject ID":"T5854",
+"Sample ID":"ms_34",
+"Factors":{"treatment":"brus","group":"C_Type"},
+"Additional sample data":{"16s_sample":"59","birth_year":"1984","biological_sex":"female","RAW_FILE_NAME":"neg_34.mzXML"}
+},
+{
+"Subject ID":"T5854",
+"Sample ID":"ms_33",
+"Factors":{"treatment":"broc","group":"C_Type"},
+"Additional sample data":{"16s_sample":"58","birth_year":"1984","biological_sex":"female","RAW_FILE_NAME":"neg_33.mzXML"}
+},
+{
+"Subject ID":"T5854",
+"Sample ID":"ms_32",
+"Factors":{"treatment":"NC","group":"C_Type"},
+"Additional sample data":{"16s_sample":"57","birth_year":"1984","biological_sex":"female","RAW_FILE_NAME":"neg_32.mzXML"}
+},
+{
+"Subject ID":"T6260",
+"Sample ID":"ms_31",
+"Factors":{"treatment":"combo","group":"E_Type"},
+"Additional sample data":{"16s_sample":"55","birth_year":"1973","biological_sex":"female","RAW_FILE_NAME":"neg_31.mzXML"}
+},
+{
+"Subject ID":"T6260",
+"Sample ID":"ms_30",
+"Factors":{"treatment":"brus","group":"E_Type"},
+"Additional sample data":{"16s_sample":"54","birth_year":"1973","biological_sex":"female","RAW_FILE_NAME":"neg_30.mzXML"}
+},
+{
+"Subject ID":"T6260",
+"Sample ID":"ms_29",
+"Factors":{"treatment":"broc","group":"E_Type"},
+"Additional sample data":{"16s_sample":"53","birth_year":"1973","biological_sex":"female","RAW_FILE_NAME":"neg_29.mzXML"}
+},
+{
+"Subject ID":"T6260",
+"Sample ID":"ms_28",
+"Factors":{"treatment":"NC","group":"E_Type"},
+"Additional sample data":{"16s_sample":"52","birth_year":"1973","biological_sex":"female","RAW_FILE_NAME":"neg_28.mzXML"}
+},
+{
+"Subject ID":"T5632",
+"Sample ID":"ms_27",
+"Factors":{"treatment":"combo","group":"E_Type"},
+"Additional sample data":{"16s_sample":"50","birth_year":"2001","biological_sex":"male","RAW_FILE_NAME":"neg_27.mzXML"}
+},
+{
+"Subject ID":"T5632",
+"Sample ID":"ms_26",
+"Factors":{"treatment":"brus","group":"E_Type"},
+"Additional sample data":{"16s_sample":"49","birth_year":"2001","biological_sex":"male","RAW_FILE_NAME":"neg_26.mzXML"}
+},
+{
+"Subject ID":"T5632",
+"Sample ID":"ms_25",
+"Factors":{"treatment":"broc","group":"E_Type"},
+"Additional sample data":{"16s_sample":"48","birth_year":"2001","biological_sex":"male","RAW_FILE_NAME":"neg_25.mzXML"}
+},
+{
+"Subject ID":"T5632",
+"Sample ID":"ms_24",
+"Factors":{"treatment":"NC","group":"E_Type"},
+"Additional sample data":{"16s_sample":"47","birth_year":"2001","biological_sex":"male","RAW_FILE_NAME":"neg_24.mzXML"}
+},
+{
+"Subject ID":"T5627",
+"Sample ID":"ms_23",
+"Factors":{"treatment":"combo","group":"C_Type"},
+"Additional sample data":{"16s_sample":"45","birth_year":"1988","biological_sex":"female","RAW_FILE_NAME":"neg_23.mzXML"}
+},
+{
+"Subject ID":"T5627",
+"Sample ID":"ms_22",
+"Factors":{"treatment":"brus","group":"C_Type"},
+"Additional sample data":{"16s_sample":"44","birth_year":"1988","biological_sex":"female","RAW_FILE_NAME":"neg_22.mzXML"}
+},
+{
+"Subject ID":"T5627",
+"Sample ID":"ms_21",
+"Factors":{"treatment":"broc","group":"C_Type"},
+"Additional sample data":{"16s_sample":"43","birth_year":"1988","biological_sex":"female","RAW_FILE_NAME":"neg_21.mzXML"}
+},
+{
+"Subject ID":"T5627",
+"Sample ID":"ms_20",
+"Factors":{"treatment":"NC","group":"C_Type"},
+"Additional sample data":{"16s_sample":"42","birth_year":"1988","biological_sex":"female","RAW_FILE_NAME":"neg_20.mzXML"}
+},
+{
+"Subject ID":"T6382",
+"Sample ID":"ms_19",
+"Factors":{"treatment":"combo","group":"C_Type"},
+"Additional sample data":{"16s_sample":"40","birth_year":"1967","biological_sex":"male","RAW_FILE_NAME":"neg_19.mzXML"}
+},
+{
+"Subject ID":"T6382",
+"Sample ID":"ms_18",
+"Factors":{"treatment":"brus","group":"C_Type"},
+"Additional sample data":{"16s_sample":"39","birth_year":"1967","biological_sex":"male","RAW_FILE_NAME":"neg_18.mzXML"}
+},
+{
+"Subject ID":"T6382",
+"Sample ID":"ms_17",
+"Factors":{"treatment":"broc","group":"C_Type"},
+"Additional sample data":{"16s_sample":"38","birth_year":"1967","biological_sex":"male","RAW_FILE_NAME":"neg_17.mzXML"}
+},
+{
+"Subject ID":"T6382",
+"Sample ID":"ms_16",
+"Factors":{"treatment":"NC","group":"C_Type"},
+"Additional sample data":{"16s_sample":"37","birth_year":"1967","biological_sex":"male","RAW_FILE_NAME":"neg_16.mzXML"}
+},
+{
+"Subject ID":"T4669",
+"Sample ID":"ms_15",
+"Factors":{"treatment":"combo","group":"E_Type"},
+"Additional sample data":{"16s_sample":"35","birth_year":"1967","biological_sex":"female","RAW_FILE_NAME":"neg_15.mzXML"}
+},
+{
+"Subject ID":"T4669",
+"Sample ID":"ms_14",
+"Factors":{"treatment":"brus","group":"E_Type"},
+"Additional sample data":{"16s_sample":"34","birth_year":"1967","biological_sex":"female","RAW_FILE_NAME":"neg_14.mzXML"}
+},
+{
+"Subject ID":"T4669",
+"Sample ID":"ms_13",
+"Factors":{"treatment":"broc","group":"E_Type"},
+"Additional sample data":{"16s_sample":"33","birth_year":"1967","biological_sex":"female","RAW_FILE_NAME":"neg_13.mzXML"}
+},
+{
+"Subject ID":"T4669",
+"Sample ID":"ms_12",
+"Factors":{"treatment":"NC","group":"E_Type"},
+"Additional sample data":{"16s_sample":"32","birth_year":"1967","biological_sex":"female","RAW_FILE_NAME":"neg_12.mzXML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Fecal culture medium was then vortexed, sampled, centrifuged (13,000  g, 10 min) and supernatants frozen in liquid nitrogen.","SAMPLE_TYPE":"Feces"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Broccoli sprouts and Brussels sprouts were in vitro digested using an oral, gastric, and intestinal phase. For fecal bacterial cultivation a 20% fecal slurry (w/v) was made from fecal material from 10 healthy volunteers (6 female, and 4 male, age 17-51, Lee Biosolutions) and sterile PBS (0.1 M pH 7). 500 µL of fecal slurry was mixed with 10 mL of Brain Heart Infusion Broth (BHI) with hemin and vitamin K, per the manufacturer’s recommendation, and either 500 µl of filter sterilized in vitro digested broccoli sprouts (Broc), 500 µL of filter sterilized in vitro digested Brussels sprouts (Brus), 500 µL of Broc and 500 µL of Brus were added (Combo) or a negative control in vitro digestion (NC). NC contained reverse osmosis water, equivalent in volume to the water content of broccoli sprouts and underwent the same in vitro digestion procedure as described above with the same enzymes, chemicals and equipment. Broc and Brus digests were scaled to be equivalent in concentration to a human consuming ½ cup of broccoli or Brussels sprouts, or in the case of the combination, ½ cup of broccoli sprouts and ½ cup of Brussels sprouts. This combination was included as Broc and Brus contain many similar but also some distinct phytochemicals and thus by combining the vegetables we increased the dose and broadened the range of phytochemicals from cruciferous vegetables which can be achieved in the kitchen as a mixed vegetable dish. Fecal cultures were incubated at 37°C for 24 h in anaerobic conditions"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Metabolites from fecal culture medium were extracted (100 μL culture/100 μL ice cold 80:20, v/v, methanol:water), mixed vigorously, and clarified by centrifugation (13,000× g for 10 min). The supernatants were further diluted 1:10 (v/v) with ice cold 80:20 methanol:water (v/v) and transferred to mass spectrometry (MS) vials"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"Ultra-high pressure liquid chromatography (UPLC) was performed on a Shimadzu Nexera™ system (Shimadzu, Columbia, MD) coupled to a quadrupole time-of-flight mass spectrometer (AB SCIEX TripleTOF 5600). Chromatographic separations were conducted on an Inertsil1 Phenyl-3 column (4.6 × 150 mm, GL Sciences, Torrance, CA). Elution was achieved using a binary gradient employing as solvent A water, and solvent B methanol, both containing 0.1% formic acid (v/ v), as described previously. The gradient started with 5% Band was held for 1 min at 5% B, followed by a 11-min linear gradient from 5% to 30% B. The gradient was increased linearly to 100% B at 23 min, held for 5 min at 100% B and, finally, stepped back to 5% B to equilibrate the column. The flow rate was 0.4 mL/min. The auto-sampler temperature was held at 10 ̊C, the column oven temperature at 50 ̊C, and the injection volume was 5 μL. Time-of-flight (TOF) mass spectrometry (MS) was operated with an acquisition time of 0.25 s and a scan range of 70–1200 Da. Tandem mass spectrometry (MS/MS) acquisition was performed with collision energy set at 35 V and collision energy spread of 15 V. Each MS/MS scan had an accumulation time of 0.17 sand a range of 50–1250 Da using information-dependent MS/MS acquisition (IDA). Ion source gas 1and 2and curtain gas (all nitrogen) were set at 50, 40, and 25, respectively. The source temperature was set at 500 ̊C and the ion spray voltage at 4.5 kV in positive ion mode. The mass calibration was automatically performed every 2 injections using a calibration solution (AB SCIEX) via a calibration delivery system (CDS).","CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Shimadzu Nexera","COLUMN_NAME":"GL Sciences Inertsil1 Phenyl-3 (4.6 x 150mm)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","LABORATORY_NAME":"Oregon State Mass Spectrometry Center"},
+
+"MS":{"INSTRUMENT_NAME":"ABI Sciex 5600 TripleTOF","INSTRUMENT_TYPE":"Triple TOF","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"The samples were randomized, auto-calibration was performed every two samples, and a quality control sample, composed of a pooled aliquot from each sample, was analyzed every 10 samples. MS/MS information was obtained for all samples using information dependent acquisition (IDA), while sequential window acquisition of all theoretical spectra (SWATH) was performed only on quality control samples. Spectral data were processed using Progenesis QI (NonLinear Dynamics v2.4). Peak deconvolution for [M + H]+, [M + Na]+, and [M + NH4]+ adducts in positive ionization mode, and [M−H]-, [M + FA-H]-, and [M−H2O−H]- in negative ionization mode was performed in Progenesis QI. Feature intensities were normalized in Progenesis QI across samples by total ion current of all features.","MS_RESULTS_FILE":"ST002338_AN003820_Results.txt UNITS:Intensity Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST002338","ANALYSIS_ID":"AN003821","VERSION":"1","CREATED_ON":"October 28, 2022, 9:24 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Interplay Between Cruciferous Vegetables and the Gut Microbiome: A Multi-Omic Approach","PROJECT_TYPE":"Untargeted Metabolomics","PROJECT_SUMMARY":"Untargeted metabolomics analysis of human fecal cultures following incubation with in vitro digested cruciferous vegetables. The goal of this study was to identify microbial- and plant-dervied metabolites of cruciferous vegetables. An ex vivo fecal incubation system reflecting the digestive metabolome was used. Accompanying 16S data can be retrieved in the NCBI SRA under BioProject PRJNA895102.","INSTITUTE":"Oregon State University","DEPARTMENT":"Linus Pauling Institute","LABORATORY":"Emily Ho","LAST_NAME":"Bouranis","FIRST_NAME":"John","ADDRESS":"371 Linus Pauling Science Center, 2900 SW Campus Way, Corvallis, OR, 97331, USA","EMAIL":"bouranij@oregonstate.edu","PHONE":"5417375049","FUNDING_SOURCE":"United States Department of Agriculture National Institute of Food and Agriculture (NI-FA-2020-67001-31214; NIFA-2022-67011-36576), National Institutes of Health (P30ES030287; S10RR027878), Oregon Agricultural Experimental Station (W4002; OR00735)"},
+
+"STUDY":{"STUDY_TITLE":"Interplay Between Cruciferous Vegetables and the Gut Microbiome: A Multi-Omic Approach","STUDY_TYPE":"Ex Vivo Fecal Incubation","STUDY_SUMMARY":"Cruciferous vegetable consumption has been associated with a decreased risk of multiple types of cancers, thus presenting a cost-effective, non-pharmacological approach to cancer prevention through dietary intervention. Broccoli sprouts and Brussels sprouts are among the leading cruciferous vegetables under study and contain some similar and some distinct phytochemicals which can activate different, but complementary, mechanisms to promote health. While the cancer-preventative effects of cruciferous vegetables are typically attributed to glucosinolates and their metabolic products, isothiocyanates and indoles, other components of cruciferous vegetables could play a synergistic role in conferring cancer-protective and health promoting effects. Additionally, metabolism of phytochemicals from cruciferous vegetables by the gut microbiome could further lead to the production, inactivation, or clearance of bioactive dietary components. The gut microbiome is essential to the production of bioactive compounds from various food sources. For example, with soy isoflavones and pomegranate urolithins, the presence or absence of specific microbial taxa directly dictates which metabolites are produced (resulting in a metabotype). A similar paradigm could be extended to cruciferous vegetables in which the gut microbiome may play an important role in driving inter-individual metabolism of glucosinolates and isothiocyanates. We recently reported (Bouranis et. al, 2021, Nutrients) that the gut microbiome composition can influence production of glucosinolate-derived nitriles from cruciferous vegetables, showing that the presence or absence of specific microbes can influence the abundance of a single metabolite. Thus, we sought to take an untargeted approach to investigate other phytochemicals from cruciferous vegetables which the gut microbiome could play a role in generating. To investigate plant- and microbe-derived metabolites of cruciferous vegetable digestion and capture information about the microbiome, we utilized an ex vivo fecal incubation system. Broccoli sprouts and Brussels sprouts were in vitro digested using an oral, gastric, and intestinal phase. For fecal bacterial cultivation a 20% fecal slurry (w/v) was made from fecal material from 10 healthy volunteers (6 female, and 4 male, age 17-51, Lee Biosolutions) and sterile PBS (0.1 M pH 7). 500 µL of fecal slurry was mixed with 10 mL of Brain Heart Infusion Broth (BHI) with hemin and vitamin K, per the manufacturer’s recommendation, and either 500 µl of filter sterilized in vitro digested broccoli sprouts (Broc), 500 µL of filter sterilized in vitro digested Brussels sprouts (Brus), 500 µL of Broc and 500 µL of Brus were added (Combo) or a negative control in vitro digestion (NC). NC contained reverse osmosis water, equivalent in volume to the water content of broccoli sprouts and underwent the same in vitro digestion procedure as described above with the same enzymes, chemicals and equipment. Broc and Brus digests were scaled to be equivalent in concentration to a human consuming ½ cup of broccoli or Brussels sprouts, or in the case of the combination, ½ cup of broccoli sprouts and ½ cup of Brussels sprouts. This combination was included as Broc and Brus contain many similar but also some distinct phytochemicals and thus by combining the vegetables we increased the dose and broadened the range of phytochemicals from cruciferous vegetables which can be achieved in the kitchen as a mixed vegetable dish. Fecal cultures were incubated at 37°C for 24 h in anaerobic conditions.","INSTITUTE":"Oregon State University","DEPARTMENT":"Linus Pauling Institute","LABORATORY":"Emily Ho","LAST_NAME":"Bouranis","FIRST_NAME":"John","ADDRESS":"371 Linus Pauling Science Center, 2900 SW Campus Way, Corvallis, OR, 97331, USA","EMAIL":"bouranij@oregonstate.edu","PHONE":"5417375049","NUM_GROUPS":"4","TOTAL_SUBJECTS":"10","NUM_MALES":"4","NUM_FEMALES":"6"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Cultured cells","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","AGE_OR_AGE_RANGE":"17-51","GENDER":"Male and female","CELL_BIOSOURCE_OR_SUPPLIER":"Lee Biosolutions","SUBJECT_COMMENTS":"Human fecal cultures"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"T6291",
+"Sample ID":"ms_51",
+"Factors":{"treatment":"combo","group":"E_Type"},
+"Additional sample data":{"16s_sample":"80","birth_year":"1985","biological_sex":"female","RAW_FILE_NAME":"neg_51.mzXML"}
+},
+{
+"Subject ID":"T6291",
+"Sample ID":"ms_50",
+"Factors":{"treatment":"brus","group":"E_Type"},
+"Additional sample data":{"16s_sample":"79","birth_year":"1985","biological_sex":"female","RAW_FILE_NAME":"neg_50.mzXML"}
+},
+{
+"Subject ID":"T6291",
+"Sample ID":"ms_49",
+"Factors":{"treatment":"broc","group":"E_Type"},
+"Additional sample data":{"16s_sample":"78","birth_year":"1985","biological_sex":"female","RAW_FILE_NAME":"neg_49.mzXML"}
+},
+{
+"Subject ID":"T6291",
+"Sample ID":"ms_48",
+"Factors":{"treatment":"NC","group":"E_Type"},
+"Additional sample data":{"16s_sample":"77","birth_year":"1985","biological_sex":"female","RAW_FILE_NAME":"neg_48.mzXML"}
+},
+{
+"Subject ID":"T1995",
+"Sample ID":"ms_47",
+"Factors":{"treatment":"combo","group":"C_Type"},
+"Additional sample data":{"16s_sample":"75","birth_year":"1986","biological_sex":"male","RAW_FILE_NAME":"neg_47.mzXML"}
+},
+{
+"Subject ID":"T1995",
+"Sample ID":"ms_46",
+"Factors":{"treatment":"brus","group":"C_Type"},
+"Additional sample data":{"16s_sample":"74","birth_year":"1986","biological_sex":"male","RAW_FILE_NAME":"neg_46.mzXML"}
+},
+{
+"Subject ID":"T1995",
+"Sample ID":"ms_45",
+"Factors":{"treatment":"broc","group":"C_Type"},
+"Additional sample data":{"16s_sample":"73","birth_year":"1986","biological_sex":"male","RAW_FILE_NAME":"neg_45.mzXML"}
+},
+{
+"Subject ID":"T1995",
+"Sample ID":"ms_44",
+"Factors":{"treatment":"NC","group":"C_Type"},
+"Additional sample data":{"16s_sample":"72","birth_year":"1986","biological_sex":"male","RAW_FILE_NAME":"neg_44.mzXML"}
+},
+{
+"Subject ID":"T5717",
+"Sample ID":"ms_43",
+"Factors":{"treatment":"combo","group":"C_Type"},
+"Additional sample data":{"16s_sample":"70","birth_year":"1978","biological_sex":"female","RAW_FILE_NAME":"neg_43.mzXML"}
+},
+{
+"Subject ID":"T5717",
+"Sample ID":"ms_42",
+"Factors":{"treatment":"brus","group":"C_Type"},
+"Additional sample data":{"16s_sample":"69","birth_year":"1978","biological_sex":"female","RAW_FILE_NAME":"neg_42.mzXML"}
+},
+{
+"Subject ID":"T5717",
+"Sample ID":"ms_41",
+"Factors":{"treatment":"broc","group":"C_Type"},
+"Additional sample data":{"16s_sample":"68","birth_year":"1978","biological_sex":"female","RAW_FILE_NAME":"neg_41.mzXML"}
+},
+{
+"Subject ID":"T5717",
+"Sample ID":"ms_40",
+"Factors":{"treatment":"NC","group":"C_Type"},
+"Additional sample data":{"16s_sample":"67","birth_year":"1978","biological_sex":"female","RAW_FILE_NAME":"neg_40.mzXML"}
+},
+{
+"Subject ID":"T5631",
+"Sample ID":"ms_39",
+"Factors":{"treatment":"combo","group":"E_Type"},
+"Additional sample data":{"16s_sample":"65","birth_year":"1999","biological_sex":"male","RAW_FILE_NAME":"neg_39.mzXML"}
+},
+{
+"Subject ID":"T5631",
+"Sample ID":"ms_38",
+"Factors":{"treatment":"brus","group":"E_Type"},
+"Additional sample data":{"16s_sample":"64","birth_year":"1999","biological_sex":"male","RAW_FILE_NAME":"neg_38.mzXML"}
+},
+{
+"Subject ID":"T5631",
+"Sample ID":"ms_37",
+"Factors":{"treatment":"broc","group":"E_Type"},
+"Additional sample data":{"16s_sample":"63","birth_year":"1999","biological_sex":"male","RAW_FILE_NAME":"neg_37.mzXML"}
+},
+{
+"Subject ID":"T5631",
+"Sample ID":"ms_36",
+"Factors":{"treatment":"NC","group":"E_Type"},
+"Additional sample data":{"16s_sample":"62","birth_year":"1999","biological_sex":"male","RAW_FILE_NAME":"neg_36.mzXML"}
+},
+{
+"Subject ID":"T5854",
+"Sample ID":"ms_35",
+"Factors":{"treatment":"combo","group":"C_Type"},
+"Additional sample data":{"16s_sample":"60","birth_year":"1984","biological_sex":"female","RAW_FILE_NAME":"neg_35.mzXML"}
+},
+{
+"Subject ID":"T5854",
+"Sample ID":"ms_34",
+"Factors":{"treatment":"brus","group":"C_Type"},
+"Additional sample data":{"16s_sample":"59","birth_year":"1984","biological_sex":"female","RAW_FILE_NAME":"neg_34.mzXML"}
+},
+{
+"Subject ID":"T5854",
+"Sample ID":"ms_33",
+"Factors":{"treatment":"broc","group":"C_Type"},
+"Additional sample data":{"16s_sample":"58","birth_year":"1984","biological_sex":"female","RAW_FILE_NAME":"neg_33.mzXML"}
+},
+{
+"Subject ID":"T5854",
+"Sample ID":"ms_32",
+"Factors":{"treatment":"NC","group":"C_Type"},
+"Additional sample data":{"16s_sample":"57","birth_year":"1984","biological_sex":"female","RAW_FILE_NAME":"neg_32.mzXML"}
+},
+{
+"Subject ID":"T6260",
+"Sample ID":"ms_31",
+"Factors":{"treatment":"combo","group":"E_Type"},
+"Additional sample data":{"16s_sample":"55","birth_year":"1973","biological_sex":"female","RAW_FILE_NAME":"neg_31.mzXML"}
+},
+{
+"Subject ID":"T6260",
+"Sample ID":"ms_30",
+"Factors":{"treatment":"brus","group":"E_Type"},
+"Additional sample data":{"16s_sample":"54","birth_year":"1973","biological_sex":"female","RAW_FILE_NAME":"neg_30.mzXML"}
+},
+{
+"Subject ID":"T6260",
+"Sample ID":"ms_29",
+"Factors":{"treatment":"broc","group":"E_Type"},
+"Additional sample data":{"16s_sample":"53","birth_year":"1973","biological_sex":"female","RAW_FILE_NAME":"neg_29.mzXML"}
+},
+{
+"Subject ID":"T6260",
+"Sample ID":"ms_28",
+"Factors":{"treatment":"NC","group":"E_Type"},
+"Additional sample data":{"16s_sample":"52","birth_year":"1973","biological_sex":"female","RAW_FILE_NAME":"neg_28.mzXML"}
+},
+{
+"Subject ID":"T5632",
+"Sample ID":"ms_27",
+"Factors":{"treatment":"combo","group":"E_Type"},
+"Additional sample data":{"16s_sample":"50","birth_year":"2001","biological_sex":"male","RAW_FILE_NAME":"neg_27.mzXML"}
+},
+{
+"Subject ID":"T5632",
+"Sample ID":"ms_26",
+"Factors":{"treatment":"brus","group":"E_Type"},
+"Additional sample data":{"16s_sample":"49","birth_year":"2001","biological_sex":"male","RAW_FILE_NAME":"neg_26.mzXML"}
+},
+{
+"Subject ID":"T5632",
+"Sample ID":"ms_25",
+"Factors":{"treatment":"broc","group":"E_Type"},
+"Additional sample data":{"16s_sample":"48","birth_year":"2001","biological_sex":"male","RAW_FILE_NAME":"neg_25.mzXML"}
+},
+{
+"Subject ID":"T5632",
+"Sample ID":"ms_24",
+"Factors":{"treatment":"NC","group":"E_Type"},
+"Additional sample data":{"16s_sample":"47","birth_year":"2001","biological_sex":"male","RAW_FILE_NAME":"neg_24.mzXML"}
+},
+{
+"Subject ID":"T5627",
+"Sample ID":"ms_23",
+"Factors":{"treatment":"combo","group":"C_Type"},
+"Additional sample data":{"16s_sample":"45","birth_year":"1988","biological_sex":"female","RAW_FILE_NAME":"neg_23.mzXML"}
+},
+{
+"Subject ID":"T5627",
+"Sample ID":"ms_22",
+"Factors":{"treatment":"brus","group":"C_Type"},
+"Additional sample data":{"16s_sample":"44","birth_year":"1988","biological_sex":"female","RAW_FILE_NAME":"neg_22.mzXML"}
+},
+{
+"Subject ID":"T5627",
+"Sample ID":"ms_21",
+"Factors":{"treatment":"broc","group":"C_Type"},
+"Additional sample data":{"16s_sample":"43","birth_year":"1988","biological_sex":"female","RAW_FILE_NAME":"neg_21.mzXML"}
+},
+{
+"Subject ID":"T5627",
+"Sample ID":"ms_20",
+"Factors":{"treatment":"NC","group":"C_Type"},
+"Additional sample data":{"16s_sample":"42","birth_year":"1988","biological_sex":"female","RAW_FILE_NAME":"neg_20.mzXML"}
+},
+{
+"Subject ID":"T6382",
+"Sample ID":"ms_19",
+"Factors":{"treatment":"combo","group":"C_Type"},
+"Additional sample data":{"16s_sample":"40","birth_year":"1967","biological_sex":"male","RAW_FILE_NAME":"neg_19.mzXML"}
+},
+{
+"Subject ID":"T6382",
+"Sample ID":"ms_18",
+"Factors":{"treatment":"brus","group":"C_Type"},
+"Additional sample data":{"16s_sample":"39","birth_year":"1967","biological_sex":"male","RAW_FILE_NAME":"neg_18.mzXML"}
+},
+{
+"Subject ID":"T6382",
+"Sample ID":"ms_17",
+"Factors":{"treatment":"broc","group":"C_Type"},
+"Additional sample data":{"16s_sample":"38","birth_year":"1967","biological_sex":"male","RAW_FILE_NAME":"neg_17.mzXML"}
+},
+{
+"Subject ID":"T6382",
+"Sample ID":"ms_16",
+"Factors":{"treatment":"NC","group":"C_Type"},
+"Additional sample data":{"16s_sample":"37","birth_year":"1967","biological_sex":"male","RAW_FILE_NAME":"neg_16.mzXML"}
+},
+{
+"Subject ID":"T4669",
+"Sample ID":"ms_15",
+"Factors":{"treatment":"combo","group":"E_Type"},
+"Additional sample data":{"16s_sample":"35","birth_year":"1967","biological_sex":"female","RAW_FILE_NAME":"neg_15.mzXML"}
+},
+{
+"Subject ID":"T4669",
+"Sample ID":"ms_14",
+"Factors":{"treatment":"brus","group":"E_Type"},
+"Additional sample data":{"16s_sample":"34","birth_year":"1967","biological_sex":"female","RAW_FILE_NAME":"neg_14.mzXML"}
+},
+{
+"Subject ID":"T4669",
+"Sample ID":"ms_13",
+"Factors":{"treatment":"broc","group":"E_Type"},
+"Additional sample data":{"16s_sample":"33","birth_year":"1967","biological_sex":"female","RAW_FILE_NAME":"neg_13.mzXML"}
+},
+{
+"Subject ID":"T4669",
+"Sample ID":"ms_12",
+"Factors":{"treatment":"NC","group":"E_Type"},
+"Additional sample data":{"16s_sample":"32","birth_year":"1967","biological_sex":"female","RAW_FILE_NAME":"neg_12.mzXML"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Fecal culture medium was then vortexed, sampled, centrifuged (13,000  g, 10 min) and supernatants frozen in liquid nitrogen.","SAMPLE_TYPE":"Feces"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Broccoli sprouts and Brussels sprouts were in vitro digested using an oral, gastric, and intestinal phase. For fecal bacterial cultivation a 20% fecal slurry (w/v) was made from fecal material from 10 healthy volunteers (6 female, and 4 male, age 17-51, Lee Biosolutions) and sterile PBS (0.1 M pH 7). 500 µL of fecal slurry was mixed with 10 mL of Brain Heart Infusion Broth (BHI) with hemin and vitamin K, per the manufacturer’s recommendation, and either 500 µl of filter sterilized in vitro digested broccoli sprouts (Broc), 500 µL of filter sterilized in vitro digested Brussels sprouts (Brus), 500 µL of Broc and 500 µL of Brus were added (Combo) or a negative control in vitro digestion (NC). NC contained reverse osmosis water, equivalent in volume to the water content of broccoli sprouts and underwent the same in vitro digestion procedure as described above with the same enzymes, chemicals and equipment. Broc and Brus digests were scaled to be equivalent in concentration to a human consuming ½ cup of broccoli or Brussels sprouts, or in the case of the combination, ½ cup of broccoli sprouts and ½ cup of Brussels sprouts. This combination was included as Broc and Brus contain many similar but also some distinct phytochemicals and thus by combining the vegetables we increased the dose and broadened the range of phytochemicals from cruciferous vegetables which can be achieved in the kitchen as a mixed vegetable dish. Fecal cultures were incubated at 37°C for 24 h in anaerobic conditions"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Metabolites from fecal culture medium were extracted (100 μL culture/100 μL ice cold 80:20, v/v, methanol:water), mixed vigorously, and clarified by centrifugation (13,000× g for 10 min). The supernatants were further diluted 1:10 (v/v) with ice cold 80:20 methanol:water (v/v) and transferred to mass spectrometry (MS) vials"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"Ultra-high pressure liquid chromatography (UPLC) was performed on a Shimadzu Nexera™ system (Shimadzu, Columbia, MD) coupled to a quadrupole time-of-flight mass spectrometer (AB SCIEX TripleTOF 5600). Chromatographic separations were conducted on an Inertsil1 Phenyl-3 column (4.6 × 150 mm, GL Sciences, Torrance, CA). Elution was achieved using a binary gradient employing as solvent A water, and solvent B methanol, both containing 0.1% formic acid (v/ v), as described previously. The gradient started with 5% Band was held for 1 min at 5% B, followed by a 11-min linear gradient from 5% to 30% B. The gradient was increased linearly to 100% B at 23 min, held for 5 min at 100% B and, finally, stepped back to 5% B to equilibrate the column. The flow rate was 0.4 mL/min. The auto-sampler temperature was held at 10 ̊C, the column oven temperature at 50 ̊C, and the injection volume was 5 μL. Time-of-flight (TOF) mass spectrometry (MS) was operated with an acquisition time of 0.25 s and a scan range of 70–1200 Da. Tandem mass spectrometry (MS/MS) acquisition was performed with collision energy set at 35 V and collision energy spread of 15 V. Each MS/MS scan had an accumulation time of 0.17 sand a range of 50–1250 Da using information-dependent MS/MS acquisition (IDA). Ion source gas 1and 2and curtain gas (all nitrogen) were set at 50, 40, and 25, respectively. The source temperature was set at 500 ̊C and the ion spray voltage at 4.5 kV in positive ion mode. The mass calibration was automatically performed every 2 injections using a calibration solution (AB SCIEX) via a calibration delivery system (CDS).","CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Shimadzu Nexera","COLUMN_NAME":"GL Sciences Inertsil1 Phenyl-3 (4.6 x 150mm)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","LABORATORY_NAME":"Oregon State Mass Spectrometry Center"},
+
+"MS":{"INSTRUMENT_NAME":"ABI Sciex 5600 TripleTOF","INSTRUMENT_TYPE":"Triple TOF","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"The samples were randomized, auto-calibration was performed every two samples, and a quality control sample, composed of a pooled aliquot from each sample, was analyzed every 10 samples. MS/MS information was obtained for all samples using information dependent acquisition (IDA), while sequential window acquisition of all theoretical spectra (SWATH) was performed only on quality control samples. Spectral data were processed using Progenesis QI (NonLinear Dynamics v2.4). Peak deconvolution for [M + H]+, [M + Na]+, and [M + NH4]+ adducts in positive ionization mode, and [M−H]-, [M + FA-H]-, and [M−H2O−H]- in negative ionization mode was performed in Progenesis QI. Feature intensities were normalized in Progenesis QI across samples by total ion current of all features.","MS_RESULTS_FILE":"ST002338_AN003821_Results.txt UNITS:Intensity Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+

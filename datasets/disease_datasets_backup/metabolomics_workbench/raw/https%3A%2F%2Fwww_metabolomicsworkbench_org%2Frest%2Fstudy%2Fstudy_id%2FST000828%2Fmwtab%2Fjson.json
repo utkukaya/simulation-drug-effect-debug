@@ -1,0 +1,896 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000828","ANALYSIS_ID":"AN001317","VERSION":"1","CREATED_ON":"August 8, 2017, 11:56 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Metabolic regulation by PARP-1 in myofibroblast differentiation and fibrosis","PROJECT_TYPE":"MS analysis","PROJECT_SUMMARY":"Analysis of wild type lung tissue after saline or bleomycin treatment","INSTITUTE":"University of Michigan","DEPARTMENT":"Deaprtment of Pathology","LABORATORY":"Sem H. Phan","LAST_NAME":"Hu","FIRST_NAME":"Biao","ADDRESS":"Ann Arbor, MI","EMAIL":"biaohu@med.umich.edu","PHONE":"734-7635731"},
+
+"STUDY":{"STUDY_TITLE":"Metabolic analysis of Parp1 ko/wt Saline & Bleo Mouse Lung Fiboblasts and Human IPF & Normal Lung Fiboblasts 3","STUDY_TYPE":"MS analysis","STUDY_SUMMARY":"Glycolysis/TCA/Nucleotide analysis (especially interested in alpha-ketoglutarate) and NAD+ and related metabolite analysis for all samples","INSTITUTE":"University of Michigan","DEPARTMENT":"Biomedical Research Core Facilities","LABORATORY":"Metabolomics core","LAST_NAME":"Kachman","FIRST_NAME":"Maureen","ADDRESS":"6300 Brehm Tower, 1000 Wall Street, Ann Arbor, MI 48105-5714","EMAIL":"mkachman@med.umich.edu","PHONE":"(734) 232-8175","NUM_GROUPS":"6","TOTAL_SUBJECTS":"16"},
+
+"SUBJECT":{"SUBJECT_TYPE":"HUMAN","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"SU0004492",
+"Sample ID":"S00015469",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004493",
+"Sample ID":"S00015470",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004494",
+"Sample ID":"S00015471",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004495",
+"Sample ID":"S00015472",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004496",
+"Sample ID":"S00015473",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004497",
+"Sample ID":"S00015474",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004498",
+"Sample ID":"S00015475",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004499",
+"Sample ID":"S00015476",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004500",
+"Sample ID":"S00015477",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004501",
+"Sample ID":"S00015478",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004502",
+"Sample ID":"S00015479",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004503",
+"Sample ID":"S00015480",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004504",
+"Sample ID":"S00015481",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004505",
+"Sample ID":"S00015482",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004506",
+"Sample ID":"S00015483",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004507",
+"Sample ID":"S00015484",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"-"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"-"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"-","SAMPLEPREP_PROTOCOL_FILENAME":"A010 - Ceramides.pdf"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Phenyl","INSTRUMENT_NAME":"6490A QQQ LC/MS (Agilent)","COLUMN_NAME":"Pinnacle DB Biphenyl, 140A, 1.9mkm, 2.1mm X 50mm (Restek)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","ANALYSIS_PROTOCOL_FILE":"A010 - Ceramides.pdf"},
+
+"MS":{"INSTRUMENT_NAME":"6490A QQQ LC/MS (Agilent)","INSTRUMENT_TYPE":"QQQ","MS_TYPE":"ESI","ION_MODE":"POSITIVE"},
+
+"MS_METABOLITE_DATA":{
+"Units":"counts",
+
+"Data":[{"Metabolite":"C22 CER","S00015469":"5703936.582","S00015470":"5015879.938","S00015471":"5467201.523","S00015472":"6207717.35","S00015473":"6183899.084","S00015474":"6941223.742","S00015475":"1789750.106","S00015476":"2430036.041","S00015477":"2736578.926","S00015478":"1759028.005","S00015479":"2164439.651","S00015480":"1043406.914","S00015481":"835781.0316","S00015482":"1106883.454","S00015483":"1281598.917","S00015484":"1273825.67"},{"Metabolite":"C24:1 CER","S00015469":"22157790.11","S00015470":"20169886.19","S00015471":"28601422.45","S00015472":"38763327.08","S00015473":"33508656.7","S00015474":"27013966.14","S00015475":"4395266.064","S00015476":"5056058.144","S00015477":"5724159.406","S00015478":"3835527.436","S00015479":"4598070.547","S00015480":"3316148.601","S00015481":"2967606.983","S00015482":"4547323.576","S00015483":"4872113.069","S00015484":"4184632.31"}],
+
+"Metabolites":[{"Metabolite":"C22 CER","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5283567","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"C24:1 CER","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5283568","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""}]
+}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000828","ANALYSIS_ID":"AN001318","VERSION":"1","CREATED_ON":"August 8, 2017, 11:56 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Metabolic regulation by PARP-1 in myofibroblast differentiation and fibrosis","PROJECT_TYPE":"MS analysis","PROJECT_SUMMARY":"Analysis of wild type lung tissue after saline or bleomycin treatment","INSTITUTE":"University of Michigan","DEPARTMENT":"Deaprtment of Pathology","LABORATORY":"Sem H. Phan","LAST_NAME":"Hu","FIRST_NAME":"Biao","ADDRESS":"Ann Arbor, MI","EMAIL":"biaohu@med.umich.edu","PHONE":"734-7635731"},
+
+"STUDY":{"STUDY_TITLE":"Metabolic analysis of Parp1 ko/wt Saline & Bleo Mouse Lung Fiboblasts and Human IPF & Normal Lung Fiboblasts 3","STUDY_TYPE":"MS analysis","STUDY_SUMMARY":"Glycolysis/TCA/Nucleotide analysis (especially interested in alpha-ketoglutarate) and NAD+ and related metabolite analysis for all samples","INSTITUTE":"University of Michigan","DEPARTMENT":"Biomedical Research Core Facilities","LABORATORY":"Metabolomics core","LAST_NAME":"Kachman","FIRST_NAME":"Maureen","ADDRESS":"6300 Brehm Tower, 1000 Wall Street, Ann Arbor, MI 48105-5714","EMAIL":"mkachman@med.umich.edu","PHONE":"(734) 232-8175","NUM_GROUPS":"6","TOTAL_SUBJECTS":"16"},
+
+"SUBJECT":{"SUBJECT_TYPE":"HUMAN","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"SU0004492",
+"Sample ID":"S00015469",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004493",
+"Sample ID":"S00015470",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004494",
+"Sample ID":"S00015471",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004495",
+"Sample ID":"S00015472",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004496",
+"Sample ID":"S00015473",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004497",
+"Sample ID":"S00015474",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004498",
+"Sample ID":"S00015475",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004499",
+"Sample ID":"S00015476",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004500",
+"Sample ID":"S00015477",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004501",
+"Sample ID":"S00015478",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004502",
+"Sample ID":"S00015479",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004503",
+"Sample ID":"S00015480",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004504",
+"Sample ID":"S00015481",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004505",
+"Sample ID":"S00015482",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004506",
+"Sample ID":"S00015483",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004507",
+"Sample ID":"S00015484",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"-"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"-"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"-","SAMPLEPREP_PROTOCOL_FILENAME":"A010 - Ceramides.pdf"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Phenyl","INSTRUMENT_NAME":"6490A QQQ LC/MS (Agilent)","COLUMN_NAME":"Pinnacle DB Biphenyl, 140A, 1.9mkm, 2.1mm X 50mm (Restek)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","ANALYSIS_PROTOCOL_FILE":"A010 - Ceramides.pdf"},
+
+"MS":{"INSTRUMENT_NAME":"6490A QQQ LC/MS (Agilent)","INSTRUMENT_TYPE":"QQQ","MS_TYPE":"ESI","ION_MODE":"POSITIVE"},
+
+"MS_METABOLITE_DATA":{
+"Units":"uM",
+
+"Data":[{"Metabolite":"C14 CER","S00015469":"13.18467456","S00015470":"11.3554499","S00015471":"16.71693126","S00015472":"17.5211094","S00015473":"14.99545025","S00015474":"16.52230241","S00015475":"4.341071808","S00015476":"4.523389516","S00015477":"3.910946385","S00015478":"3.72642603","S00015479":"3.686349582","S00015480":"2.567389296","S00015481":"2.579638735","S00015482":"3.295066866","S00015483":"3.169451064","S00015484":"2.82618964"},{"Metabolite":"N-(OLEOYL)-CERAMIDE","S00015469":"60.09308441","S00015470":"56.13348308","S00015471":"79.88984208","S00015472":"80.01543077","S00015473":"47.18888104","S00015474":"52.99986529","S00015475":"8.563245435","S00015476":"8.477443107","S00015477":"8.287113223","S00015478":"8.085358","S00015479":"8.100988521","S00015480":"7.322380042","S00015481":"7.567238928","S00015482":"7.561450824","S00015483":"7.569146526","S00015484":"7.309183262"},{"Metabolite":"N-PALMITOYLSPHINGOSINE","S00015469":"3589.962036","S00015470":"3102.803433","S00015471":"5239.218675","S00015472":"4368.8023","S00015473":"2968.105857","S00015474":"3291.572604","S00015475":"111.2430941","S00015476":"134.7340545","S00015477":"102.0941312","S00015478":"106.2026024","S00015479":"96.60617206","S00015480":"129.5525361","S00015481":"121.4395177","S00015482":"158.712242","S00015483":"153.9979781","S00015484":"138.7477852"},{"Metabolite":"N-STEAROYLSPHINGOSINE","S00015469":"541.0739629","S00015470":"408.8605058","S00015471":"688.209609","S00015472":"530.1515236","S00015473":"523.4719251","S00015474":"650.0436023","S00015475":"6.172734398","S00015476":"8.660236358","S00015477":"6.583264455","S00015478":"6.456199665","S00015479":"5.610454373","S00015480":"3.182783523","S00015481":"2.541264579","S00015482":"3.43938129","S00015483":"3.66297448","S00015484":"3.129887079"},{"Metabolite":"N-ICOSANOYLSPHINGOSINE","S00015469":"842.957053","S00015470":"842.3758328","S00015471":"982.6844946","S00015472":"833.68724","S00015473":"916.7110151","S00015474":"1578.309097","S00015475":"7.319720471","S00015476":"8.581557899","S00015477":"7.358170248","S00015478":"6.659164131","S00015479":"6.719343166","S00015480":"6.324317278","S00015481":"5.929982975","S00015482":"6.889094001","S00015483":"7.170088474","S00015484":"6.964446368"},{"Metabolite":"C24 CER","S00015469":"1279.74824","S00015470":"1379.284799","S00015471":"542.9248375","S00015472":"1478.376646","S00015473":"1147.90664","S00015474":"1505.891429","S00015475":"130.060554","S00015476":"159.1229516","S00015477":"308.3833215","S00015478":"112.5124306","S00015479":"292.9832778","S00015480":"32.53552938","S00015481":"30.83932337","S00015482":"37.78045285","S00015483":"41.90340042","S00015484":"35.88320168"}],
+
+"Metabolites":[{"Metabolite":"C14 CER","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5282310","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"N-(OLEOYL)-CERAMIDE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5283563","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"N-PALMITOYLSPHINGOSINE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5283564","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"N-STEAROYLSPHINGOSINE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5283565","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"N-ICOSANOYLSPHINGOSINE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5283566","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"C24 CER","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5283571","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""}]
+}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000828","ANALYSIS_ID":"AN001319","VERSION":"1","CREATED_ON":"August 8, 2017, 11:56 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Metabolic regulation by PARP-1 in myofibroblast differentiation and fibrosis","PROJECT_TYPE":"MS analysis","PROJECT_SUMMARY":"Analysis of wild type lung tissue after saline or bleomycin treatment","INSTITUTE":"University of Michigan","DEPARTMENT":"Deaprtment of Pathology","LABORATORY":"Sem H. Phan","LAST_NAME":"Hu","FIRST_NAME":"Biao","ADDRESS":"Ann Arbor, MI","EMAIL":"biaohu@med.umich.edu","PHONE":"734-7635731"},
+
+"STUDY":{"STUDY_TITLE":"Metabolic analysis of Parp1 ko/wt Saline & Bleo Mouse Lung Fiboblasts and Human IPF & Normal Lung Fiboblasts 3","STUDY_TYPE":"MS analysis","STUDY_SUMMARY":"Glycolysis/TCA/Nucleotide analysis (especially interested in alpha-ketoglutarate) and NAD+ and related metabolite analysis for all samples","INSTITUTE":"University of Michigan","DEPARTMENT":"Biomedical Research Core Facilities","LABORATORY":"Metabolomics core","LAST_NAME":"Kachman","FIRST_NAME":"Maureen","ADDRESS":"6300 Brehm Tower, 1000 Wall Street, Ann Arbor, MI 48105-5714","EMAIL":"mkachman@med.umich.edu","PHONE":"(734) 232-8175","NUM_GROUPS":"6","TOTAL_SUBJECTS":"16"},
+
+"SUBJECT":{"SUBJECT_TYPE":"HUMAN","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"SU0004492",
+"Sample ID":"S00015469",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004493",
+"Sample ID":"S00015470",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004494",
+"Sample ID":"S00015471",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004495",
+"Sample ID":"S00015472",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004496",
+"Sample ID":"S00015473",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004497",
+"Sample ID":"S00015474",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004498",
+"Sample ID":"S00015475",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004499",
+"Sample ID":"S00015476",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004500",
+"Sample ID":"S00015477",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004501",
+"Sample ID":"S00015478",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004502",
+"Sample ID":"S00015479",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004503",
+"Sample ID":"S00015480",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004504",
+"Sample ID":"S00015481",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004505",
+"Sample ID":"S00015482",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004506",
+"Sample ID":"S00015483",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004507",
+"Sample ID":"S00015484",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"-"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"-"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"-","SAMPLEPREP_PROTOCOL_FILENAME":"A010 - Ceramides.pdf"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Amino, Aminopropyl HILIC","INSTRUMENT_NAME":"6520B Q-TOF LC/MS (Agilent)","COLUMN_NAME":"Luna NH2, 100A, 3mkm, 150mm X 1mm (Phenomenex)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","ANALYSIS_PROTOCOL_FILE":"A011 - Glycolysis-TCA-nucleotides.pdf"},
+
+"MS":{"INSTRUMENT_NAME":"6520B Q-TOF LC/MS (Agilent)","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"NEGATIVE"},
+
+"MS_METABOLITE_DATA":{
+"Units":"uM",
+
+"Data":[{"Metabolite":"PHOSPHOENOLPYRUVATE","S00015469":"","S00015470":"","S00015471":"","S00015472":"","S00015473":"","S00015474":"","S00015475":".0957662","S00015476":".1273109","S00015477":".262627","S00015478":".1784907","S00015479":".0631907","S00015480":".1120064","S00015481":".0970568","S00015482":".2332775","S00015483":".1411019","S00015484":".139734"},{"Metabolite":"D-ERYTHROSE 4-PHOSPHATE","S00015469":"20.038248","S00015470":"18.463215","S00015471":"24.897075","S00015472":"41.339513","S00015473":"26.906668","S00015474":"18.936015","S00015475":"7.1859221","S00015476":"7.6633347","S00015477":"7.3595467","S00015478":"7.6626101","S00015479":"5.3614791","S00015480":"4.9663587","S00015481":"6.1584988","S00015482":"8.5746897","S00015483":"5.041","S00015484":"5.2846295"},{"Metabolite":"BETA-NAD+","S00015469":".0429542","S00015470":".0213538","S00015471":".0553099","S00015472":".0122934","S00015473":"","S00015474":".0523494","S00015475":"2.0001918","S00015476":"1.884432","S00015477":"1.7880502","S00015478":"1.4416016","S00015479":"1.9292067","S00015480":"1.3798333","S00015481":"1.4030294","S00015482":"1.1507029","S00015483":"1.3779033","S00015484":"1.5333966"},{"Metabolite":"COENZYME II","S00015469":".306565","S00015470":".37369","S00015471":".4093067","S00015472":".2941398","S00015473":".2866139","S00015474":".3482391","S00015475":".1601165","S00015476":".1517684","S00015477":".1488863","S00015478":".157594","S00015479":".145193","S00015480":".2324267","S00015481":".2723429","S00015482":".2253776","S00015483":".3245565","S00015484":".2858331"},{"Metabolite":"SEDOHEPTULOSE 7-PHOSPHATE","S00015469":"5.9628209","S00015470":"6.2185794","S00015471":"9.420146","S00015472":"13.688768","S00015473":"9.2061606","S00015474":"6.6865866","S00015475":".8841395","S00015476":".7139528","S00015477":".8641375","S00015478":".7320475","S00015479":".7306849","S00015480":"1.154272","S00015481":"1.2961419","S00015482":"1.5113028","S00015483":"1.5292353","S00015484":"1.4073574"},{"Metabolite":"D-FRUCTOSE, 1,6-BIS(DIHYDROGEN PHOSPHATE)","S00015469":"6.3723916","S00015470":"5.439822","S00015471":"9.3443261","S00015472":"15.561284","S00015473":"10.959178","S00015474":"7.0867371","S00015475":"11.364279","S00015476":"10.741573","S00015477":"11.156786","S00015478":"10.313154","S00015479":"11.226625","S00015480":"11.72122","S00015481":"12.380766","S00015482":"10.183232","S00015483":"9.9282018","S00015484":"10.864181"},{"Metabolite":"NADP-REDUCED","S00015469":"","S00015470":".0755421","S00015471":"","S00015472":"","S00015473":"","S00015474":"","S00015475":".4728172","S00015476":".4615219","S00015477":".5132325","S00015478":".4266329","S00015479":".4589753","S00015480":".8275916","S00015481":".8698826","S00015482":".954375","S00015483":".6208281","S00015484":".8070651"},{"Metabolite":"CITRIC ACID","S00015469":"15.595332","S00015470":"16.849292","S00015471":"23.983276","S00015472":"30.592716","S00015473":"21.22123","S00015474":"18.118261","S00015475":"5.8991654","S00015476":"5.7512861","S00015477":"5.9812548","S00015478":"5.7826572","S00015479":"5.754673","S00015480":"4.2949692","S00015481":"4.575296","S00015482":"3.8840375","S00015483":"3.3337491","S00015484":"3.8567326"},{"Metabolite":"NADH","S00015469":".1592711","S00015470":".116138","S00015471":".1871239","S00015472":".2157112","S00015473":".1964078","S00015474":".1747716","S00015475":".7820604","S00015476":"1.5548812","S00015477":"1.6838621","S00015478":"1.6165801","S00015479":".8676868","S00015480":".3096472","S00015481":".3762415","S00015482":".5646147","S00015483":".4539162","S00015484":".3929547"},{"Metabolite":"ACETYL-COA","S00015469":".1490353","S00015470":".1692829","S00015471":".1256338","S00015472":".0944061","S00015473":".1456283","S00015474":".1520306","S00015475":".0325782","S00015476":".0110472","S00015477":".0198041","S00015478":".0312529","S00015479":".0276192","S00015480":".0257642","S00015481":".0128234","S00015482":".0107122","S00015483":".0165798","S00015484":".0128476"},{"Metabolite":"FAD","S00015469":".563794","S00015470":".5387095","S00015471":".5867344","S00015472":".6589072","S00015473":".5708251","S00015474":".488485","S00015475":".0958641","S00015476":".1210101","S00015477":".1205986","S00015478":".108877","S00015479":".108084","S00015480":".1980292","S00015481":".1795314","S00015482":".2030527","S00015483":".1894987","S00015484":".1953024"},{"Metabolite":"MALIC ACID","S00015469":"58.547583","S00015470":"61.338201","S00015471":"107.90417","S00015472":"158.99348","S00015473":"112.05654","S00015474":"77.08009","S00015475":"5.8923572","S00015476":"4.9490797","S00015477":"5.7228991","S00015478":"5.8795718","S00015479":"6.0309487","S00015480":"5.9355426","S00015481":"7.1125568","S00015482":"8.3023407","S00015483":"6.9307845","S00015484":"7.2478374"},{"Metabolite":"ADENOSINE TRIPHOSPHATE","S00015469":"1.1035712","S00015470":".5494341","S00015471":"1.4067392","S00015472":"1.8128907","S00015473":"1.3925519","S00015474":"1.0409066","S00015475":"24.264502","S00015476":"22.058601","S00015477":"19.217528","S00015478":"20.123856","S00015479":"21.504412","S00015480":"11.199269","S00015481":"12.616523","S00015482":"11.129699","S00015483":"9.3763254","S00015484":"11.262628"},{"Metabolite":"ROBISON ESTER","S00015469":"32.102187","S00015470":"29.382406","S00015471":"36.974363","S00015472":"60.61004","S00015473":"41.203271","S00015474":"26.926794","S00015475":"5.6627556","S00015476":"3.1875173","S00015477":"3.2625985","S00015478":"2.8042734","S00015479":"2.953797","S00015480":"5.281643","S00015481":"5.8430044","S00015482":"7.5404443","S00015483":"3.8791709","S00015484":"4.7753611"},{"Metabolite":"SUCROSE","S00015469":".988763","S00015470":".9008241","S00015471":".9309666","S00015472":"1.2047016","S00015473":"1.4064805","S00015474":".8448488","S00015475":"1.4053597","S00015476":"1.3931808","S00015477":"1.52942","S00015478":"1.4947303","S00015479":"1.2299552","S00015480":".844104","S00015481":".95206","S00015482":"1.4246512","S00015483":".9968124","S00015484":".9296339"},{"Metabolite":"ADENOSINE 5'-DIPHOSPHATE","S00015469":"5.4226688","S00015470":"4.6860995","S00015471":"7.2679813","S00015472":"6.4957224","S00015473":"7.0485665","S00015474":"5.495183","S00015475":"4.6881385","S00015476":"4.5222835","S00015477":"3.6985387","S00015478":"4.1268358","S00015479":"3.8255866","S00015480":"5.6181899","S00015481":"5.8949762","S00015482":"5.8488405","S00015483":"5.8450959","S00015484":"6.2206817"},{"Metabolite":"ADENOSINE 5'-MONOPHOSPHATE","S00015469":"407.22294","S00015470":"326.80863","S00015471":"139.18028","S00015472":"84.540786","S00015473":"217.29523","S00015474":"203.80003","S00015475":"28.270338","S00015476":"24.158615","S00015477":"22.726548","S00015478":"24.919884","S00015479":"24.324044","S00015480":"79.370131","S00015481":"92.896699","S00015482":"80.242521","S00015483":"117.29868","S00015484":"110.32047"},{"Metabolite":"GLYCERATE 3-PHOSPHATE","S00015469":".6900139","S00015470":".6752874","S00015471":".8682791","S00015472":"1.128289","S00015473":"1.1246906","S00015474":".8061432","S00015475":"1.1185312","S00015476":"1.337023","S00015477":"1.5968898","S00015478":"1.4706157","S00015479":"1.0635177","S00015480":"1.0550395","S00015481":"1.1363625","S00015482":"1.6313113","S00015483":"1.3067948","S00015484":"1.2689223"},{"Metabolite":"RIBOSE PHOSPHATE","S00015469":"13.095815","S00015470":"13.163072","S00015471":"22.114275","S00015472":"40.000622","S00015473":"27.709286","S00015474":"15.878479","S00015475":"6.3307028","S00015476":"6.2182392","S00015477":"9.6119573","S00015478":"6.5955613","S00015479":"7.3134732","S00015480":"6.6111134","S00015481":"8.8571162","S00015482":"11.821992","S00015483":"7.2819838","S00015484":"9.6029894"}],
+
+"Metabolites":[{"Metabolite":"PHOSPHOENOLPYRUVATE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"1005","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"D-ERYTHROSE 4-PHOSPHATE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"122357","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"BETA-NAD+","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"15938971","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"COENZYME II","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"15938972","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"SEDOHEPTULOSE 7-PHOSPHATE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"165007","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"D-FRUCTOSE, 1,6-BIS(DIHYDROGEN PHOSPHATE)","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"21125049","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"NADP-REDUCED","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"22833512","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"CITRIC ACID","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"311","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"NADH","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"439153","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"ACETYL-COA","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"444493","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"FAD","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"46906035","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"MALIC ACID","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"525","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"ADENOSINE TRIPHOSPHATE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5957","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"ROBISON ESTER","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5958","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"SUCROSE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5988","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"ADENOSINE 5'-DIPHOSPHATE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"6022","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"ADENOSINE 5'-MONOPHOSPHATE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"6083","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"GLYCERATE 3-PHOSPHATE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"724","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"RIBOSE PHOSPHATE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"77982","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""}]
+}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000828","ANALYSIS_ID":"AN001320","VERSION":"1","CREATED_ON":"August 8, 2017, 11:56 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Metabolic regulation by PARP-1 in myofibroblast differentiation and fibrosis","PROJECT_TYPE":"MS analysis","PROJECT_SUMMARY":"Analysis of wild type lung tissue after saline or bleomycin treatment","INSTITUTE":"University of Michigan","DEPARTMENT":"Deaprtment of Pathology","LABORATORY":"Sem H. Phan","LAST_NAME":"Hu","FIRST_NAME":"Biao","ADDRESS":"Ann Arbor, MI","EMAIL":"biaohu@med.umich.edu","PHONE":"734-7635731"},
+
+"STUDY":{"STUDY_TITLE":"Metabolic analysis of Parp1 ko/wt Saline & Bleo Mouse Lung Fiboblasts and Human IPF & Normal Lung Fiboblasts 3","STUDY_TYPE":"MS analysis","STUDY_SUMMARY":"Glycolysis/TCA/Nucleotide analysis (especially interested in alpha-ketoglutarate) and NAD+ and related metabolite analysis for all samples","INSTITUTE":"University of Michigan","DEPARTMENT":"Biomedical Research Core Facilities","LABORATORY":"Metabolomics core","LAST_NAME":"Kachman","FIRST_NAME":"Maureen","ADDRESS":"6300 Brehm Tower, 1000 Wall Street, Ann Arbor, MI 48105-5714","EMAIL":"mkachman@med.umich.edu","PHONE":"(734) 232-8175","NUM_GROUPS":"6","TOTAL_SUBJECTS":"16"},
+
+"SUBJECT":{"SUBJECT_TYPE":"HUMAN","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"SU0004492",
+"Sample ID":"S00015469",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004493",
+"Sample ID":"S00015470",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004494",
+"Sample ID":"S00015471",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004495",
+"Sample ID":"S00015472",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004496",
+"Sample ID":"S00015473",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004497",
+"Sample ID":"S00015474",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004498",
+"Sample ID":"S00015475",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004499",
+"Sample ID":"S00015476",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004500",
+"Sample ID":"S00015477",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004501",
+"Sample ID":"S00015478",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004502",
+"Sample ID":"S00015479",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004503",
+"Sample ID":"S00015480",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004504",
+"Sample ID":"S00015481",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004505",
+"Sample ID":"S00015482",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004506",
+"Sample ID":"S00015483",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004507",
+"Sample ID":"S00015484",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"-"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"-"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"-","SAMPLEPREP_PROTOCOL_FILENAME":"A010 - Ceramides.pdf"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Amino, Aminopropyl HILIC","INSTRUMENT_NAME":"6520B Q-TOF LC/MS (Agilent)","COLUMN_NAME":"Luna NH2, 100A, 3mkm, 150mm X 1mm (Phenomenex)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","ANALYSIS_PROTOCOL_FILE":"A011 - Glycolysis-TCA-nucleotides.pdf"},
+
+"MS":{"INSTRUMENT_NAME":"GC_7890N MS_5975 (Agilent)","INSTRUMENT_TYPE":"Q","MS_TYPE":"EI","ION_MODE":"POSITIVE"},
+
+"MS_METABOLITE_DATA":{
+"Units":"uM",
+
+"Data":[{"Metabolite":"PYRUVIC ACID","S00015469":"1.2120888","S00015470":"1.2122738","S00015471":"1.2166433","S00015472":"1.2240997","S00015473":"1.2343615","S00015474":"1.2364795","S00015475":"1.2239584","S00015476":"1.2458525","S00015477":"1.2510062","S00015478":"1.2534862","S00015479":"1.2427141","S00015480":"1.2304312","S00015481":"1.2203002","S00015483":"1.2220662","S00015484":"1.2503706"},{"Metabolite":"DL-ASPARTIC ACID","S00015469":"82.228826","S00015470":"83.121791","S00015471":"108.35697","S00015472":"208.59358","S00015473":"125.90848","S00015474":"193.98439","S00015475":"4.8687735","S00015476":"8.2218718","S00015477":"8.0346042","S00015478":"8.0066445","S00015479":"12.427014","S00015480":"6.3079602","S00015481":"4.6913311","S00015483":"3.7597118","S00015484":"10.857118"},{"Metabolite":"FUMARIC ACID","S00015469":"3.8291594","S00015470":"3.9963144","S00015471":"4.8130148","S00015472":"5.2062561","S00015473":"4.7341648","S00015474":"7.0042579","S00015475":"2.8785189","S00015476":"2.7818424","S00015477":"2.7896288","S00015478":"2.7916152","S00015479":"2.8256436","S00015480":"2.8390397","S00015481":"2.8076263","S00015483":"2.788486","S00015484":"3.1031532"},{"Metabolite":"2-KETOGLUTARIC ACID","S00015469":".2250877","S00015470":".2279765","S00015471":".2287517","S00015472":".2308893","S00015473":".2359683","S00015474":".2380787","S00015475":".2405373","S00015476":".2504593","S00015477":".2586114","S00015478":".2526327","S00015479":".2507883","S00015480":".2645688","S00015481":".2453656","S00015483":".2402555","S00015484":".2662557"},{"Metabolite":"L-ALANINE","S00015469":"2.1491892","S00015470":"2.4596988","S00015471":"4.2169022","S00015472":"7.72233","S00015473":"4.4421291","S00015474":"7.3234857","S00015475":".5943472","S00015476":"1.0897502","S00015477":"1.3225341","S00015478":"1.1751392","S00015479":"1.6511848","S00015480":"2.0681367","S00015481":"1.3205668","S00015483":"1.1158445","S00015484":"4.0713104"},{"Metabolite":"L-GLUTAMINE","S00015469":"6.8331443","S00015470":"6.4461493","S00015471":"19.418498","S00015472":"31.933477","S00015473":"13.350189","S00015474":"19.513302","S00015475":"11.692336","S00015476":"20.719397","S00015477":"21.157957","S00015478":"22.825003","S00015479":"29.682731","S00015480":"14.900903","S00015481":"10.147254","S00015483":"8.7444129","S00015484":"22.633999"},{"Metabolite":"DL-GLUTAMIC ACID","S00015469":"6.3028675","S00015470":"6.1040444","S00015471":"8.6936756","S00015472":"14.290988","S00015473":"8.9094007","S00015474":"14.378001","S00015475":"2.8702344","S00015476":"4.8957194","S00015477":"4.775305","S00015478":"4.8792137","S00015479":"6.8351299","S00015480":"3.9097877","S00015481":"2.9760384","S00015483":"2.4428808","S00015484":"6.6109082"},{"Metabolite":"LACTIC ACID","S00015469":"","S00015470":"","S00015471":"1.9040661","S00015472":"3.0101775","S00015473":"2.9742998","S00015474":"6.3374418","S00015475":"","S00015476":".3731999","S00015477":"1.055963","S00015478":"1.1604786","S00015479":".9431695","S00015480":"1.5286465","S00015481":".3026353","S00015483":".1891682","S00015484":"4.6088339"},{"Metabolite":"OXALACETIC ACID","S00015469":".1944054","S00015470":".1944054","S00015471":".1944054","S00015472":".1944054","S00015473":".1944054","S00015474":".1944054","S00015475":".1944054","S00015476":".1944054","S00015477":".1944054","S00015478":".1944054","S00015479":".1944054","S00015480":".1944054","S00015481":".1944054","S00015483":".1944054","S00015484":".1944054"}],
+
+"Metabolites":[{"Metabolite":"PYRUVIC ACID","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"1060","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"DL-ASPARTIC ACID","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"424","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"FUMARIC ACID","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"444972","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"2-KETOGLUTARIC ACID","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"51","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"L-ALANINE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5950","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"L-GLUTAMINE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5961","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"DL-GLUTAMIC ACID","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"611","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"LACTIC ACID","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"612","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"OXALACETIC ACID","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"970","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""}]
+}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000828","ANALYSIS_ID":"AN001834","VERSION":"1","CREATED_ON":"January 15, 2019, 12:36 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Metabolic regulation by PARP-1 in myofibroblast differentiation and fibrosis","PROJECT_TYPE":"MS analysis","PROJECT_SUMMARY":"Analysis of wild type lung tissue after saline or bleomycin treatment","INSTITUTE":"University of Michigan","DEPARTMENT":"Deaprtment of Pathology","LABORATORY":"Sem H. Phan","LAST_NAME":"Hu","FIRST_NAME":"Biao","ADDRESS":"Ann Arbor, MI","EMAIL":"biaohu@med.umich.edu","PHONE":"734-7635731"},
+
+"STUDY":{"STUDY_TITLE":"Metabolic analysis of Parp1 ko/wt Saline & Bleo Mouse Lung Fiboblasts and Human IPF & Normal Lung Fiboblasts 3","STUDY_TYPE":"MS analysis","STUDY_SUMMARY":"Glycolysis/TCA/Nucleotide analysis (especially interested in alpha-ketoglutarate) and NAD+ and related metabolite analysis for all samples","INSTITUTE":"University of Michigan","DEPARTMENT":"Biomedical Research Core Facilities","LABORATORY":"Metabolomics core","LAST_NAME":"Kachman","FIRST_NAME":"Maureen","ADDRESS":"6300 Brehm Tower, 1000 Wall Street, Ann Arbor, MI 48105-5714","EMAIL":"mkachman@med.umich.edu","PHONE":"(734) 232-8175","NUM_GROUPS":"6","TOTAL_SUBJECTS":"16"},
+
+"SUBJECT":{"SUBJECT_TYPE":"HUMAN","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"SU0004492",
+"Sample ID":"S00015469",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004493",
+"Sample ID":"S00015470",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004494",
+"Sample ID":"S00015471",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004495",
+"Sample ID":"S00015472",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004496",
+"Sample ID":"S00015473",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004497",
+"Sample ID":"S00015474",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004498",
+"Sample ID":"S00015475",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004499",
+"Sample ID":"S00015476",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004500",
+"Sample ID":"S00015477",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004501",
+"Sample ID":"S00015478",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004502",
+"Sample ID":"S00015479",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004503",
+"Sample ID":"S00015480",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004504",
+"Sample ID":"S00015481",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004505",
+"Sample ID":"S00015482",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004506",
+"Sample ID":"S00015483",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004507",
+"Sample ID":"S00015484",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"-","SAMPLE_TYPE":"Cultured cells"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"-"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"-","SAMPLEPREP_PROTOCOL_FILENAME":"A010-Ceramides.pdf"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Phenyl","INSTRUMENT_NAME":"Agilent","COLUMN_NAME":"Pinnacle DB Biphenyl, 140A, 1.9mkm, 2.1mm X 50mm (Restek)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","ANALYSIS_PROTOCOL_FILE":"A010-Ceramides.pdf","ACQUISITION_PARAMETERS_FILE":"QM033_2mmC18_Ceramide_MRM"},
+
+"MS":{"INSTRUMENT_NAME":"Agilent 6490A QQQ","INSTRUMENT_TYPE":"Triple quadrupole","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"none"},
+
+"MS_METABOLITE_DATA":{
+"Units":"counts",
+
+"Data":[{"Metabolite":"C22 CER","S00015469":"5703936.582","S00015470":"5015879.938","S00015471":"5467201.523","S00015472":"6207717.35","S00015473":"6183899.084","S00015474":"6941223.742","S00015475":"1789750.106","S00015476":"2430036.041","S00015477":"2736578.926","S00015478":"1759028.005","S00015479":"2164439.651","S00015480":"1043406.914","S00015481":"835781.0316","S00015482":"1106883.454","S00015483":"1281598.917","S00015484":"1273825.67"},{"Metabolite":"C24:1 CER","S00015469":"22157790.11","S00015470":"20169886.19","S00015471":"28601422.45","S00015472":"38763327.08","S00015473":"33508656.7","S00015474":"27013966.14","S00015475":"4395266.064","S00015476":"5056058.144","S00015477":"5724159.406","S00015478":"3835527.436","S00015479":"4598070.547","S00015480":"3316148.601","S00015481":"2967606.983","S00015482":"4547323.576","S00015483":"4872113.069","S00015484":"4184632.31"}],
+
+"Metabolites":[{"Metabolite":"C22 CER","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5283567","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"C24:1 CER","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5283568","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""}]
+}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000828","ANALYSIS_ID":"AN001835","VERSION":"1","CREATED_ON":"January 15, 2019, 12:36 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Metabolic regulation by PARP-1 in myofibroblast differentiation and fibrosis","PROJECT_TYPE":"MS analysis","PROJECT_SUMMARY":"Analysis of wild type lung tissue after saline or bleomycin treatment","INSTITUTE":"University of Michigan","DEPARTMENT":"Deaprtment of Pathology","LABORATORY":"Sem H. Phan","LAST_NAME":"Hu","FIRST_NAME":"Biao","ADDRESS":"Ann Arbor, MI","EMAIL":"biaohu@med.umich.edu","PHONE":"734-7635731"},
+
+"STUDY":{"STUDY_TITLE":"Metabolic analysis of Parp1 ko/wt Saline & Bleo Mouse Lung Fiboblasts and Human IPF & Normal Lung Fiboblasts 3","STUDY_TYPE":"MS analysis","STUDY_SUMMARY":"Glycolysis/TCA/Nucleotide analysis (especially interested in alpha-ketoglutarate) and NAD+ and related metabolite analysis for all samples","INSTITUTE":"University of Michigan","DEPARTMENT":"Biomedical Research Core Facilities","LABORATORY":"Metabolomics core","LAST_NAME":"Kachman","FIRST_NAME":"Maureen","ADDRESS":"6300 Brehm Tower, 1000 Wall Street, Ann Arbor, MI 48105-5714","EMAIL":"mkachman@med.umich.edu","PHONE":"(734) 232-8175","NUM_GROUPS":"6","TOTAL_SUBJECTS":"16"},
+
+"SUBJECT":{"SUBJECT_TYPE":"HUMAN","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"SU0004492",
+"Sample ID":"S00015469",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004493",
+"Sample ID":"S00015470",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004494",
+"Sample ID":"S00015471",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004495",
+"Sample ID":"S00015472",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004496",
+"Sample ID":"S00015473",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004497",
+"Sample ID":"S00015474",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004498",
+"Sample ID":"S00015475",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004499",
+"Sample ID":"S00015476",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004500",
+"Sample ID":"S00015477",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004501",
+"Sample ID":"S00015478",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004502",
+"Sample ID":"S00015479",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004503",
+"Sample ID":"S00015480",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004504",
+"Sample ID":"S00015481",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004505",
+"Sample ID":"S00015482",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004506",
+"Sample ID":"S00015483",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004507",
+"Sample ID":"S00015484",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"-","SAMPLE_TYPE":"Cultured cells"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"-"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"-","SAMPLEPREP_PROTOCOL_FILENAME":"A010-Ceramides.pdf"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Phenyl","INSTRUMENT_NAME":"Agilent","COLUMN_NAME":"Pinnacle DB Biphenyl, 140A, 1.9mkm, 2.1mm X 50mm (Restek)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","ANALYSIS_PROTOCOL_FILE":"A010-Ceramides.pdf","ACQUISITION_PARAMETERS_FILE":"QM033_2mmC18_Ceramide_MRM"},
+
+"MS":{"INSTRUMENT_NAME":"Agilent 6490A QQQ","INSTRUMENT_TYPE":"Triple quadrupole","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"none"},
+
+"MS_METABOLITE_DATA":{
+"Units":"uM",
+
+"Data":[{"Metabolite":"C14 CER","S00015469":"13.18467456","S00015470":"11.3554499","S00015471":"16.71693126","S00015472":"17.5211094","S00015473":"14.99545025","S00015474":"16.52230241","S00015475":"4.341071808","S00015476":"4.523389516","S00015477":"3.910946385","S00015478":"3.72642603","S00015479":"3.686349582","S00015480":"2.567389296","S00015481":"2.579638735","S00015482":"3.295066866","S00015483":"3.169451064","S00015484":"2.82618964"},{"Metabolite":"N-(OLEOYL)-CERAMIDE","S00015469":"60.09308441","S00015470":"56.13348308","S00015471":"79.88984208","S00015472":"80.01543077","S00015473":"47.18888104","S00015474":"52.99986529","S00015475":"8.563245435","S00015476":"8.477443107","S00015477":"8.287113223","S00015478":"8.085358","S00015479":"8.100988521","S00015480":"7.322380042","S00015481":"7.567238928","S00015482":"7.561450824","S00015483":"7.569146526","S00015484":"7.309183262"},{"Metabolite":"N-PALMITOYLSPHINGOSINE","S00015469":"3589.962036","S00015470":"3102.803433","S00015471":"5239.218675","S00015472":"4368.8023","S00015473":"2968.105857","S00015474":"3291.572604","S00015475":"111.2430941","S00015476":"134.7340545","S00015477":"102.0941312","S00015478":"106.2026024","S00015479":"96.60617206","S00015480":"129.5525361","S00015481":"121.4395177","S00015482":"158.712242","S00015483":"153.9979781","S00015484":"138.7477852"},{"Metabolite":"N-STEAROYLSPHINGOSINE","S00015469":"541.0739629","S00015470":"408.8605058","S00015471":"688.209609","S00015472":"530.1515236","S00015473":"523.4719251","S00015474":"650.0436023","S00015475":"6.172734398","S00015476":"8.660236358","S00015477":"6.583264455","S00015478":"6.456199665","S00015479":"5.610454373","S00015480":"3.182783523","S00015481":"2.541264579","S00015482":"3.43938129","S00015483":"3.66297448","S00015484":"3.129887079"},{"Metabolite":"N-ICOSANOYLSPHINGOSINE","S00015469":"842.957053","S00015470":"842.3758328","S00015471":"982.6844946","S00015472":"833.68724","S00015473":"916.7110151","S00015474":"1578.309097","S00015475":"7.319720471","S00015476":"8.581557899","S00015477":"7.358170248","S00015478":"6.659164131","S00015479":"6.719343166","S00015480":"6.324317278","S00015481":"5.929982975","S00015482":"6.889094001","S00015483":"7.170088474","S00015484":"6.964446368"},{"Metabolite":"C24 CER","S00015469":"1279.74824","S00015470":"1379.284799","S00015471":"542.9248375","S00015472":"1478.376646","S00015473":"1147.90664","S00015474":"1505.891429","S00015475":"130.060554","S00015476":"159.1229516","S00015477":"308.3833215","S00015478":"112.5124306","S00015479":"292.9832778","S00015480":"32.53552938","S00015481":"30.83932337","S00015482":"37.78045285","S00015483":"41.90340042","S00015484":"35.88320168"}],
+
+"Metabolites":[{"Metabolite":"C14 CER","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5282310","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"N-(OLEOYL)-CERAMIDE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5283563","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"N-PALMITOYLSPHINGOSINE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5283564","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"N-STEAROYLSPHINGOSINE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5283565","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"N-ICOSANOYLSPHINGOSINE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5283566","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"C24 CER","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5283571","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""}]
+}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000828","ANALYSIS_ID":"AN001836","VERSION":"1","CREATED_ON":"January 15, 2019, 12:36 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Metabolic regulation by PARP-1 in myofibroblast differentiation and fibrosis","PROJECT_TYPE":"MS analysis","PROJECT_SUMMARY":"Analysis of wild type lung tissue after saline or bleomycin treatment","INSTITUTE":"University of Michigan","DEPARTMENT":"Deaprtment of Pathology","LABORATORY":"Sem H. Phan","LAST_NAME":"Hu","FIRST_NAME":"Biao","ADDRESS":"Ann Arbor, MI","EMAIL":"biaohu@med.umich.edu","PHONE":"734-7635731"},
+
+"STUDY":{"STUDY_TITLE":"Metabolic analysis of Parp1 ko/wt Saline & Bleo Mouse Lung Fiboblasts and Human IPF & Normal Lung Fiboblasts 3","STUDY_TYPE":"MS analysis","STUDY_SUMMARY":"Glycolysis/TCA/Nucleotide analysis (especially interested in alpha-ketoglutarate) and NAD+ and related metabolite analysis for all samples","INSTITUTE":"University of Michigan","DEPARTMENT":"Biomedical Research Core Facilities","LABORATORY":"Metabolomics core","LAST_NAME":"Kachman","FIRST_NAME":"Maureen","ADDRESS":"6300 Brehm Tower, 1000 Wall Street, Ann Arbor, MI 48105-5714","EMAIL":"mkachman@med.umich.edu","PHONE":"(734) 232-8175","NUM_GROUPS":"6","TOTAL_SUBJECTS":"16"},
+
+"SUBJECT":{"SUBJECT_TYPE":"HUMAN","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"SU0004492",
+"Sample ID":"S00015469",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004493",
+"Sample ID":"S00015470",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004494",
+"Sample ID":"S00015471",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004495",
+"Sample ID":"S00015472",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004496",
+"Sample ID":"S00015473",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004497",
+"Sample ID":"S00015474",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004498",
+"Sample ID":"S00015475",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004499",
+"Sample ID":"S00015476",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004500",
+"Sample ID":"S00015477",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004501",
+"Sample ID":"S00015478",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004502",
+"Sample ID":"S00015479",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004503",
+"Sample ID":"S00015480",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004504",
+"Sample ID":"S00015481",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004505",
+"Sample ID":"S00015482",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004506",
+"Sample ID":"S00015483",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004507",
+"Sample ID":"S00015484",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"-","SAMPLE_TYPE":"Cultured cells"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"-"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"-","SAMPLEPREP_PROTOCOL_FILENAME":"A010-Ceramides.pdf"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"HILIC","INSTRUMENT_NAME":"Agilent","COLUMN_NAME":"Phenomenex Luna NH2 (150 x 1mm, 3um)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","ANALYSIS_PROTOCOL_FILE":"A011-Glycolysis-TCA-nucleotides.pdf","ACQUISITION_PARAMETERS_FILE":"QTOF-002-HILIC-35min-1mm.m"},
+
+"MS":{"INSTRUMENT_NAME":"Agilent 6520B QTOF","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"none"},
+
+"MS_METABOLITE_DATA":{
+"Units":"uM",
+
+"Data":[{"Metabolite":"PHOSPHOENOLPYRUVATE","S00015469":"","S00015470":"","S00015471":"","S00015472":"","S00015473":"","S00015474":"","S00015475":".0957662","S00015476":".1273109","S00015477":".262627","S00015478":".1784907","S00015479":".0631907","S00015480":".1120064","S00015481":".0970568","S00015482":".2332775","S00015483":".1411019","S00015484":".139734"},{"Metabolite":"D-ERYTHROSE 4-PHOSPHATE","S00015469":"20.038248","S00015470":"18.463215","S00015471":"24.897075","S00015472":"41.339513","S00015473":"26.906668","S00015474":"18.936015","S00015475":"7.1859221","S00015476":"7.6633347","S00015477":"7.3595467","S00015478":"7.6626101","S00015479":"5.3614791","S00015480":"4.9663587","S00015481":"6.1584988","S00015482":"8.5746897","S00015483":"5.041","S00015484":"5.2846295"},{"Metabolite":"BETA-NAD+","S00015469":".0429542","S00015470":".0213538","S00015471":".0553099","S00015472":".0122934","S00015473":"","S00015474":".0523494","S00015475":"2.0001918","S00015476":"1.884432","S00015477":"1.7880502","S00015478":"1.4416016","S00015479":"1.9292067","S00015480":"1.3798333","S00015481":"1.4030294","S00015482":"1.1507029","S00015483":"1.3779033","S00015484":"1.5333966"},{"Metabolite":"COENZYME II","S00015469":".306565","S00015470":".37369","S00015471":".4093067","S00015472":".2941398","S00015473":".2866139","S00015474":".3482391","S00015475":".1601165","S00015476":".1517684","S00015477":".1488863","S00015478":".157594","S00015479":".145193","S00015480":".2324267","S00015481":".2723429","S00015482":".2253776","S00015483":".3245565","S00015484":".2858331"},{"Metabolite":"SEDOHEPTULOSE 7-PHOSPHATE","S00015469":"5.9628209","S00015470":"6.2185794","S00015471":"9.420146","S00015472":"13.688768","S00015473":"9.2061606","S00015474":"6.6865866","S00015475":".8841395","S00015476":".7139528","S00015477":".8641375","S00015478":".7320475","S00015479":".7306849","S00015480":"1.154272","S00015481":"1.2961419","S00015482":"1.5113028","S00015483":"1.5292353","S00015484":"1.4073574"},{"Metabolite":"D-FRUCTOSE, 1,6-BIS(DIHYDROGEN PHOSPHATE)","S00015469":"6.3723916","S00015470":"5.439822","S00015471":"9.3443261","S00015472":"15.561284","S00015473":"10.959178","S00015474":"7.0867371","S00015475":"11.364279","S00015476":"10.741573","S00015477":"11.156786","S00015478":"10.313154","S00015479":"11.226625","S00015480":"11.72122","S00015481":"12.380766","S00015482":"10.183232","S00015483":"9.9282018","S00015484":"10.864181"},{"Metabolite":"NADP-REDUCED","S00015469":"","S00015470":".0755421","S00015471":"","S00015472":"","S00015473":"","S00015474":"","S00015475":".4728172","S00015476":".4615219","S00015477":".5132325","S00015478":".4266329","S00015479":".4589753","S00015480":".8275916","S00015481":".8698826","S00015482":".954375","S00015483":".6208281","S00015484":".8070651"},{"Metabolite":"CITRIC ACID","S00015469":"15.595332","S00015470":"16.849292","S00015471":"23.983276","S00015472":"30.592716","S00015473":"21.22123","S00015474":"18.118261","S00015475":"5.8991654","S00015476":"5.7512861","S00015477":"5.9812548","S00015478":"5.7826572","S00015479":"5.754673","S00015480":"4.2949692","S00015481":"4.575296","S00015482":"3.8840375","S00015483":"3.3337491","S00015484":"3.8567326"},{"Metabolite":"NADH","S00015469":".1592711","S00015470":".116138","S00015471":".1871239","S00015472":".2157112","S00015473":".1964078","S00015474":".1747716","S00015475":".7820604","S00015476":"1.5548812","S00015477":"1.6838621","S00015478":"1.6165801","S00015479":".8676868","S00015480":".3096472","S00015481":".3762415","S00015482":".5646147","S00015483":".4539162","S00015484":".3929547"},{"Metabolite":"ACETYL-COA","S00015469":".1490353","S00015470":".1692829","S00015471":".1256338","S00015472":".0944061","S00015473":".1456283","S00015474":".1520306","S00015475":".0325782","S00015476":".0110472","S00015477":".0198041","S00015478":".0312529","S00015479":".0276192","S00015480":".0257642","S00015481":".0128234","S00015482":".0107122","S00015483":".0165798","S00015484":".0128476"},{"Metabolite":"FAD","S00015469":".563794","S00015470":".5387095","S00015471":".5867344","S00015472":".6589072","S00015473":".5708251","S00015474":".488485","S00015475":".0958641","S00015476":".1210101","S00015477":".1205986","S00015478":".108877","S00015479":".108084","S00015480":".1980292","S00015481":".1795314","S00015482":".2030527","S00015483":".1894987","S00015484":".1953024"},{"Metabolite":"MALIC ACID","S00015469":"58.547583","S00015470":"61.338201","S00015471":"107.90417","S00015472":"158.99348","S00015473":"112.05654","S00015474":"77.08009","S00015475":"5.8923572","S00015476":"4.9490797","S00015477":"5.7228991","S00015478":"5.8795718","S00015479":"6.0309487","S00015480":"5.9355426","S00015481":"7.1125568","S00015482":"8.3023407","S00015483":"6.9307845","S00015484":"7.2478374"},{"Metabolite":"ADENOSINE TRIPHOSPHATE","S00015469":"1.1035712","S00015470":".5494341","S00015471":"1.4067392","S00015472":"1.8128907","S00015473":"1.3925519","S00015474":"1.0409066","S00015475":"24.264502","S00015476":"22.058601","S00015477":"19.217528","S00015478":"20.123856","S00015479":"21.504412","S00015480":"11.199269","S00015481":"12.616523","S00015482":"11.129699","S00015483":"9.3763254","S00015484":"11.262628"},{"Metabolite":"ROBISON ESTER","S00015469":"32.102187","S00015470":"29.382406","S00015471":"36.974363","S00015472":"60.61004","S00015473":"41.203271","S00015474":"26.926794","S00015475":"5.6627556","S00015476":"3.1875173","S00015477":"3.2625985","S00015478":"2.8042734","S00015479":"2.953797","S00015480":"5.281643","S00015481":"5.8430044","S00015482":"7.5404443","S00015483":"3.8791709","S00015484":"4.7753611"},{"Metabolite":"SUCROSE","S00015469":".988763","S00015470":".9008241","S00015471":".9309666","S00015472":"1.2047016","S00015473":"1.4064805","S00015474":".8448488","S00015475":"1.4053597","S00015476":"1.3931808","S00015477":"1.52942","S00015478":"1.4947303","S00015479":"1.2299552","S00015480":".844104","S00015481":".95206","S00015482":"1.4246512","S00015483":".9968124","S00015484":".9296339"},{"Metabolite":"ADENOSINE 5'-DIPHOSPHATE","S00015469":"5.4226688","S00015470":"4.6860995","S00015471":"7.2679813","S00015472":"6.4957224","S00015473":"7.0485665","S00015474":"5.495183","S00015475":"4.6881385","S00015476":"4.5222835","S00015477":"3.6985387","S00015478":"4.1268358","S00015479":"3.8255866","S00015480":"5.6181899","S00015481":"5.8949762","S00015482":"5.8488405","S00015483":"5.8450959","S00015484":"6.2206817"},{"Metabolite":"ADENOSINE 5'-MONOPHOSPHATE","S00015469":"407.22294","S00015470":"326.80863","S00015471":"139.18028","S00015472":"84.540786","S00015473":"217.29523","S00015474":"203.80003","S00015475":"28.270338","S00015476":"24.158615","S00015477":"22.726548","S00015478":"24.919884","S00015479":"24.324044","S00015480":"79.370131","S00015481":"92.896699","S00015482":"80.242521","S00015483":"117.29868","S00015484":"110.32047"},{"Metabolite":"GLYCERATE 3-PHOSPHATE","S00015469":".6900139","S00015470":".6752874","S00015471":".8682791","S00015472":"1.128289","S00015473":"1.1246906","S00015474":".8061432","S00015475":"1.1185312","S00015476":"1.337023","S00015477":"1.5968898","S00015478":"1.4706157","S00015479":"1.0635177","S00015480":"1.0550395","S00015481":"1.1363625","S00015482":"1.6313113","S00015483":"1.3067948","S00015484":"1.2689223"},{"Metabolite":"RIBOSE PHOSPHATE","S00015469":"13.095815","S00015470":"13.163072","S00015471":"22.114275","S00015472":"40.000622","S00015473":"27.709286","S00015474":"15.878479","S00015475":"6.3307028","S00015476":"6.2182392","S00015477":"9.6119573","S00015478":"6.5955613","S00015479":"7.3134732","S00015480":"6.6111134","S00015481":"8.8571162","S00015482":"11.821992","S00015483":"7.2819838","S00015484":"9.6029894"}],
+
+"Metabolites":[{"Metabolite":"PHOSPHOENOLPYRUVATE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"1005","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"D-ERYTHROSE 4-PHOSPHATE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"122357","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"BETA-NAD+","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"15938971","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"COENZYME II","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"15938972","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"SEDOHEPTULOSE 7-PHOSPHATE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"165007","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"D-FRUCTOSE, 1,6-BIS(DIHYDROGEN PHOSPHATE)","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"21125049","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"NADP-REDUCED","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"22833512","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"CITRIC ACID","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"311","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"NADH","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"439153","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"ACETYL-COA","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"444493","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"FAD","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"46906035","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"MALIC ACID","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"525","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"ADENOSINE TRIPHOSPHATE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5957","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"ROBISON ESTER","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5958","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"SUCROSE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5988","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"ADENOSINE 5'-DIPHOSPHATE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"6022","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"ADENOSINE 5'-MONOPHOSPHATE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"6083","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"GLYCERATE 3-PHOSPHATE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"724","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"RIBOSE PHOSPHATE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"77982","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""}]
+}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000828","ANALYSIS_ID":"AN001837","VERSION":"1","CREATED_ON":"January 15, 2019, 12:36 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Metabolic regulation by PARP-1 in myofibroblast differentiation and fibrosis","PROJECT_TYPE":"MS analysis","PROJECT_SUMMARY":"Analysis of wild type lung tissue after saline or bleomycin treatment","INSTITUTE":"University of Michigan","DEPARTMENT":"Deaprtment of Pathology","LABORATORY":"Sem H. Phan","LAST_NAME":"Hu","FIRST_NAME":"Biao","ADDRESS":"Ann Arbor, MI","EMAIL":"biaohu@med.umich.edu","PHONE":"734-7635731"},
+
+"STUDY":{"STUDY_TITLE":"Metabolic analysis of Parp1 ko/wt Saline & Bleo Mouse Lung Fiboblasts and Human IPF & Normal Lung Fiboblasts 3","STUDY_TYPE":"MS analysis","STUDY_SUMMARY":"Glycolysis/TCA/Nucleotide analysis (especially interested in alpha-ketoglutarate) and NAD+ and related metabolite analysis for all samples","INSTITUTE":"University of Michigan","DEPARTMENT":"Biomedical Research Core Facilities","LABORATORY":"Metabolomics core","LAST_NAME":"Kachman","FIRST_NAME":"Maureen","ADDRESS":"6300 Brehm Tower, 1000 Wall Street, Ann Arbor, MI 48105-5714","EMAIL":"mkachman@med.umich.edu","PHONE":"(734) 232-8175","NUM_GROUPS":"6","TOTAL_SUBJECTS":"16"},
+
+"SUBJECT":{"SUBJECT_TYPE":"HUMAN","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"SU0004492",
+"Sample ID":"S00015469",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004493",
+"Sample ID":"S00015470",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004494",
+"Sample ID":"S00015471",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004495",
+"Sample ID":"S00015472",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004496",
+"Sample ID":"S00015473",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004497",
+"Sample ID":"S00015474",
+"Factors":{"Sample type":"Tissues","Species":"Mus musculus","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"Y"}
+},
+{
+"Subject ID":"SU0004498",
+"Sample ID":"S00015475",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004499",
+"Sample ID":"S00015476",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004500",
+"Sample ID":"S00015477",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004501",
+"Sample ID":"S00015478",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004502",
+"Sample ID":"S00015479",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"N","saline/HLF":"Y","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004503",
+"Sample ID":"S00015480",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004504",
+"Sample ID":"S00015481",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004505",
+"Sample ID":"S00015482",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004506",
+"Sample ID":"S00015483",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+},
+{
+"Subject ID":"SU0004507",
+"Sample ID":"S00015484",
+"Factors":{"Sample type":"Cells","Species":"Homo sapiens","bleomycin/IPF":"Y","saline/HLF":"N","wt B6":"N"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"-","SAMPLE_TYPE":"Cultured cells"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"-"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"-","SAMPLEPREP_PROTOCOL_FILENAME":"A010-Ceramides.pdf"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"GC","INSTRUMENT_NAME":"Agilent GC_7890N","COLUMN_NAME":"Agilent DB5-MS (30m Ã— 0.25mm, 0.25um)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","ANALYSIS_PROTOCOL_FILE":"A011-Glycolysis-TCA-nucleotides.pdf","ACQUISITION_PARAMETERS_FILE":"ALPHA KETO ACIDS-FULL.M"},
+
+"MS":{"INSTRUMENT_NAME":"Agilent 5975","INSTRUMENT_TYPE":"Single quadrupole","MS_TYPE":"EI","ION_MODE":"POSITIVE","MS_COMMENTS":"none"},
+
+"MS_METABOLITE_DATA":{
+"Units":"uM",
+
+"Data":[{"Metabolite":"PYRUVIC ACID","S00015469":"1.2120888","S00015470":"1.2122738","S00015471":"1.2166433","S00015472":"1.2240997","S00015473":"1.2343615","S00015474":"1.2364795","S00015475":"1.2239584","S00015476":"1.2458525","S00015477":"1.2510062","S00015478":"1.2534862","S00015479":"1.2427141","S00015480":"1.2304312","S00015481":"1.2203002","S00015483":"1.2220662","S00015484":"1.2503706"},{"Metabolite":"DL-ASPARTIC ACID","S00015469":"82.228826","S00015470":"83.121791","S00015471":"108.35697","S00015472":"208.59358","S00015473":"125.90848","S00015474":"193.98439","S00015475":"4.8687735","S00015476":"8.2218718","S00015477":"8.0346042","S00015478":"8.0066445","S00015479":"12.427014","S00015480":"6.3079602","S00015481":"4.6913311","S00015483":"3.7597118","S00015484":"10.857118"},{"Metabolite":"FUMARIC ACID","S00015469":"3.8291594","S00015470":"3.9963144","S00015471":"4.8130148","S00015472":"5.2062561","S00015473":"4.7341648","S00015474":"7.0042579","S00015475":"2.8785189","S00015476":"2.7818424","S00015477":"2.7896288","S00015478":"2.7916152","S00015479":"2.8256436","S00015480":"2.8390397","S00015481":"2.8076263","S00015483":"2.788486","S00015484":"3.1031532"},{"Metabolite":"2-KETOGLUTARIC ACID","S00015469":".2250877","S00015470":".2279765","S00015471":".2287517","S00015472":".2308893","S00015473":".2359683","S00015474":".2380787","S00015475":".2405373","S00015476":".2504593","S00015477":".2586114","S00015478":".2526327","S00015479":".2507883","S00015480":".2645688","S00015481":".2453656","S00015483":".2402555","S00015484":".2662557"},{"Metabolite":"L-ALANINE","S00015469":"2.1491892","S00015470":"2.4596988","S00015471":"4.2169022","S00015472":"7.72233","S00015473":"4.4421291","S00015474":"7.3234857","S00015475":".5943472","S00015476":"1.0897502","S00015477":"1.3225341","S00015478":"1.1751392","S00015479":"1.6511848","S00015480":"2.0681367","S00015481":"1.3205668","S00015483":"1.1158445","S00015484":"4.0713104"},{"Metabolite":"L-GLUTAMINE","S00015469":"6.8331443","S00015470":"6.4461493","S00015471":"19.418498","S00015472":"31.933477","S00015473":"13.350189","S00015474":"19.513302","S00015475":"11.692336","S00015476":"20.719397","S00015477":"21.157957","S00015478":"22.825003","S00015479":"29.682731","S00015480":"14.900903","S00015481":"10.147254","S00015483":"8.7444129","S00015484":"22.633999"},{"Metabolite":"DL-GLUTAMIC ACID","S00015469":"6.3028675","S00015470":"6.1040444","S00015471":"8.6936756","S00015472":"14.290988","S00015473":"8.9094007","S00015474":"14.378001","S00015475":"2.8702344","S00015476":"4.8957194","S00015477":"4.775305","S00015478":"4.8792137","S00015479":"6.8351299","S00015480":"3.9097877","S00015481":"2.9760384","S00015483":"2.4428808","S00015484":"6.6109082"},{"Metabolite":"LACTIC ACID","S00015469":"","S00015470":"","S00015471":"1.9040661","S00015472":"3.0101775","S00015473":"2.9742998","S00015474":"6.3374418","S00015475":"","S00015476":".3731999","S00015477":"1.055963","S00015478":"1.1604786","S00015479":".9431695","S00015480":"1.5286465","S00015481":".3026353","S00015483":".1891682","S00015484":"4.6088339"},{"Metabolite":"OXALACETIC ACID","S00015469":".1944054","S00015470":".1944054","S00015471":".1944054","S00015472":".1944054","S00015473":".1944054","S00015474":".1944054","S00015475":".1944054","S00015476":".1944054","S00015477":".1944054","S00015478":".1944054","S00015479":".1944054","S00015480":".1944054","S00015481":".1944054","S00015483":".1944054","S00015484":".1944054"}],
+
+"Metabolites":[{"Metabolite":"PYRUVIC ACID","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"1060","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"DL-ASPARTIC ACID","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"424","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"FUMARIC ACID","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"444972","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"2-KETOGLUTARIC ACID","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"51","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"L-ALANINE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5950","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"L-GLUTAMINE","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"5961","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"DL-GLUTAMIC ACID","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"611","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"LACTIC ACID","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"612","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""},{"Metabolite":"OXALACETIC ACID","moverz_quant":"","ri":"","ri_type":"","pubchem_id":"970","inchi_key":"","kegg_id":"","other_id":"","other_id_type":""}]
+}
+
+}
+

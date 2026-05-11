@@ -1,0 +1,67 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003478","ANALYSIS_ID":"AN005713","VERSION":"1","CREATED_ON":"09-19-2024"},
+
+"PROJECT":{"PROJECT_TITLE":"Acid-sensing receptor, GPR65, on tumor macrophages drives accelerated tumor growth in obesity","PROJECT_SUMMARY":"Multiple cancers, including colorectal cancer (CRC), are more frequent and often more aggressive in obese individuals. Here, we show that macrophages accumulate within tumors of obese CRC patients and in obese CRC mice and promote accelerated tumor growth. These changes are initiated by oleic acid accumulation and subsequent tumor cell-derived acid production, and driven by signaling through GPR65, an acid-sensing receptor on CRC-associated macrophages. We demonstrate a similar role for GPR65 in hepatocellular carcinoma (HCC) in obese mice. Tumors in obese patients with CRC or HCC also exhibit increased GPR65 expression, suggesting that the mechanism revealed here likely contributes to tumor growth in a range of obesity-associated cancers and represents a potential therapeutic target.","INSTITUTE":"Stanford University","LAST_NAME":"Bagchi","FIRST_NAME":"Sreya","ADDRESS":"3373 Hillview Avenue","EMAIL":"sbagchi@stanford.edu","PHONE":"4086214773","DOI":"http://dx.doi.org/10.21228/M8CZ33"},
+
+"STUDY":{"STUDY_TITLE":"Fatty acid analysis of differently sized MC38 tumors harvested 3 weeks post implantation from control-diet- or high-fat-diet-fed C57BL/6 mice revealed an increase in tumoral oleic acid in high-fat-diet-fed mice.","STUDY_SUMMARY":"MC38 tumors were harvested 3 weeks post implantation from control-diet- and high-fat-diet-fed mice. At this point, tumors from high-fat-diet-fed mice were larger than that of control-diet-fed mice. These tumors were subject to fatty acid analysis via GC-FID. The resulting data revealed an increase in oleic acid in tumors from high-fat-diet-fed mice. Oleic acid was the only fatty acid to exhibit this trend.","INSTITUTE":"Stanford University","LAST_NAME":"Bagchi","FIRST_NAME":"Sreya","ADDRESS":"3373 Hillview Avenue","EMAIL":"sbagchi@stanford.edu","PHONE":"4086214773","SUBMIT_DATE":"2024-09-19"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mammal","SUBJECT_SPECIES":"Mus musculus","TAXONOMY_ID":"10090","GENOTYPE_STRAIN":"C57BL/6","AGE_OR_AGE_RANGE":"4-5 months"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"1",
+"Factors":{"Sample source":"MC38 murine whole tumor","Treatment":"CD- same size tumor"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"2",
+"Factors":{"Sample source":"MC38 murine whole tumor","Treatment":"CD- same size tumor"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"3",
+"Factors":{"Sample source":"MC38 murine whole tumor","Treatment":"CD- same size tumor"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"4",
+"Factors":{"Sample source":"MC38 murine whole tumor","Treatment":"HFD- same size tumor"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"5",
+"Factors":{"Sample source":"MC38 murine whole tumor","Treatment":"HFD- same size tumor"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"6",
+"Factors":{"Sample source":"MC38 murine whole tumor","Treatment":"HFD- same size tumor"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"7",
+"Factors":{"Sample source":"MC38 murine whole tumor","Treatment":"HFD- same size tumor"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"MC38 tumors from control and high-fat diet fed mice were collected 7-10 days post tumor implantation.","SAMPLE_TYPE":"Whole tumor"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"C57BL/6 mice were divided into two groups- control diet and high-fat diet. 2 month old mice were fed respective diets from 2 months, at which point MC38 tumors were implanted."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Whole tumors were resected and immediately frozen and sent for fatty acid analysis.","SAMPLEPREP_PROTOCOL_FILENAME":"MC38_fatty_acid_GC_protocol.pdf"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"GC-FID was performed on an Agilent 6890N GC coupled to a FID ( flame ionization detector). The FID detector was operated at 260 Â°C. The hydrogen flow to the detector was 30 mL/min and air flow was 400 mL/min. The sampling rate of the FID was 20 Hz.","METHODS_FILENAME":"MC38_fatty_acid_GC_protocol.pdf","INSTRUMENT_NAME":"Agilent 6890N","COLUMN_NAME":"Agilent DB-23 (60m x 0.25mm, 0.25um)","COLUMN_TEMPERATURE":"250","FLOW_GRADIENT":"Temperature-programmed GC","FLOW_RATE":"1.5 mL/min","INTERNAL_STANDARD":"pentadecanoic acid (15:0)","SOLVENT_A":"3 M methanolic hydrochloric acid","SOLVENT_B":"100% hexane","CHROMATOGRAPHY_TYPE":"GC"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"N/A (FID detection was used)","INSTRUMENT_TYPE":"Other","MS_TYPE":"Other","MS_COMMENTS":"No MS involved (FID detection was used)","ION_MODE":"UNSPECIFIED"},
+
+"MS_METABOLITE_DATA":{
+"Units":"nmol/mg dry wt",
+
+"Data":[{"Metabolite":"alpha-linolenic acid","1":"21.9680","2":"21.9240","3":"37.2880","4":"22.1710","5":"16.7120","6":"17.7530","7":"13.7210"},{"Metabolite":"arachidonic acid","1":"61.5000","2":"62.7590","3":"45.9220","4":"102.0880","5":"50.4240","6":"53.1720","7":"67.9930"},{"Metabolite":"behenic acid","1":"3.0300","2":"2.2700","3":"1.7330","4":"7.5430","5":"1.5470","6":"1.7340","7":"1.9020"},{"Metabolite":"dihomo-gamma-linolenic acid","1":"6.4590","2":"6.7120","3":"6.7570","4":"16.7590","5":"5.8680","6":"7.6960","7":"7.3950"},{"Metabolite":"docosahexaenoic acid","1":"22.5040","2":"25.1910","3":"23.9350","4":"12.4120","5":"11.3430","6":"11.9230","7":"15.9450"},{"Metabolite":"eicosenoic acid","1":"16.1020","2":"11.3540","3":"8.7020","4":"34.2370","5":"11.1530","6":"11.3490","7":"14.7950"},{"Metabolite":"Icosadienoic acid","1":"7.2930","2":"5.0820","3":"5.7140","4":"28.0620","5":"9.1310","6":"8.7590","7":"10.8400"},{"Metabolite":"linoleic acid","1":"675.3100","2":"596.6140","3":"726.2310","4":"936.7720","5":"492.9790","6":"501.9060","7":"483.6820"},{"Metabolite":"myristic acid","1":"26.6430","2":"25.1590","3":"31.4000","4":"17.7910","5":"22.4600","6":"19.4530","7":"24.0840"},{"Metabolite":"nervonic acid","1":"6.3260","2":"2.6930","3":"3.0220","4":"11.7810","5":"2.0990","6":"2.4260","7":"3.3910"},{"Metabolite":"oleic acid","1":"744.4500","2":"724.6450","3":"730.6600","4":"2296.0560","5":"1094.3140","6":"1053.6140","7":"1158.6790"},{"Metabolite":"palmitic acid","1":"449.4670","2":"427.2610","3":"483.5580","4":"962.3510","5":"504.8740","6":"473.9720","7":"528.5140"},{"Metabolite":"palmitoleic acid","1":"84.7340","2":"125.7210","3":"130.9970","4":"151.5990","5":"124.1490","6":"110.0570","7":"116.3980"},{"Metabolite":"stearic acid","1":"160.9630","2":"151.8430","3":"116.2850","4":"537.8660","5":"144.0670","6":"149.1650","7":"189.2080"},{"Metabolite":"tetracosanoic acid","1":"3.9330","2":"3.8600","3":"2.0010","4":"7.1170","5":"2.1070","6":"1.9450","7":"3.1950"}],
+
+"Metabolites":[{"Metabolite":"alpha-linolenic acid","pubchem_id":"5280934","inchi_key":"","kegg_id":"C06427","other_id":"","other_id_type":"","ri":"14.238","ri_type":"","moverz_quant":"","":""},{"Metabolite":"arachidonic acid","pubchem_id":"444899","inchi_key":"","kegg_id":"C00219","other_id":"","other_id_type":"","ri":"17.028","ri_type":"","moverz_quant":"","":""},{"Metabolite":"behenic acid","pubchem_id":"8215","inchi_key":"","kegg_id":"C08281","other_id":"","other_id_type":"","ri":"17.901","ri_type":"","moverz_quant":"","":""},{"Metabolite":"dihomo-gamma-linolenic acid","pubchem_id":"5280581","inchi_key":"","kegg_id":"C03242","other_id":"","other_id_type":"","ri":"16.684","ri_type":"","moverz_quant":"","":""},{"Metabolite":"docosahexaenoic acid","pubchem_id":"45934466","inchi_key":"","kegg_id":"C06429","other_id":"","other_id_type":"","ri":"23.005","ri_type":"","moverz_quant":"","":""},{"Metabolite":"eicosenoic acid","pubchem_id":"46234793","inchi_key":"","kegg_id":"C16526","other_id":"","other_id_type":"","ri":"15.364","ri_type":"","moverz_quant":"","":""},{"Metabolite":"Icosadienoic acid","pubchem_id":"6439848","inchi_key":"","kegg_id":"C16525","other_id":"","other_id_type":"","ri":"16.171","ri_type":"","moverz_quant":"","":""},{"Metabolite":"linoleic acid","pubchem_id":"5280450","inchi_key":"","kegg_id":"C01595","other_id":"","other_id_type":"","ri":"13.315","ri_type":"","moverz_quant":"","":""},{"Metabolite":"myristic acid","pubchem_id":"11005","inchi_key":"","kegg_id":"C06424","other_id":"","other_id_type":"","ri":"7.544","ri_type":"","moverz_quant":"","":""},{"Metabolite":"nervonic acid","pubchem_id":"5281120","inchi_key":"","kegg_id":"C08323","other_id":"","other_id_type":"","ri":"22.723","ri_type":"","moverz_quant":"","":""},{"Metabolite":"oleic acid","pubchem_id":"445639","inchi_key":"","kegg_id":"C00712","other_id":"","other_id_type":"","ri":"12.571","ri_type":"","moverz_quant":"","":""},{"Metabolite":"palmitic acid","pubchem_id":"985","inchi_key":"","kegg_id":"C00249","other_id":"","other_id_type":"","ri":"9.637","ri_type":"","moverz_quant":"","":""},{"Metabolite":"palmitoleic acid","pubchem_id":"445638","inchi_key":"","kegg_id":"C08362","other_id":"","other_id_type":"","ri":"10.079","ri_type":"","moverz_quant":"","":""},{"Metabolite":"stearic acid","pubchem_id":"5281","inchi_key":"","kegg_id":"C01530","other_id":"","other_id_type":"","ri":"12.151","ri_type":"","moverz_quant":"","":""},{"Metabolite":"tetracosanoic acid","pubchem_id":"11197","inchi_key":"","kegg_id":"C08320","other_id":"","other_id_type":"","ri":"21.848","ri_type":"","moverz_quant":"","":""}]
+}
+
+}
+

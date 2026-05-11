@@ -1,0 +1,2040 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003616","ANALYSIS_ID":"AN005941","PROJECT_ID":"PR002235","VERSION":"1","CREATED_ON":"December 9, 2024, 7:08 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"An insight into the chemical exposome during pregnancy","PROJECT_TYPE":"Research","PROJECT_SUMMARY":"This project focuses on the non-targeted analysis of serum and placenta samples from pregnant women to identify exogenous chemicals.","INSTITUTE":"NYU Grossman School of Medicine","DEPARTMENT":"Department of Pediatrics","LABORATORY":"MS6 98","LAST_NAME":"Xiaowen","FIRST_NAME":"Ji","ADDRESS":"550 1st Ave","EMAIL":"jix01@nyu.edu; Xiaowen.Ji@nyulangone.org","PHONE":"3476227357","FUNDING_SOURCE":"K99/R00 ES032892-01","CONTRIBUTORS":"Xiaowen Ji, Mathusa Lakuleswaran, Dimitri Abrahamsson"},
+
+"STUDY":{"STUDY_TITLE":"Non-Targeted Analysis of the Chemical Exposome During Pregnancy Using High-Resolution Mass Spectrometry","STUDY_TYPE":"Research","STUDY_SUMMARY":"The widespread use of human-made chemicals in daily life leads to chronic exposure to complex mixtures of potentially harmful substances. To investigate chemical exposures among pregnant women in New York City, we applied a non-targeted analysis (NTA) workflow to 83 paired prenatal placenta and serum samples (including 30 preterm birth pairs) collected through the New York University Children’s Health and Environment Study. Our objectives were to: i) characterize chemical exposures in this population, ii) compare chemical profiles between placenta and serum samples as well as between preterm and term births, and iii) examine potential associations between exogenous chemicals and endogenous metabolites.","INSTITUTE":"NYU Grossman School of Medicine","DEPARTMENT":"Division of Environmental Pediatrics, Department of Pediatrics","LAST_NAME":"Xiaowen","FIRST_NAME":"Ji","ADDRESS":"NYU Medical Science Building, 6th Floor, 540 1st Ave., New York, NY 10016","EMAIL":"jix01@nyu.edu; xiaowen.ji@nyulangone.org","PHONE":"3476227357","TOTAL_SUBJECTS":"83","NUM_FEMALES":"83"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","GENDER":"Female","HUMAN_ETHNICITY":"hispanic, asian, white, other"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"N01000",
+"Sample ID":"P-Batch-1-Preterm-1",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Preterm-1","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01152",
+"Sample ID":"P-Batch-1-Preterm-2",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Preterm-2","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01199",
+"Sample ID":"P-Batch-1-Term-3",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-3","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01221",
+"Sample ID":"P-Batch-1-Term-4",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-4","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01251",
+"Sample ID":"P-Batch-1-Term-5",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-5","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01425",
+"Sample ID":"P-Batch-1-Preterm-6",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Preterm-6","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N01450",
+"Sample ID":"P-Batch-1-Preterm-7",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Preterm-7","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02597",
+"Sample ID":"P-Batch-1-Term-8",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-8","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02591",
+"Sample ID":"P-Batch-1-Term-9",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-9","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02334",
+"Sample ID":"P-Batch-1-Term-10",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-10","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02376",
+"Sample ID":"P-Batch-1-Term-11",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-11","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02665",
+"Sample ID":"P-Batch-1-Preterm-12",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Preterm-12","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02225",
+"Sample ID":"P-Batch-1-Term-13",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-13","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02322",
+"Sample ID":"P-Batch-1-Term-14",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-14","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02332",
+"Sample ID":"P-Batch-1-Term-15",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-15","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02385",
+"Sample ID":"P-Batch-1-Preterm-16",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Preterm-16","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02385",
+"Sample ID":"P-Batch-1-Preterm-17",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Preterm-17","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02360",
+"Sample ID":"P-Batch-1-Term-18",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-18","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02439",
+"Sample ID":"P-Batch-1-Term-19",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-19","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02445",
+"Sample ID":"P-Batch-1-Term-20",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-20","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02428",
+"Sample ID":"P-Batch-2-Term-1",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Term-1","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02402",
+"Sample ID":"P-Batch-2-Term-2",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Term-2","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02485",
+"Sample ID":"P-Batch-2-Term-3",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Term-3","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02680",
+"Sample ID":"P-Batch-2-Preterm-4",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Preterm-4","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02548",
+"Sample ID":"P-Batch-2-Term-5",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Term-5","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N03561",
+"Sample ID":"P-Batch-2-Preterm-6",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Preterm-6","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N03516",
+"Sample ID":"P-Batch-2-Term-7",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Term-7","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N03720",
+"Sample ID":"P-Batch-2-Preterm-8",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Preterm-8","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N00916",
+"Sample ID":"P-Batch-2-Term-9",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Term-9","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02473",
+"Sample ID":"P-Batch-2-Preterm-10",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Preterm-10","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02415",
+"Sample ID":"P-Batch-2-Term-11",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Term-11","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02533",
+"Sample ID":"P-Batch-2-Term-12",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Term-12","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02462",
+"Sample ID":"P-Batch-2-Term-13",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Term-13","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N01981",
+"Sample ID":"P-Batch-2-Preterm-14",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Preterm-14","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N00746",
+"Sample ID":"P-Batch-2-Preterm-15",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Preterm-15","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N00541",
+"Sample ID":"P-Batch-2-Preterm-16",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Preterm-16","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N03121",
+"Sample ID":"P-Batch-2-Preterm-17",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Preterm-17","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N03128",
+"Sample ID":"P-Batch-2-Term-18",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Term-18","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N03333",
+"Sample ID":"P-Batch-2-Preterm-19",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Preterm-19","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N00223",
+"Sample ID":"P-Batch-2-Preterm-20",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Preterm-20","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N00143",
+"Sample ID":"P-Batch-3-Term-1",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-1","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N00478",
+"Sample ID":"P-Batch-3-Term-2",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-2","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N00224",
+"Sample ID":"P-Batch-3-Preterm-3",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Preterm-3","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01543",
+"Sample ID":"P-Batch-3-Preterm-4",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Preterm-4","Race_Ethnic":"Other"}
+},
+{
+"Subject ID":"N01505",
+"Sample ID":"P-Batch-3-Term-5",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-5","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01454",
+"Sample ID":"P-Batch-3-Term-6",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-6","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01500",
+"Sample ID":"P-Batch-3-Term-7",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-7","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N01428",
+"Sample ID":"P-Batch-3-Term-8",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-8","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N03364",
+"Sample ID":"P-Batch-3-Term-9",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-9","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N03352",
+"Sample ID":"P-Batch-3-Preterm-10",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Preterm-10","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02346",
+"Sample ID":"P-Batch-3-Term-11",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-11","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02135",
+"Sample ID":"P-Batch-3-Term-12",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-12","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01570",
+"Sample ID":"P-Batch-3-Term-13",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-13","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01633",
+"Sample ID":"P-Batch-3-Term-14",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-14","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N00313",
+"Sample ID":"P-Batch-3-Preterm-15",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Preterm-15","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01030",
+"Sample ID":"P-Batch-3-Preterm-16",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Preterm-16","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02165",
+"Sample ID":"P-Batch-3-Preterm-17",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Preterm-17","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02331",
+"Sample ID":"P-Batch-3-Term-18",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-18","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02054",
+"Sample ID":"P-Batch-3-Term-19",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-19","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02119",
+"Sample ID":"P-Batch-3-Term-20",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-20","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02147",
+"Sample ID":"P-Batch-4-Term-1",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-1","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02131",
+"Sample ID":"P-Batch-4-Term-2",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-2","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02183",
+"Sample ID":"P-Batch-4-Preterm-3",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Preterm-3","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N01734",
+"Sample ID":"P-Batch-4-Term-4",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-4","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01797",
+"Sample ID":"P-Batch-4-Term-5",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-5","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N01585",
+"Sample ID":"P-Batch-4-Term-6",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-6","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01577",
+"Sample ID":"P-Batch-4-Term-7",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-7","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01529",
+"Sample ID":"P-Batch-4-Term-8",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-8","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02173",
+"Sample ID":"P-Batch-4-Term-9",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-9","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02193",
+"Sample ID":"P-Batch-4-Term-10",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-10","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02187",
+"Sample ID":"P-Batch-4-Term-11",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-11","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02082",
+"Sample ID":"P-Batch-4-Term-12",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-12","Race_Ethnic":"Non-Hispanic Black"}
+},
+{
+"Subject ID":"N02151",
+"Sample ID":"P-Batch-4-Preterm-13",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Preterm-13","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02049",
+"Sample ID":"P-Batch-4-Term-14",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-14","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02084",
+"Sample ID":"P-Batch-4-Term-15",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-15","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02063",
+"Sample ID":"P-Batch-4-Term-16",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-16","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02206",
+"Sample ID":"P-Batch-4-Preterm-17",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Preterm-17","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02326",
+"Sample ID":"P-Batch-4-Preterm-18",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Preterm-18","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02687",
+"Sample ID":"P-Batch-4-Preterm-19",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Preterm-19","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01979",
+"Sample ID":"P-Batch-4-Term-20",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-20","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02186",
+"Sample ID":"P-Batch-4-Preterm-21",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Preterm-21","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02186",
+"Sample ID":"P-Batch-4-Preterm-22",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Preterm-22","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02007",
+"Sample ID":"P-Batch-4-Term-23",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-23","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01000",
+"Sample ID":"S-Batch-1-Preterm-1",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Preterm-1","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01152",
+"Sample ID":"S-Batch-1-Preterm-2",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Preterm-2","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01199",
+"Sample ID":"S-Batch-1-Term-3",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-3","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01221",
+"Sample ID":"S-Batch-1-Term-4",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-4","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01251",
+"Sample ID":"S-Batch-1-Term-5",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-5","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01425",
+"Sample ID":"S-Batch-1-Preterm-6",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Preterm-6","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N01450",
+"Sample ID":"S-Batch-1-Preterm-7",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Preterm-7","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02597",
+"Sample ID":"S-Batch-1-Term-8",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-8","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02591",
+"Sample ID":"S-Batch-1-Term-9",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-9","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02334",
+"Sample ID":"S-Batch-1-Term-10",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-10","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02376",
+"Sample ID":"S-Batch-1-Term-11",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-11","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02665",
+"Sample ID":"S-Batch-1-Preterm-12",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Preterm-12","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02225",
+"Sample ID":"S-Batch-1-Term-13",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-13","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02322",
+"Sample ID":"S-Batch-1-Term-14",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-14","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02332",
+"Sample ID":"S-Batch-1-Term-15",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-15","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02385",
+"Sample ID":"S-Batch-1-Preterm-16",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Preterm-16","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02385",
+"Sample ID":"S-Batch-1-Preterm-17",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Preterm-17","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02360",
+"Sample ID":"S-Batch-1-Term-18",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-18","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02439",
+"Sample ID":"S-Batch-1-Term-19",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-19","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02445",
+"Sample ID":"S-Batch-1-Term-20",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-20","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02428",
+"Sample ID":"S-Batch-2-Term-1",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Term-1","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02402",
+"Sample ID":"S-Batch-2-Term-2",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Term-2","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02485",
+"Sample ID":"S-Batch-2-Term-3",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Term-3","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02680",
+"Sample ID":"S-Batch-2-Preterm-4",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Preterm-4","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02548",
+"Sample ID":"S-Batch-2-Term-5",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Term-5","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N03561",
+"Sample ID":"S-Batch-2-Preterm-6",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Preterm-6","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N03516",
+"Sample ID":"S-Batch-2-Term-7",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Term-7","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N03720",
+"Sample ID":"S-Batch-2-Preterm-8",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Preterm-8","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N00916",
+"Sample ID":"S-Batch-2-Term-9",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Term-9","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02473",
+"Sample ID":"S-Batch-2-Preterm-10",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Preterm-10","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02415",
+"Sample ID":"S-Batch-2-Term-11",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Term-11","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02533",
+"Sample ID":"S-Batch-2-Term-12",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Term-12","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02462",
+"Sample ID":"S-Batch-2-Term-13",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Term-13","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N01981",
+"Sample ID":"S-Batch-2-Preterm-14",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Preterm-14","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N00746",
+"Sample ID":"S-Batch-2-Preterm-15",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Preterm-15","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N00541",
+"Sample ID":"S-Batch-2-Preterm-16",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Preterm-16","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N03121",
+"Sample ID":"S-Batch-2-Preterm-17",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Preterm-17","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N03128",
+"Sample ID":"S-Batch-2-Term-18",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Term-18","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N03333",
+"Sample ID":"S-Batch-2-Preterm-19",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Preterm-19","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N00223",
+"Sample ID":"S-Batch-2-Preterm-20",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Preterm-20","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N00143",
+"Sample ID":"S-Batch-3-Term-1",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-1","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N00478",
+"Sample ID":"S-Batch-3-Term-2",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-2","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N00224",
+"Sample ID":"S-Batch-3-Preterm-3",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Preterm-3","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01543",
+"Sample ID":"S-Batch-3-Preterm-4",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Preterm-4","Race_Ethnic":"Other"}
+},
+{
+"Subject ID":"N01505",
+"Sample ID":"S-Batch-3-Term-5",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-5","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01454",
+"Sample ID":"S-Batch-3-Term-6",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-6","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01500",
+"Sample ID":"S-Batch-3-Term-7",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-7","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N01428",
+"Sample ID":"S-Batch-3-Term-8",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-8","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N03364",
+"Sample ID":"S-Batch-3-Term-9",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-9","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N03352",
+"Sample ID":"S-Batch-3-Preterm-10",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Preterm-10","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02346",
+"Sample ID":"S-Batch-3-Term-11",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-11","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02135",
+"Sample ID":"S-Batch-3-Term-12",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-12","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01570",
+"Sample ID":"S-Batch-3-Term-13",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-13","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01633",
+"Sample ID":"S-Batch-3-Term-14",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-14","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N00313",
+"Sample ID":"S-Batch-3-Preterm-15",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Preterm-15","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01030",
+"Sample ID":"S-Batch-3-Preterm-16",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Preterm-16","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02165",
+"Sample ID":"S-Batch-3-Preterm-17",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Preterm-17","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02331",
+"Sample ID":"S-Batch-3-Term-18",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-18","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02054",
+"Sample ID":"S-Batch-3-Term-19",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-19","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02119",
+"Sample ID":"S-Batch-3-Term-20",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-20","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02147",
+"Sample ID":"S-Batch-4-Term-1",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-1","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02131",
+"Sample ID":"S-Batch-4-Term-2",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-2","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02183",
+"Sample ID":"S-Batch-4-Preterm-3",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Preterm-3","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N01734",
+"Sample ID":"S-Batch-4-Term-4",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-4","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01797",
+"Sample ID":"S-Batch-4-Term-5",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-5","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N01585",
+"Sample ID":"S-Batch-4-Term-6",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-6","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01577",
+"Sample ID":"S-Batch-4-Term-7",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-7","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01529",
+"Sample ID":"S-Batch-4-Term-8",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-8","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02173",
+"Sample ID":"S-Batch-4-Term-9",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-9","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02193",
+"Sample ID":"S-Batch-4-Term-10",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-10","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02187",
+"Sample ID":"S-Batch-4-Term-11",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-11","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02082",
+"Sample ID":"S-Batch-4-Term-12",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-12","Race_Ethnic":"Non-Hispanic Black"}
+},
+{
+"Subject ID":"N02151",
+"Sample ID":"S-Batch-4-Preterm-13",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Preterm-13","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02049",
+"Sample ID":"S-Batch-4-Term-14",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-14","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02084",
+"Sample ID":"S-Batch-4-Term-15",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-15","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02063",
+"Sample ID":"S-Batch-4-Term-16",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-16","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02206",
+"Sample ID":"S-Batch-4-Preterm-17",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Preterm-17","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02326",
+"Sample ID":"S-Batch-4-Preterm-18",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Preterm-18","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02687",
+"Sample ID":"S-Batch-4-Preterm-19",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Preterm-19","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01979",
+"Sample ID":"S-Batch-4-Term-20",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-20","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02186",
+"Sample ID":"S-Batch-4-Preterm-21",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Preterm-21","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02186",
+"Sample ID":"S-Batch-4-Preterm-22",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Preterm-22","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02007",
+"Sample ID":"S-Batch-4-Term-23",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-23","Race_Ethnic":"Hispanic"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"The NYU CHES is an ongoing pregnancy and birth cohort study that began in March 2016. It enrolls pregnant participants over 18 years old and under 18 weeks of gestation from hospitals like NYU Brooklyn, Bellevue, and NYU Manhattan. Placenta samples were collected immediately after birth, and third-trimester serum samples were obtained. Placental cores (1.1–4.8 g, with one at 15 g) were excised from the umbilical cord by CHES staff following hospital protocols.","SAMPLE_TYPE":"Placenta; Blood (serum)","COLLECTION_LOCATION":"NYU Brooklyn, Bellevue, and NYU Manhattan","COLLECTION_DURATION":"The placenta was collected immediately after birth, and serum samples were obtained during the third trimester of pregnancy","STORAGE_CONDITIONS":"-80℃","ADDITIVES":"None"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"No Treatment"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"The preparation of placental tissues and serum for LC-MS analysis involved a series of precise steps. Thawed placental tissues were homogenized with anhydrous Na₂SO₄ using a Tissuemiser Homogenizer. Extraction was performed with 100% methanol, employing ultrasound treatment for 10 minutes. The samples underwent three extraction cycles, with centrifugation at 14,000 rpm for 10 minutes after each step, and the combined supernatants were collected. Serum samples, after thorough vortexing, were processed by adding methanol (400 µL to 100 µL of serum), followed by centrifugation at 13,400 rpm for 5 minutes to remove lipoprotein precipitates. Both placental and serum extracts were cleaned using Oasis HLB solid-phase extraction (SPE) cartridges. The extracts were diluted (placenta: 300 mL, serum: 6 mL) and loaded onto preconditioned cartridges at a flow rate of ≤1 mL/min. After washing with water and 5% methanol, the cartridges were vacuum-dried and eluted with methanol. The eluates were evaporated under nitrogen at 35°C and reconstituted in a 1:1 methanol-water mixture. Prior to LC-MS analysis, the reconstituted samples were filtered through PTFE syringe filters to ensure removal of particulate matter. This method provides clean, concentrated extracts suitable for small molecule analysis.","PROCESSING_STORAGE_CONDITIONS":"-80℃","EXTRACT_STORAGE":"-20℃"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Thermo Vanquish","COLUMN_NAME":"Ascentis C18 HPLC (150 × 2.1 mm, 3um)","SOLVENT_A":"5% methanol/95% water; 0.1% Formic acid","SOLVENT_B":"100% methanol; 0.1% Formic acid","FLOW_GRADIENT":"The gradient increased from 5% to 100% B over 15 minutes, held for 5 minutes, and returned to initial conditions for re-equilibration from 20.1 to 25 minutes.","FLOW_RATE":"0.2 mL/min","COLUMN_TEMPERATURE":"45"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","DATA_FORMAT":".raw"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Orbitrap Exploris 240","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"sheath gas flow 35, auxiliary gas flow 10, sweep gas flow 1, vaporizer temperature 400 °C, spray voltage 3300 V , S-lens RF level 70%, and ion transfer tube temperature 350 °C. Full MS and data-dependent MS² (ddMS²) spectra were acquired with a resolution of 90,000 for Full MS and 12,000 for ddMS², normalized AGC target (standard), auto maximum injection time, normalized HCD collision energy of 30%, 50%, and 70%, Full MS scan range of 100–1000 m/z, and a ddMS² isolation window of 0.7 m/z with 10 scans.","MS_RESULTS_FILE":"ST003616_AN005941_Results.txt UNITS:Abundance Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003616","ANALYSIS_ID":"AN005942","PROJECT_ID":"PR002235","VERSION":"1","CREATED_ON":"December 9, 2024, 7:08 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"An insight into the chemical exposome during pregnancy","PROJECT_TYPE":"Research","PROJECT_SUMMARY":"This project focuses on the non-targeted analysis of serum and placenta samples from pregnant women to identify exogenous chemicals.","INSTITUTE":"NYU Grossman School of Medicine","DEPARTMENT":"Department of Pediatrics","LABORATORY":"MS6 98","LAST_NAME":"Xiaowen","FIRST_NAME":"Ji","ADDRESS":"550 1st Ave","EMAIL":"jix01@nyu.edu; Xiaowen.Ji@nyulangone.org","PHONE":"3476227357","FUNDING_SOURCE":"K99/R00 ES032892-01","CONTRIBUTORS":"Xiaowen Ji, Mathusa Lakuleswaran, Dimitri Abrahamsson"},
+
+"STUDY":{"STUDY_TITLE":"Non-Targeted Analysis of the Chemical Exposome During Pregnancy Using High-Resolution Mass Spectrometry","STUDY_TYPE":"Research","STUDY_SUMMARY":"The widespread use of human-made chemicals in daily life leads to chronic exposure to complex mixtures of potentially harmful substances. To investigate chemical exposures among pregnant women in New York City, we applied a non-targeted analysis (NTA) workflow to 83 paired prenatal placenta and serum samples (including 30 preterm birth pairs) collected through the New York University Children’s Health and Environment Study. Our objectives were to: i) characterize chemical exposures in this population, ii) compare chemical profiles between placenta and serum samples as well as between preterm and term births, and iii) examine potential associations between exogenous chemicals and endogenous metabolites.","INSTITUTE":"NYU Grossman School of Medicine","DEPARTMENT":"Division of Environmental Pediatrics, Department of Pediatrics","LAST_NAME":"Xiaowen","FIRST_NAME":"Ji","ADDRESS":"NYU Medical Science Building, 6th Floor, 540 1st Ave., New York, NY 10016","EMAIL":"jix01@nyu.edu; xiaowen.ji@nyulangone.org","PHONE":"3476227357","TOTAL_SUBJECTS":"83","NUM_FEMALES":"83"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","GENDER":"Female","HUMAN_ETHNICITY":"hispanic, asian, white, other"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"N01000",
+"Sample ID":"P-Batch-1-Preterm-1",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Preterm-1","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01152",
+"Sample ID":"P-Batch-1-Preterm-2",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Preterm-2","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01199",
+"Sample ID":"P-Batch-1-Term-3",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-3","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01221",
+"Sample ID":"P-Batch-1-Term-4",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-4","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01251",
+"Sample ID":"P-Batch-1-Term-5",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-5","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01425",
+"Sample ID":"P-Batch-1-Preterm-6",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Preterm-6","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N01450",
+"Sample ID":"P-Batch-1-Preterm-7",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Preterm-7","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02597",
+"Sample ID":"P-Batch-1-Term-8",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-8","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02591",
+"Sample ID":"P-Batch-1-Term-9",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-9","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02334",
+"Sample ID":"P-Batch-1-Term-10",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-10","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02376",
+"Sample ID":"P-Batch-1-Term-11",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-11","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02665",
+"Sample ID":"P-Batch-1-Preterm-12",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Preterm-12","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02225",
+"Sample ID":"P-Batch-1-Term-13",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-13","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02322",
+"Sample ID":"P-Batch-1-Term-14",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-14","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02332",
+"Sample ID":"P-Batch-1-Term-15",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-15","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02385",
+"Sample ID":"P-Batch-1-Preterm-16",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Preterm-16","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02385",
+"Sample ID":"P-Batch-1-Preterm-17",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Preterm-17","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02360",
+"Sample ID":"P-Batch-1-Term-18",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-18","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02439",
+"Sample ID":"P-Batch-1-Term-19",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-19","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02445",
+"Sample ID":"P-Batch-1-Term-20",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-1-Term-20","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02428",
+"Sample ID":"P-Batch-2-Term-1",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Term-1","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02402",
+"Sample ID":"P-Batch-2-Term-2",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Term-2","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02485",
+"Sample ID":"P-Batch-2-Term-3",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Term-3","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02680",
+"Sample ID":"P-Batch-2-Preterm-4",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Preterm-4","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02548",
+"Sample ID":"P-Batch-2-Term-5",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Term-5","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N03561",
+"Sample ID":"P-Batch-2-Preterm-6",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Preterm-6","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N03516",
+"Sample ID":"P-Batch-2-Term-7",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Term-7","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N03720",
+"Sample ID":"P-Batch-2-Preterm-8",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Preterm-8","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N00916",
+"Sample ID":"P-Batch-2-Term-9",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Term-9","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02473",
+"Sample ID":"P-Batch-2-Preterm-10",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Preterm-10","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02415",
+"Sample ID":"P-Batch-2-Term-11",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Term-11","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02533",
+"Sample ID":"P-Batch-2-Term-12",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Term-12","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02462",
+"Sample ID":"P-Batch-2-Term-13",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Term-13","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N01981",
+"Sample ID":"P-Batch-2-Preterm-14",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Preterm-14","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N00746",
+"Sample ID":"P-Batch-2-Preterm-15",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Preterm-15","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N00541",
+"Sample ID":"P-Batch-2-Preterm-16",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Preterm-16","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N03121",
+"Sample ID":"P-Batch-2-Preterm-17",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Preterm-17","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N03128",
+"Sample ID":"P-Batch-2-Term-18",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Term-18","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N03333",
+"Sample ID":"P-Batch-2-Preterm-19",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Preterm-19","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N00223",
+"Sample ID":"P-Batch-2-Preterm-20",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-2-Preterm-20","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N00143",
+"Sample ID":"P-Batch-3-Term-1",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-1","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N00478",
+"Sample ID":"P-Batch-3-Term-2",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-2","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N00224",
+"Sample ID":"P-Batch-3-Preterm-3",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Preterm-3","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01543",
+"Sample ID":"P-Batch-3-Preterm-4",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Preterm-4","Race_Ethnic":"Other"}
+},
+{
+"Subject ID":"N01505",
+"Sample ID":"P-Batch-3-Term-5",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-5","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01454",
+"Sample ID":"P-Batch-3-Term-6",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-6","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01500",
+"Sample ID":"P-Batch-3-Term-7",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-7","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N01428",
+"Sample ID":"P-Batch-3-Term-8",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-8","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N03364",
+"Sample ID":"P-Batch-3-Term-9",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-9","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N03352",
+"Sample ID":"P-Batch-3-Preterm-10",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Preterm-10","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02346",
+"Sample ID":"P-Batch-3-Term-11",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-11","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02135",
+"Sample ID":"P-Batch-3-Term-12",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-12","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01570",
+"Sample ID":"P-Batch-3-Term-13",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-13","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01633",
+"Sample ID":"P-Batch-3-Term-14",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-14","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N00313",
+"Sample ID":"P-Batch-3-Preterm-15",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Preterm-15","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01030",
+"Sample ID":"P-Batch-3-Preterm-16",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Preterm-16","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02165",
+"Sample ID":"P-Batch-3-Preterm-17",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Preterm-17","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02331",
+"Sample ID":"P-Batch-3-Term-18",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-18","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02054",
+"Sample ID":"P-Batch-3-Term-19",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-19","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02119",
+"Sample ID":"P-Batch-3-Term-20",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-3-Term-20","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02147",
+"Sample ID":"P-Batch-4-Term-1",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-1","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02131",
+"Sample ID":"P-Batch-4-Term-2",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-2","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02183",
+"Sample ID":"P-Batch-4-Preterm-3",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Preterm-3","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N01734",
+"Sample ID":"P-Batch-4-Term-4",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-4","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01797",
+"Sample ID":"P-Batch-4-Term-5",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-5","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N01585",
+"Sample ID":"P-Batch-4-Term-6",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-6","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01577",
+"Sample ID":"P-Batch-4-Term-7",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-7","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01529",
+"Sample ID":"P-Batch-4-Term-8",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-8","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02173",
+"Sample ID":"P-Batch-4-Term-9",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-9","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02193",
+"Sample ID":"P-Batch-4-Term-10",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-10","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02187",
+"Sample ID":"P-Batch-4-Term-11",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-11","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02082",
+"Sample ID":"P-Batch-4-Term-12",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-12","Race_Ethnic":"Non-Hispanic Black"}
+},
+{
+"Subject ID":"N02151",
+"Sample ID":"P-Batch-4-Preterm-13",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Preterm-13","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02049",
+"Sample ID":"P-Batch-4-Term-14",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-14","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02084",
+"Sample ID":"P-Batch-4-Term-15",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-15","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02063",
+"Sample ID":"P-Batch-4-Term-16",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-16","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02206",
+"Sample ID":"P-Batch-4-Preterm-17",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Preterm-17","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02326",
+"Sample ID":"P-Batch-4-Preterm-18",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Preterm-18","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02687",
+"Sample ID":"P-Batch-4-Preterm-19",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Preterm-19","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01979",
+"Sample ID":"P-Batch-4-Term-20",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-20","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02186",
+"Sample ID":"P-Batch-4-Preterm-21",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Preterm-21","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02186",
+"Sample ID":"P-Batch-4-Preterm-22",
+"Factors":{"Gestation term":"Preterm","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Preterm-22","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02007",
+"Sample ID":"P-Batch-4-Term-23",
+"Factors":{"Gestation term":"Term","Sample source":"placenta"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"P-Batch-4-Term-23","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01000",
+"Sample ID":"S-Batch-1-Preterm-1",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Preterm-1","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01152",
+"Sample ID":"S-Batch-1-Preterm-2",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Preterm-2","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01199",
+"Sample ID":"S-Batch-1-Term-3",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-3","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01221",
+"Sample ID":"S-Batch-1-Term-4",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-4","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01251",
+"Sample ID":"S-Batch-1-Term-5",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-5","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01425",
+"Sample ID":"S-Batch-1-Preterm-6",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Preterm-6","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N01450",
+"Sample ID":"S-Batch-1-Preterm-7",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Preterm-7","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02597",
+"Sample ID":"S-Batch-1-Term-8",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-8","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02591",
+"Sample ID":"S-Batch-1-Term-9",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-9","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02334",
+"Sample ID":"S-Batch-1-Term-10",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-10","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02376",
+"Sample ID":"S-Batch-1-Term-11",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-11","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02665",
+"Sample ID":"S-Batch-1-Preterm-12",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Preterm-12","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02225",
+"Sample ID":"S-Batch-1-Term-13",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-13","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02322",
+"Sample ID":"S-Batch-1-Term-14",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-14","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02332",
+"Sample ID":"S-Batch-1-Term-15",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-15","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02385",
+"Sample ID":"S-Batch-1-Preterm-16",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Preterm-16","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02385",
+"Sample ID":"S-Batch-1-Preterm-17",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Preterm-17","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02360",
+"Sample ID":"S-Batch-1-Term-18",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-18","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02439",
+"Sample ID":"S-Batch-1-Term-19",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-19","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02445",
+"Sample ID":"S-Batch-1-Term-20",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-1-Term-20","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02428",
+"Sample ID":"S-Batch-2-Term-1",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Term-1","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02402",
+"Sample ID":"S-Batch-2-Term-2",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Term-2","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02485",
+"Sample ID":"S-Batch-2-Term-3",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Term-3","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02680",
+"Sample ID":"S-Batch-2-Preterm-4",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Preterm-4","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02548",
+"Sample ID":"S-Batch-2-Term-5",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Term-5","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N03561",
+"Sample ID":"S-Batch-2-Preterm-6",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Preterm-6","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N03516",
+"Sample ID":"S-Batch-2-Term-7",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Term-7","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N03720",
+"Sample ID":"S-Batch-2-Preterm-8",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Preterm-8","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N00916",
+"Sample ID":"S-Batch-2-Term-9",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Term-9","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02473",
+"Sample ID":"S-Batch-2-Preterm-10",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Preterm-10","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02415",
+"Sample ID":"S-Batch-2-Term-11",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Term-11","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02533",
+"Sample ID":"S-Batch-2-Term-12",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Term-12","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02462",
+"Sample ID":"S-Batch-2-Term-13",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Term-13","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N01981",
+"Sample ID":"S-Batch-2-Preterm-14",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Preterm-14","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N00746",
+"Sample ID":"S-Batch-2-Preterm-15",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Preterm-15","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N00541",
+"Sample ID":"S-Batch-2-Preterm-16",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Preterm-16","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N03121",
+"Sample ID":"S-Batch-2-Preterm-17",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Preterm-17","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N03128",
+"Sample ID":"S-Batch-2-Term-18",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Term-18","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N03333",
+"Sample ID":"S-Batch-2-Preterm-19",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Preterm-19","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N00223",
+"Sample ID":"S-Batch-2-Preterm-20",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-2-Preterm-20","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N00143",
+"Sample ID":"S-Batch-3-Term-1",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-1","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N00478",
+"Sample ID":"S-Batch-3-Term-2",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-2","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N00224",
+"Sample ID":"S-Batch-3-Preterm-3",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Preterm-3","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01543",
+"Sample ID":"S-Batch-3-Preterm-4",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Preterm-4","Race_Ethnic":"Other"}
+},
+{
+"Subject ID":"N01505",
+"Sample ID":"S-Batch-3-Term-5",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-5","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01454",
+"Sample ID":"S-Batch-3-Term-6",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-6","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01500",
+"Sample ID":"S-Batch-3-Term-7",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-7","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N01428",
+"Sample ID":"S-Batch-3-Term-8",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-8","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N03364",
+"Sample ID":"S-Batch-3-Term-9",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-9","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N03352",
+"Sample ID":"S-Batch-3-Preterm-10",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Preterm-10","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02346",
+"Sample ID":"S-Batch-3-Term-11",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-11","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02135",
+"Sample ID":"S-Batch-3-Term-12",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-12","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01570",
+"Sample ID":"S-Batch-3-Term-13",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-13","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01633",
+"Sample ID":"S-Batch-3-Term-14",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-14","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N00313",
+"Sample ID":"S-Batch-3-Preterm-15",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Preterm-15","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01030",
+"Sample ID":"S-Batch-3-Preterm-16",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Preterm-16","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02165",
+"Sample ID":"S-Batch-3-Preterm-17",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Preterm-17","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02331",
+"Sample ID":"S-Batch-3-Term-18",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-18","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02054",
+"Sample ID":"S-Batch-3-Term-19",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-19","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02119",
+"Sample ID":"S-Batch-3-Term-20",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-3-Term-20","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02147",
+"Sample ID":"S-Batch-4-Term-1",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-1","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02131",
+"Sample ID":"S-Batch-4-Term-2",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-2","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02183",
+"Sample ID":"S-Batch-4-Preterm-3",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Preterm-3","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N01734",
+"Sample ID":"S-Batch-4-Term-4",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-4","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01797",
+"Sample ID":"S-Batch-4-Term-5",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-5","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N01585",
+"Sample ID":"S-Batch-4-Term-6",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-6","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01577",
+"Sample ID":"S-Batch-4-Term-7",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-7","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01529",
+"Sample ID":"S-Batch-4-Term-8",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-8","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02173",
+"Sample ID":"S-Batch-4-Term-9",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-9","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02193",
+"Sample ID":"S-Batch-4-Term-10",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-10","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02187",
+"Sample ID":"S-Batch-4-Term-11",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-11","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02082",
+"Sample ID":"S-Batch-4-Term-12",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-12","Race_Ethnic":"Non-Hispanic Black"}
+},
+{
+"Subject ID":"N02151",
+"Sample ID":"S-Batch-4-Preterm-13",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Preterm-13","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02049",
+"Sample ID":"S-Batch-4-Term-14",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-14","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02084",
+"Sample ID":"S-Batch-4-Term-15",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-15","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02063",
+"Sample ID":"S-Batch-4-Term-16",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-16","Race_Ethnic":"Asian"}
+},
+{
+"Subject ID":"N02206",
+"Sample ID":"S-Batch-4-Preterm-17",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Preterm-17","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02326",
+"Sample ID":"S-Batch-4-Preterm-18",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Preterm-18","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N02687",
+"Sample ID":"S-Batch-4-Preterm-19",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Preterm-19","Race_Ethnic":"Hispanic"}
+},
+{
+"Subject ID":"N01979",
+"Sample ID":"S-Batch-4-Term-20",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-20","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02186",
+"Sample ID":"S-Batch-4-Preterm-21",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Preterm-21","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02186",
+"Sample ID":"S-Batch-4-Preterm-22",
+"Factors":{"Gestation term":"Preterm","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Preterm-22","Race_Ethnic":"Non-Hispanic White"}
+},
+{
+"Subject ID":"N02007",
+"Sample ID":"S-Batch-4-Term-23",
+"Factors":{"Gestation term":"Term","Sample source":"Serum"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name-1)":"S-Batch-4-Term-23","Race_Ethnic":"Hispanic"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"The NYU CHES is an ongoing pregnancy and birth cohort study that began in March 2016. It enrolls pregnant participants over 18 years old and under 18 weeks of gestation from hospitals like NYU Brooklyn, Bellevue, and NYU Manhattan. Placenta samples were collected immediately after birth, and third-trimester serum samples were obtained. Placental cores (1.1–4.8 g, with one at 15 g) were excised from the umbilical cord by CHES staff following hospital protocols.","SAMPLE_TYPE":"Placenta; Blood (serum)","COLLECTION_LOCATION":"NYU Brooklyn, Bellevue, and NYU Manhattan","COLLECTION_DURATION":"The placenta was collected immediately after birth, and serum samples were obtained during the third trimester of pregnancy","STORAGE_CONDITIONS":"-80℃","ADDITIVES":"None"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"No Treatment"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"The preparation of placental tissues and serum for LC-MS analysis involved a series of precise steps. Thawed placental tissues were homogenized with anhydrous Na₂SO₄ using a Tissuemiser Homogenizer. Extraction was performed with 100% methanol, employing ultrasound treatment for 10 minutes. The samples underwent three extraction cycles, with centrifugation at 14,000 rpm for 10 minutes after each step, and the combined supernatants were collected. Serum samples, after thorough vortexing, were processed by adding methanol (400 µL to 100 µL of serum), followed by centrifugation at 13,400 rpm for 5 minutes to remove lipoprotein precipitates. Both placental and serum extracts were cleaned using Oasis HLB solid-phase extraction (SPE) cartridges. The extracts were diluted (placenta: 300 mL, serum: 6 mL) and loaded onto preconditioned cartridges at a flow rate of ≤1 mL/min. After washing with water and 5% methanol, the cartridges were vacuum-dried and eluted with methanol. The eluates were evaporated under nitrogen at 35°C and reconstituted in a 1:1 methanol-water mixture. Prior to LC-MS analysis, the reconstituted samples were filtered through PTFE syringe filters to ensure removal of particulate matter. This method provides clean, concentrated extracts suitable for small molecule analysis.","PROCESSING_STORAGE_CONDITIONS":"-80℃","EXTRACT_STORAGE":"-20℃"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Thermo Vanquish","COLUMN_NAME":"Ascentis C18 HPLC (150 × 2.1 mm, 3um)","SOLVENT_A":"5% methanol/95% water; 0.1% Formic acid","SOLVENT_B":"100% methanol; 0.1% Formic acid","FLOW_GRADIENT":"The gradient increased from 5% to 100% B over 15 minutes, held for 5 minutes, and returned to initial conditions for re-equilibration from 20.1 to 25 minutes.","FLOW_RATE":"0.2 mL/min","COLUMN_TEMPERATURE":"45"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","DATA_FORMAT":".raw"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Orbitrap Exploris 240","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"sheath gas flow 35, auxiliary gas flow 10, sweep gas flow 1, vaporizer temperature 400 °C, spray voltage 2000 V, S-lens RF level 70%, and ion transfer tube temperature 350 °C. Full MS and data-dependent MS² (ddMS²) spectra were acquired with a resolution of 90,000 for Full MS and 12,000 for ddMS², normalized AGC target (standard), auto maximum injection time, normalized HCD collision energy of 30%, 50%, and 70%, Full MS scan range of 100–1000 m/z, and a ddMS² isolation window of 0.7 m/z with 10 scans.","MS_RESULTS_FILE":"ST003616_AN005942_Results.txt UNITS:Abundance Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+

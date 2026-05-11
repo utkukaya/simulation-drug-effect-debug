@@ -1,0 +1,960 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000497","ANALYSIS_ID":"AN000763","VERSION":"1","CREATED_ON":"November 30, 2016, 8:36 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Metabolomic analysis of Cucumber mosaic virus-infected tobacco plants","PROJECT_TYPE":"LC-MS & GC-MS analysis","PROJECT_SUMMARY":"CMV-infected-Nicotiana tabacum plant with six distinct symptoms, i.e. vein clearing, mosaic, chlorosis, partial green recovery, complete green recovery and secondary mosaic were analyzed by LC-MS and GC-MS.","INSTITUTE":"Chinese Academy of Inspection and Quarantine","DEPARTMENT":"Institute of Plant Quarantine of China","LAST_NAME":"Lei","FIRST_NAME":"Rong","ADDRESS":"Rong Hua Nan Lu 11,, Yizhuang, Beijing, Beijing, 100176, China","EMAIL":"leirong2009@gmail.com","PHONE":"86-10-53897620","FUNDING_SOURCE":"National Natural Science Foundation of China (21305131)"},
+
+"STUDY":{"STUDY_TITLE":"M-CMV infected Nicotiana tabacum","STUDY_TYPE":"LC-MS & GC-MS","STUDY_SUMMARY":"M-CMV-infected N. tabacum plants with six symptoms (vein clearing, mosaic, chlorosis, partial green recovery, complete green recovery and secondary mosaic) were analyzed by LC-MS & GC-MS. In addition, the pathogenesis biomarker might be found by this untargeted global metabolomic analysis.","INSTITUTE":"Chinese Academy of Inspection and Quarantine","DEPARTMENT":"Institute of Plant Quarantine of China","LAST_NAME":"Lei","FIRST_NAME":"Rong","ADDRESS":"Rong Hua Nan Lu 11, Yi Zhuang, Beijing, China","EMAIL":"leirong2009@gmail.com","PHONE":"86-10-53897620"},
+
+"SUBJECT":{"SUBJECT_TYPE":"LC-MS & GC-MS","SUBJECT_SPECIES":"Nicotiana tabacum","TAXONOMY_ID":"4097"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"Plant",
+"Sample ID":"V-11",
+"Factors":{"Treatment":"Infected","Sample_description":"vein clearing"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"V-12",
+"Factors":{"Treatment":"Infected","Sample_description":"vein clearing"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"V-21",
+"Factors":{"Treatment":"Infected","Sample_description":"vein clearing"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"V-22",
+"Factors":{"Treatment":"Infected","Sample_description":"vein clearing"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"M-11",
+"Factors":{"Treatment":"Infected","Sample_description":"mosaic"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"M-12",
+"Factors":{"Treatment":"Infected","Sample_description":"mosaic"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"M-21",
+"Factors":{"Treatment":"Infected","Sample_description":"mosaic"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"M-22",
+"Factors":{"Treatment":"Infected","Sample_description":"mosaic"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"W-11",
+"Factors":{"Treatment":"Infected","Sample_description":"white chlorosis"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"3","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"W-12",
+"Factors":{"Treatment":"Infected","Sample_description":"white chlorosis"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"3","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"W-21",
+"Factors":{"Treatment":"Infected","Sample_description":"white chlorosis"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"3","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"W-22",
+"Factors":{"Treatment":"Infected","Sample_description":"white chlorosis"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"3","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RI-11",
+"Factors":{"Treatment":"Infected","Sample_description":"patial green recovery"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"4","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RI-12",
+"Factors":{"Treatment":"Infected","Sample_description":"patial green recovery"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"4","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RI-21",
+"Factors":{"Treatment":"Infected","Sample_description":"patial green recovery"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"4","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RI-22",
+"Factors":{"Treatment":"Infected","Sample_description":"patial green recovery"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"4","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RF-11",
+"Factors":{"Treatment":"Infected","Sample_description":"complete green recovery"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"5","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RF-12",
+"Factors":{"Treatment":"Infected","Sample_description":"complete green recovery"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"5","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RF-21",
+"Factors":{"Treatment":"Infected","Sample_description":"complete green recovery"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"5","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RF-22",
+"Factors":{"Treatment":"Infected","Sample_description":"complete green recovery"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"5","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"ML-11",
+"Factors":{"Treatment":"Infected","Sample_description":"secondary mosaic"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"6","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"ML-12",
+"Factors":{"Treatment":"Infected","Sample_description":"secondary mosaic"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"6","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"ML-21",
+"Factors":{"Treatment":"Infected","Sample_description":"secondary mosaic"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"6","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"ML-22",
+"Factors":{"Treatment":"Infected","Sample_description":"secondary mosaic"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"6","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"VC-11",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"VC-12",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"VC-21",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"VC-22",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"MC-11",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"MC-12",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"MC-21",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"MC-22",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"WC-11",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"WC-12",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"WC-21",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"WC-22",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RIC-11",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RIC-12",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RIC-21",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RIC-22",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RFC-11",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RFC-12",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RFC-21",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RFC-22",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"MLC-11",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"MLC-12",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"MLC-21",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"MLC-22",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"2"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"LC-MS & GC-MS"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Nicotiana tabacum (White Burley) plants were inoculated by M-CMV infected plants."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Samples were prepared using the automated MicroLab STAR® system (Hamilton Company, Salt Lake City, UT). A 6-mg quantity of each lyophilized leaf sample was thawed on ice and extracted using the automated MicroLab STAR system in 400 ?L of methanol (LC-MS Ultra CHROMASOLV®, Riedel-de Ha?n) containing recovery standards. The samples were prepared using a proprietary series of organic and aqueous extractions to remove the protein fraction while maximizing the recovery of small molecules. The resulting extract was divided into two fractions; one for analysis by liquid chromatography (LC) and one for analysis by gas chromatography (GC). The samples were placed briefly on a TurboVap® (Zymark) to remove the organic solvent. Each sample was then frozen and dried under vacuum, followed by preparation for either LC/MS or GC/MS."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Waters Acquity spectrometer","COLUMN_NAME":"Waters Acquity BEH C18 (100 x 2.1mm, 1.7um)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"MS_COMMENTS":"-","INSTRUMENT_NAME":"Thermo LTQ","INSTRUMENT_TYPE":"Single quadrupole","MS_TYPE":"ESI","ION_MODE":"POSITIVE"},
+
+"MS_METABOLITE_DATA":{
+"Units":"Normalized scale",
+
+"Data":[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false],
+
+"Metabolites":[{"Metabolite":"1-linolenoylglycerophosphocholine (18:3n3)*","retention index":"5527.9","quantified m/z":"518.4","PubChem ID":"","KEGG ID":""},{"Metabolite":"1-linoleoylglycerophosphocholine (18:2n6)","retention index":"5574","quantified m/z":"520.4","PubChem ID":"11988421","KEGG ID":"C04100"},{"Metabolite":"1-methyl tryptophan","retention index":"3165","quantified m/z":"219.2","PubChem ID":"98112","KEGG ID":""},{"Metabolite":"1-methyladenine","retention index":"953","quantified m/z":"150.1","PubChem ID":"78821","KEGG ID":"C02216"},{"Metabolite":"1-palmitoylglycerophosphocholine (16:0)","retention index":"5671","quantified m/z":"496.4","PubChem ID":"86554","KEGG ID":""},{"Metabolite":"1-stearoylglycerophosphocholine (18:0)","retention index":"5844","quantified m/z":"524.4","PubChem ID":"497299","KEGG ID":""},{"Metabolite":"2-linoleoylglycerophosphocholine*","retention index":"5544","quantified m/z":"520.4","PubChem ID":"","KEGG ID":""},{"Metabolite":"3-(2-pyrrolidinyl)pyridine","retention index":"1154","quantified m/z":"149.1","PubChem ID":"","KEGG ID":""},{"Metabolite":"4-guanidinobutanoate","retention index":"1085","quantified m/z":"146.1","PubChem ID":"500","KEGG ID":"C01035"},{"Metabolite":"5-methylthioadenosine (MTA)","retention index":"2427","quantified m/z":"298.1","PubChem ID":"439176","KEGG ID":"C00170"},{"Metabolite":"adenine","retention index":"1003","quantified m/z":"136.1","PubChem ID":"190","KEGG ID":"C00147"},{"Metabolite":"adenosine","retention index":"1650","quantified m/z":"268.1","PubChem ID":"60961","KEGG ID":"C00212"},{"Metabolite":"adenosine 2'-monophosphate (2'-AMP)","retention index":"1625","quantified m/z":"348.1","PubChem ID":"94136","KEGG ID":"C00946"},{"Metabolite":"adenosine-2',3'-cyclic monophosphate","retention index":"1484","quantified m/z":"330.2","PubChem ID":"2024","KEGG ID":"C02353"},{"Metabolite":"anatabine","retention index":"1473.2","quantified m/z":"161.1","PubChem ID":"11388","KEGG ID":"C10126"},{"Metabolite":"benzoyl-O-glucose","retention index":"3026","quantified m/z":"302","PubChem ID":"314421","KEGG ID":""},{"Metabolite":"chlorogenate","retention index":"2630","quantified m/z":"355.1","PubChem ID":"5315832","KEGG ID":""},{"Metabolite":"citrulline","retention index":"715","quantified m/z":"176.1","PubChem ID":"833","KEGG ID":"C00327"},{"Metabolite":"cryptochlorogenic acid","retention index":"2702","quantified m/z":"355.1","PubChem ID":"5315599","KEGG ID":""},{"Metabolite":"glutamine-leucine","retention index":"2180","quantified m/z":"260.2","PubChem ID":"","KEGG ID":""},{"Metabolite":"glutathione, oxidized (GSSG)","retention index":"1535","quantified m/z":"307.3","PubChem ID":"","KEGG ID":"C00127"},{"Metabolite":"guanosine","retention index":"1676","quantified m/z":"284","PubChem ID":"6802","KEGG ID":"C00387"},{"Metabolite":"guanosine-2',3'-cyclic monophosphate","retention index":"1620","quantified m/z":"346","PubChem ID":"417655","KEGG ID":"C06194"},{"Metabolite":"isocitrate","retention index":"953","quantified m/z":"210","PubChem ID":"1198","KEGG ID":"C00311"},{"Metabolite":"isoleucine","retention index":"1614","quantified m/z":"132.1","PubChem ID":"791","KEGG ID":"C00407"},{"Metabolite":"isoleucylalanine","retention index":"1686","quantified m/z":"203.2","PubChem ID":"","KEGG ID":""},{"Metabolite":"kynurenine","retention index":"1902","quantified m/z":"209.1","PubChem ID":"","KEGG ID":"C00328"},{"Metabolite":"leucine","retention index":"1674","quantified m/z":"132.2","PubChem ID":"","KEGG ID":"C00123"},{"Metabolite":"leucylalanine","retention index":"1760","quantified m/z":"203.2","PubChem ID":"259321","KEGG ID":""},{"Metabolite":"methionine","retention index":"1252","quantified m/z":"150.1","PubChem ID":"","KEGG ID":"C00073"},{"Metabolite":"N-acetyl alliin*","retention index":"1768.4","quantified m/z":"220.1","PubChem ID":"","KEGG ID":""},{"Metabolite":"N-acetylputrescine","retention index":"895","quantified m/z":"131.1","PubChem ID":"122356","KEGG ID":"C02714"},{"Metabolite":"N-delta-acetylornithine*","retention index":"836.2","quantified m/z":"175.1","PubChem ID":"9920500","KEGG ID":""},{"Metabolite":"N6-methyladenosine","retention index":"1985","quantified m/z":"282.1","PubChem ID":"102175","KEGG ID":""},{"Metabolite":"nicotinamide ribonucleotide (NMN)","retention index":"886","quantified m/z":"335.1","PubChem ID":"14180","KEGG ID":"C00455"},{"Metabolite":"nicotinamide riboside*","retention index":"955","quantified m/z":"255.1","PubChem ID":"","KEGG ID":"C03150"},{"Metabolite":"nicotinate ribonucleoside*","retention index":"1105","quantified m/z":"256","PubChem ID":"161233","KEGG ID":"C05841"},{"Metabolite":"nicotine","retention index":"1284.8","quantified m/z":"163.2","PubChem ID":"89594","KEGG ID":"C00745"},{"Metabolite":"pantothenate","retention index":"2218","quantified m/z":"220.1","PubChem ID":"6613","KEGG ID":"C00864"},{"Metabolite":"phenylalanine","retention index":"2056","quantified m/z":"166.1","PubChem ID":"","KEGG ID":"C00079"},{"Metabolite":"phenylalanylarginine","retention index":"1553","quantified m/z":"322.2","PubChem ID":"10268029","KEGG ID":""},{"Metabolite":"pheophorbide A","retention index":"6053","quantified m/z":"593.4","PubChem ID":"","KEGG ID":"C18021"},{"Metabolite":"phytosphingosine","retention index":"5189","quantified m/z":"318.4","PubChem ID":"","KEGG ID":"C12144"},{"Metabolite":"piperidine","retention index":"1097.3","quantified m/z":"86.2","PubChem ID":"8082","KEGG ID":"C01746"},{"Metabolite":"proline","retention index":"796","quantified m/z":"116.1","PubChem ID":"","KEGG ID":"C00148"},{"Metabolite":"pseudouridine","retention index":"1180","quantified m/z":"245","PubChem ID":"","KEGG ID":"C02067"},{"Metabolite":"pyridoxal","retention index":"1210","quantified m/z":"168.1","PubChem ID":"1050","KEGG ID":"C00250"},{"Metabolite":"pyroglutamine*","retention index":"764","quantified m/z":"129.2","PubChem ID":"134508","KEGG ID":""},{"Metabolite":"raffinose","retention index":"992","quantified m/z":"521.9","PubChem ID":"439242","KEGG ID":"C00492"},{"Metabolite":"riboflavin (Vitamin B2)","retention index":"3111","quantified m/z":"377.2","PubChem ID":"493570","KEGG ID":"C00255"},{"Metabolite":"serylisoleucine*","retention index":"2021","quantified m/z":"219.2","PubChem ID":"","KEGG ID":""},{"Metabolite":"serylleucine","retention index":"2106","quantified m/z":"219.2","PubChem ID":"","KEGG ID":""},{"Metabolite":"spermidine","retention index":"533","quantified m/z":"146.2","PubChem ID":"1102","KEGG ID":"C00315"},{"Metabolite":"thiamin (Vitamin B1)","retention index":"740","quantified m/z":"265.1","PubChem ID":"","KEGG ID":"C00378"},{"Metabolite":"threonine","retention index":"713","quantified m/z":"120.1","PubChem ID":"","KEGG ID":"C00188"},{"Metabolite":"trans-urocanate","retention index":"1119","quantified m/z":"139.1","PubChem ID":"736715","KEGG ID":"C00785"},{"Metabolite":"trigonelline (N'-methylnicotinate)","retention index":"757","quantified m/z":"138.1","PubChem ID":"5570","KEGG ID":"C01004"},{"Metabolite":"tryptamine","retention index":"2323","quantified m/z":"161.1","PubChem ID":"1150","KEGG ID":"C00398"},{"Metabolite":"tryptophan","retention index":"2445","quantified m/z":"205.1","PubChem ID":"","KEGG ID":"C00078"},{"Metabolite":"tyramine","retention index":"1503","quantified m/z":"138.1","PubChem ID":"5610","KEGG ID":"C00483"},{"Metabolite":"tyrosine","retention index":"1516","quantified m/z":"182.1","PubChem ID":"","KEGG ID":"C00082"},{"Metabolite":"valine","retention index":"1040","quantified m/z":"118.1","PubChem ID":"","KEGG ID":"C00183"}]
+}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000497","ANALYSIS_ID":"AN000764","VERSION":"1","CREATED_ON":"November 30, 2016, 8:36 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Metabolomic analysis of Cucumber mosaic virus-infected tobacco plants","PROJECT_TYPE":"LC-MS & GC-MS analysis","PROJECT_SUMMARY":"CMV-infected-Nicotiana tabacum plant with six distinct symptoms, i.e. vein clearing, mosaic, chlorosis, partial green recovery, complete green recovery and secondary mosaic were analyzed by LC-MS and GC-MS.","INSTITUTE":"Chinese Academy of Inspection and Quarantine","DEPARTMENT":"Institute of Plant Quarantine of China","LAST_NAME":"Lei","FIRST_NAME":"Rong","ADDRESS":"Rong Hua Nan Lu 11,, Yizhuang, Beijing, Beijing, 100176, China","EMAIL":"leirong2009@gmail.com","PHONE":"86-10-53897620","FUNDING_SOURCE":"National Natural Science Foundation of China (21305131)"},
+
+"STUDY":{"STUDY_TITLE":"M-CMV infected Nicotiana tabacum","STUDY_TYPE":"LC-MS & GC-MS","STUDY_SUMMARY":"M-CMV-infected N. tabacum plants with six symptoms (vein clearing, mosaic, chlorosis, partial green recovery, complete green recovery and secondary mosaic) were analyzed by LC-MS & GC-MS. In addition, the pathogenesis biomarker might be found by this untargeted global metabolomic analysis.","INSTITUTE":"Chinese Academy of Inspection and Quarantine","DEPARTMENT":"Institute of Plant Quarantine of China","LAST_NAME":"Lei","FIRST_NAME":"Rong","ADDRESS":"Rong Hua Nan Lu 11, Yi Zhuang, Beijing, China","EMAIL":"leirong2009@gmail.com","PHONE":"86-10-53897620"},
+
+"SUBJECT":{"SUBJECT_TYPE":"LC-MS & GC-MS","SUBJECT_SPECIES":"Nicotiana tabacum","TAXONOMY_ID":"4097"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"Plant",
+"Sample ID":"V-11",
+"Factors":{"Treatment":"Infected","Sample_description":"vein clearing"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"V-12",
+"Factors":{"Treatment":"Infected","Sample_description":"vein clearing"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"V-21",
+"Factors":{"Treatment":"Infected","Sample_description":"vein clearing"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"V-22",
+"Factors":{"Treatment":"Infected","Sample_description":"vein clearing"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"M-11",
+"Factors":{"Treatment":"Infected","Sample_description":"mosaic"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"M-12",
+"Factors":{"Treatment":"Infected","Sample_description":"mosaic"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"M-21",
+"Factors":{"Treatment":"Infected","Sample_description":"mosaic"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"M-22",
+"Factors":{"Treatment":"Infected","Sample_description":"mosaic"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"W-11",
+"Factors":{"Treatment":"Infected","Sample_description":"white chlorosis"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"3","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"W-12",
+"Factors":{"Treatment":"Infected","Sample_description":"white chlorosis"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"3","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"W-21",
+"Factors":{"Treatment":"Infected","Sample_description":"white chlorosis"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"3","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"W-22",
+"Factors":{"Treatment":"Infected","Sample_description":"white chlorosis"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"3","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RI-11",
+"Factors":{"Treatment":"Infected","Sample_description":"patial green recovery"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"4","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RI-12",
+"Factors":{"Treatment":"Infected","Sample_description":"patial green recovery"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"4","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RI-21",
+"Factors":{"Treatment":"Infected","Sample_description":"patial green recovery"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"4","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RI-22",
+"Factors":{"Treatment":"Infected","Sample_description":"patial green recovery"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"4","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RF-11",
+"Factors":{"Treatment":"Infected","Sample_description":"complete green recovery"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"5","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RF-12",
+"Factors":{"Treatment":"Infected","Sample_description":"complete green recovery"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"5","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RF-21",
+"Factors":{"Treatment":"Infected","Sample_description":"complete green recovery"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"5","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RF-22",
+"Factors":{"Treatment":"Infected","Sample_description":"complete green recovery"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"5","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"ML-11",
+"Factors":{"Treatment":"Infected","Sample_description":"secondary mosaic"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"6","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"ML-12",
+"Factors":{"Treatment":"Infected","Sample_description":"secondary mosaic"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"6","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"ML-21",
+"Factors":{"Treatment":"Infected","Sample_description":"secondary mosaic"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"6","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"ML-22",
+"Factors":{"Treatment":"Infected","Sample_description":"secondary mosaic"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"6","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"VC-11",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"VC-12",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"VC-21",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"VC-22",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"MC-11",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"MC-12",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"MC-21",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"MC-22",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"WC-11",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"WC-12",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"WC-21",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"WC-22",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RIC-11",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RIC-12",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RIC-21",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RIC-22",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RFC-11",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RFC-12",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RFC-21",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RFC-22",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"MLC-11",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"MLC-12",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"MLC-21",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"MLC-22",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"2"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"LC-MS & GC-MS"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Nicotiana tabacum (White Burley) plants were inoculated by M-CMV infected plants."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Samples were prepared using the automated MicroLab STAR® system (Hamilton Company, Salt Lake City, UT). A 6-mg quantity of each lyophilized leaf sample was thawed on ice and extracted using the automated MicroLab STAR system in 400 ?L of methanol (LC-MS Ultra CHROMASOLV®, Riedel-de Ha?n) containing recovery standards. The samples were prepared using a proprietary series of organic and aqueous extractions to remove the protein fraction while maximizing the recovery of small molecules. The resulting extract was divided into two fractions; one for analysis by liquid chromatography (LC) and one for analysis by gas chromatography (GC). The samples were placed briefly on a TurboVap® (Zymark) to remove the organic solvent. Each sample was then frozen and dried under vacuum, followed by preparation for either LC/MS or GC/MS."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Waters Acquity spectrometer","COLUMN_NAME":"Waters Acquity BEH C18 (100 x 2.1mm, 1.7um)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"MS_COMMENTS":"-","INSTRUMENT_NAME":"Thermo LTQ","INSTRUMENT_TYPE":"Single quadrupole","MS_TYPE":"ESI","ION_MODE":"NEGATIVE"},
+
+"MS_METABOLITE_DATA":{
+"Units":"Normalized scale",
+
+"Data":[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false],
+
+"Metabolites":[{"Metabolite":"1-linoleoylglycerol (1-monolinolein)","retention index":"6226","quantified m/z":"279.2","PubChem ID":"5283469","KEGG ID":""},{"Metabolite":"1-oleoylglycerophosphoglycerol*","retention index":"5586.8","quantified m/z":"509.5","PubChem ID":"","KEGG ID":""},{"Metabolite":"1-palmitoylglycerophosphate","retention index":"5752","quantified m/z":"409.3","PubChem ID":"6419701","KEGG ID":"C04036"},{"Metabolite":"1-palmitoylglycerophosphoethanolamine","retention index":"5940","quantified m/z":"452.3","PubChem ID":"9547069","KEGG ID":""},{"Metabolite":"1-palmitoylglycerophosphoglycerol*","retention index":"5549.7","quantified m/z":"483.4","PubChem ID":"3300276","KEGG ID":""},{"Metabolite":"1-palmitoylglycerophosphoinositol*","retention index":"5573","quantified m/z":"571.3","PubChem ID":"","KEGG ID":""},{"Metabolite":"13-HODE + 9-HODE","retention index":"5270","quantified m/z":"295.2","PubChem ID":"","KEGG ID":""},{"Metabolite":"2-hydroxydecanoate","retention index":"4826","quantified m/z":"187.2","PubChem ID":"21488","KEGG ID":""},{"Metabolite":"2-hydroxypalmitate","retention index":"5508","quantified m/z":"271.3","PubChem ID":"92836","KEGG ID":""},{"Metabolite":"2-isopropylmalate","retention index":"732","quantified m/z":"175.2","PubChem ID":"77","KEGG ID":"C02504"},{"Metabolite":"2-myristoylglycerol (2-monomyristin)","retention index":"5798","quantified m/z":"227.3","PubChem ID":"137938","KEGG ID":""},{"Metabolite":"3-butenylglucosinolate","retention index":"1634","quantified m/z":"372.2","PubChem ID":"","KEGG ID":""},{"Metabolite":"5-oxoproline","retention index":"744","quantified m/z":"128.2","PubChem ID":"7405","KEGG ID":"C01879"},{"Metabolite":"9,10-epoxystearate","retention index":"5386.6","quantified m/z":"297.4","PubChem ID":"15868","KEGG ID":""},{"Metabolite":"anthraniloyl-O-glucose","retention index":"2577","quantified m/z":"298.1","PubChem ID":"","KEGG ID":""},{"Metabolite":"azelate (nonanedioate)","retention index":"1322","quantified m/z":"187.2","PubChem ID":"2266","KEGG ID":"C08261"},{"Metabolite":"coumaroylquinate","retention index":"2395","quantified m/z":"337.2","PubChem ID":"","KEGG ID":"C10441"},{"Metabolite":"cytidine","retention index":"1351","quantified m/z":"242.1","PubChem ID":"6175","KEGG ID":"C00475"},{"Metabolite":"histidine","retention index":"757","quantified m/z":"154.1","PubChem ID":"","KEGG ID":"C00135"},{"Metabolite":"linoleate (18:2n6)","retention index":"5533","quantified m/z":"279.3","PubChem ID":"5280450","KEGG ID":"C01595"},{"Metabolite":"linolenate [alpha or gamma; (18:3n3 or 6)]","retention index":"5450","quantified m/z":"277.3","PubChem ID":"5280934","KEGG ID":"C06427"},{"Metabolite":"malonate (propanedioate)","retention index":"606","quantified m/z":"103.2","PubChem ID":"867","KEGG ID":"C00383"},{"Metabolite":"phosphoethanolamine","retention index":"644","quantified m/z":"140.1","PubChem ID":"","KEGG ID":"C00346"},{"Metabolite":"pyridoxate","retention index":"2210","quantified m/z":"182.1","PubChem ID":"6723","KEGG ID":"C00847"},{"Metabolite":"salidroside","retention index":"2528.2","quantified m/z":"299.2","PubChem ID":"159278","KEGG ID":""},{"Metabolite":"sebacate (decanedioate)","retention index":"1778","quantified m/z":"201.2","PubChem ID":"5192","KEGG ID":"C08277"},{"Metabolite":"sucrose","retention index":"875","quantified m/z":"341.2","PubChem ID":"5988","KEGG ID":"C00089"},{"Metabolite":"undecanedioate","retention index":"2376","quantified m/z":"215.1","PubChem ID":"15816","KEGG ID":""},{"Metabolite":"uridine","retention index":"1430","quantified m/z":"243.1","PubChem ID":"6029","KEGG ID":"C00299"},{"Metabolite":"valylleucine","retention index":"3301","quantified m/z":"229.3","PubChem ID":"352039","KEGG ID":""}]
+}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000497","ANALYSIS_ID":"AN000765","VERSION":"1","CREATED_ON":"November 30, 2016, 8:36 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Metabolomic analysis of Cucumber mosaic virus-infected tobacco plants","PROJECT_TYPE":"LC-MS & GC-MS analysis","PROJECT_SUMMARY":"CMV-infected-Nicotiana tabacum plant with six distinct symptoms, i.e. vein clearing, mosaic, chlorosis, partial green recovery, complete green recovery and secondary mosaic were analyzed by LC-MS and GC-MS.","INSTITUTE":"Chinese Academy of Inspection and Quarantine","DEPARTMENT":"Institute of Plant Quarantine of China","LAST_NAME":"Lei","FIRST_NAME":"Rong","ADDRESS":"Rong Hua Nan Lu 11,, Yizhuang, Beijing, Beijing, 100176, China","EMAIL":"leirong2009@gmail.com","PHONE":"86-10-53897620","FUNDING_SOURCE":"National Natural Science Foundation of China (21305131)"},
+
+"STUDY":{"STUDY_TITLE":"M-CMV infected Nicotiana tabacum","STUDY_TYPE":"LC-MS & GC-MS","STUDY_SUMMARY":"M-CMV-infected N. tabacum plants with six symptoms (vein clearing, mosaic, chlorosis, partial green recovery, complete green recovery and secondary mosaic) were analyzed by LC-MS & GC-MS. In addition, the pathogenesis biomarker might be found by this untargeted global metabolomic analysis.","INSTITUTE":"Chinese Academy of Inspection and Quarantine","DEPARTMENT":"Institute of Plant Quarantine of China","LAST_NAME":"Lei","FIRST_NAME":"Rong","ADDRESS":"Rong Hua Nan Lu 11, Yi Zhuang, Beijing, China","EMAIL":"leirong2009@gmail.com","PHONE":"86-10-53897620"},
+
+"SUBJECT":{"SUBJECT_TYPE":"LC-MS & GC-MS","SUBJECT_SPECIES":"Nicotiana tabacum","TAXONOMY_ID":"4097"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"Plant",
+"Sample ID":"V-11",
+"Factors":{"Treatment":"Infected","Sample_description":"vein clearing"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"V-12",
+"Factors":{"Treatment":"Infected","Sample_description":"vein clearing"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"V-21",
+"Factors":{"Treatment":"Infected","Sample_description":"vein clearing"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"V-22",
+"Factors":{"Treatment":"Infected","Sample_description":"vein clearing"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"M-11",
+"Factors":{"Treatment":"Infected","Sample_description":"mosaic"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"M-12",
+"Factors":{"Treatment":"Infected","Sample_description":"mosaic"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"M-21",
+"Factors":{"Treatment":"Infected","Sample_description":"mosaic"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"M-22",
+"Factors":{"Treatment":"Infected","Sample_description":"mosaic"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"W-11",
+"Factors":{"Treatment":"Infected","Sample_description":"white chlorosis"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"3","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"W-12",
+"Factors":{"Treatment":"Infected","Sample_description":"white chlorosis"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"3","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"W-21",
+"Factors":{"Treatment":"Infected","Sample_description":"white chlorosis"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"3","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"W-22",
+"Factors":{"Treatment":"Infected","Sample_description":"white chlorosis"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"3","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RI-11",
+"Factors":{"Treatment":"Infected","Sample_description":"patial green recovery"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"4","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RI-12",
+"Factors":{"Treatment":"Infected","Sample_description":"patial green recovery"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"4","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RI-21",
+"Factors":{"Treatment":"Infected","Sample_description":"patial green recovery"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"4","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RI-22",
+"Factors":{"Treatment":"Infected","Sample_description":"patial green recovery"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"4","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RF-11",
+"Factors":{"Treatment":"Infected","Sample_description":"complete green recovery"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"5","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RF-12",
+"Factors":{"Treatment":"Infected","Sample_description":"complete green recovery"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"5","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RF-21",
+"Factors":{"Treatment":"Infected","Sample_description":"complete green recovery"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"5","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RF-22",
+"Factors":{"Treatment":"Infected","Sample_description":"complete green recovery"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"5","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"ML-11",
+"Factors":{"Treatment":"Infected","Sample_description":"secondary mosaic"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"6","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"ML-12",
+"Factors":{"Treatment":"Infected","Sample_description":"secondary mosaic"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"6","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"ML-21",
+"Factors":{"Treatment":"Infected","Sample_description":"secondary mosaic"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"6","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"ML-22",
+"Factors":{"Treatment":"Infected","Sample_description":"secondary mosaic"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"6","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"VC-11",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"VC-12",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"VC-21",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"VC-22",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"MC-11",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"MC-12",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"MC-21",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"MC-22",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"WC-11",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"WC-12",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"WC-21",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"WC-22",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RIC-11",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RIC-12",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RIC-21",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RIC-22",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RFC-11",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RFC-12",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RFC-21",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"RFC-22",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"1","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"MLC-11",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"MLC-12",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"1"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"MLC-21",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"2"}
+},
+{
+"Subject ID":"Plant",
+"Sample ID":"MLC-22",
+"Factors":{"Treatment":"control","Sample_description":"-"},
+"Additional sample data":{"Subject_species":"Nicotiana tabacum","Time_Point":"2","Run_Day":"2"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"LC-MS & GC-MS"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Nicotiana tabacum (White Burley) plants were inoculated by M-CMV infected plants."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Samples were prepared using the automated MicroLab STAR® system (Hamilton Company, Salt Lake City, UT). A 6-mg quantity of each lyophilized leaf sample was thawed on ice and extracted using the automated MicroLab STAR system in 400 ?L of methanol (LC-MS Ultra CHROMASOLV®, Riedel-de Ha?n) containing recovery standards. The samples were prepared using a proprietary series of organic and aqueous extractions to remove the protein fraction while maximizing the recovery of small molecules. The resulting extract was divided into two fractions; one for analysis by liquid chromatography (LC) and one for analysis by gas chromatography (GC). The samples were placed briefly on a TurboVap® (Zymark) to remove the organic solvent. Each sample was then frozen and dried under vacuum, followed by preparation for either LC/MS or GC/MS."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"GC","INSTRUMENT_NAME":"hermo-Finnigan Trace DSQ fast-scanning single-quadrupole mass spectrometer","COLUMN_NAME":"5% phenyldimethyl silicone column"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"MS_COMMENTS":"-","INSTRUMENT_NAME":"Thermo Trace DSQ","INSTRUMENT_TYPE":"Single quadrupole","MS_TYPE":"EI","ION_MODE":"POSITIVE"},
+
+"MS_METABOLITE_DATA":{
+"Units":"Normalized scale",
+
+"Data":[{"Metabolite":"1,3-dihydroxyacetone","V-11":"1.7844","V-12":"1.2377","V-21":"0.9527","V-22":"2.6115","M-11":"0.4589","M-12":"0.6014","M-21":"0.5387","M-22":"0.6109","W-11":"1.1824","W-12":"0.8835","W-21":"2.1101","W-22":"1.4178","RI-11":"0.9056","RI-12":"1.2053","RI-21":"1.6624","RI-22":"1.1804","RF-11":"1.0983","RF-12":"1.9040","RF-21":"1.2777","RF-22":"1.8868","ML-11":"0.7707","ML-12":"1.0523","ML-21":"0.8944","ML-22":"6.1915","VC-11":"0.8381","VC-12":"1.1034","VC-21":"0.3709","VC-22":"1.0239","MC-11":"0.1403","MC-12":"0.2213","MC-21":"0.2491","MC-22":"0.7461","WC-11":"0.4315","WC-12":"0.9477","WC-21":"0.4359","WC-22":"2.1218","RIC-11":"1.5666","RIC-12":"1.0737","RIC-21":"0.8255","RIC-22":"0.5585","RFC-11":"0.3879","RFC-12":"0.3184","RFC-21":"0.5315","RFC-22":"0.9761","MLC-11":"5.7286","MLC-12":"1.0970","MLC-21":"4.8932","MLC-22":"1.7681"},{"Metabolite":"1,6-anhydroglucose","V-11":"1.0120","V-12":"1.7538","V-21":"0.8827","V-22":"2.5325","M-11":"0.5213","M-12":"0.4784","M-21":"0.4639","M-22":"0.8181","W-11":"2.0106","W-12":"0.9880","W-21":"0.2041","W-22":"2.2884","RI-11":"0.7576","RI-12":"1.2934","RI-21":"1.3674","RI-22":"2.7497","RF-11":"2.0159","RF-12":"1.9149","RF-21":"2.1732","RF-22":"3.5600","ML-11":"0.3651","ML-12":"0.7660","ML-21":"0.7330","ML-22":"2.0214","VC-11":"1.1826","VC-12":"1.1759","VC-21":"1.2317","VC-22":"0.8546","MC-11":"0.2041","MC-12":"0.5720","MC-21":"0.8650","MC-22":"0.9598","WC-11":"0.6330","WC-12":"1.0344","WC-21":"0.5422","WC-22":"3.2322","RIC-11":"1.4949","RIC-12":"1.4586","RIC-21":"1.0000","RIC-22":"1.0100","RFC-11":"0.4431","RFC-12":"0.5077","RFC-21":"0.8863","RFC-22":"0.7989","MLC-11":"1.1479","MLC-12":"0.4748","MLC-21":"4.0580","MLC-22":"0.5557"},{"Metabolite":"1-myristoylglycerol (1-monomyristin)","V-11":"0.9047","V-12":"1.3651","V-21":"0.0561","V-22":"1.2376","M-11":"1.1562","M-12":"0.5727","M-21":"0.1271","M-22":"1.3959","W-11":"0.9326","W-12":"1.1881","W-21":"1.2728","W-22":"1.9191","RI-11":"0.5266","RI-12":"0.6958","RI-21":"0.9956","RI-22":"0.9840","RF-11":"0.6344","RF-12":"1.5257","RF-21":"1.6436","RF-22":"1.9548","ML-11":"0.7057","ML-12":"0.8487","ML-21":"0.2899","ML-22":"0.4448","VC-11":"1.5156","VC-12":"1.7656","VC-21":"1.0512","VC-22":"0.9606","MC-11":"1.3982","MC-12":"1.3136","MC-21":"0.7290","MC-22":"1.6159","WC-11":"1.0878","WC-12":"0.9083","WC-21":"1.0735","WC-22":"1.2726","RIC-11":"0.8316","RIC-12":"1.0426","RIC-21":"0.8530","RIC-22":"0.8038","RFC-11":"1.0027","RFC-12":"1.1040","RFC-21":"1.0062","RFC-22":"0.7253","MLC-11":"0.8445","MLC-12":"0.9973","MLC-21":"0.0561","MLC-22":"1.0000"},{"Metabolite":"1-palmitoylglycerol (1-monopalmitin)","V-11":"0.7523","V-12":"1.2184","V-21":"0.0374","V-22":"0.5986","M-11":"1.1898","M-12":"0.3896","M-21":"0.0355","M-22":"1.7219","W-11":"1.2817","W-12":"1.8652","W-21":"1.3217","W-22":"2.4327","RI-11":"0.5259","RI-12":"0.7971","RI-21":"0.8672","RI-22":"1.0947","RF-11":"0.5320","RF-12":"1.6136","RF-21":"1.6407","RF-22":"1.7085","ML-11":"0.6937","ML-12":"0.9480","ML-21":"0.0502","ML-22":"0.4512","VC-11":"1.6327","VC-12":"1.6095","VC-21":"1.1665","VC-22":"0.9665","MC-11":"1.4372","MC-12":"1.5981","MC-21":"0.8688","MC-22":"1.8216","WC-11":"1.2020","WC-12":"1.0438","WC-21":"1.0335","WC-22":"1.3210","RIC-11":"0.4600","RIC-12":"1.1590","RIC-21":"0.7859","RIC-22":"0.7840","RFC-11":"0.9527","RFC-12":"0.8888","RFC-21":"1.2119","RFC-22":"0.6770","MLC-11":"0.9562","MLC-12":"0.9065","MLC-21":"0.0458","MLC-22":"1.0982"},{"Metabolite":"1-stearoylglycerol (1-monostearin)","V-11":"0.6341","V-12":"1.3448","V-21":"0.0156","V-22":"0.5532","M-11":"1.3258","M-12":"0.3346","M-21":"0.0128","M-22":"1.6478","W-11":"1.3355","W-12":"1.6819","W-21":"1.4544","W-22":"3.1567","RI-11":"0.4585","RI-12":"0.7664","RI-21":"1.0130","RI-22":"1.0845","RF-11":"0.4544","RF-12":"1.7517","RF-21":"1.5346","RF-22":"1.9883","ML-11":"0.7272","ML-12":"1.0702","ML-21":"0.0164","ML-22":"0.3823","VC-11":"1.4239","VC-12":"1.3737","VC-21":"1.1256","VC-22":"0.9870","MC-11":"1.3129","MC-12":"1.6146","MC-21":"0.7076","MC-22":"2.2528","WC-11":"1.0388","WC-12":"1.0435","WC-21":"0.9243","WC-22":"1.3653","RIC-11":"0.4119","RIC-12":"0.9503","RIC-21":"0.9853","RIC-22":"0.7887","RFC-11":"0.7797","RFC-12":"0.7491","RFC-21":"1.1684","RFC-22":"0.5618","MLC-11":"0.9612","MLC-12":"0.9447","MLC-21":"0.0135","MLC-22":"1.0300"},{"Metabolite":"2-aminoadipate","V-11":"5.8748","V-12":"4.4912","V-21":"1.0000","V-22":"3.5411","M-11":"0.1265","M-12":"0.1738","M-21":"0.1567","M-22":"0.1265","W-11":"1.6840","W-12":"0.1265","W-21":"1.5996","W-22":"1.4668","RI-11":"1.9334","RI-12":"1.1431","RI-21":"0.1265","RI-22":"0.9358","RF-11":"0.6517","RF-12":"2.4147","RF-21":"1.0796","RF-22":"1.1606","ML-11":"0.1265","ML-12":"0.1265","ML-21":"0.2142","ML-22":"0.1265","VC-11":"0.4156","VC-12":"0.8569","VC-21":"0.1265","VC-22":"0.1265","MC-11":"0.1265","MC-12":"0.1265","MC-21":"0.1265","MC-22":"0.1265","WC-11":"0.1265","WC-12":"0.3479","WC-21":"0.1265","WC-22":"0.3573","RIC-11":"0.1265","RIC-12":"0.1265","RIC-21":"0.2909","RIC-22":"0.1265","RFC-11":"0.1265","RFC-12":"0.1265","RFC-21":"0.1265","RFC-22":"0.1265","MLC-11":"0.1265","MLC-12":"0.1265","MLC-21":"0.1265","MLC-22":"0.1265"},{"Metabolite":"2-aminobutyrate","V-11":"2.9430","V-12":"2.1811","V-21":"1.0799","V-22":"3.2664","M-11":"0.2199","M-12":"0.2199","M-21":"0.2199","M-22":"0.2199","W-11":"1.3275","W-12":"1.2082","W-21":"2.2294","W-22":"2.0226","RI-11":"0.8028","RI-12":"1.0000","RI-21":"2.5794","RI-22":"2.0552","RF-11":"1.7065","RF-12":"3.7340","RF-21":"1.9984","RF-22":"3.8135","ML-11":"0.2585","ML-12":"0.3265","ML-21":"0.3263","ML-22":"0.5869","VC-11":"1.3796","VC-12":"1.8099","VC-21":"0.2811","VC-22":"0.8201","MC-11":"0.2349","MC-12":"0.2199","MC-21":"0.2199","MC-22":"0.2199","WC-11":"0.7937","WC-12":"0.9302","WC-21":"0.9201","WC-22":"1.5943","RIC-11":"1.0765","RIC-12":"1.7315","RIC-21":"0.6690","RIC-22":"0.6896","RFC-11":"0.4284","RFC-12":"0.3032","RFC-21":"0.7091","RFC-22":"0.3105","MLC-11":"0.7180","MLC-12":"0.3688","MLC-21":"2.3161","MLC-22":"0.2199"},{"Metabolite":"2-hydroxyglutarate","V-11":"4.5761","V-12":"3.8492","V-21":"2.3009","V-22":"4.8821","M-11":"0.3987","M-12":"0.1391","M-21":"0.3053","M-22":"0.8625","W-11":"0.5515","W-12":"0.4154","W-21":"1.0000","W-22":"1.6290","RI-11":"2.5237","RI-12":"0.8928","RI-21":"2.9968","RI-22":"5.3137","RF-11":"6.8339","RF-12":"5.0929","RF-21":"6.2404","RF-22":"3.6556","ML-11":"0.2703","ML-12":"0.8829","ML-21":"0.1391","ML-22":"0.7204","VC-11":"2.5688","VC-12":"3.4976","VC-21":"0.6500","VC-22":"2.1106","MC-11":"0.4554","MC-12":"0.8771","MC-21":"0.1391","MC-22":"0.6892","WC-11":"0.6504","WC-12":"2.6603","WC-21":"0.7777","WC-22":"4.6154","RIC-11":"4.8657","RIC-12":"2.1739","RIC-21":"0.1391","RIC-22":"0.4500","RFC-11":"0.9716","RFC-12":"0.2032","RFC-21":"0.8834","RFC-22":"0.1391","MLC-11":"2.0240","MLC-12":"1.0000","MLC-21":"4.7078","MLC-22":"0.2329"},{"Metabolite":"2-linoleoylglycerol (2-monolinolein)","V-11":"0.9766","V-12":"0.4469","V-21":"0.3038","V-22":"0.8787","M-11":"0.3038","M-12":"0.3038","M-21":"0.3038","M-22":"0.3038","W-11":"0.3038","W-12":"0.3038","W-21":"0.3038","W-22":"0.3038","RI-11":"0.3038","RI-12":"0.3038","RI-21":"0.3038","RI-22":"0.6568","RF-11":"1.8027","RF-12":"1.0000","RF-21":"1.1213","RF-22":"2.0470","ML-11":"0.3038","ML-12":"0.3038","ML-21":"0.3038","ML-22":"0.3038","VC-11":"0.8766","VC-12":"1.0302","VC-21":"0.3038","VC-22":"0.3038","MC-11":"0.3038","MC-12":"0.3038","MC-21":"0.3038","MC-22":"0.3038","WC-11":"1.3761","WC-12":"0.7163","WC-21":"0.3038","WC-22":"0.3038","RIC-11":"1.8233","RIC-12":"0.8822","RIC-21":"0.3038","RIC-22":"0.4989","RFC-11":"1.5765","RFC-12":"0.3038","RFC-21":"1.1267","RFC-22":"0.3038","MLC-11":"1.0680","MLC-12":"0.3038","MLC-21":"0.3038","MLC-22":"0.3038"},{"Metabolite":"2-palmitoylglycerol (2-monopalmitin)","V-11":"1.4087","V-12":"1.6133","V-21":"0.3595","V-22":"1.8477","M-11":"0.7923","M-12":"0.4548","M-21":"0.1850","M-22":"1.2966","W-11":"0.9865","W-12":"1.1825","W-21":"2.0695","W-22":"3.7068","RI-11":"0.5019","RI-12":"0.6946","RI-21":"0.9733","RI-22":"1.0243","RF-11":"0.8241","RF-12":"2.0493","RF-21":"1.0162","RF-22":"1.1541","ML-11":"0.8038","ML-12":"1.2249","ML-21":"0.4647","ML-22":"0.7421","VC-11":"0.6915","VC-12":"0.9624","VC-21":"0.5721","VC-22":"0.8799","MC-11":"0.4590","MC-12":"1.2047","MC-21":"0.8107","MC-22":"1.8616","WC-11":"1.0135","WC-12":"0.4971","WC-21":"0.7105","WC-22":"0.9602","RIC-11":"0.7266","RIC-12":"1.2947","RIC-21":"1.4698","RIC-22":"1.2070","RFC-11":"1.4838","RFC-12":"1.2878","RFC-21":"1.7739","RFC-22":"0.9895","MLC-11":"1.2671","MLC-12":"1.4064","MLC-21":"0.5615","MLC-22":"1.0105"},{"Metabolite":"2-stearoylglycerol (2-monostearin)","V-11":"1.1231","V-12":"1.6260","V-21":"0.2710","V-22":"0.7050","M-11":"0.7986","M-12":"0.2710","M-21":"0.2710","M-22":"0.7668","W-11":"1.0000","W-12":"0.2710","W-21":"0.2710","W-22":"2.7524","RI-11":"0.2710","RI-12":"0.4958","RI-21":"1.2750","RI-22":"0.7311","RF-11":"0.2710","RF-12":"1.6406","RF-21":"1.6397","RF-22":"1.0000","ML-11":"0.2710","ML-12":"0.9812","ML-21":"0.2710","ML-22":"0.2710","VC-11":"0.2821","VC-12":"0.7187","VC-21":"0.2710","VC-22":"1.0524","MC-11":"0.5457","MC-12":"1.0515","MC-21":"0.6909","MC-22":"1.5961","WC-11":"0.2710","WC-12":"0.2710","WC-21":"0.9161","WC-22":"0.2710","RIC-11":"0.4566","RIC-12":"1.0365","RIC-21":"1.0868","RIC-22":"0.9518","RFC-11":"1.4620","RFC-12":"1.4178","RFC-21":"1.3271","RFC-22":"0.2710","MLC-11":"0.2710","MLC-12":"1.0988","MLC-21":"0.2710","MLC-22":"0.9839"},{"Metabolite":"3-deoxyoctulosonate","V-11":"1.9613","V-12":"1.5849","V-21":"1.0011","V-22":"2.6027","M-11":"0.1419","M-12":"0.1533","M-21":"0.1419","M-22":"0.1419","W-11":"1.0078","W-12":"1.0237","W-21":"1.3973","W-22":"0.8486","RI-11":"0.7620","RI-12":"0.5958","RI-21":"0.9607","RI-22":"1.0000","RF-11":"1.5900","RF-12":"1.6769","RF-21":"1.7169","RF-22":"1.3589","ML-11":"0.1419","ML-12":"0.4251","ML-21":"0.2335","ML-22":"0.1419","VC-11":"0.9344","VC-12":"1.1308","VC-21":"0.1419","VC-22":"0.6912","MC-11":"0.1419","MC-12":"0.1419","MC-21":"0.1419","MC-22":"0.1419","WC-11":"0.3326","WC-12":"0.2392","WC-21":"0.1419","WC-22":"1.2476","RIC-11":"0.9922","RIC-12":"1.0315","RIC-21":"0.2297","RIC-22":"0.1419","RFC-11":"0.1916","RFC-12":"0.1419","RFC-21":"0.1787","RFC-22":"0.1419","MLC-11":"1.1472","MLC-12":"0.1419","MLC-21":"2.6104","MLC-22":"0.1419"},{"Metabolite":"5-aminovalerate","V-11":"2.3057","V-12":"2.2861","V-21":"1.2667","V-22":"3.8689","M-11":"0.3851","M-12":"0.5338","M-21":"0.3947","M-22":"0.5894","W-11":"1.6406","W-12":"1.5473","W-21":"4.3418","W-22":"3.3884","RI-11":"1.6522","RI-12":"2.1187","RI-21":"3.5554","RI-22":"3.3144","RF-11":"1.9830","RF-12":"1.9450","RF-21":"2.9950","RF-22":"2.0802","ML-11":"0.3414","ML-12":"0.8145","ML-21":"0.5356","ML-22":"1.1218","VC-11":"0.8940","VC-12":"1.1459","VC-21":"0.5895","VC-22":"1.1941","MC-11":"0.2193","MC-12":"0.4742","MC-21":"0.5436","MC-22":"0.5134","WC-11":"0.3443","WC-12":"0.6895","WC-21":"0.5818","WC-22":"1.8315","RIC-11":"1.2428","RIC-12":"1.3561","RIC-21":"0.8782","RIC-22":"0.3789","RFC-11":"0.4328","RFC-12":"0.4078","RFC-21":"0.5830","RFC-22":"0.6494","MLC-11":"1.1060","MLC-12":"0.4516","MLC-21":"5.5453","MLC-22":"0.4587"},{"Metabolite":"alanine","V-11":"3.8478","V-12":"3.4389","V-21":"1.8072","V-22":"6.4129","M-11":"0.4512","M-12":"0.4102","M-21":"0.4169","M-22":"0.6635","W-11":"1.9681","W-12":"1.7456","W-21":"3.3694","W-22":"2.9161","RI-11":"1.2529","RI-12":"1.6964","RI-21":"2.7637","RI-22":"1.6216","RF-11":"1.4339","RF-12":"3.0892","RF-21":"1.7674","RF-22":"4.2863","ML-11":"0.2508","ML-12":"0.3988","ML-21":"0.2448","ML-22":"0.8916","VC-11":"1.2164","VC-12":"1.2842","VC-21":"1.1084","VC-22":"0.4372","MC-11":"0.3555","MC-12":"0.3538","MC-21":"0.4841","MC-22":"0.6199","WC-11":"0.7651","WC-12":"0.8068","WC-21":"1.1548","WC-22":"1.5476","RIC-11":"0.5989","RIC-12":"1.5503","RIC-21":"0.4056","RIC-22":"0.4816","RFC-11":"0.3473","RFC-12":"0.3148","RFC-21":"0.5392","RFC-22":"0.5504","MLC-11":"1.1932","MLC-12":"0.3105","MLC-21":"1.7948","MLC-22":"0.2806"},{"Metabolite":"allantoin","V-11":"1.0000","V-12":"1.2503","V-21":"0.3013","V-22":"2.7785","M-11":"0.0314","M-12":"0.2408","M-21":"0.0314","M-22":"0.0314","W-11":"3.6958","W-12":"1.0082","W-21":"3.0119","W-22":"2.8101","RI-11":"4.4302","RI-12":"3.1101","RI-21":"3.9039","RI-22":"3.3930","RF-11":"1.9920","RF-12":"0.9164","RF-21":"1.6612","RF-22":"0.4396","ML-11":"0.0452","ML-12":"1.2518","ML-21":"0.0314","ML-22":"0.0314","VC-11":"0.7526","VC-12":"0.5249","VC-21":"0.0314","VC-22":"1.2557","MC-11":"0.0314","MC-12":"0.0314","MC-21":"0.0314","MC-22":"0.0314","WC-11":"0.0314","WC-12":"0.0314","WC-21":"0.0314","WC-22":"0.3277","RIC-11":"0.2602","RIC-12":"1.0883","RIC-21":"0.1623","RIC-22":"0.0314","RFC-11":"0.2838","RFC-12":"0.1083","RFC-21":"0.2174","RFC-22":"0.0314","MLC-11":"0.0314","MLC-12":"0.0314","MLC-21":"0.7443","MLC-22":"0.0314"},{"Metabolite":"alpha-ketoglutarate","V-11":"2.9928","V-12":"2.5749","V-21":"1.6383","V-22":"4.7394","M-11":"0.3361","M-12":"0.4141","M-21":"0.2361","M-22":"0.4895","W-11":"1.5360","W-12":"0.9733","W-21":"2.4382","W-22":"1.6995","RI-11":"1.2334","RI-12":"1.3362","RI-21":"2.9753","RI-22":"5.1135","RF-11":"4.2301","RF-12":"4.6319","RF-21":"6.8515","RF-22":"4.0325","ML-11":"0.2484","ML-12":"0.4343","ML-21":"0.2290","ML-22":"1.0516","VC-11":"1.8834","VC-12":"2.7182","VC-21":"0.9484","VC-22":"1.1471","MC-11":"0.1404","MC-12":"0.1834","MC-21":"0.2645","MC-22":"0.2921","WC-11":"0.2965","WC-12":"1.0267","WC-21":"0.2730","WC-22":"2.4147","RIC-11":"2.6303","RIC-12":"2.2096","RIC-21":"0.6010","RIC-22":"0.6065","RFC-11":"0.6800","RFC-12":"0.4430","RFC-21":"0.8675","RFC-22":"0.4278","MLC-11":"0.9556","MLC-12":"0.3273","MLC-21":"2.0831","MLC-22":"0.0858"},{"Metabolite":"alpha-tocopherol","V-11":"2.1597","V-12":"1.2570","V-21":"0.1205","V-22":"1.3355","M-11":"3.0616","M-12":"1.2936","M-21":"0.4006","M-22":"6.7436","W-11":"1.5577","W-12":"0.4095","W-21":"1.1288","W-22":"0.3471","RI-11":"1.1133","RI-12":"0.9425","RI-21":"0.8475","RI-22":"0.8477","RF-11":"1.0893","RF-12":"1.3396","RF-21":"1.2059","RF-22":"1.3171","ML-11":"1.9415","ML-12":"1.7305","ML-21":"1.4712","ML-22":"1.4487","VC-11":"0.5333","VC-12":"0.5619","VC-21":"0.1205","VC-22":"0.1205","MC-11":"0.5170","MC-12":"0.5740","MC-21":"0.5598","MC-22":"1.1366","WC-11":"0.4539","WC-12":"0.8705","WC-21":"0.6204","WC-22":"1.1858","RIC-11":"2.5878","RIC-12":"0.7091","RIC-21":"0.7769","RIC-22":"0.8712","RFC-11":"0.8137","RFC-12":"0.8796","RFC-21":"0.8400","RFC-22":"0.6020","MLC-11":"1.0230","MLC-12":"0.9770","MLC-21":"1.4997","MLC-22":"2.1228"},{"Metabolite":"arabinose","V-11":"5.4014","V-12":"3.9815","V-21":"1.5967","V-22":"5.6368","M-11":"0.6075","M-12":"0.7416","M-21":"0.8476","M-22":"0.7086","W-11":"1.0330","W-12":"1.1720","W-21":"1.7492","W-22":"1.9023","RI-11":"1.3306","RI-12":"1.1567","RI-21":"2.2119","RI-22":"2.4031","RF-11":"2.3516","RF-12":"2.5930","RF-21":"2.4811","RF-22":"2.0010","ML-11":"0.5729","ML-12":"0.4804","ML-21":"0.6060","ML-22":"1.2804","VC-11":"1.1805","VC-12":"1.9928","VC-21":"0.4368","VC-22":"0.6225","MC-11":"0.2855","MC-12":"0.5564","MC-21":"1.1056","MC-22":"0.8944","WC-11":"0.7377","WC-12":"0.9670","WC-21":"0.7417","WC-22":"1.5718","RIC-11":"1.5852","RIC-12":"0.8279","RIC-21":"0.6667","RIC-22":"0.3812","RFC-11":"0.4258","RFC-12":"0.6722","RFC-21":"0.5215","RFC-22":"0.3970","MLC-11":"1.9678","MLC-12":"0.4843","MLC-21":"6.1116","MLC-22":"0.3538"},{"Metabolite":"arabitol","V-11":"2.2587","V-12":"1.3210","V-21":"0.5352","V-22":"1.5044","M-11":"0.3408","M-12":"0.8177","M-21":"0.1019","M-22":"0.1019","W-11":"1.0000","W-12":"0.8261","W-21":"1.5821","W-22":"1.4267","RI-11":"2.2498","RI-12":"1.2229","RI-21":"2.5769","RI-22":"2.0374","RF-11":"2.4319","RF-12":"1.5810","RF-21":"1.8192","RF-22":"1.8344","ML-11":"0.3415","ML-12":"0.1019","ML-21":"0.1019","ML-22":"0.4207","VC-11":"1.2916","VC-12":"1.4048","VC-21":"0.3712","VC-22":"0.1019","MC-11":"0.1019","MC-12":"0.1533","MC-21":"0.1019","MC-22":"0.1019","WC-11":"0.4791","WC-12":"0.7027","WC-21":"0.1019","WC-22":"1.2484","RIC-11":"1.7749","RIC-12":"0.8168","RIC-21":"0.7516","RIC-22":"0.1568","RFC-11":"0.4410","RFC-12":"0.2061","RFC-21":"0.2966","RFC-22":"0.3687","MLC-11":"1.0844","MLC-12":"0.1019","MLC-21":"2.3488","MLC-22":"0.2669"},{"Metabolite":"arginine","V-11":"10.3672","V-12":"11.7506","V-21":"5.6923","V-22":"19.4001","M-11":"0.2154","M-12":"0.9016","M-21":"0.8914","M-22":"0.5929","W-11":"18.6639","W-12":"18.0912","W-21":"62.1138","W-22":"50.8445","RI-11":"18.4737","RI-12":"22.1613","RI-21":"42.2987","RI-22":"16.1362","RF-11":"1.4453","RF-12":"6.3471","RF-21":"2.7422","RF-22":"6.2326","ML-11":"0.2655","ML-12":"3.4565","ML-21":"0.0798","ML-22":"1.4803","VC-11":"1.0324","VC-12":"1.2271","VC-21":"0.4691","VC-22":"0.7945","MC-11":"0.1963","MC-12":"0.0613","MC-21":"0.3304","MC-22":"0.1857","WC-11":"0.3536","WC-12":"0.8153","WC-21":"1.1086","WC-22":"2.4948","RIC-11":"0.8166","RIC-12":"1.2478","RIC-21":"0.8683","RIC-22":"0.4509","RFC-11":"0.1929","RFC-12":"0.1204","RFC-21":"0.6891","RFC-22":"0.4820","MLC-11":"0.9676","MLC-12":"0.2849","MLC-21":"9.0541","MLC-22":"0.2535"},{"Metabolite":"ascorbate (Vitamin C)","V-11":"1.2238","V-12":"1.4985","V-21":"0.6782","V-22":"2.3149","M-11":"0.7058","M-12":"0.6188","M-21":"0.1280","M-22":"0.4974","W-11":"0.7676","W-12":"0.3480","W-21":"1.0486","W-22":"0.8086","RI-11":"1.3354","RI-12":"0.5536","RI-21":"2.0097","RI-22":"3.0082","RF-11":"2.7464","RF-12":"1.4540","RF-21":"2.5738","RF-22":"2.5955","ML-11":"0.4580","ML-12":"0.4051","ML-21":"0.6169","ML-22":"1.3761","VC-11":"2.1280","VC-12":"1.9443","VC-21":"0.5843","VC-22":"1.7572","MC-11":"0.3799","MC-12":"0.6805","MC-21":"0.4177","MC-22":"0.4223","WC-11":"2.7160","WC-12":"2.0287","WC-21":"1.3954","WC-22":"4.4827","RIC-11":"3.2834","RIC-12":"2.1184","RIC-21":"0.9105","RIC-22":"1.0196","RFC-11":"0.4700","RFC-12":"0.4752","RFC-21":"0.9804","RFC-22":"0.2944","MLC-11":"4.0866","MLC-12":"0.7762","MLC-21":"1.6067","MLC-22":"0.3943"},{"Metabolite":"asparagine","V-11":"25.8564","V-12":"16.9959","V-21":"10.1535","V-22":"31.4529","M-11":"0.0816","M-12":"0.9650","M-21":"0.5736","M-22":"0.1940","W-11":"17.2360","W-12":"15.5597","W-21":"35.5638","W-22":"25.2445","RI-11":"17.8940","RI-12":"15.0436","RI-21":"30.6963","RI-22":"11.3812","RF-11":"2.9362","RF-12":"5.0247","RF-21":"1.5199","RF-22":"2.0004","ML-11":"0.4847","ML-12":"5.2473","ML-21":"0.0328","ML-22":"2.4697","VC-11":"1.0840","VC-12":"1.0350","VC-21":"0.0778","VC-22":"0.7141","MC-11":"0.0362","MC-12":"0.0195","MC-21":"0.0596","MC-22":"0.0600","WC-11":"0.3100","WC-12":"0.2765","WC-21":"0.2676","WC-22":"0.6042","RIC-11":"0.2894","RIC-12":"1.3387","RIC-21":"1.9153","RIC-22":"0.1100","RFC-11":"0.1514","RFC-12":"0.0935","RFC-21":"1.1325","RFC-22":"0.8675","MLC-11":"0.6857","MLC-12":"0.1014","MLC-21":"5.9810","MLC-22":"0.0345"},{"Metabolite":"aspartate","V-11":"4.2571","V-12":"3.2020","V-21":"2.6183","V-22":"6.6618","M-11":"0.2291","M-12":"0.2536","M-21":"0.3944","M-22":"0.8186","W-11":"2.2488","W-12":"1.5709","W-21":"3.9166","W-22":"3.3931","RI-11":"0.9796","RI-12":"1.5751","RI-21":"3.5194","RI-22":"3.7427","RF-11":"2.5338","RF-12":"4.1954","RF-21":"3.6349","RF-22":"5.1298","ML-11":"0.1915","ML-12":"0.5001","ML-21":"0.3057","ML-22":"1.2866","VC-11":"1.3251","VC-12":"2.0002","VC-21":"0.8000","VC-22":"0.8882","MC-11":"0.2083","MC-12":"0.1840","MC-21":"0.4693","MC-22":"0.6166","WC-11":"0.8207","WC-12":"0.9163","WC-21":"1.1118","WC-22":"3.6415","RIC-11":"1.0457","RIC-12":"1.1437","RIC-21":"0.6295","RIC-22":"0.7604","RFC-11":"0.3567","RFC-12":"0.2635","RFC-21":"0.7549","RFC-22":"0.8696","MLC-11":"1.0204","MLC-12":"0.3079","MLC-21":"5.3458","MLC-22":"0.2245"},{"Metabolite":"beta-alanine","V-11":"4.4595","V-12":"3.6979","V-21":"1.9768","V-22":"6.4625","M-11":"0.1211","M-12":"0.4431","M-21":"0.3019","M-22":"0.5669","W-11":"3.6312","W-12":"2.4463","W-21":"5.6775","W-22":"4.6374","RI-11":"1.4504","RI-12":"2.5578","RI-21":"4.5379","RI-22":"4.2946","RF-11":"1.5060","RF-12":"4.4349","RF-21":"2.6401","RF-22":"4.3927","ML-11":"0.1550","ML-12":"0.6574","ML-21":"0.1787","ML-22":"0.8497","VC-11":"0.7683","VC-12":"1.1646","VC-21":"0.3158","VC-22":"1.2059","MC-11":"0.1791","MC-12":"0.2154","MC-21":"0.3297","MC-22":"0.3617","WC-11":"0.9779","WC-12":"1.4517","WC-21":"1.1454","WC-22":"4.1248","RIC-11":"1.0221","RIC-12":"1.5694","RIC-21":"0.4519","RIC-22":"0.6531","RFC-11":"0.3271","RFC-12":"0.2007","RFC-21":"0.8546","RFC-22":"0.5979","MLC-11":"0.2459","MLC-12":"0.2007","MLC-21":"2.6757","MLC-22":"0.2073"},{"Metabolite":"beta-hydroxypyruvate","V-11":"2.3545","V-12":"1.4429","V-21":"0.6464","V-22":"1.2287","M-11":"0.7530","M-12":"0.8344","M-21":"0.2930","M-22":"0.2930","W-11":"0.9530","W-12":"1.6686","W-21":"1.9056","W-22":"1.1797","RI-11":"1.0000","RI-12":"0.5099","RI-21":"1.3091","RI-22":"1.0000","RF-11":"1.4425","RF-12":"1.9945","RF-21":"0.8211","RF-22":"1.0037","ML-11":"0.3800","ML-12":"0.5802","ML-21":"1.2062","ML-22":"1.5546","VC-11":"1.0811","VC-12":"1.5223","VC-21":"0.5495","VC-22":"0.7689","MC-11":"0.7109","MC-12":"0.8386","MC-21":"0.2930","MC-22":"0.2930","WC-11":"0.8206","WC-12":"1.2617","WC-21":"0.2930","WC-22":"0.6788","RIC-11":"1.8072","RIC-12":"0.8526","RIC-21":"1.0862","RIC-22":"0.5919","RFC-11":"0.2930","RFC-12":"0.4854","RFC-21":"0.2930","RFC-22":"0.4364","MLC-11":"2.0678","MLC-12":"1.2135","MLC-21":"2.6381","MLC-22":"0.9802"},{"Metabolite":"beta-sitosterol","V-11":"0.8942","V-12":"0.9173","V-21":"0.3748","V-22":"1.0107","M-11":"0.6175","M-12":"1.0565","M-21":"0.5341","M-22":"0.8104","W-11":"0.8507","W-12":"0.5201","W-21":"0.7530","W-22":"0.8622","RI-11":"1.5830","RI-12":"0.9803","RI-21":"1.0835","RI-22":"1.0773","RF-11":"1.3601","RF-12":"1.1109","RF-21":"0.9949","RF-22":"1.3044","ML-11":"1.1204","ML-12":"1.3830","ML-21":"1.3503","ML-22":"1.0544","VC-11":"1.1896","VC-12":"1.0197","VC-21":"0.9632","VC-22":"1.0833","MC-11":"0.4571","MC-12":"0.7587","MC-21":"0.6693","MC-22":"1.0051","WC-11":"0.9290","WC-12":"0.8165","WC-21":"0.7957","WC-22":"0.9694","RIC-11":"1.2147","RIC-12":"1.2651","RIC-21":"1.1884","RIC-22":"1.1424","RFC-11":"1.2380","RFC-12":"1.0649","RFC-21":"1.5118","RFC-22":"1.3533","MLC-11":"0.5829","MLC-12":"0.5354","MLC-21":"0.7845","MLC-22":"0.9467"},{"Metabolite":"caffeate","V-11":"0.2943","V-12":"0.2943","V-21":"1.2378","V-22":"0.2943","M-11":"1.5020","M-12":"0.6548","M-21":"0.2943","M-22":"0.2943","W-11":"1.6660","W-12":"1.2593","W-21":"0.2943","W-22":"0.2943","RI-11":"0.2943","RI-12":"1.7303","RI-21":"2.4243","RI-22":"0.6527","RF-11":"0.2943","RF-12":"0.7407","RF-21":"0.6356","RF-22":"0.2943","ML-11":"0.2943","ML-12":"0.2943","ML-21":"0.2943","ML-22":"1.3426","VC-11":"0.2943","VC-12":"0.2943","VC-21":"0.2943","VC-22":"0.2943","MC-11":"0.5620","MC-12":"0.2943","MC-21":"0.7622","MC-22":"0.2943","WC-11":"0.2943","WC-12":"0.2943","WC-21":"0.2943","WC-22":"0.2943","RIC-11":"0.2943","RIC-12":"0.2943","RIC-21":"0.2943","RIC-22":"0.2943","RFC-11":"0.2943","RFC-12":"0.2943","RFC-21":"0.2943","RFC-22":"0.2943","MLC-11":"0.2943","MLC-12":"0.2943","MLC-21":"0.2943","MLC-22":"0.2943"},{"Metabolite":"campesterol","V-11":"0.8246","V-12":"1.0036","V-21":"0.4091","V-22":"0.9703","M-11":"0.9453","M-12":"1.2637","M-21":"0.7369","M-22":"1.0891","W-11":"0.9951","W-12":"0.6246","W-21":"1.2526","W-22":"1.1832","RI-11":"1.3523","RI-12":"0.8672","RI-21":"0.9537","RI-22":"1.1160","RF-11":"1.2970","RF-12":"0.9521","RF-21":"1.3719","RF-22":"0.9462","ML-11":"1.1257","ML-12":"1.3510","ML-21":"1.6437","ML-22":"1.1243","VC-11":"0.9964","VC-12":"0.7710","VC-21":"0.9347","VC-22":"0.9842","MC-11":"0.5705","MC-12":"1.0379","MC-21":"0.8559","MC-22":"0.9883","WC-11":"1.1546","WC-12":"0.8329","WC-21":"1.0117","WC-22":"1.3190","RIC-11":"1.1575","RIC-12":"1.0094","RIC-21":"0.9363","RIC-22":"1.2027","RFC-11":"1.3459","RFC-12":"1.0724","RFC-21":"1.2519","RFC-22":"1.1198","MLC-11":"0.9142","MLC-12":"0.6411","MLC-21":"0.9775","MLC-22":"0.7627"},{"Metabolite":"citramalate","V-11":"4.1659","V-12":"2.8410","V-21":"1.6029","V-22":"3.9127","M-11":"1.2098","M-12":"0.8086","M-21":"0.1606","M-22":"1.0000","W-11":"0.2292","W-12":"0.4237","W-21":"0.5313","W-22":"0.1858","RI-11":"0.2870","RI-12":"0.3912","RI-21":"1.5599","RI-22":"2.7846","RF-11":"1.9782","RF-12":"4.5164","RF-21":"2.5070","RF-22":"7.4853","ML-11":"0.1828","ML-12":"0.2501","ML-21":"0.5235","ML-22":"0.7378","VC-11":"2.4822","VC-12":"3.2277","VC-21":"1.2707","VC-22":"0.4864","MC-11":"1.0749","MC-12":"0.8910","MC-21":"0.5347","MC-22":"1.0565","WC-11":"1.7074","WC-12":"4.2870","WC-21":"1.2460","WC-22":"4.9253","RIC-11":"1.7749","RIC-12":"0.8918","RIC-21":"0.1606","RIC-22":"0.7452","RFC-11":"0.5583","RFC-12":"0.7666","RFC-21":"0.2927","RFC-22":"0.3003","MLC-11":"4.1584","MLC-12":"0.9251","MLC-21":"2.1049","MLC-22":"0.2766"},{"Metabolite":"citrate","V-11":"55.7877","V-12":"25.1174","V-21":"12.3607","V-22":"43.6535","M-11":"0.4785","M-12":"0.4303","M-21":"0.1641","M-22":"0.4609","W-11":"0.3930","W-12":"0.4201","W-21":"0.2502","W-22":"0.2064","RI-11":"0.3042","RI-12":"0.3666","RI-21":"1.4964","RI-22":"13.0766","RF-11":"17.1866","RF-12":"27.7928","RF-21":"12.6407","RF-22":"9.4063","ML-11":"0.1132","ML-12":"0.1692","ML-21":"0.0912","ML-22":"0.1890","VC-11":"9.6443","VC-12":"17.4812","VC-21":"1.2240","VC-22":"1.2619","MC-11":"0.9246","MC-12":"0.7777","MC-21":"0.5397","MC-22":"0.2629","WC-11":"1.6936","WC-12":"4.5619","WC-21":"0.9864","WC-22":"5.7247","RIC-11":"10.2972","RIC-12":"3.4533","RIC-21":"0.3787","RIC-22":"1.0136","RFC-11":"1.0754","RFC-12":"1.1213","RFC-21":"1.2864","RFC-22":"0.4455","MLC-11":"0.3160","MLC-12":"0.2001","MLC-21":"1.1749","MLC-22":"0.0972"},{"Metabolite":"cyano-alanine","V-11":"14.4899","V-12":"17.6364","V-21":"3.3022","V-22":"10.5476","M-11":"0.4434","M-12":"1.2816","M-21":"0.5707","M-22":"0.5388","W-11":"28.1577","W-12":"14.7352","W-21":"24.4278","W-22":"20.2103","RI-11":"21.1832","RI-12":"27.3756","RI-21":"30.0657","RI-22":"10.3037","RF-11":"2.6967","RF-12":"7.9336","RF-21":"1.1976","RF-22":"2.2056","ML-11":"0.4977","ML-12":"5.7733","ML-21":"0.2652","ML-22":"0.9137","VC-11":"0.9222","VC-12":"1.0778","VC-21":"0.6529","VC-22":"1.0969","MC-11":"0.6534","MC-12":"0.2548","MC-21":"0.4872","MC-22":"0.2653","WC-11":"0.5598","WC-12":"0.7531","WC-21":"0.6188","WC-22":"1.4141","RIC-11":"0.5562","RIC-12":"2.2967","RIC-21":"1.0607","RIC-22":"0.6527","RFC-11":"0.4233","RFC-12":"0.3618","RFC-21":"0.9393","RFC-22":"0.4095","MLC-11":"0.2942","MLC-12":"0.5017","MLC-21":"3.9075","MLC-22":"0.4452"},{"Metabolite":"cycloartenol","V-11":"0.5866","V-12":"0.7673","V-21":"0.4121","V-22":"0.3427","M-11":"0.5531","M-12":"0.4605","M-21":"0.3103","M-22":"1.0000","W-11":"0.2497","W-12":"0.2213","W-21":"0.2213","W-22":"0.2213","RI-11":"1.2004","RI-12":"0.4786","RI-21":"0.9834","RI-22":"1.7447","RF-11":"1.8513","RF-12":"0.8668","RF-21":"2.0227","RF-22":"1.2181","ML-11":"0.6720","ML-12":"0.8894","ML-21":"0.5496","ML-22":"0.7896","VC-11":"1.3743","VC-12":"1.4241","VC-21":"0.5486","VC-22":"1.2282","MC-11":"0.7606","MC-12":"1.0030","MC-21":"0.7193","MC-22":"1.4767","WC-11":"2.0238","WC-12":"1.9859","WC-21":"1.5375","WC-22":"1.3537","RIC-11":"1.7001","RIC-12":"1.5812","RIC-21":"1.1069","RIC-22":"1.3873","RFC-11":"1.4094","RFC-12":"0.8318","RFC-21":"1.6139","RFC-22":"0.9874","MLC-11":"1.4577","MLC-12":"1.0000","MLC-21":"0.6405","MLC-22":"1.3177"},{"Metabolite":"dehydroascorbate","V-11":"3.4537","V-12":"4.1800","V-21":"1.3484","V-22":"2.9958","M-11":"0.9560","M-12":"0.6948","M-21":"0.1592","M-22":"0.6172","W-11":"0.5550","W-12":"0.4672","W-21":"0.8622","W-22":"0.6229","RI-11":"0.5105","RI-12":"0.3807","RI-21":"1.2103","RI-22":"3.6121","RF-11":"4.7039","RF-12":"5.4103","RF-21":"2.5856","RF-22":"2.9255","ML-11":"0.3551","ML-12":"0.3423","ML-21":"0.4195","ML-22":"0.6792","VC-11":"2.3962","VC-12":"3.8955","VC-21":"1.0338","VC-22":"1.3470","MC-11":"0.8363","MC-12":"1.0440","MC-21":"0.6774","MC-22":"0.4152","WC-11":"1.5218","WC-12":"2.6827","WC-21":"1.3212","WC-22":"2.1955","RIC-11":"3.4891","RIC-12":"1.9092","RIC-21":"0.3625","RIC-22":"1.0949","RFC-11":"0.5550","RFC-12":"0.5294","RFC-21":"0.9662","RFC-22":"0.2597","MLC-11":"1.8061","MLC-12":"0.9390","MLC-21":"2.0370","MLC-22":"0.3808"},{"Metabolite":"diethanolamine","V-11":"0.7779","V-12":"1.5076","V-21":"0.4957","V-22":"2.0504","M-11":"0.4268","M-12":"0.4537","M-21":"0.2457","M-22":"1.3769","W-11":"1.8109","W-12":"1.1483","W-21":"2.0590","W-22":"3.4899","RI-11":"0.9183","RI-12":"1.3318","RI-21":"2.6834","RI-22":"7.3999","RF-11":"2.5881","RF-12":"1.9012","RF-21":"5.1297","RF-22":"2.5177","ML-11":"0.2145","ML-12":"1.1247","ML-21":"0.2581","ML-22":"0.7912","VC-11":"2.7063","VC-12":"1.8466","VC-21":"0.4268","VC-22":"1.3569","MC-11":"0.6602","MC-12":"0.2853","MC-21":"1.1924","MC-22":"1.5888","WC-11":"0.4534","WC-12":"3.3478","WC-21":"0.4627","WC-22":"2.9084","RIC-11":"1.1333","RIC-12":"1.0817","RIC-21":"0.5212","RIC-22":"0.3629","RFC-11":"0.2286","RFC-12":"0.3420","RFC-21":"0.6900","RFC-22":"0.3399","MLC-11":"0.8074","MLC-12":"0.2231","MLC-21":"0.8076","MLC-22":"0.3878"},{"Metabolite":"erythritol","V-11":"2.1016","V-12":"2.2782","V-21":"1.0637","V-22":"3.1645","M-11":"0.6595","M-12":"0.6428","M-21":"0.3455","M-22":"1.1229","W-11":"1.7345","W-12":"1.0177","W-21":"2.8693","W-22":"2.2386","RI-11":"1.1001","RI-12":"1.4195","RI-21":"2.9011","RI-22":"2.4866","RF-11":"1.3275","RF-12":"1.6320","RF-21":"2.0549","RF-22":"2.0146","ML-11":"0.2596","ML-12":"0.5125","ML-21":"0.5748","ML-22":"1.1015","VC-11":"1.7859","VC-12":"1.0703","VC-21":"0.9143","VC-22":"0.9363","MC-11":"0.2064","MC-12":"0.4389","MC-21":"0.5135","MC-22":"0.8289","WC-11":"0.5212","WC-12":"0.9199","WC-21":"0.6219","WC-22":"1.5312","RIC-11":"1.2830","RIC-12":"0.9823","RIC-21":"0.4688","RIC-22":"0.6119","RFC-11":"0.3626","RFC-12":"0.3954","RFC-21":"0.6273","RFC-22":"0.5552","MLC-11":"1.3091","MLC-12":"0.3195","MLC-21":"3.0151","MLC-22":"0.3986"},{"Metabolite":"erythronate*","V-11":"3.7469","V-12":"2.4837","V-21":"1.4944","V-22":"3.8005","M-11":"0.7914","M-12":"0.9855","M-21":"0.4002","M-22":"0.7981","W-11":"1.0963","W-12":"0.8657","W-21":"1.9474","W-22":"1.6583","RI-11":"0.6989","RI-12":"0.7040","RI-21":"1.4135","RI-22":"2.6478","RF-11":"2.7476","RF-12":"3.0743","RF-21":"2.6327","RF-22":"3.2107","ML-11":"0.5685","ML-12":"0.6500","ML-21":"0.5520","ML-22":"1.6716","VC-11":"2.0151","VC-12":"2.4137","VC-21":"0.9344","VC-22":"0.9341","MC-11":"0.4312","MC-12":"0.6564","MC-21":"0.9107","MC-22":"1.0656","WC-11":"0.8111","WC-12":"2.5150","WC-21":"0.6184","WC-22":"3.9040","RIC-11":"2.2258","RIC-12":"1.1429","RIC-21":"0.6036","RIC-22":"0.5659","RFC-11":"0.4454","RFC-12":"0.5019","RFC-21":"0.6175","RFC-22":"0.4534","MLC-11":"5.8049","MLC-12":"1.0145","MLC-21":"6.1687","MLC-22":"0.6772"},{"Metabolite":"ethanolamine","V-11":"1.5583","V-12":"1.4848","V-21":"0.9957","V-22":"2.9745","M-11":"0.4306","M-12":"0.4595","M-21":"0.3636","M-22":"1.0043","W-11":"1.2608","W-12":"0.9560","W-21":"2.7766","W-22":"2.7398","RI-11":"1.4772","RI-12":"1.0440","RI-21":"2.4641","RI-22":"2.6409","RF-11":"1.8909","RF-12":"1.4348","RF-21":"2.7461","RF-22":"1.9719","ML-11":"0.2090","ML-12":"0.5251","ML-21":"0.4738","ML-22":"0.7172","VC-11":"1.1115","VC-12":"1.2121","VC-21":"1.0237","VC-22":"1.2218","MC-11":"0.1908","MC-12":"0.1961","MC-21":"0.3820","MC-22":"0.4803","WC-11":"0.5640","WC-12":"1.0763","WC-21":"0.5677","WC-22":"2.3814","RIC-11":"1.6468","RIC-12":"1.1947","RIC-21":"0.7271","RIC-22":"0.7590","RFC-11":"0.5358","RFC-12":"0.3910","RFC-21":"0.7844","RFC-22":"0.6554","MLC-11":"0.6264","MLC-12":"0.3052","MLC-21":"2.2312","MLC-22":"0.2287"},{"Metabolite":"fructose","V-11":"3.4052","V-12":"2.4082","V-21":"1.2770","V-22":"7.0597","M-11":"0.2609","M-12":"0.5123","M-21":"0.2493","M-22":"0.4206","W-11":"1.0279","W-12":"0.8456","W-21":"2.5710","W-22":"1.9252","RI-11":"0.8084","RI-12":"0.9764","RI-21":"2.2115","RI-22":"2.0654","RF-11":"2.5127","RF-12":"2.9309","RF-21":"2.5908","RF-22":"4.1443","ML-11":"0.5472","ML-12":"0.7342","ML-21":"0.5961","ML-22":"4.9959","VC-11":"1.0270","VC-12":"1.4622","VC-21":"0.3961","VC-22":"1.1906","MC-11":"0.1272","MC-12":"0.2149","MC-21":"0.2854","MC-22":"0.2290","WC-11":"0.4090","WC-12":"1.2066","WC-21":"0.3453","WC-22":"3.0246","RIC-11":"2.3226","RIC-12":"1.4411","RIC-21":"0.6188","RIC-22":"0.3303","RFC-11":"0.2407","RFC-12":"0.2118","RFC-21":"0.7698","RFC-22":"0.2732","MLC-11":"4.7163","MLC-12":"1.0236","MLC-21":"11.0199","MLC-22":"0.8094"},{"Metabolite":"fructose-6-phosphate","V-11":"4.1262","V-12":"2.6280","V-21":"3.5645","V-22":"5.1051","M-11":"0.2808","M-12":"1.0446","M-21":"0.2904","M-22":"1.0000","W-11":"1.7115","W-12":"0.9554","W-21":"1.9113","W-22":"1.2419","RI-11":"1.1643","RI-12":"0.5113","RI-21":"2.9223","RI-22":"6.8231","RF-11":"5.6228","RF-12":"3.9354","RF-21":"8.4488","RF-22":"3.1767","ML-11":"0.2798","ML-12":"0.6925","ML-21":"0.3483","ML-22":"0.2285","VC-11":"2.2570","VC-12":"4.0407","VC-21":"0.8060","VC-22":"1.5899","MC-11":"0.2842","MC-12":"0.4518","MC-21":"0.2285","MC-22":"0.4998","WC-11":"0.8351","WC-12":"2.0917","WC-21":"0.2754","WC-22":"4.1810","RIC-11":"3.5411","RIC-12":"2.0604","RIC-21":"0.4836","RIC-22":"0.7638","RFC-11":"0.5351","RFC-12":"0.4064","RFC-21":"0.3705","RFC-22":"0.4574","MLC-11":"0.6753","MLC-12":"0.5207","MLC-21":"1.1640","MLC-22":"0.2538"},{"Metabolite":"fucosterol","V-11":"0.9938","V-12":"1.0337","V-21":"0.3786","V-22":"1.0530","M-11":"0.6112","M-12":"1.0062","M-21":"0.6518","M-22":"0.9402","W-11":"0.7351","W-12":"0.5610","W-21":"0.9784","W-22":"0.9596","RI-11":"0.9751","RI-12":"0.7334","RI-21":"0.9647","RI-22":"1.1738","RF-11":"1.5164","RF-12":"1.1282","RF-21":"1.2661","RF-22":"1.6023","ML-11":"0.9512","ML-12":"0.8827","ML-21":"0.6914","ML-22":"0.7463","VC-11":"1.1924","VC-12":"1.0928","VC-21":"1.3407","VC-22":"1.0230","MC-11":"0.4805","MC-12":"0.8240","MC-21":"0.7670","MC-22":"0.8245","WC-11":"1.6906","WC-12":"1.3767","WC-21":"1.3982","WC-22":"1.8776","RIC-11":"1.6510","RIC-12":"1.0523","RIC-21":"1.0216","RIC-22":"1.8771","RFC-11":"1.5910","RFC-12":"1.1279","RFC-21":"1.5947","RFC-22":"1.4608","MLC-11":"0.7032","MLC-12":"0.7313","MLC-21":"0.9649","MLC-22":"0.2318"},{"Metabolite":"fumarate","V-11":"1.3388","V-12":"1.4321","V-21":"1.1341","V-22":"2.3980","M-11":"0.7788","M-12":"0.7263","M-21":"0.4419","M-22":"0.6651","W-11":"0.9053","W-12":"0.4670","W-21":"0.7415","W-22":"0.8887","RI-11":"1.0716","RI-12":"0.6509","RI-21":"3.2185","RI-22":"4.7255","RF-11":"4.4002","RF-12":"6.3844","RF-21":"3.8843","RF-22":"4.6371","ML-11":"0.3331","ML-12":"0.4438","ML-21":"0.5935","ML-22":"1.1165","VC-11":"3.6782","VC-12":"4.2980","VC-21":"1.0991","VC-22":"1.5229","MC-11":"0.5796","MC-12":"0.6783","MC-21":"0.8737","MC-22":"0.8706","WC-11":"1.4426","WC-12":"2.9906","WC-21":"0.9450","WC-22":"8.4050","RIC-11":"3.7481","RIC-12":"2.4655","RIC-21":"0.6479","RIC-22":"1.0550","RFC-11":"0.7357","RFC-12":"0.7767","RFC-21":"0.7874","RFC-22":"0.4700","MLC-11":"2.7841","MLC-12":"0.9284","MLC-21":"3.8667","MLC-22":"0.5235"},{"Metabolite":"gamma-aminobutyrate (GABA)","V-11":"6.1693","V-12":"3.6073","V-21":"2.6626","V-22":"13.3404","M-11":"0.4571","M-12":"0.7438","M-21":"0.0841","M-22":"0.7637","W-11":"1.6286","W-12":"0.7981","W-21":"4.9933","W-22":"9.2108","RI-11":"1.6344","RI-12":"0.8880","RI-21":"3.5224","RI-22":"4.0419","RF-11":"2.0727","RF-12":"1.8006","RF-21":"3.8564","RF-22":"5.7281","ML-11":"0.2768","ML-12":"0.6105","ML-21":"0.4056","ML-22":"2.0148","VC-11":"1.1120","VC-12":"1.5757","VC-21":"0.9203","VC-22":"0.7190","MC-11":"0.1592","MC-12":"0.1846","MC-21":"0.3220","MC-22":"0.1590","WC-11":"0.7700","WC-12":"1.5062","WC-21":"0.6222","WC-22":"4.3886","RIC-11":"1.9440","RIC-12":"1.3180","RIC-21":"0.3806","RIC-22":"0.7999","RFC-11":"0.4865","RFC-12":"0.4174","RFC-21":"1.0797","RFC-22":"0.5045","MLC-11":"1.6743","MLC-12":"0.3969","MLC-21":"6.8877","MLC-22":"0.1015"},{"Metabolite":"gamma-tocopherol","V-11":"1.2316","V-12":"1.0000","V-21":"0.5784","V-22":"0.5784","M-11":"1.0270","M-12":"0.5784","M-21":"0.5784","M-22":"1.5932","W-11":"0.5784","W-12":"0.5784","W-21":"0.5784","W-22":"0.5784","RI-11":"0.5784","RI-12":"0.5784","RI-21":"0.5784","RI-22":"0.5784","RF-11":"0.5784","RF-12":"0.5784","RF-21":"2.0480","RF-22":"0.5784","ML-11":"0.5784","ML-12":"0.5784","ML-21":"0.5784","ML-22":"0.7528","VC-11":"0.5784","VC-12":"0.5784","VC-21":"0.5784","VC-22":"0.5784","MC-11":"0.5784","MC-12":"0.5784","MC-21":"0.5784","MC-22":"0.5784","WC-11":"0.6263","WC-12":"0.5784","WC-21":"0.8458","WC-22":"1.2120","RIC-11":"0.5784","RIC-12":"0.5784","RIC-21":"0.5784","RIC-22":"0.5784","RFC-11":"0.5784","RFC-12":"0.5784","RFC-21":"0.5784","RFC-22":"0.5784","MLC-11":"0.5784","MLC-12":"0.5784","MLC-21":"1.0000","MLC-22":"0.8450"},{"Metabolite":"glucose","V-11":"4.7503","V-12":"3.4950","V-21":"1.9589","V-22":"8.4527","M-11":"0.3594","M-12":"0.5175","M-21":"0.3299","M-22":"0.5454","W-11":"1.0301","W-12":"0.9699","W-21":"2.6036","W-22":"1.8015","RI-11":"0.6215","RI-12":"0.9157","RI-21":"2.2183","RI-22":"2.6063","RF-11":"3.0252","RF-12":"4.3866","RF-21":"2.9608","RF-22":"5.9951","ML-11":"0.7890","ML-12":"0.7772","ML-21":"0.5351","ML-22":"4.9088","VC-11":"1.4195","VC-12":"2.1977","VC-21":"0.4012","VC-22":"1.1169","MC-11":"0.2178","MC-12":"0.3639","MC-21":"0.4341","MC-22":"0.2480","WC-11":"0.5015","WC-12":"1.4319","WC-21":"0.3565","WC-22":"3.4488","RIC-11":"2.8298","RIC-12":"1.2699","RIC-21":"0.6966","RIC-22":"0.3526","RFC-11":"0.3071","RFC-12":"0.2408","RFC-21":"0.8416","RFC-22":"0.2525","MLC-11":"3.7863","MLC-12":"1.0982","MLC-21":"9.9943","MLC-22":"0.8831"},{"Metabolite":"glucose-6-phosphate (G6P)","V-11":"8.0304","V-12":"5.0966","V-21":"8.9548","V-22":"15.4707","M-11":"0.1219","M-12":"0.3309","M-21":"0.1358","M-22":"0.6961","W-11":"1.4351","W-12":"1.4778","W-21":"3.2097","W-22":"1.0492","RI-11":"0.5649","RI-12":"0.2977","RI-21":"4.2621","RI-22":"18.9551","RF-11":"10.8598","RF-12":"7.1577","RF-21":"17.1810","RF-22":"6.2658","ML-11":"0.0580","ML-12":"0.3569","ML-21":"0.0580","ML-22":"0.4756","VC-11":"3.4504","VC-12":"6.3581","VC-21":"0.5656","VC-22":"3.4579","MC-11":"0.0670","MC-12":"0.0580","MC-21":"0.3512","MC-22":"0.5334","WC-11":"0.5341","WC-12":"4.0283","WC-21":"0.1378","WC-22":"11.5094","RIC-11":"6.7642","RIC-12":"3.1617","RIC-21":"0.7037","RIC-22":"1.0000","RFC-11":"0.3649","RFC-12":"0.2425","RFC-21":"0.5129","RFC-22":"0.1165","MLC-11":"0.3627","MLC-12":"0.1645","MLC-21":"2.4485","MLC-22":"0.0580"},{"Metabolite":"glutamate","V-11":"1.6931","V-12":"2.1739","V-21":"2.5230","V-22":"4.2314","M-11":"0.1730","M-12":"0.2867","M-21":"0.6054","M-22":"0.8482","W-11":"1.4295","W-12":"1.3993","W-21":"4.4465","W-22":"2.0888","RI-11":"1.4201","RI-12":"1.6734","RI-21":"4.5958","RI-22":"5.2294","RF-11":"2.0953","RF-12":"2.3497","RF-21":"4.1877","RF-22":"3.6678","ML-11":"0.1160","ML-12":"0.4599","ML-21":"0.2284","ML-22":"1.0022","VC-11":"1.2310","VC-12":"1.9598","VC-21":"0.9184","VC-22":"1.5220","MC-11":"0.1590","MC-12":"0.1653","MC-21":"0.6117","MC-22":"0.9437","WC-11":"0.3715","WC-12":"0.8285","WC-21":"0.6140","WC-22":"3.1094","RIC-11":"1.1715","RIC-12":"1.3782","RIC-21":"0.9978","RIC-22":"0.9161","RFC-11":"0.3636","RFC-12":"0.2763","RFC-21":"0.9005","RFC-22":"0.9548","MLC-11":"0.3854","MLC-12":"0.2305","MLC-21":"4.7358","MLC-22":"0.0979"},{"Metabolite":"glutamine","V-11":"20.7831","V-12":"17.0425","V-21":"11.8177","V-22":"36.1142","M-11":"0.2140","M-12":"0.7802","M-21":"0.7559","M-22":"0.9253","W-11":"26.3269","W-12":"22.0250","W-21":"84.0749","W-22":"56.5529","RI-11":"11.9625","RI-12":"22.4619","RI-21":"43.1009","RI-22":"12.6642","RF-11":"1.6279","RF-12":"7.6483","RF-21":"1.7019","RF-22":"7.0267","ML-11":"0.4052","ML-12":"2.2248","ML-21":"0.1934","ML-22":"3.6470","VC-11":"1.0718","VC-12":"1.4364","VC-21":"0.4747","VC-22":"0.5951","MC-11":"0.1151","MC-12":"0.0658","MC-21":"0.2211","MC-22":"0.2019","WC-11":"0.4863","WC-12":"0.6544","WC-21":"1.0747","WC-22":"2.8046","RIC-11":"0.3289","RIC-12":"0.9282","RIC-21":"0.6756","RIC-22":"0.3849","RFC-11":"0.0907","RFC-12":"0.0786","RFC-21":"0.5614","RFC-22":"0.4101","MLC-11":"2.6832","MLC-12":"0.3163","MLC-21":"8.9171","MLC-22":"0.2625"},{"Metabolite":"glycerate","V-11":"3.3683","V-12":"1.9970","V-21":"1.2752","V-22":"2.4710","M-11":"1.4519","M-12":"2.1307","M-21":"1.1940","M-22":"0.5730","W-11":"0.9482","W-12":"1.0485","W-21":"1.6832","W-22":"1.5198","RI-11":"0.5583","RI-12":"0.6111","RI-21":"1.6894","RI-22":"1.9371","RF-11":"1.3173","RF-12":"1.9241","RF-21":"2.2188","RF-22":"3.7545","ML-11":"0.7536","ML-12":"0.3778","ML-21":"0.8060","ML-22":"4.1226","VC-11":"0.9515","VC-12":"1.1949","VC-21":"0.4761","VC-22":"0.4807","MC-11":"0.3958","MC-12":"0.5090","MC-21":"0.6118","MC-22":"0.6282","WC-11":"0.5213","WC-12":"1.9225","WC-21":"0.5625","WC-22":"2.1001","RIC-11":"1.1012","RIC-12":"0.7607","RIC-21":"0.3758","RIC-22":"0.3844","RFC-11":"0.2500","RFC-12":"0.3317","RFC-21":"0.3226","RFC-22":"0.3493","MLC-11":"5.6728","MLC-12":"1.1280","MLC-21":"2.9078","MLC-22":"0.4230"},{"Metabolite":"glycerol","V-11":"1.4628","V-12":"1.3278","V-21":"0.8463","V-22":"2.6785","M-11":"0.4445","M-12":"0.4904","M-21":"0.5052","M-22":"1.0317","W-11":"1.0087","W-12":"0.9913","W-21":"2.4952","W-22":"5.3713","RI-11":"1.0967","RI-12":"0.7735","RI-21":"2.1123","RI-22":"2.6102","RF-11":"2.0781","RF-12":"1.6274","RF-21":"3.0428","RF-22":"2.5054","ML-11":"0.2279","ML-12":"0.5366","ML-21":"0.6544","ML-22":"0.8866","VC-11":"1.1753","VC-12":"1.2243","VC-21":"1.0842","VC-22":"1.0522","MC-11":"0.2958","MC-12":"0.3235","MC-21":"0.7126","MC-22":"0.9683","WC-11":"0.8437","WC-12":"1.4448","WC-21":"0.7535","WC-22":"2.6116","RIC-11":"1.5707","RIC-12":"1.1460","RIC-21":"0.8395","RIC-22":"0.7981","RFC-11":"0.6082","RFC-12":"0.5418","RFC-21":"0.8202","RFC-22":"0.8790","MLC-11":"1.4321","MLC-12":"0.4268","MLC-21":"2.2666","MLC-22":"0.4686"},{"Metabolite":"glycerol 3-phosphate (G3P)","V-11":"3.0949","V-12":"1.5346","V-21":"1.2907","V-22":"2.6503","M-11":"0.6210","M-12":"0.8621","M-21":"0.3922","M-22":"0.8288","W-11":"1.8973","W-12":"1.4870","W-21":"2.4953","W-22":"1.2832","RI-11":"0.8107","RI-12":"0.6178","RI-21":"1.3697","RI-22":"2.5583","RF-11":"2.7161","RF-12":"1.8331","RF-21":"2.8918","RF-22":"1.1218","ML-11":"0.2924","ML-12":"0.6781","ML-21":"0.4428","ML-22":"0.5133","VC-11":"1.9672","VC-12":"2.1665","VC-21":"1.1408","VC-22":"1.4934","MC-11":"0.5221","MC-12":"0.8480","MC-21":"0.7403","MC-22":"0.8055","WC-11":"1.9580","WC-12":"1.9149","WC-21":"0.8704","WC-22":"3.8505","RIC-11":"2.5651","RIC-12":"1.1379","RIC-21":"0.5812","RIC-22":"1.0742","RFC-11":"0.7785","RFC-12":"0.6441","RFC-21":"0.9258","RFC-22":"0.4620","MLC-11":"0.5926","MLC-12":"0.7791","MLC-21":"0.8463","MLC-22":"0.3724"},{"Metabolite":"glycine","V-11":"1.6049","V-12":"3.0902","V-21":"2.1030","V-22":"6.9839","M-11":"1.1576","M-12":"1.4351","M-21":"0.9794","M-22":"0.4494","W-11":"2.5918","W-12":"5.1997","W-21":"13.2420","W-22":"11.8559","RI-11":"4.2766","RI-12":"1.7091","RI-21":"3.0023","RI-22":"0.8710","RF-11":"1.8937","RF-12":"0.8896","RF-21":"4.1149","RF-22":"23.6589","ML-11":"0.7286","ML-12":"0.9274","ML-21":"1.0206","ML-22":"1.7971","VC-11":"1.3333","VC-12":"0.8738","VC-21":"0.5769","VC-22":"1.0617","MC-11":"0.5733","MC-12":"0.6282","MC-21":"0.6699","MC-22":"0.9109","WC-11":"0.9832","WC-12":"1.0168","WC-21":"2.0980","WC-22":"0.9674","RIC-11":"0.9412","RIC-12":"0.8807","RIC-21":"0.8255","RIC-22":"0.5592","RFC-11":"0.3350","RFC-12":"0.2895","RFC-21":"0.6947","RFC-22":"0.7421","MLC-11":"15.6833","MLC-12":"0.2884","MLC-21":"4.4724","MLC-22":"0.4972"},{"Metabolite":"guanine","V-11":"3.3864","V-12":"2.5811","V-21":"1.2352","V-22":"6.6464","M-11":"0.3133","M-12":"0.5332","M-21":"0.5596","M-22":"0.3612","W-11":"1.2927","W-12":"0.9910","W-21":"3.8438","W-22":"6.0131","RI-11":"1.8155","RI-12":"1.2504","RI-21":"3.8008","RI-22":"4.9161","RF-11":"2.9499","RF-12":"2.4130","RF-21":"5.8669","RF-22":"3.6619","ML-11":"0.2299","ML-12":"0.4971","ML-21":"0.3797","ML-22":"0.9536","VC-11":"1.2325","VC-12":"1.7113","VC-21":"0.3859","VC-22":"1.3209","MC-11":"0.0988","MC-12":"0.1194","MC-21":"0.1008","MC-22":"0.1295","WC-11":"0.5094","WC-12":"1.0090","WC-21":"0.3906","WC-22":"3.0403","RIC-11":"2.0835","RIC-12":"1.4694","RIC-21":"0.5853","RIC-22":"0.5078","RFC-11":"0.3790","RFC-12":"0.3264","RFC-21":"1.0464","RFC-22":"0.2896","MLC-11":"0.7652","MLC-12":"0.2827","MLC-21":"2.7591","MLC-22":"0.1243"},{"Metabolite":"inositol 1-phosphate (I1P)","V-11":"2.9397","V-12":"2.0504","V-21":"2.7497","V-22":"2.2856","M-11":"1.0963","M-12":"0.4513","M-21":"0.7493","M-22":"0.9461","W-11":"0.8791","W-12":"0.7122","W-21":"1.0030","W-22":"1.2287","RI-11":"0.8606","RI-12":"1.0000","RI-21":"1.0713","RI-22":"3.8681","RF-11":"4.2360","RF-12":"1.9421","RF-21":"4.7424","RF-22":"2.5759","ML-11":"0.1592","ML-12":"0.7416","ML-21":"0.1592","ML-22":"0.6406","VC-11":"2.2923","VC-12":"2.4417","VC-21":"0.9970","VC-22":"1.7544","MC-11":"0.7032","MC-12":"0.6140","MC-21":"0.5383","MC-22":"0.1592","WC-11":"2.0702","WC-12":"2.5159","WC-21":"0.5551","WC-22":"3.2701","RIC-11":"2.9193","RIC-12":"2.2399","RIC-21":"0.4626","RIC-22":"0.4811","RFC-11":"0.5372","RFC-12":"0.5983","RFC-21":"0.7350","RFC-22":"0.4070","MLC-11":"0.5780","MLC-12":"0.9852","MLC-21":"1.4046","MLC-22":"0.1592"},{"Metabolite":"lysine","V-11":"6.7983","V-12":"6.0819","V-21":"3.3280","V-22":"11.3588","M-11":"0.2051","M-12":"0.9635","M-21":"0.9180","M-22":"1.0449","W-11":"4.4010","W-12":"4.3453","W-21":"12.4628","W-22":"13.1424","RI-11":"3.2411","RI-12":"2.8691","RI-21":"6.2823","RI-22":"5.5314","RF-11":"2.6289","RF-12":"2.6019","RF-21":"3.8073","RF-22":"3.9109","ML-11":"0.1605","ML-12":"0.6928","ML-21":"0.1925","ML-22":"1.4067","VC-11":"1.1320","VC-12":"1.6685","VC-21":"0.7625","VC-22":"0.7543","MC-11":"0.1050","MC-12":"0.1791","MC-21":"0.3590","MC-22":"0.5717","WC-11":"0.4365","WC-12":"0.7405","WC-21":"0.4137","WC-22":"2.8589","RIC-11":"1.0365","RIC-12":"1.1422","RIC-21":"0.6595","RIC-22":"0.4596","RFC-11":"0.3685","RFC-12":"0.2535","RFC-21":"0.9551","RFC-22":"0.6511","MLC-11":"0.7161","MLC-12":"0.2085","MLC-21":"4.4613","MLC-22":"0.1762"},{"Metabolite":"malate","V-11":"4.7040","V-12":"3.7057","V-21":"2.5752","V-22":"5.7119","M-11":"1.0118","M-12":"0.9882","M-21":"0.5009","M-22":"1.0636","W-11":"0.7308","W-12":"0.7775","W-21":"0.9280","W-22":"0.9289","RI-11":"0.5020","RI-12":"0.4765","RI-21":"1.7657","RI-22":"4.6421","RF-11":"2.7871","RF-12":"3.9184","RF-21":"3.4545","RF-22":"5.0827","ML-11":"0.4193","ML-12":"0.3483","ML-21":"0.8908","ML-22":"1.5307","VC-11":"2.1961","VC-12":"2.9667","VC-21":"0.9838","VC-22":"0.6360","MC-11":"0.7713","MC-12":"0.8631","MC-21":"1.0157","MC-22":"1.0070","WC-11":"1.0274","WC-12":"3.0108","WC-21":"0.9930","WC-22":"4.9527","RIC-11":"3.5018","RIC-12":"1.2656","RIC-21":"0.4464","RIC-22":"0.7472","RFC-11":"0.3931","RFC-12":"0.4910","RFC-21":"0.4500","RFC-22":"0.4179","MLC-11":"3.4749","MLC-12":"0.8788","MLC-21":"3.8207","MLC-22":"0.9608"},{"Metabolite":"mannitol","V-11":"3.7613","V-12":"2.4139","V-21":"1.5941","V-22":"10.8829","M-11":"0.4311","M-12":"0.6076","M-21":"0.4732","M-22":"0.6977","W-11":"1.3862","W-12":"1.0576","W-21":"3.3465","W-22":"2.5544","RI-11":"2.0677","RI-12":"0.8265","RI-21":"4.3356","RI-22":"5.6324","RF-11":"3.5619","RF-12":"3.5778","RF-21":"7.9908","RF-22":"4.7248","ML-11":"0.1843","ML-12":"0.8009","ML-21":"0.3525","ML-22":"0.7094","VC-11":"3.1981","VC-12":"2.9083","VC-21":"1.0164","VC-22":"2.6157","MC-11":"0.0733","MC-12":"0.5866","MC-21":"0.4251","MC-22":"0.8981","WC-11":"0.3100","WC-12":"1.1218","WC-21":"0.2299","WC-22":"3.7249","RIC-11":"3.4516","RIC-12":"1.3862","RIC-21":"0.7763","RIC-22":"0.6026","RFC-11":"0.5976","RFC-12":"0.3353","RFC-21":"0.9836","RFC-22":"0.3309","MLC-11":"0.9424","MLC-12":"0.4080","MLC-21":"5.5114","MLC-22":"0.4273"},{"Metabolite":"mannose-6-phosphate","V-11":"5.3989","V-12":"2.5039","V-21":"1.8903","V-22":"3.0428","M-11":"0.1710","M-12":"0.1625","M-21":"0.1009","M-22":"0.2463","W-11":"1.3226","W-12":"0.8970","W-21":"0.7376","W-22":"0.3221","RI-11":"0.2907","RI-12":"0.1009","RI-21":"0.9412","RI-22":"2.2331","RF-11":"3.1791","RF-12":"2.4996","RF-21":"2.2627","RF-22":"1.0588","ML-11":"0.1009","ML-12":"0.3514","ML-21":"0.1009","ML-22":"0.1009","VC-11":"1.6884","VC-12":"2.0493","VC-21":"0.1009","VC-22":"0.6019","MC-11":"0.1009","MC-12":"0.1009","MC-21":"0.1009","MC-22":"0.1009","WC-11":"0.4053","WC-12":"1.6292","WC-21":"0.1009","WC-22":"1.9697","RIC-11":"2.0378","RIC-12":"1.1030","RIC-21":"0.1009","RIC-22":"0.1009","RFC-11":"0.2350","RFC-12":"0.2387","RFC-21":"0.1009","RFC-22":"0.1009","MLC-11":"0.1009","MLC-12":"0.1812","MLC-21":"0.8377","MLC-22":"0.1009"},{"Metabolite":"methylphosphate","V-11":"4.0463","V-12":"2.4862","V-21":"2.4200","V-22":"6.5684","M-11":"0.2232","M-12":"0.5462","M-21":"0.5845","M-22":"0.8761","W-11":"1.3625","W-12":"1.0035","W-21":"2.2056","W-22":"3.3776","RI-11":"0.9965","RI-12":"1.0559","RI-21":"2.2417","RI-22":"4.8787","RF-11":"3.5340","RF-12":"2.2163","RF-21":"3.4353","RF-22":"3.5097","ML-11":"0.1872","ML-12":"0.5399","ML-21":"0.3799","ML-22":"0.9925","VC-11":"2.3338","VC-12":"2.3221","VC-21":"0.4367","VC-22":"1.7455","MC-11":"0.1321","MC-12":"0.1922","MC-21":"0.6068","MC-22":"0.8014","WC-11":"0.7723","WC-12":"1.3891","WC-21":"0.4164","WC-22":"3.7310","RIC-11":"2.6360","RIC-12":"1.3296","RIC-21":"0.6170","RIC-22":"0.8528","RFC-11":"0.3647","RFC-12":"0.3580","RFC-21":"1.0075","RFC-22":"0.2353","MLC-11":"0.9078","MLC-12":"0.2284","MLC-21":"4.1022","MLC-22":"0.0850"},{"Metabolite":"myo-inositol","V-11":"4.2185","V-12":"2.7506","V-21":"1.1156","V-22":"2.7699","M-11":"0.7220","M-12":"0.7187","M-21":"0.2328","M-22":"0.9453","W-11":"0.7363","W-12":"0.7785","W-21":"1.0649","W-22":"0.8261","RI-11":"0.4554","RI-12":"0.7562","RI-21":"1.3599","RI-22":"3.0060","RF-11":"3.6663","RF-12":"4.8336","RF-21":"2.7169","RF-22":"2.9493","ML-11":"0.5880","ML-12":"0.6964","ML-21":"0.4857","ML-22":"2.6440","VC-11":"2.0985","VC-12":"2.6750","VC-21":"0.8597","VC-22":"1.4342","MC-11":"0.8289","MC-12":"0.7407","MC-21":"0.6032","MC-22":"0.4243","WC-11":"1.4858","WC-12":"1.8967","WC-21":"0.9995","WC-22":"3.1748","RIC-11":"2.7080","RIC-12":"1.1711","RIC-21":"0.8536","RIC-22":"0.6811","RFC-11":"0.5920","RFC-12":"0.5112","RFC-21":"0.7111","RFC-22":"0.2645","MLC-11":"5.7568","MLC-12":"2.2026","MLC-21":"14.0328","MLC-22":"1.0005"},{"Metabolite":"N-acetylglucosamine","V-11":"4.9154","V-12":"2.9423","V-21":"1.1476","V-22":"4.4686","M-11":"0.1748","M-12":"0.5429","M-21":"0.2102","M-22":"0.3972","W-11":"1.0963","W-12":"0.9547","W-21":"2.5859","W-22":"1.2585","RI-11":"0.7269","RI-12":"0.5560","RI-21":"1.2179","RI-22":"3.3749","RF-11":"2.5038","RF-12":"2.8536","RF-21":"1.9501","RF-22":"1.7519","ML-11":"0.2046","ML-12":"0.1219","ML-21":"0.1219","ML-22":"0.8524","VC-11":"1.8086","VC-12":"2.0375","VC-21":"0.1219","VC-22":"0.3885","MC-11":"0.1219","MC-12":"0.2215","MC-21":"0.3275","MC-22":"0.1219","WC-11":"0.2835","WC-12":"0.1219","WC-21":"0.5307","WC-22":"1.7825","RIC-11":"1.0574","RIC-12":"1.0000","RIC-21":"0.3670","RIC-22":"0.2553","RFC-11":"0.1219","RFC-12":"0.1219","RFC-21":"0.2184","RFC-22":"0.1219","MLC-11":"1.3564","MLC-12":"0.1988","MLC-21":"2.8125","MLC-22":"0.1219"},{"Metabolite":"nicotianamine","V-11":"10.1979","V-12":"6.6397","V-21":"3.2447","V-22":"11.7900","M-11":"0.1725","M-12":"0.3419","M-21":"0.0759","M-22":"0.3389","W-11":"1.1271","W-12":"1.0000","W-21":"1.0893","W-22":"0.9107","RI-11":"0.5110","RI-12":"0.8113","RI-21":"2.7643","RI-22":"10.1728","RF-11":"6.9023","RF-12":"10.8067","RF-21":"7.9578","RF-22":"3.8928","ML-11":"0.0676","ML-12":"0.7650","ML-21":"0.0396","ML-22":"0.6882","VC-11":"4.9045","VC-12":"7.8274","VC-21":"0.2832","VC-22":"2.1606","MC-11":"0.0396","MC-12":"0.0396","MC-21":"0.0829","MC-22":"0.0396","WC-11":"1.0988","WC-12":"3.0138","WC-21":"0.4270","WC-22":"4.1425","RIC-11":"4.3503","RIC-12":"3.4120","RIC-21":"1.2009","RIC-22":"0.5068","RFC-11":"0.3043","RFC-12":"0.0859","RFC-21":"0.5247","RFC-22":"0.0773","MLC-11":"0.6861","MLC-12":"0.6574","MLC-21":"7.4820","MLC-22":"0.0837"},{"Metabolite":"nicotinamide","V-11":"0.9789","V-12":"0.6934","V-21":"0.2457","V-22":"0.9840","M-11":"0.2457","M-12":"0.2457","M-21":"0.5275","M-22":"0.7605","W-11":"1.1684","W-12":"1.0340","W-21":"1.5577","W-22":"2.0382","RI-11":"1.2177","RI-12":"1.3801","RI-21":"1.4976","RI-22":"1.6230","RF-11":"1.1482","RF-12":"1.0211","RF-21":"1.1432","RF-22":"1.0000","ML-11":"0.2457","ML-12":"0.3158","ML-21":"0.5473","ML-22":"0.6222","VC-11":"0.8881","VC-12":"0.8131","VC-21":"0.7252","VC-22":"0.8482","MC-11":"0.2457","MC-12":"0.2457","MC-21":"0.8008","MC-22":"1.3511","WC-11":"0.2746","WC-12":"0.4538","WC-21":"0.6458","WC-22":"1.3079","RIC-11":"1.0464","RIC-12":"1.3941","RIC-21":"1.0090","RIC-22":"1.0419","RFC-11":"0.2486","RFC-12":"0.3482","RFC-21":"0.6608","RFC-22":"1.5306","MLC-11":"1.4790","MLC-12":"0.2457","MLC-21":"1.0279","MLC-22":"0.2457"},{"Metabolite":"nicotinate","V-11":"1.1745","V-12":"1.1890","V-21":"0.8586","V-22":"1.6036","M-11":"0.5583","M-12":"0.6390","M-21":"0.7600","M-22":"0.6761","W-11":"1.3552","W-12":"1.1682","W-21":"1.7414","W-22":"2.0890","RI-11":"1.5452","RI-12":"1.0521","RI-21":"1.8091","RI-22":"1.9715","RF-11":"1.5103","RF-12":"1.4743","RF-21":"1.7074","RF-22":"1.8346","ML-11":"0.4171","ML-12":"0.8370","ML-21":"0.5808","ML-22":"1.1853","VC-11":"1.0763","VC-12":"1.1955","VC-21":"0.5998","VC-22":"1.5177","MC-11":"0.3675","MC-12":"0.3512","MC-21":"0.5224","MC-22":"0.5301","WC-11":"0.9479","WC-12":"0.8659","WC-21":"0.8324","WC-22":"2.0451","RIC-11":"1.3449","RIC-12":"1.4655","RIC-21":"1.1332","RIC-22":"0.8668","RFC-11":"0.4917","RFC-12":"0.5241","RFC-21":"0.7761","RFC-22":"0.7096","MLC-11":"0.7098","MLC-12":"0.5500","MLC-21":"2.4254","MLC-22":"0.4293"},{"Metabolite":"ornithine","V-11":"3.0307","V-12":"2.5071","V-21":"3.1717","V-22":"9.3016","M-11":"0.2348","M-12":"0.3383","M-21":"0.3089","M-22":"0.5270","W-11":"1.9097","W-12":"1.8368","W-21":"7.1123","W-22":"5.0355","RI-11":"1.1543","RI-12":"1.4715","RI-21":"3.7837","RI-22":"5.0160","RF-11":"2.0629","RF-12":"3.6065","RF-21":"6.9850","RF-22":"6.3161","ML-11":"0.2620","ML-12":"0.5909","ML-21":"0.5344","ML-22":"2.0469","VC-11":"1.3617","VC-12":"1.7964","VC-21":"0.5813","VC-22":"1.0054","MC-11":"0.1622","MC-12":"0.2030","MC-21":"0.3063","MC-22":"0.5111","WC-11":"0.3594","WC-12":"0.7594","WC-21":"0.5421","WC-22":"3.2900","RIC-11":"1.7439","RIC-12":"0.8457","RIC-21":"0.6418","RIC-22":"0.5537","RFC-11":"0.2881","RFC-12":"0.2633","RFC-21":"0.9946","RFC-22":"0.5106","MLC-11":"1.3318","MLC-12":"0.5048","MLC-21":"6.6332","MLC-22":"0.6605"},{"Metabolite":"orotidine","V-11":"2.5727","V-12":"2.0959","V-21":"1.1484","V-22":"6.5408","M-11":"0.3160","M-12":"0.2127","M-21":"0.5602","M-22":"0.6534","W-11":"1.2456","W-12":"1.5208","W-21":"2.4603","W-22":"3.7499","RI-11":"1.9481","RI-12":"1.0673","RI-21":"3.0385","RI-22":"3.1701","RF-11":"2.2479","RF-12":"1.4296","RF-21":"2.3653","RF-22":"2.8216","ML-11":"0.2079","ML-12":"0.4496","ML-21":"0.4159","ML-22":"1.1177","VC-11":"0.9335","VC-12":"0.8350","VC-21":"0.9774","VC-22":"0.6856","MC-11":"0.2408","MC-12":"0.3534","MC-21":"0.7121","MC-22":"0.7901","WC-11":"0.6951","WC-12":"1.2816","WC-21":"0.4595","WC-22":"1.0226","RIC-11":"1.5189","RIC-12":"1.4209","RIC-21":"0.4865","RIC-22":"0.6689","RFC-11":"0.1603","RFC-12":"0.3025","RFC-21":"0.4244","RFC-22":"0.1603","MLC-11":"1.0665","MLC-12":"0.2559","MLC-21":"3.4156","MLC-22":"0.1603"},{"Metabolite":"phenethylamine","V-11":"2.7765","V-12":"3.6463","V-21":"1.0922","V-22":"3.4238","M-11":"0.7787","M-12":"1.2467","M-21":"0.6474","M-22":"0.8949","W-11":"2.2931","W-12":"2.6312","W-21":"6.6481","W-22":"4.7717","RI-11":"3.2717","RI-12":"3.6092","RI-21":"3.1754","RI-22":"2.4334","RF-11":"1.5573","RF-12":"2.1094","RF-21":"1.9619","RF-22":"1.3143","ML-11":"1.0390","ML-12":"1.6096","ML-21":"0.9078","ML-22":"1.8576","VC-11":"0.5186","VC-12":"0.6298","VC-21":"0.2411","VC-22":"0.8790","MC-11":"0.2697","MC-12":"0.4243","MC-21":"0.3565","MC-22":"0.2389","WC-11":"0.4508","WC-12":"0.4649","WC-21":"0.5118","WC-22":"0.7324","RIC-11":"0.9610","RIC-12":"2.1712","RIC-21":"1.5889","RIC-22":"0.5736","RFC-11":"0.6008","RFC-12":"0.5363","RFC-21":"1.2716","RFC-22":"0.8606","MLC-11":"0.5632","MLC-12":"0.8025","MLC-21":"2.9405","MLC-22":"0.3869"},{"Metabolite":"phosphate","V-11":"11.2057","V-12":"5.0518","V-21":"3.9172","V-22":"8.1516","M-11":"0.2055","M-12":"0.5177","M-21":"0.2489","M-22":"0.3667","W-11":"3.3066","W-12":"2.1901","W-21":"3.0044","W-22":"1.7420","RI-11":"0.9541","RI-12":"1.0459","RI-21":"1.9933","RI-22":"6.4360","RF-11":"9.2781","RF-12":"4.9644","RF-21":"7.9246","RF-22":"1.8412","ML-11":"0.1592","ML-12":"0.4425","ML-21":"0.1278","ML-22":"0.2963","VC-11":"4.2863","VC-12":"6.8131","VC-21":"1.5373","VC-22":"1.5918","MC-11":"0.2066","MC-12":"0.2406","MC-21":"0.4627","MC-22":"0.4521","WC-11":"0.9422","WC-12":"3.1840","WC-21":"0.2643","WC-22":"6.5190","RIC-11":"5.3089","RIC-12":"1.5632","RIC-21":"0.1691","RIC-22":"0.2840","RFC-11":"0.2179","RFC-12":"0.2197","RFC-21":"0.2844","RFC-22":"0.1195","MLC-11":"0.3205","MLC-12":"0.2337","MLC-21":"2.2725","MLC-22":"0.0964"},{"Metabolite":"phytol","V-11":"1.0059","V-12":"1.2163","V-21":"0.9242","V-22":"1.5332","M-11":"0.9850","M-12":"1.5857","M-21":"0.8880","M-22":"1.6388","W-11":"0.4245","W-12":"0.3035","W-21":"0.7436","W-22":"0.8067","RI-11":"1.2149","RI-12":"0.7417","RI-21":"1.2000","RI-22":"2.2818","RF-11":"1.4618","RF-12":"1.7231","RF-21":"1.2199","RF-22":"1.7572","ML-11":"1.1845","ML-12":"1.6352","ML-21":"1.3011","ML-22":"1.5437","VC-11":"0.8945","VC-12":"1.8157","VC-21":"0.8117","VC-22":"0.7390","MC-11":"0.8485","MC-12":"0.7873","MC-21":"1.0068","MC-22":"0.9932","WC-11":"1.0786","WC-12":"0.7130","WC-21":"0.6158","WC-22":"1.0097","RIC-11":"1.4884","RIC-12":"0.9941","RIC-21":"0.8456","RIC-22":"0.7045","RFC-11":"0.8358","RFC-12":"0.7870","RFC-21":"1.1361","RFC-22":"0.6715","MLC-11":"1.1107","MLC-12":"0.6300","MLC-21":"1.4564","MLC-22":"0.7283"},{"Metabolite":"phytonadione (Vitamin K1)","V-11":"0.9474","V-12":"0.7988","V-21":"0.4838","V-22":"0.8135","M-11":"0.4952","M-12":"1.1876","M-21":"0.4838","M-22":"0.9071","W-11":"0.4838","W-12":"0.4838","W-21":"1.2382","W-22":"0.4838","RI-11":"1.3573","RI-12":"0.4838","RI-21":"0.4838","RI-22":"1.0898","RF-11":"1.6598","RF-12":"1.2116","RF-21":"0.9687","RF-22":"1.8148","ML-11":"0.8657","ML-12":"1.0526","ML-21":"0.8331","ML-22":"0.4838","VC-11":"1.0616","VC-12":"0.7919","VC-21":"0.4838","VC-22":"0.4838","MC-11":"0.4911","MC-12":"1.5351","MC-21":"1.1335","MC-22":"1.1378","WC-11":"1.6818","WC-12":"0.5056","WC-21":"0.9413","WC-22":"1.0326","RIC-11":"1.6904","RIC-12":"0.9243","RIC-21":"1.0000","RIC-22":"0.6998","RFC-11":"0.8593","RFC-12":"1.2185","RFC-21":"1.1947","RFC-22":"0.8854","MLC-11":"2.2959","MLC-12":"0.6714","MLC-21":"2.2311","MLC-22":"0.6134"},{"Metabolite":"pipecolate","V-11":"3.9382","V-12":"4.9308","V-21":"1.6338","V-22":"5.5287","M-11":"0.0519","M-12":"0.5155","M-21":"0.2737","M-22":"0.1600","W-11":"2.6543","W-12":"2.3484","W-21":"3.9236","W-22":"3.0287","RI-11":"2.6516","RI-12":"3.9872","RI-21":"3.3019","RI-22":"3.2056","RF-11":"2.8177","RF-12":"1.8285","RF-21":"2.6786","RF-22":"1.7022","ML-11":"0.1153","ML-12":"0.5469","ML-21":"0.0519","ML-22":"0.5114","VC-11":"0.9936","VC-12":"1.1541","VC-21":"0.0519","VC-22":"0.8463","MC-11":"0.0519","MC-12":"0.0519","MC-21":"0.0519","MC-22":"0.0519","WC-11":"0.4442","WC-12":"0.6608","WC-21":"0.2576","WC-22":"1.1537","RIC-11":"1.4395","RIC-12":"1.0000","RIC-21":"0.6663","RIC-22":"0.2816","RFC-11":"0.4821","RFC-12":"0.2130","RFC-21":"0.4999","RFC-22":"0.3424","MLC-11":"0.7256","MLC-12":"0.2763","MLC-21":"4.5505","MLC-22":"0.0519"},{"Metabolite":"putrescine","V-11":"2.9227","V-12":"2.1298","V-21":"1.6021","V-22":"5.9243","M-11":"0.4164","M-12":"0.6062","M-21":"0.3750","M-22":"0.2559","W-11":"1.7399","W-12":"1.5190","W-21":"4.7635","W-22":"3.3275","RI-11":"1.5378","RI-12":"1.2955","RI-21":"2.8074","RI-22":"2.6894","RF-11":"1.7735","RF-12":"2.4146","RF-21":"2.4068","RF-22":"2.7557","ML-11":"0.2739","ML-12":"0.7785","ML-21":"0.3749","ML-22":"1.2580","VC-11":"0.7865","VC-12":"1.0545","VC-21":"0.1769","VC-22":"1.1665","MC-11":"0.2005","MC-12":"0.2048","MC-21":"0.3740","MC-22":"0.6647","WC-11":"0.4165","WC-12":"1.4933","WC-21":"0.4361","WC-22":"2.2661","RIC-11":"1.5790","RIC-12":"1.3615","RIC-21":"0.7403","RIC-22":"0.4173","RFC-11":"0.4773","RFC-12":"0.3756","RFC-21":"0.8335","RFC-22":"0.4628","MLC-11":"0.9455","MLC-12":"0.3651","MLC-21":"2.8314","MLC-22":"0.2301"},{"Metabolite":"pyruvate","V-11":"1.4316","V-12":"1.1146","V-21":"0.8925","V-22":"2.2828","M-11":"0.6083","M-12":"0.6147","M-21":"0.4553","M-22":"0.7527","W-11":"1.1368","W-12":"0.8854","W-21":"2.3548","W-22":"2.1963","RI-11":"1.3293","RI-12":"0.8308","RI-21":"2.2890","RI-22":"2.6116","RF-11":"3.1937","RF-12":"2.4306","RF-21":"4.5212","RF-22":"4.1010","ML-11":"0.3318","ML-12":"0.5913","ML-21":"0.5246","ML-22":"1.3330","VC-11":"1.9213","VC-12":"2.0835","VC-21":"1.2822","VC-22":"1.0242","MC-11":"0.3472","MC-12":"0.5402","MC-21":"0.4768","MC-22":"0.9758","WC-11":"0.6039","WC-12":"1.4474","WC-21":"0.4742","WC-22":"2.9401","RIC-11":"2.3666","RIC-12":"1.7237","RIC-21":"0.6645","RIC-22":"0.7804","RFC-11":"0.7617","RFC-12":"0.6638","RFC-21":"0.7948","RFC-22":"0.8171","MLC-11":"2.1401","MLC-12":"0.5059","MLC-21":"1.6976","MLC-22":"0.5917"},{"Metabolite":"quinate","V-11":"6.6163","V-12":"3.4283","V-21":"2.4367","V-22":"8.3118","M-11":"0.5238","M-12":"0.6522","M-21":"0.2736","M-22":"0.3774","W-11":"0.9215","W-12":"1.0785","W-21":"1.5416","W-22":"1.1969","RI-11":"0.6179","RI-12":"1.3894","RI-21":"2.9915","RI-22":"4.9361","RF-11":"2.6779","RF-12":"4.5821","RF-21":"3.3774","RF-22":"3.7491","ML-11":"0.3908","ML-12":"0.3452","ML-21":"0.3940","ML-22":"2.4443","VC-11":"1.6956","VC-12":"2.8283","VC-21":"0.3688","VC-22":"1.1041","MC-11":"0.2873","MC-12":"0.4569","MC-21":"0.4698","MC-22":"0.3403","WC-11":"0.9077","WC-12":"2.4498","WC-21":"0.8406","WC-22":"4.1496","RIC-11":"2.2155","RIC-12":"1.4452","RIC-21":"0.8959","RIC-22":"0.6591","RFC-11":"0.2590","RFC-12":"0.2387","RFC-21":"0.7989","RFC-22":"0.4963","MLC-11":"3.8522","MLC-12":"0.8830","MLC-21":"15.6123","MLC-22":"0.4607"},{"Metabolite":"ribitol","V-11":"0.9983","V-12":"1.8128","V-21":"0.5583","V-22":"1.5635","M-11":"1.0200","M-12":"0.7269","M-21":"0.3517","M-22":"1.4566","W-11":"1.0017","W-12":"1.0471","W-21":"1.8586","W-22":"1.3788","RI-11":"0.5514","RI-12":"1.3967","RI-21":"1.2834","RI-22":"0.6801","RF-11":"0.9170","RF-12":"1.4901","RF-21":"1.0126","RF-22":"2.3332","ML-11":"0.3439","ML-12":"0.4444","ML-21":"0.5992","ML-22":"1.0000","VC-11":"1.2372","VC-12":"1.2230","VC-21":"1.3083","VC-22":"0.2939","MC-11":"0.5248","MC-12":"1.0765","MC-21":"0.8893","MC-22":"1.0394","WC-11":"0.5341","WC-12":"1.1795","WC-21":"0.4804","WC-22":"1.7620","RIC-11":"1.3474","RIC-12":"0.6913","RIC-21":"0.3158","RIC-22":"0.2598","RFC-11":"0.3799","RFC-12":"0.5302","RFC-21":"0.2598","RFC-22":"0.4545","MLC-11":"3.1461","MLC-12":"0.7824","MLC-21":"1.9002","MLC-22":"0.7980"},{"Metabolite":"ribose","V-11":"4.8733","V-12":"4.0069","V-21":"2.5102","V-22":"7.8366","M-11":"0.4203","M-12":"0.5368","M-21":"0.3982","M-22":"0.6458","W-11":"1.1366","W-12":"0.9721","W-21":"3.1810","W-22":"3.3687","RI-11":"1.1408","RI-12":"0.9161","RI-21":"3.2151","RI-22":"5.5411","RF-11":"3.9167","RF-12":"3.7200","RF-21":"6.2275","RF-22":"4.8070","ML-11":"0.1876","ML-12":"0.4435","ML-21":"0.3413","ML-22":"0.8420","VC-11":"1.8316","VC-12":"2.5171","VC-21":"0.9374","VC-22":"1.3304","MC-11":"0.2091","MC-12":"0.2651","MC-21":"0.3832","MC-22":"0.3878","WC-11":"0.8657","WC-12":"1.2685","WC-21":"0.8041","WC-22":"3.4684","RIC-11":"2.6357","RIC-12":"1.7268","RIC-21":"0.7441","RIC-22":"0.7858","RFC-11":"0.3928","RFC-12":"0.3180","RFC-21":"1.0626","RFC-22":"0.3369","MLC-11":"1.0279","MLC-12":"0.3975","MLC-21":"4.3726","MLC-22":"0.1833"},{"Metabolite":"ribulose","V-11":"0.9262","V-12":"0.2735","V-21":"0.2735","V-22":"1.4772","M-11":"0.7419","M-12":"0.2735","M-21":"0.2735","M-22":"0.2735","W-11":"0.2735","W-12":"0.2735","W-21":"0.2735","W-22":"0.5140","RI-11":"1.0000","RI-12":"0.2735","RI-21":"0.6048","RI-22":"1.0000","RF-11":"1.3580","RF-12":"0.3428","RF-21":"2.0042","RF-22":"0.9680","ML-11":"0.2735","ML-12":"0.2920","ML-21":"0.2735","ML-22":"1.2951","VC-11":"1.7126","VC-12":"1.5376","VC-21":"1.0440","VC-22":"0.9217","MC-11":"0.2735","MC-12":"1.1591","MC-21":"0.4188","MC-22":"1.5707","WC-11":"1.2575","WC-12":"1.8499","WC-21":"0.5373","WC-22":"1.1956","RIC-11":"0.2735","RIC-12":"0.2735","RIC-21":"0.7982","RIC-22":"1.1251","RFC-11":"0.5299","RFC-12":"0.5418","RFC-21":"0.2735","RFC-22":"0.2735","MLC-11":"4.3083","MLC-12":"0.2735","MLC-21":"1.6099","MLC-22":"0.7132"},{"Metabolite":"serine","V-11":"4.9802","V-12":"4.5003","V-21":"2.6784","V-22":"10.3806","M-11":"0.2619","M-12":"0.8668","M-21":"0.6650","M-22":"0.8441","W-11":"3.7312","W-12":"3.6776","W-21":"8.2234","W-22":"7.1272","RI-11":"2.0765","RI-12":"2.1226","RI-21":"4.1172","RI-22":"2.5381","RF-11":"1.4136","RF-12":"2.8155","RF-21":"1.8584","RF-22":"4.9276","ML-11":"0.6050","ML-12":"1.5953","ML-21":"0.4054","ML-22":"2.0210","VC-11":"1.0529","VC-12":"1.1827","VC-21":"0.8944","VC-22":"0.7361","MC-11":"0.1788","MC-12":"0.1813","MC-21":"0.4563","MC-22":"0.4592","WC-11":"0.4553","WC-12":"0.6738","WC-21":"0.6916","WC-22":"1.8081","RIC-11":"0.5881","RIC-12":"0.9667","RIC-21":"0.8004","RIC-22":"0.6968","RFC-11":"0.4391","RFC-12":"0.2856","RFC-21":"0.8691","RFC-22":"1.1056","MLC-11":"1.0333","MLC-12":"0.4841","MLC-21":"7.5783","MLC-22":"0.1896"},{"Metabolite":"shikimate","V-11":"3.7475","V-12":"2.6861","V-21":"1.4143","V-22":"4.8280","M-11":"0.5723","M-12":"0.5575","M-21":"0.2572","M-22":"0.6278","W-11":"0.9453","W-12":"0.7077","W-21":"1.1699","W-22":"1.1988","RI-11":"0.9734","RI-12":"1.3062","RI-21":"2.2737","RI-22":"3.1877","RF-11":"3.1771","RF-12":"3.7589","RF-21":"3.1005","RF-22":"3.7992","ML-11":"0.3587","ML-12":"0.7360","ML-21":"0.5796","ML-22":"1.2744","VC-11":"1.9933","VC-12":"2.8097","VC-21":"0.8301","VC-22":"1.3471","MC-11":"0.3585","MC-12":"0.5576","MC-21":"0.6895","MC-22":"0.6318","WC-11":"1.0266","WC-12":"1.8761","WC-21":"0.5884","WC-22":"3.6393","RIC-11":"3.0807","RIC-12":"2.2393","RIC-21":"0.7029","RIC-22":"0.6568","RFC-11":"0.5174","RFC-12":"0.3824","RFC-21":"0.7999","RFC-22":"0.4886","MLC-11":"2.3861","MLC-12":"0.8016","MLC-21":"6.6573","MLC-22":"0.6887"},{"Metabolite":"sorbitol","V-11":"2.1876","V-12":"1.9847","V-21":"1.8640","V-22":"4.4838","M-11":"0.2740","M-12":"0.4689","M-21":"0.3338","M-22":"0.5963","W-11":"0.8522","W-12":"0.4521","W-21":"2.8143","W-22":"2.6578","RI-11":"1.3033","RI-12":"1.0081","RI-21":"5.6281","RI-22":"5.6632","RF-11":"2.5315","RF-12":"4.7301","RF-21":"14.1871","RF-22":"8.4103","ML-11":"0.2505","ML-12":"0.5042","ML-21":"0.6850","ML-22":"0.9287","VC-11":"0.9919","VC-12":"1.7823","VC-21":"1.0713","VC-22":"1.6829","MC-11":"0.1425","MC-12":"0.1425","MC-21":"0.5252","MC-22":"0.1425","WC-11":"0.4205","WC-12":"1.1014","WC-21":"0.1618","WC-22":"4.3814","RIC-11":"1.8615","RIC-12":"1.5279","RIC-21":"0.9249","RIC-22":"0.9082","RFC-11":"0.3379","RFC-12":"0.3112","RFC-21":"0.9069","RFC-22":"0.3398","MLC-11":"1.6000","MLC-12":"0.5378","MLC-21":"4.5298","MLC-22":"0.3419"},{"Metabolite":"stigmasterol","V-11":"0.9375","V-12":"0.8465","V-21":"0.3336","V-22":"0.8871","M-11":"1.0035","M-12":"1.4217","M-21":"0.6929","M-22":"1.1483","W-11":"0.8282","W-12":"0.5356","W-21":"1.0337","W-22":"0.9398","RI-11":"1.1837","RI-12":"0.7495","RI-21":"0.8060","RI-22":"1.1026","RF-11":"1.4777","RF-12":"0.9413","RF-21":"1.2773","RF-22":"0.9349","ML-11":"1.2255","ML-12":"1.4709","ML-21":"1.6410","ML-22":"0.8864","VC-11":"1.0231","VC-12":"1.0389","VC-21":"1.0426","VC-22":"1.1648","MC-11":"0.4916","MC-12":"0.9965","MC-21":"0.8318","MC-22":"1.2696","WC-11":"0.9829","WC-12":"1.0495","WC-21":"0.7709","WC-22":"1.0845","RIC-11":"1.5887","RIC-12":"0.9842","RIC-21":"0.9821","RIC-22":"1.1491","RFC-11":"1.3696","RFC-12":"1.2258","RFC-21":"1.3984","RFC-22":"1.0179","MLC-11":"0.9892","MLC-12":"0.8132","MLC-21":"0.9623","MLC-22":"0.9779"},{"Metabolite":"succinate","V-11":"4.1475","V-12":"3.4951","V-21":"2.1296","V-22":"6.7570","M-11":"0.2773","M-12":"0.5670","M-21":"0.3015","M-22":"0.3815","W-11":"1.2887","W-12":"1.0632","W-21":"2.3688","W-22":"2.3511","RI-11":"1.7386","RI-12":"2.0222","RI-21":"4.7089","RI-22":"6.3222","RF-11":"4.4883","RF-12":"4.7683","RF-21":"4.6121","RF-22":"4.5548","ML-11":"0.3636","ML-12":"0.3592","ML-21":"0.3066","ML-22":"0.7667","VC-11":"1.8234","VC-12":"2.7456","VC-21":"0.5440","VC-22":"1.2333","MC-11":"0.3453","MC-12":"0.5431","MC-21":"0.4018","MC-22":"0.3751","WC-11":"0.7360","WC-12":"0.9368","WC-21":"0.6100","WC-22":"2.6178","RIC-11":"2.0429","RIC-12":"1.9049","RIC-21":"0.5481","RIC-22":"0.7188","RFC-11":"0.5403","RFC-12":"0.4185","RFC-21":"1.6426","RFC-22":"0.7040","MLC-11":"0.6636","MLC-12":"0.3658","MLC-21":"2.6734","MLC-22":"0.1665"},{"Metabolite":"threitol","V-11":"1.1048","V-12":"1.8998","V-21":"0.5742","V-22":"1.9176","M-11":"0.5120","M-12":"0.7545","M-21":"0.3100","M-22":"1.7305","W-11":"1.0757","W-12":"1.0246","W-21":"1.1027","W-22":"1.6097","RI-11":"1.0057","RI-12":"0.8222","RI-21":"2.1238","RI-22":"1.8194","RF-11":"1.0938","RF-12":"1.0593","RF-21":"2.2611","RF-22":"1.4777","ML-11":"0.2253","ML-12":"0.3922","ML-21":"0.2253","ML-22":"1.0345","VC-11":"1.0000","VC-12":"1.5657","VC-21":"0.9650","VC-22":"0.6142","MC-11":"0.2847","MC-12":"0.5688","MC-21":"0.8124","MC-22":"1.0000","WC-11":"0.6564","WC-12":"1.0597","WC-21":"0.6079","WC-22":"1.3677","RIC-11":"1.7621","RIC-12":"0.6309","RIC-21":"0.4044","RIC-22":"0.6237","RFC-11":"0.4716","RFC-12":"0.3787","RFC-21":"0.3671","RFC-22":"0.3289","MLC-11":"1.8227","MLC-12":"0.2253","MLC-21":"2.1492","MLC-22":"0.5038"},{"Metabolite":"threonate","V-11":"6.1861","V-12":"3.6990","V-21":"2.1585","V-22":"4.7682","M-11":"0.1875","M-12":"0.4303","M-21":"0.2573","M-22":"0.2870","W-11":"1.2928","W-12":"1.1538","W-21":"1.8336","W-22":"1.5232","RI-11":"0.7609","RI-12":"0.8419","RI-21":"2.0741","RI-22":"4.4267","RF-11":"4.3153","RF-12":"7.0764","RF-21":"3.9317","RF-22":"5.4587","ML-11":"0.2549","ML-12":"0.5649","ML-21":"0.1802","ML-22":"1.7777","VC-11":"2.3003","VC-12":"3.9996","VC-21":"0.4153","VC-22":"1.2204","MC-11":"0.2571","MC-12":"0.2894","MC-21":"0.2882","MC-22":"0.1585","WC-11":"0.8462","WC-12":"2.8659","WC-21":"0.6849","WC-22":"5.4586","RIC-11":"3.8303","RIC-12":"1.9018","RIC-21":"0.6622","RIC-22":"0.6244","RFC-11":"0.4132","RFC-12":"0.4750","RFC-21":"0.7796","RFC-22":"0.4294","MLC-11":"2.5433","MLC-12":"0.6638","MLC-21":"8.7706","MLC-22":"0.0822"},{"Metabolite":"trizma acetate","V-11":"1.1463","V-12":"1.4928","V-21":"1.9231","V-22":"4.8250","M-11":"0.1895","M-12":"0.4158","M-21":"0.2025","M-22":"0.3513","W-11":"1.1033","W-12":"2.3420","W-21":"1.2354","W-22":"1.4621","RI-11":"1.1789","RI-12":"0.6360","RI-21":"2.3491","RI-22":"4.5773","RF-11":"1.8818","RF-12":"2.1151","RF-21":"8.5346","RF-22":"7.6630","ML-11":"0.2039","ML-12":"0.9906","ML-21":"0.2494","ML-22":"0.7084","VC-11":"1.7749","VC-12":"1.4713","VC-21":"0.5128","VC-22":"0.7646","MC-11":"0.1392","MC-12":"0.6511","MC-21":"0.5588","MC-22":"0.6375","WC-11":"0.2715","WC-12":"0.7984","WC-21":"0.3120","WC-22":"1.5738","RIC-11":"5.0027","RIC-12":"1.0094","RIC-21":"195.8557","RIC-22":"0.1935","RFC-11":"0.3769","RFC-12":"0.2828","RFC-21":"1.4538","RFC-22":"0.2330","MLC-11":"1.0631","MLC-12":"0.3169","MLC-21":"2.2521","MLC-22":"0.3199"},{"Metabolite":"xylonate","V-11":"3.5711","V-12":"2.4362","V-21":"1.1970","V-22":"6.3169","M-11":"0.2861","M-12":"0.3576","M-21":"0.3420","M-22":"0.2671","W-11":"1.0813","W-12":"1.2477","W-21":"2.8592","W-22":"2.2008","RI-11":"0.9187","RI-12":"0.8879","RI-21":"1.3446","RI-22":"5.0345","RF-11":"3.1430","RF-12":"3.2985","RF-21":"6.0897","RF-22":"4.4816","ML-11":"0.2411","ML-12":"0.7233","ML-21":"0.4369","ML-22":"1.4963","VC-11":"1.3312","VC-12":"2.3770","VC-21":"0.4346","VC-22":"1.3701","MC-11":"0.1043","MC-12":"0.2159","MC-21":"0.2499","MC-22":"0.4640","WC-11":"0.3665","WC-12":"1.1997","WC-21":"0.6276","WC-22":"3.6992","RIC-11":"2.2187","RIC-12":"1.5651","RIC-21":"0.8030","RIC-22":"0.2023","RFC-11":"0.4240","RFC-12":"0.1339","RFC-21":"0.5156","RFC-22":"0.2315","MLC-11":"1.7104","MLC-12":"0.4712","MLC-21":"6.1207","MLC-22":"0.1332"},{"Metabolite":"xylose","V-11":"3.4821","V-12":"2.2712","V-21":"1.4173","V-22":"4.5187","M-11":"0.4081","M-12":"0.5885","M-21":"0.3570","M-22":"0.5407","W-11":"1.1347","W-12":"0.9513","W-21":"1.6479","W-22":"1.4732","RI-11":"0.7442","RI-12":"0.8069","RI-21":"1.6272","RI-22":"2.5821","RF-11":"2.3128","RF-12":"2.9797","RF-21":"2.5761","RF-22":"4.1419","ML-11":"0.4401","ML-12":"0.6462","ML-21":"0.4454","ML-22":"1.8673","VC-11":"1.6731","VC-12":"2.0375","VC-21":"0.9500","VC-22":"1.0500","MC-11":"0.3397","MC-12":"0.4181","MC-21":"0.5288","MC-22":"0.4281","WC-11":"0.7523","WC-12":"1.9882","WC-21":"0.7328","WC-22":"3.6826","RIC-11":"2.6785","RIC-12":"1.5719","RIC-21":"0.7254","RIC-22":"0.7745","RFC-11":"0.4433","RFC-12":"0.4302","RFC-21":"0.7281","RFC-22":"0.3983","MLC-11":"3.6917","MLC-12":"1.0487","MLC-21":"5.7786","MLC-22":"0.3769"}],
+
+"Metabolites":[{"Metabolite":"1,3-dihydroxyacetone","retention index":"1349","quantified m/z":"306.1","PubChem ID":"670","KEGG ID":"C00184"},{"Metabolite":"1,6-anhydroglucose","retention index":"1679.5","quantified m/z":"204.1","PubChem ID":"11412545","KEGG ID":""},{"Metabolite":"1-myristoylglycerol (1-monomyristin)","retention index":"2052","quantified m/z":"343.2","PubChem ID":"79050","KEGG ID":""},{"Metabolite":"1-palmitoylglycerol (1-monopalmitin)","retention index":"2119.5","quantified m/z":"371.3","PubChem ID":"14900","KEGG ID":""},{"Metabolite":"1-stearoylglycerol (1-monostearin)","retention index":"2186.6","quantified m/z":"399.4","PubChem ID":"24699","KEGG ID":"D01947"},{"Metabolite":"2-aminoadipate","retention index":"1686.5","quantified m/z":"260.1","PubChem ID":"469","KEGG ID":"C00956"},{"Metabolite":"2-aminobutyrate","retention index":"1215.7","quantified m/z":"130","PubChem ID":"","KEGG ID":"C02261"},{"Metabolite":"2-hydroxyglutarate","retention index":"1576","quantified m/z":"247","PubChem ID":"43","KEGG ID":"C02630"},{"Metabolite":"2-linoleoylglycerol (2-monolinolein)","retention index":"2169","quantified m/z":"408.3","PubChem ID":"5365676","KEGG ID":""},{"Metabolite":"2-palmitoylglycerol (2-monopalmitin)","retention index":"2108","quantified m/z":"129","PubChem ID":"123409","KEGG ID":""},{"Metabolite":"2-stearoylglycerol (2-monostearin)","retention index":"2178","quantified m/z":"341.3","PubChem ID":"79075","KEGG ID":""},{"Metabolite":"3-deoxyoctulosonate","retention index":"1942","quantified m/z":"373.2","PubChem ID":"4636210","KEGG ID":""},{"Metabolite":"5-aminovalerate","retention index":"1620.8","quantified m/z":"174","PubChem ID":"","KEGG ID":"C00431"},{"Metabolite":"alanine","retention index":"1147.6","quantified m/z":"115.9","PubChem ID":"5950","KEGG ID":"C00041"},{"Metabolite":"allantoin","retention index":"1809.8","quantified m/z":"518.3","PubChem ID":"204","KEGG ID":"C02350"},{"Metabolite":"alpha-ketoglutarate","retention index":"1779","quantified m/z":"419.1","PubChem ID":"51","KEGG ID":"C00026"},{"Metabolite":"alpha-tocopherol","retention index":"2305.4","quantified m/z":"502.5","PubChem ID":"14985","KEGG ID":"C02477"},{"Metabolite":"arabinose","retention index":"1631.6","quantified m/z":"217","PubChem ID":"66308","KEGG ID":"C00216"},{"Metabolite":"arabitol","retention index":"1687.5","quantified m/z":"307.1","PubChem ID":"94154","KEGG ID":"C00474"},{"Metabolite":"arginine","retention index":"1608.5","quantified m/z":"142","PubChem ID":"232","KEGG ID":"C00062"},{"Metabolite":"ascorbate (Vitamin C)","retention index":"1850.1","quantified m/z":"332.1","PubChem ID":"","KEGG ID":"C00072"},{"Metabolite":"asparagine","retention index":"1617.5","quantified m/z":"188","PubChem ID":"6267","KEGG ID":"C00152"},{"Metabolite":"aspartate","retention index":"1529.7","quantified m/z":"232","PubChem ID":"5960","KEGG ID":"C00049"},{"Metabolite":"beta-alanine","retention index":"1451.8","quantified m/z":"174","PubChem ID":"239","KEGG ID":"C00099"},{"Metabolite":"beta-hydroxypyruvate","retention index":"1425.1","quantified m/z":"221","PubChem ID":"964","KEGG ID":"C00168"},{"Metabolite":"beta-sitosterol","retention index":"2380.8","quantified m/z":"357.4","PubChem ID":"222284","KEGG ID":"C01753"},{"Metabolite":"caffeate","retention index":"1949.9","quantified m/z":"396.2","PubChem ID":"689043","KEGG ID":"C01197"},{"Metabolite":"campesterol","retention index":"2353","quantified m/z":"343.4","PubChem ID":"173183","KEGG ID":"C01789"},{"Metabolite":"citramalate","retention index":"1490.7","quantified m/z":"247","PubChem ID":"1081","KEGG ID":"C00815"},{"Metabolite":"citrate","retention index":"1763.4","quantified m/z":"273.1","PubChem ID":"311","KEGG ID":"C00158"},{"Metabolite":"cyano-alanine","retention index":"1402","quantified m/z":"140.9","PubChem ID":"13538","KEGG ID":"C02512"},{"Metabolite":"cycloartenol","retention index":"2407","quantified m/z":"365.4","PubChem ID":"92110","KEGG ID":"C01902"},{"Metabolite":"dehydroascorbate","retention index":"1800","quantified m/z":"245.1","PubChem ID":"835","KEGG ID":"C05422"},{"Metabolite":"diethanolamine","retention index":"1457.1","quantified m/z":"218","PubChem ID":"","KEGG ID":"C06772"},{"Metabolite":"erythritol","retention index":"1517.5","quantified m/z":"217","PubChem ID":"","KEGG ID":"C00503"},{"Metabolite":"erythronate*","retention index":"1546.9","quantified m/z":"292.1","PubChem ID":"2781043","KEGG ID":""},{"Metabolite":"ethanolamine","retention index":"1304","quantified m/z":"174.1","PubChem ID":"","KEGG ID":"C00189"},{"Metabolite":"fructose","retention index":"1758","quantified m/z":"217","PubChem ID":"5984","KEGG ID":"C00095"},{"Metabolite":"fructose-6-phosphate","retention index":"1994.9","quantified m/z":"315.1","PubChem ID":"","KEGG ID":"C05345"},{"Metabolite":"fucosterol","retention index":"2380.1","quantified m/z":"386.4","PubChem ID":"5281328","KEGG ID":"C08817"},{"Metabolite":"fumarate","retention index":"1382.1","quantified m/z":"245","PubChem ID":"","KEGG ID":"C00122"},{"Metabolite":"gamma-aminobutyrate (GABA)","retention index":"1539.7","quantified m/z":"304.1","PubChem ID":"","KEGG ID":"C00334"},{"Metabolite":"gamma-tocopherol","retention index":"2264","quantified m/z":"223.1","PubChem ID":"14986","KEGG ID":"C02483"},{"Metabolite":"glucose","retention index":"1866.8","quantified m/z":"217.1","PubChem ID":"79025","KEGG ID":"C00031"},{"Metabolite":"glucose-6-phosphate (G6P)","retention index":"2042.7","quantified m/z":"387.2","PubChem ID":"","KEGG ID":"C00668"},{"Metabolite":"glutamate","retention index":"1611.9","quantified m/z":"246","PubChem ID":"611","KEGG ID":"C00025"},{"Metabolite":"glutamine","retention index":"1698.4","quantified m/z":"227.1","PubChem ID":"5961","KEGG ID":"C00064"},{"Metabolite":"glycerate","retention index":"1360.7","quantified m/z":"189","PubChem ID":"752","KEGG ID":"C00258"},{"Metabolite":"glycerol","retention index":"1311","quantified m/z":"205","PubChem ID":"753","KEGG ID":"C00116"},{"Metabolite":"glycerol 3-phosphate (G3P)","retention index":"1719.7","quantified m/z":"357.1","PubChem ID":"754","KEGG ID":"C00093"},{"Metabolite":"glycine","retention index":"1166","quantified m/z":"101.9","PubChem ID":"","KEGG ID":"C00037"},{"Metabolite":"guanine","retention index":"1942.3","quantified m/z":"352.1","PubChem ID":"764","KEGG ID":"C00242"},{"Metabolite":"inositol 1-phosphate (I1P)","retention index":"2057.8","quantified m/z":"318.1","PubChem ID":"","KEGG ID":"C04006"},{"Metabolite":"lysine","retention index":"1836.7","quantified m/z":"317.2","PubChem ID":"5962","KEGG ID":"C00047"},{"Metabolite":"malate","retention index":"1502","quantified m/z":"233","PubChem ID":"525","KEGG ID":"C00149"},{"Metabolite":"mannitol","retention index":"1839","quantified m/z":"319.1","PubChem ID":"6251","KEGG ID":"C00392"},{"Metabolite":"mannose-6-phosphate","retention index":"2035.9","quantified m/z":"387.2","PubChem ID":"","KEGG ID":"C00275"},{"Metabolite":"methylphosphate","retention index":"1221","quantified m/z":"241","PubChem ID":"13130","KEGG ID":""},{"Metabolite":"myo-inositol","retention index":"1924.9","quantified m/z":"217","PubChem ID":"","KEGG ID":""},{"Metabolite":"N-acetylglucosamine","retention index":"1903.3","quantified m/z":"245","PubChem ID":"24139","KEGG ID":""},{"Metabolite":"nicotianamine","retention index":"2121.4","quantified m/z":"186","PubChem ID":"9882882","KEGG ID":""},{"Metabolite":"nicotinamide","retention index":"1493.7","quantified m/z":"151","PubChem ID":"936","KEGG ID":""},{"Metabolite":"nicotinate","retention index":"1334.1","quantified m/z":"180","PubChem ID":"938","KEGG ID":""},{"Metabolite":"ornithine","retention index":"1763.8","quantified m/z":"142","PubChem ID":"6262","KEGG ID":""},{"Metabolite":"orotidine","retention index":"1550.7","quantified m/z":"245","PubChem ID":"92751","KEGG ID":""},{"Metabolite":"phenethylamine","retention index":"1575","quantified m/z":"174","PubChem ID":"","KEGG ID":""},{"Metabolite":"phosphate","retention index":"1307.7","quantified m/z":"298.9","PubChem ID":"1061","KEGG ID":""},{"Metabolite":"phytol","retention index":"1964.7","quantified m/z":"143.1","PubChem ID":"5280435","KEGG ID":""},{"Metabolite":"phytonadione (Vitamin K1)","retention index":"2425","quantified m/z":"596.5","PubChem ID":"5284607","KEGG ID":""},{"Metabolite":"pipecolate","retention index":"1396.1","quantified m/z":"156","PubChem ID":"849","KEGG ID":""},{"Metabolite":"putrescine","retention index":"1705.8","quantified m/z":"174","PubChem ID":"","KEGG ID":""},{"Metabolite":"pyruvate","retention index":"1130.6","quantified m/z":"217","PubChem ID":"107735","KEGG ID":""},{"Metabolite":"quinate","retention index":"1793","quantified m/z":"345.1","PubChem ID":"","KEGG ID":""},{"Metabolite":"ribitol","retention index":"1692.4","quantified m/z":"217","PubChem ID":"","KEGG ID":""},{"Metabolite":"ribose","retention index":"1639.2","quantified m/z":"204","PubChem ID":"5311110","KEGG ID":""},{"Metabolite":"ribulose","retention index":"1662","quantified m/z":"306.1","PubChem ID":"79021","KEGG ID":""},{"Metabolite":"serine","retention index":"1389.1","quantified m/z":"204","PubChem ID":"","KEGG ID":""},{"Metabolite":"shikimate","retention index":"1758.1","quantified m/z":"204","PubChem ID":"8742","KEGG ID":""},{"Metabolite":"sorbitol","retention index":"1843","quantified m/z":"319.1","PubChem ID":"107428","KEGG ID":""},{"Metabolite":"stigmasterol","retention index":"2359","quantified m/z":"255.3","PubChem ID":"5280794","KEGG ID":""},{"Metabolite":"succinate","retention index":"1348","quantified m/z":"247","PubChem ID":"1110","KEGG ID":""},{"Metabolite":"threitol","retention index":"1513","quantified m/z":"217.1","PubChem ID":"169019","KEGG ID":""},{"Metabolite":"threonate","retention index":"1560.7","quantified m/z":"292.1","PubChem ID":"151152","KEGG ID":""},{"Metabolite":"trizma acetate","retention index":"1525","quantified m/z":"306.2","PubChem ID":"","KEGG ID":""},{"Metabolite":"xylonate","retention index":"1722","quantified m/z":"292","PubChem ID":"6602431","KEGG ID":""},{"Metabolite":"xylose","retention index":"1723.9","quantified m/z":"204","PubChem ID":"95259","KEGG ID":""}]
+}
+
+}
+

@@ -1,0 +1,648 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003197","ANALYSIS_ID":"AN005247","PROJECT_ID":"PR001988","VERSION":"1","CREATED_ON":"May 8, 2024, 10:09 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Rhodoquinone is an Electron Carrier in the Mammalian Electron Transport Chain","PROJECT_SUMMARY":"Ubiquinone (UQ), the only known electron carrier in the mammalian electron transport chain (ETC), delivers electrons to both oxygen (O2) and fumarate as terminal electron acceptors. As fumarate has a lower reduction potential than UQ, fumarate reduction is only thermodynamically favorable when ubiquinol, the reduced form of UQ, accumulates. Paradoxically, some tissues reduce fumarate without ubiquinol buildup, suggesting another mechanism enables fumarate reduction in mammals. Here, we identify rhodoquinone (RQ), a novel mammalian electron carrier that directs electrons to fumarate, instead of O2, as the favored terminal electron acceptor. RQ, which is undetectable in cultured mammalian cells, is enriched in tissues that catalyze fumarate reduction. RQ and UQ-directed ETC circuits support distinct programs of mitochondrial function. Through expression of a bacterial enzyme that converts UQ into RQ and development a novel RQ analog, we demonstrate that reprogramming the mammalian ETC from the UQ to RQ circuit renders cells highly resistant to hypoxia exposure. Thus, we establish RQ as a fundamental component of the mammalian ETC and unveil reprogramming the ETC to the RQ-circuit as a tractable strategy to treat hypoxia-related diseases.","INSTITUTE":"UMass Chan Medical School","DEPARTMENT":"Program in Molecular Medicine","LABORATORY":"Spinelli Lab","LAST_NAME":"Spinelli","FIRST_NAME":"Jessica","ADDRESS":"55 N Lake Ave, Worcester, MA 01655","EMAIL":"spinellilab@gmail.com","PHONE":"(508) 856-8989 ext. 68148"},
+
+"STUDY":{"STUDY_TITLE":"UQ/RQ panel on wildtype mouse tissue","STUDY_SUMMARY":"The extraction of nonpolar metabolites from the tissues of wildtype mice for analysis by LCMS to measure levels of Ubiquinone and Rhodoquinone.","INSTITUTE":"UMass Chan Medical School","DEPARTMENT":"Program in Molecular Medicine","LABORATORY":"Spinelli Lab","LAST_NAME":"Jerome","FIRST_NAME":"Madison","ADDRESS":"55 N Lake Ave, Worcester, MA 01655","EMAIL":"madison.jerome@umassmed.edu","PHONE":"(508) 856-8989 ext. 68148"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mammal","SUBJECT_SPECIES":"Mus musculus","TAXONOMY_ID":"10090"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"MITO_KID01",
+"Factors":{"Sample source":"KIDNEY","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_rerun_01_20240408064230"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_KID03",
+"Factors":{"Sample source":"KIDNEY","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_01"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_KID04",
+"Factors":{"Sample source":"KIDNEY","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_02"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_KID05",
+"Factors":{"Sample source":"KIDNEY","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_03"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_KID06",
+"Factors":{"Sample source":"KIDNEY","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_04"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_KID07",
+"Factors":{"Sample source":"KIDNEY","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_05"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_B01",
+"Factors":{"Sample source":"BRAIN","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_06"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_B03",
+"Factors":{"Sample source":"BRAIN","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_07"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_B04",
+"Factors":{"Sample source":"BRAIN","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_08"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_B05",
+"Factors":{"Sample source":"BRAIN","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_09"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_B06",
+"Factors":{"Sample source":"BRAIN","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_B07",
+"Factors":{"Sample source":"BRAIN","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_11"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_P01",
+"Factors":{"Sample source":"PANCREAS","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_P03",
+"Factors":{"Sample source":"PANCREAS","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_13"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_P04",
+"Factors":{"Sample source":"PANCREAS","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_P05",
+"Factors":{"Sample source":"PANCREAS","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_15"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_P06",
+"Factors":{"Sample source":"PANCREAS","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_P07",
+"Factors":{"Sample source":"PANCREAS","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_17"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_H01",
+"Factors":{"Sample source":"HEART","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_H02",
+"Factors":{"Sample source":"HEART","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_19"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_H03",
+"Factors":{"Sample source":"HEART","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_H04",
+"Factors":{"Sample source":"HEART","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_21"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_H05",
+"Factors":{"Sample source":"HEART","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_H06",
+"Factors":{"Sample source":"HEART","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_23"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_LUNG01",
+"Factors":{"Sample source":"LUNG","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_LUNG03",
+"Factors":{"Sample source":"LUNG","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_25"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_LUNG04",
+"Factors":{"Sample source":"LUNG","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_LUNG05",
+"Factors":{"Sample source":"LUNG","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_27"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_LUNG06",
+"Factors":{"Sample source":"LUNG","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_LUNG07",
+"Factors":{"Sample source":"LUNG","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_29"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_M01",
+"Factors":{"Sample source":"MUSCLE","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_M03",
+"Factors":{"Sample source":"MUSCLE","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_31"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_M04",
+"Factors":{"Sample source":"MUSCLE","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_M05",
+"Factors":{"Sample source":"MUSCLE","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_33"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_M06",
+"Factors":{"Sample source":"MUSCLE","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_M07",
+"Factors":{"Sample source":"MUSCLE","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_35"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_IWAT01",
+"Factors":{"Sample source":"INGUINAL WHITE ADIPOSE TISSUE","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_IWAT03",
+"Factors":{"Sample source":"INGUINAL WHITE ADIPOSE TISSUE","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_37"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_IWAT04",
+"Factors":{"Sample source":"INGUINAL WHITE ADIPOSE TISSUE","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_IWAT05",
+"Factors":{"Sample source":"INGUINAL WHITE ADIPOSE TISSUE","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_39"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_IWAT06",
+"Factors":{"Sample source":"INGUINAL WHITE ADIPOSE TISSUE","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_IWAT07",
+"Factors":{"Sample source":"INGUINAL WHITE ADIPOSE TISSUE","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_41"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_LIV01",
+"Factors":{"Sample source":"LIVER","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_LIV03",
+"Factors":{"Sample source":"LIVER","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_43"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_LIV04",
+"Factors":{"Sample source":"LIVER","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_44"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_LIV05",
+"Factors":{"Sample source":"LIVER","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_45"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_LIV06",
+"Factors":{"Sample source":"LIVER","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_46"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MITO_LIV07",
+"Factors":{"Sample source":"LIVER","Sample type":"Mitochondria"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_47"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_KID01",
+"Factors":{"Sample source":"KIDNEY","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_Mito_rerun_02_20240408065442"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_KID03",
+"Factors":{"Sample source":"KIDNEY","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_01"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_KID04",
+"Factors":{"Sample source":"KIDNEY","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_02"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_KID05",
+"Factors":{"Sample source":"KIDNEY","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_03"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_KID06",
+"Factors":{"Sample source":"KIDNEY","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_04"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_KID07",
+"Factors":{"Sample source":"KIDNEY","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_05"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_B01",
+"Factors":{"Sample source":"BRAIN","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_06"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_B03",
+"Factors":{"Sample source":"BRAIN","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_07"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_B04",
+"Factors":{"Sample source":"BRAIN","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_08"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_B05",
+"Factors":{"Sample source":"BRAIN","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_09"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_B06",
+"Factors":{"Sample source":"BRAIN","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_B07",
+"Factors":{"Sample source":"BRAIN","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_11"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_P01",
+"Factors":{"Sample source":"PANCREAS","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_P03",
+"Factors":{"Sample source":"PANCREAS","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_13"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_P04",
+"Factors":{"Sample source":"PANCREAS","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_P05",
+"Factors":{"Sample source":"PANCREAS","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_15"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_P06",
+"Factors":{"Sample source":"PANCREAS","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_P07",
+"Factors":{"Sample source":"PANCREAS","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_17"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_H01",
+"Factors":{"Sample source":"HEART","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_H03",
+"Factors":{"Sample source":"HEART","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_19"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_H04",
+"Factors":{"Sample source":"HEART","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_H05",
+"Factors":{"Sample source":"HEART","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_21"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_H06",
+"Factors":{"Sample source":"HEART","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_H07",
+"Factors":{"Sample source":"HEART","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_23"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_LUNG01",
+"Factors":{"Sample source":"LUNG","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_LUNG03",
+"Factors":{"Sample source":"LUNG","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_25"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_LUNG04",
+"Factors":{"Sample source":"LUNG","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_LUNG05",
+"Factors":{"Sample source":"LUNG","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_27"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_LUNG06",
+"Factors":{"Sample source":"LUNG","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_LUNG07",
+"Factors":{"Sample source":"LUNG","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_29"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_M01",
+"Factors":{"Sample source":"MUSCLE","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_M03",
+"Factors":{"Sample source":"MUSCLE","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_31"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_M04",
+"Factors":{"Sample source":"MUSCLE","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_M05",
+"Factors":{"Sample source":"MUSCLE","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_33"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_M06",
+"Factors":{"Sample source":"MUSCLE","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_M07",
+"Factors":{"Sample source":"MUSCLE","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_35"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_IWAT01",
+"Factors":{"Sample source":"INGUINAL WHITE ADIPOSE TISSUE","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_IWAT03",
+"Factors":{"Sample source":"INGUINAL WHITE ADIPOSE TISSUE","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_37"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_IWAT04",
+"Factors":{"Sample source":"INGUINAL WHITE ADIPOSE TISSUE","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_IWAT05",
+"Factors":{"Sample source":"INGUINAL WHITE ADIPOSE TISSUE","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_39"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_IWAT06",
+"Factors":{"Sample source":"INGUINAL WHITE ADIPOSE TISSUE","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_IWAT07",
+"Factors":{"Sample source":"INGUINAL WHITE ADIPOSE TISSUE","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_41"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_LIV01",
+"Factors":{"Sample source":"LIVER","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_LIV03",
+"Factors":{"Sample source":"LIVER","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_43"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_LIV04",
+"Factors":{"Sample source":"LIVER","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_44"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_LIV05",
+"Factors":{"Sample source":"LIVER","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_45"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_LIV06",
+"Factors":{"Sample source":"LIVER","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_46"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WholeTissue_LIV07",
+"Factors":{"Sample source":"LIVER","Sample type":"Whole Tissue"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_47"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CoQ9_01",
+"Factors":{"Sample source":"CoQ9 0.001µM Standard","Sample type":"CoQ9 Standard"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_48"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CoQ9_02",
+"Factors":{"Sample source":"CoQ9 0.01µM Standard","Sample type":"CoQ9 Standard"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_49"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CoQ9_03",
+"Factors":{"Sample source":"CoQ9 0.1µM Standard","Sample type":"CoQ9 Standard"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_50"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CoQ9_04",
+"Factors":{"Sample source":"CoQ9 0.25µM Standard","Sample type":"CoQ9 Standard"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_51"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CoQ9_05",
+"Factors":{"Sample source":"CoQ9 0.5µM Standard","Sample type":"CoQ9 Standard"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_52"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CoQ9_06",
+"Factors":{"Sample source":"CoQ9 1µM Standard","Sample type":"CoQ9 Standard"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_53"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CoQ9_07",
+"Factors":{"Sample source":"CoQ9 5µM Standard","Sample type":"CoQ9 Standard"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_54"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CoQ9_08",
+"Factors":{"Sample source":"CoQ9 10µM Standard","Sample type":"CoQ9 Standard"},
+"Additional sample data":{"RAW_FILE_NAME(Raw file name)":"20240405_MJ45_WholeTissue_55"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Tissues were harvested, flash frozen in liquid nitrogen, and stored at -80°C until samples were ready for processing.","SAMPLE_TYPE":"Kidney, Brain, Pancreas, Heart, Lung, Muscle, inguinal white adipose tissue & Liver"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Wildtype untreated"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"---UQRQ isolation from tissues: Tissues were flash frozen in liquid nitrogen and powderized using a mortar and pestle. Approximately 10 mg of tissue powder was transferred into an Eppendorf tube. The tissue powder was re-suspended in 500 µL of 99.9% LCMS-grade methanol (Fisher) 0.1% HCl and then vortexed for 15 minutes at 4°C. 500 µL LCMS-grade hexane (Honeywell) was added to the lysate and again vortexed for 15 minutes at 4°C. Samples were then centrifuged at 16,000 x g for 10 minutes at 4°C with the top (hexane) layer containing UQ and RQ, the middle layer containing the acidified methanol, and the bottom layer containing the protein. The top layer was transferred into a new Eppendorf tube, dried down in a Refrigerated CentriVap Benchtop Vacuum Concentrator connected to a CentriVap-105 Cold Trap (Labconco), and stored at -80°C until they were re-suspended for LC-MS analysis. The acidified methanol layer was discarded, and the bottom protein layer was saved for protein quantification. The protein layer from the metabolite isolation was re-suspended in 1 mL of RIPA buffer (150 mM NaCl, 50 mM Tris HCl pH 7.5, 0.1% SDS, 1% Triton-X 100 (Sigma), 0.5% deoxycholate (Sigma), cOmplete EDTA-free protease inhibitor (Sigma)). The samples were vortexed for 10 minutes at 4°C and then centrifuged at 16,000 x g for 10 minutes at 4°C. Protein concentrations for each sample were calculated using the Pierce BCA Protein Assay Kit (Life Technologies). The protein concentrations were used to calculate the re-suspension volume to normalize all samples for LC-MS analysis to equal (20 µg/µL ) concentration. ---Isolation of mitochondria from tissues: Purified mitochondria pellets were subsequently vortexed in 500 µL of 99.9% LCMS-grade methanol (Fisher) 0.1% HCl for 10 minutes at 4°C. 500 µL of 100% LCMS-grade hexane (Honeywell) was added to each tube and vortexed for an additional 10 minutes at 4°C. Samples were then centrifuged for 10 minutes at 21,300 x g at 4°C. The top (hexane) layer of the sample (containing UQ and RQ) was transferred to a new labeled 1.5 mL Eppendorf tube and dried in a Refrigerated CentriVap Benchtop Vacuum Concentrator connected to a CentriVap-105 Cold Trap (Labconco). Samples were stored in -80°C freezer prior to resuspension and running on LC-MS. The bottom layer was discarded and the pellet was saved for protein quantification. Protein was isolated as described above. Protein concentrations were calculated using the Pierce BCA Protein Assay Kit (Life Technologies). The protein concentrations were used to calculate the re-suspension volume to normalize all samples for LC-MS analysis to equal (20 µg/uL) concentration. ---Isolation of UQ/RQ from purified mitochondria: Purified mitochondria pellets were subsequently vortexed in 500 µL of 99.9% LCMS-grade methanol (Fisher) 0.1% HCl for 10 minutes at 4°C. 500 µL of 100% LCMS-grade hexane (Honeywell) was added to each tube and vortexed for an additional 10 minutes at 4°C. Samples were then centrifuged for 10 minutes at 21,300 x g at 4°C. The top (hexane) layer of the sample (containing UQ and RQ) was transferred to a new labeled 1.5 mL Eppendorf tube and dried in a Refrigerated CentriVap Benchtop Vacuum Concentrator connected to a CentriVap-105 Cold Trap (Labconco). Samples were stored in -80°C freezer prior to resuspension and running on LC-MS. The bottom layer was discarded and the pellet was saved for protein quantification. Protein was isolated as described above. Protein concentrations were calculated using the Pierce BCA Protein Assay Kit (Life Technologies). The protein concentrations were used to calculate the re-suspension volume to normalize all samples for LC-MS analysis to equal (20 µg/uL) concentration."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Thermo Vanquish","COLUMN_NAME":"Phenomenex Luna PFP(2) (100 x 2mm,3µm)","SOLVENT_A":"100% water; 0.1% formic acid","SOLVENT_B":"100% acetonitrile; 0.1% formic acid","FLOW_GRADIENT":"0 - 3 min, 30% A; 3 - 3.25 min, 30% - 2% A; 3.25 - 5min, 2% A; 5 - 6min, 2% - 1% A; 6 - 8.75min, 1% A; 8.75 - 9min, 1% - 30% A; 9 - 10min, 30% A","FLOW_RATE":"0.5ml/min","COLUMN_TEMPERATURE":"25"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive Plus Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"The mass spectrometer was operated in full scan, positive-ion mode, with the spray voltage set to 3.0 kV, the heated capillary at 275°C, and the HESI probe at 350°C. The sheath gas flow was 40 units, the auxiliary gas flow was 15 units, and the sweep gas flow was 1 unit. MS data was collected in a range of m/z = 200 –1000. The resolution set at 17,500, the AGC target at 3x106, and the maximum injection time at 250 msec. Data acquired by Thermo Fisher''s Xcalibur software and analyzed by their Tracefinder software. The raw files provided contain data from both positive and negative ion mode. The data reported includes the different adducts and reduced forms of the metabolites to show presence or lack thereof.","MS_RESULTS_FILE":"ST003197_AN005247_Results.txt UNITS:peak area Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+

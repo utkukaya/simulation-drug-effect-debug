@@ -1,0 +1,3882 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST002049","ANALYSIS_ID":"AN003336","VERSION":"1","CREATED_ON":"09-06-2023"},
+
+"PROJECT":{"PROJECT_TITLE":"Perfluoroalkyl Compounds and Child Metabolic Health (Healthy Start Cohort)","PROJECT_TYPE":"Metabolomics","PROJECT_SUMMARY":"The project Perfluoroalkyl Compounds and Child Metabolic Health is funded by the NIH Environmental influences on Child Health Outcomes (ECHO) program, and uses data from the Healthy Start and Project Viva ECHO cohorts. This project will examine associations of untargeted metabolomics data acquired from cord blood with prenatal PFAS exposure and the effect on infant/child metabolic health.","INSTITUTE":"NC HHEAR Hub","DEPARTMENT":"Untargeted Analysis","LABORATORY":"Sumner/Li Lab","LAST_NAME":"Sumner, Li","FIRST_NAME":"Susan, Yuan","ADDRESS":"500 Laureate Way, Kannapolis, NC 28081","EMAIL":"susan_sumner@unc.edu, yuanyli4@unc.edu","PHONE":"9196224456","FUNDING_SOURCE":"This research was supported by the Environmental influences on Child Health Outcomes (ECHO) program, Office of The Director, National Institutes of Health. The content is solely the responsibility of the authors and does not necessarily represent the official views of the National Institutes of Health. Healthy Start is an ECHO cohort which is supported by the following ECHO Program Collaborators: ECHO Coordinating Center: Duke Clinical Research Institute, Durham, North Carolina: Smith PB, Newby KL, Benjamin DK; U2C OD023375 ECHO Data Analysis Center: Johns Hopkins University Bloomberg School of Public Health, Baltimore, Maryland: Jacobson LP; Research Triangle Institute, Durham, North Carolina: Parker CB; U24 OD023382 North Carolina Human Health Exposure Analysis Resource Hub: Research Triangle Institute: Fennell T, University of North Carolina at Chapel Hill: Sumner S, University of North Carolina at Charlotte: Du X; U2C ES030857 Human Health Exposure Analysis Resource Coordinating Center: Westat, Inc., Rockville, Maryland: O’Brien B; U24 ES026539","DOI":"http://dx.doi.org/10.21228/M86697"},
+
+"STUDY":{"STUDY_TITLE":"Perfluoroalkyl Compounds and Child Metabolic Health - Healthy Start Cohort","STUDY_TYPE":"Untargeted LC-MS Metabolomics Study","STUDY_SUMMARY":"Healthy Start is a prospective, pre-birth cohort study that recruited pregnant participants from outpatient prenatal clinics at the University of Colorado Hospital between 2009 and 2014. Eligible participants were 16 years or older with singleton pregnancies, no history of stillbirth or extremely preterm birth (&lt;25 weeks of gestation) and no serious medical conditions, and had not yet completed 24 weeks of gestation at the time of enrollment. Mothers completed two study visits during pregnancy (median gestational ages 17 and 27 weeks). Mother-child pairs were thereafter assessed at birth, and for the child’s follow up, in mid-childhood (median age 4.8 years). For the present project, we will use data from 523 mother-child pairs of the Healthy Start cohort with available information on prenatal PFAS concentrations, available cord plasma samples at delivery, and outcomes of interest. Please contact Wei Perng at wei.perng@cuanschutz.edu for questions related to the subject characteristics and outcomes. This research was supported by the Environmental influences on Child Health Outcomes (ECHO) program, Office of The Director, National Institutes of Health. The content is solely the responsibility of the authors and does not necessarily represent the official views of the National Institutes of Health. Healthy Start is an ECHO cohort which is supported by the following ECHO Program Collaborators: ECHO Coordinating Center: Duke Clinical Research Institute, Durham, North Carolina: Smith PB, Newby KL, Benjamin DK; U2C OD023375 ECHO Data Analysis Center: Johns Hopkins University Bloomberg School of Public Health, Baltimore, Maryland: Jacobson LP; Research Triangle Institute, Durham, North Carolina: Parker CB; U24 OD023382 North Carolina Human Health Exposure Analysis Resource Hub: Research Triangle Institute: Fennell T, University of North Carolina at Chapel Hill: Sumner S, University of North Carolina at Charlotte: Du X; U2C ES030857 Human Health Exposure Analysis Resource Coordinating Center: Westat, Inc., Rockville, Maryland: O’Brien B; U24 ES026539","INSTITUTE":"University of Colorado Anschutz Medical Campus","DEPARTMENT":"Anschutz Medical Campus","LAST_NAME":"Perng","FIRST_NAME":"Wei","ADDRESS":"12474 East 19th Ave, Room 208, Aurora, CO 80045","EMAIL":"Wei.Perng@CUAnschutz.edu","PHONE":"734-717-0982","SUBMIT_DATE":"2021-12-22"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","GENDER":"Male and female"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_1",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_1"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_10",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_10"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_11",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_11"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_12",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_12"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_13",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_13"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_14",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_14"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_15",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_15"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_16",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_16"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_17",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_17"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_18",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_18"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_19",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_19"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_2",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_2"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_20",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_20"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_21",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_21"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_22",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_22"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_23",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_23"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_24",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_24"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_25",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_25"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_26",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_26"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_27",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_27"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_28",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_28"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_29",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_29"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_3",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_3"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_30",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_30"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_31",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_31"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_32",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_32"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_33",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_33"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_34",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_34"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_35",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_35"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_36",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_36"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_37",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_37"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_38",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_38"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_39",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_39"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_4",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_4"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_40",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_40"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_41",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_41"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_42",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_42"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_43",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_43"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_44",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_44"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_45",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_45"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_46",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_46"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_47",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_47"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_48",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_48"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_49",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_49"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_5",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_5"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_50",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_50"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_51",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_51"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_52",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_52"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_53",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_53"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_6",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_6"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_7",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_7"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_8",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_8"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"HHEAR_9",
+"Factors":{"Stuy type":"HHEAR reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"HHEAR_9"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"NIST_1",
+"Factors":{"Stuy type":"NIST reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"NIST_1"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"NIST_10",
+"Factors":{"Stuy type":"NIST reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"NIST_10"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"NIST_11",
+"Factors":{"Stuy type":"NIST reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"NIST_11"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"NIST_12",
+"Factors":{"Stuy type":"NIST reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"NIST_12"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"NIST_13",
+"Factors":{"Stuy type":"NIST reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"NIST_13"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"NIST_14",
+"Factors":{"Stuy type":"NIST reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"NIST_14"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"NIST_15",
+"Factors":{"Stuy type":"NIST reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"NIST_15"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"NIST_16",
+"Factors":{"Stuy type":"NIST reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"NIST_16"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"NIST_17",
+"Factors":{"Stuy type":"NIST reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"NIST_17"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"NIST_18",
+"Factors":{"Stuy type":"NIST reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"NIST_18"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"NIST_2",
+"Factors":{"Stuy type":"NIST reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"NIST_2"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"NIST_3",
+"Factors":{"Stuy type":"NIST reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"NIST_3"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"NIST_4",
+"Factors":{"Stuy type":"NIST reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"NIST_4"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"NIST_5",
+"Factors":{"Stuy type":"NIST reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"NIST_5"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"NIST_6",
+"Factors":{"Stuy type":"NIST reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"NIST_6"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"NIST_7",
+"Factors":{"Stuy type":"NIST reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"NIST_7"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"NIST_8",
+"Factors":{"Stuy type":"NIST reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"NIST_8"}
+},
+{
+"Subject ID":"N/A",
+"Sample ID":"NIST_9",
+"Factors":{"Stuy type":"NIST reference material"},
+"Additional sample data":{"RAW_FILE_NAME":"NIST_9"}
+},
+{
+"Subject ID":"EM-2FHG6-CBS-01-10601",
+"Sample ID":"S_1",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_1"}
+},
+{
+"Subject ID":"EM-2F6U3-CBS-01-10601",
+"Sample ID":"S_10",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_10"}
+},
+{
+"Subject ID":"EM-2FC19-CBS-01-10601",
+"Sample ID":"S_100",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_100"}
+},
+{
+"Subject ID":"EM-2FC92-CBS-01-10601",
+"Sample ID":"S_101",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_101"}
+},
+{
+"Subject ID":"EM-2FCF3-CBS-01-10601",
+"Sample ID":"S_102",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_102"}
+},
+{
+"Subject ID":"EM-2F3V4-CBS-01-10601",
+"Sample ID":"S_103",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_103"}
+},
+{
+"Subject ID":"EM-2FJK5-CBS-01-10601",
+"Sample ID":"S_104",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_104"}
+},
+{
+"Subject ID":"EM-2F539-CBS-01-10601",
+"Sample ID":"S_105",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_105"}
+},
+{
+"Subject ID":"EM-2F7W8-CBS-01-10601",
+"Sample ID":"S_106",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_106"}
+},
+{
+"Subject ID":"EM-2FJF6-CBS-01-10601",
+"Sample ID":"S_107",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_107"}
+},
+{
+"Subject ID":"EM-2FFH6-CBS-01-10601",
+"Sample ID":"S_108",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_108"}
+},
+{
+"Subject ID":"EM-2F9W6-CBS-01-10601",
+"Sample ID":"S_109",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_109"}
+},
+{
+"Subject ID":"EM-2FK45-CBS-01-10601",
+"Sample ID":"S_11",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_11"}
+},
+{
+"Subject ID":"EM-2F448-CBS-01-10601",
+"Sample ID":"S_110",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_110"}
+},
+{
+"Subject ID":"EM-2FHB7-CBS-01-10601",
+"Sample ID":"S_111",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_111"}
+},
+{
+"Subject ID":"EM-2FB36-CBS-01-10601",
+"Sample ID":"S_112",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_112"}
+},
+{
+"Subject ID":"EM-2FE41-CBS-01-10601",
+"Sample ID":"S_113",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_113"}
+},
+{
+"Subject ID":"EM-2FCD7-CBS-01-10601",
+"Sample ID":"S_114",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_114"}
+},
+{
+"Subject ID":"EM-2F8W7-CBS-01-10601",
+"Sample ID":"S_115",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_115"}
+},
+{
+"Subject ID":"EM-2FFU7-CBS-01-10601",
+"Sample ID":"S_116",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_116"}
+},
+{
+"Subject ID":"EM-2F5J8-CBS-01-10601",
+"Sample ID":"S_117",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_117"}
+},
+{
+"Subject ID":"EM-2FDQ8-CBS-01-10601",
+"Sample ID":"S_118",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_118"}
+},
+{
+"Subject ID":"EM-2FJ61-CBS-01-10601",
+"Sample ID":"S_119",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_119"}
+},
+{
+"Subject ID":"EM-2FFS1-CBS-01-10601",
+"Sample ID":"S_12",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_12"}
+},
+{
+"Subject ID":"EM-2FLS5-CBS-01-10601",
+"Sample ID":"S_120",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_120"}
+},
+{
+"Subject ID":"EM-2FHD2-CBS-01-10601",
+"Sample ID":"S_121",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_121"}
+},
+{
+"Subject ID":"EM-2FHH4-CBS-01-10601",
+"Sample ID":"S_122",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_122"}
+},
+{
+"Subject ID":"EM-2F5Q3-CBS-01-10601",
+"Sample ID":"S_123",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_123"}
+},
+{
+"Subject ID":"EM-2F5W0-CBS-01-10601",
+"Sample ID":"S_124",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_124"}
+},
+{
+"Subject ID":"EM-2FFQ6-CBS-01-10601",
+"Sample ID":"S_125",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_125"}
+},
+{
+"Subject ID":"EM-2FBY2-CBS-01-10601",
+"Sample ID":"S_126",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_126"}
+},
+{
+"Subject ID":"EM-2F7Q1-CBS-01-10601",
+"Sample ID":"S_127",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_127"}
+},
+{
+"Subject ID":"EM-2F4L5-CBS-01-10601",
+"Sample ID":"S_128",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_128"}
+},
+{
+"Subject ID":"EM-2FC68-CBS-01-10601",
+"Sample ID":"S_129",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_129"}
+},
+{
+"Subject ID":"EM-2F398-CBS-01-10601",
+"Sample ID":"S_13",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_13"}
+},
+{
+"Subject ID":"EM-2F8K3-CBS-01-10601",
+"Sample ID":"S_130",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_130"}
+},
+{
+"Subject ID":"EM-2FDT1-CBS-01-10601",
+"Sample ID":"S_131",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_131"}
+},
+{
+"Subject ID":"EM-2F8U1-CBS-01-10601",
+"Sample ID":"S_132",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_132"}
+},
+{
+"Subject ID":"EM-2FB28-CBS-01-10601",
+"Sample ID":"S_133",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_133"}
+},
+{
+"Subject ID":"EM-2FBK3-CBS-01-10601",
+"Sample ID":"S_134",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_134"}
+},
+{
+"Subject ID":"EM-2FER5-CBS-01-10601",
+"Sample ID":"S_135",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_135"}
+},
+{
+"Subject ID":"EM-2F8N6-CBS-01-10601",
+"Sample ID":"S_136",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_136"}
+},
+{
+"Subject ID":"EM-2F638-CBS-01-10601",
+"Sample ID":"S_137",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_137"}
+},
+{
+"Subject ID":"EM-2F6R0-CBS-01-10601",
+"Sample ID":"S_139",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_139"}
+},
+{
+"Subject ID":"EM-2F7D9-CBS-01-10601",
+"Sample ID":"S_14",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_14"}
+},
+{
+"Subject ID":"EM-2FG64-CBS-01-10601",
+"Sample ID":"S_140",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_140"}
+},
+{
+"Subject ID":"EM-2FLJ5-CBS-01-10601",
+"Sample ID":"S_141",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_141"}
+},
+{
+"Subject ID":"EM-2F8M9-CBS-01-10601",
+"Sample ID":"S_143",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_143"}
+},
+{
+"Subject ID":"EM-2F7C2-CBS-01-10601",
+"Sample ID":"S_144",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_144"}
+},
+{
+"Subject ID":"EM-2FET0-CBS-01-10601",
+"Sample ID":"S_145",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_145"}
+},
+{
+"Subject ID":"EM-2FGK8-CBS-01-10601",
+"Sample ID":"S_146",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_146"}
+},
+{
+"Subject ID":"EM-2F4J9-CBS-01-10601",
+"Sample ID":"S_147",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_147"}
+},
+{
+"Subject ID":"EM-2FDA3-CBS-01-10601",
+"Sample ID":"S_148",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_148"}
+},
+{
+"Subject ID":"EM-2FKF5-CBS-01-10601",
+"Sample ID":"S_149",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_149"}
+},
+{
+"Subject ID":"EM-2F5L4-CBS-01-10601",
+"Sample ID":"S_15",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_15"}
+},
+{
+"Subject ID":"EM-2FD18-CBS-01-10601",
+"Sample ID":"S_150",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_150"}
+},
+{
+"Subject ID":"EM-2F6H2-CBS-01-10601",
+"Sample ID":"S_151",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_151"}
+},
+{
+"Subject ID":"EM-2FL36-CBS-01-10601",
+"Sample ID":"S_152",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_152"}
+},
+{
+"Subject ID":"EM-2F3H5-CBS-01-10601",
+"Sample ID":"S_153",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_153"}
+},
+{
+"Subject ID":"EM-2FHT7-CBS-01-10601",
+"Sample ID":"S_154",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_154"}
+},
+{
+"Subject ID":"EM-2FBL1-CBS-01-10601",
+"Sample ID":"S_155",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_155"}
+},
+{
+"Subject ID":"EM-2FCT2-CBS-01-10601",
+"Sample ID":"S_156",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_156"}
+},
+{
+"Subject ID":"EM-2FDC9-CBS-01-10601",
+"Sample ID":"S_157",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_157"}
+},
+{
+"Subject ID":"EM-2FJS7-CBS-01-10601",
+"Sample ID":"S_158",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_158"}
+},
+{
+"Subject ID":"EM-2FBX4-CBS-01-10601",
+"Sample ID":"S_159",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_159"}
+},
+{
+"Subject ID":"EM-2F3N1-CBS-01-10601",
+"Sample ID":"S_16",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_16"}
+},
+{
+"Subject ID":"EM-2FJ04-CBS-01-10601",
+"Sample ID":"S_160",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_160"}
+},
+{
+"Subject ID":"EM-2FAL2-CBS-01-10601",
+"Sample ID":"S_161",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_161"}
+},
+{
+"Subject ID":"EM-2FB02-CBS-01-10601",
+"Sample ID":"S_162",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_162"}
+},
+{
+"Subject ID":"EM-2FG07-CBS-01-10601",
+"Sample ID":"S_163",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_163"}
+},
+{
+"Subject ID":"EM-2FLE6-CBS-01-10601",
+"Sample ID":"S_164",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_164"}
+},
+{
+"Subject ID":"EM-2FGU6-CBS-01-10601",
+"Sample ID":"S_165",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_165"}
+},
+{
+"Subject ID":"EM-2F810-CBS-01-10601",
+"Sample ID":"S_166",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_166"}
+},
+{
+"Subject ID":"EM-2F5M2-CBS-01-10601",
+"Sample ID":"S_167",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_167"}
+},
+{
+"Subject ID":"EM-2FLH0-CBS-01-10601",
+"Sample ID":"S_168",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_168"}
+},
+{
+"Subject ID":"EM-2F8R8-CBS-01-10601",
+"Sample ID":"S_169",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_169"}
+},
+{
+"Subject ID":"EM-2FF81-CBS-01-10601",
+"Sample ID":"S_17",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_17"}
+},
+{
+"Subject ID":"EM-2F3R3-CBS-01-10601",
+"Sample ID":"S_170",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_170"}
+},
+{
+"Subject ID":"EM-2FJQ2-CBS-01-10601",
+"Sample ID":"S_171",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_171"}
+},
+{
+"Subject ID":"EM-2FFB9-CBS-01-10601",
+"Sample ID":"S_172",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_172"}
+},
+{
+"Subject ID":"EM-2F612-CBS-01-10601",
+"Sample ID":"S_173",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_173"}
+},
+{
+"Subject ID":"EM-2FGM4-CBS-01-10601",
+"Sample ID":"S_174",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_174"}
+},
+{
+"Subject ID":"EM-2FE90-CBS-01-10601",
+"Sample ID":"S_175",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_175"}
+},
+{
+"Subject ID":"EM-2F463-CBS-01-10601",
+"Sample ID":"S_176",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_176"}
+},
+{
+"Subject ID":"EM-2FB77-CBS-01-10601",
+"Sample ID":"S_177",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_177"}
+},
+{
+"Subject ID":"EM-2F554-CBS-01-10601",
+"Sample ID":"S_178",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_178"}
+},
+{
+"Subject ID":"EM-2F950-CBS-01-10601",
+"Sample ID":"S_179",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_179"}
+},
+{
+"Subject ID":"EM-2FEE3-CBS-01-10601",
+"Sample ID":"S_18",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_18"}
+},
+{
+"Subject ID":"EM-2FF40-CBS-01-10601",
+"Sample ID":"S_180",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_180"}
+},
+{
+"Subject ID":"EM-2FK86-CBS-01-10601",
+"Sample ID":"S_181",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_181"}
+},
+{
+"Subject ID":"EM-2FHY6-CBS-01-10601",
+"Sample ID":"S_182",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_182"}
+},
+{
+"Subject ID":"EM-2FM35-CBS-01-10601",
+"Sample ID":"S_183",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_183"}
+},
+{
+"Subject ID":"EM-2FAX5-CBS-01-10601",
+"Sample ID":"S_184",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_184"}
+},
+{
+"Subject ID":"EM-2FA45-CBS-01-10601",
+"Sample ID":"S_185",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_185"}
+},
+{
+"Subject ID":"EM-2F6D0-CBS-01-10601",
+"Sample ID":"S_186",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_186"}
+},
+{
+"Subject ID":"EM-2FDG0-CBS-01-10601",
+"Sample ID":"S_187",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_187"}
+},
+{
+"Subject ID":"EM-2F5S8-CBS-01-10601",
+"Sample ID":"S_188",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_188"}
+},
+{
+"Subject ID":"EM-2F570-CBS-01-10601",
+"Sample ID":"S_189",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_189"}
+},
+{
+"Subject ID":"EM-2FEY9-CBS-01-10601",
+"Sample ID":"S_19",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_19"}
+},
+{
+"Subject ID":"EM-2FHK7-CBS-01-10601",
+"Sample ID":"S_190",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_190"}
+},
+{
+"Subject ID":"EM-2F9P1-CBS-01-10601",
+"Sample ID":"S_191",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_191"}
+},
+{
+"Subject ID":"EM-2F588-CBS-01-10601",
+"Sample ID":"S_192",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_192"}
+},
+{
+"Subject ID":"EM-2FC27-CBS-01-10601",
+"Sample ID":"S_193",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_193"}
+},
+{
+"Subject ID":"EM-2F4W1-CBS-01-10601",
+"Sample ID":"S_194",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_194"}
+},
+{
+"Subject ID":"EM-2F4A9-CBS-01-10601",
+"Sample ID":"S_195",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_195"}
+},
+{
+"Subject ID":"EM-2FJY4-CBS-01-10601",
+"Sample ID":"S_196",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_196"}
+},
+{
+"Subject ID":"EM-2FE17-CBS-01-10601",
+"Sample ID":"S_197",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_197"}
+},
+{
+"Subject ID":"EM-2F653-CBS-01-10601",
+"Sample ID":"S_198",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_198"}
+},
+{
+"Subject ID":"EM-2F3Y7-CBS-01-10601",
+"Sample ID":"S_199",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_199"}
+},
+{
+"Subject ID":"EM-2FFL7-CBS-01-10601",
+"Sample ID":"S_2",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_2"}
+},
+{
+"Subject ID":"EM-2F604-CBS-01-10601",
+"Sample ID":"S_20",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_20"}
+},
+{
+"Subject ID":"EM-2FEM6-CBS-01-10601",
+"Sample ID":"S_200",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_200"}
+},
+{
+"Subject ID":"EM-2FLL1-CBS-01-10601",
+"Sample ID":"S_201",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_201"}
+},
+{
+"Subject ID":"EM-2FJP4-CBS-01-10601",
+"Sample ID":"S_202",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_202"}
+},
+{
+"Subject ID":"EM-2F562-CBS-01-10601",
+"Sample ID":"S_203",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_203"}
+},
+{
+"Subject ID":"EM-2F9H9-CBS-01-10601",
+"Sample ID":"S_204",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_204"}
+},
+{
+"Subject ID":"EM-2FB44-CBS-01-10601",
+"Sample ID":"S_205",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_205"}
+},
+{
+"Subject ID":"EM-2FEN3-CBS-01-10601",
+"Sample ID":"S_206",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_206"}
+},
+{
+"Subject ID":"EM-2FGS0-CBS-01-10601",
+"Sample ID":"S_207",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_207"}
+},
+{
+"Subject ID":"EM-2F6B5-CBS-01-10601",
+"Sample ID":"S_208",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_208"}
+},
+{
+"Subject ID":"EM-2FKC2-CBS-01-10601",
+"Sample ID":"S_209",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_209"}
+},
+{
+"Subject ID":"EM-2F7U2-CBS-01-10601",
+"Sample ID":"S_21",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_21"}
+},
+{
+"Subject ID":"EM-2FBE6-CBS-01-10601",
+"Sample ID":"S_210",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_210"}
+},
+{
+"Subject ID":"EM-2FHF8-CBS-01-10601",
+"Sample ID":"S_211",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_211"}
+},
+{
+"Subject ID":"EM-2FLG2-CBS-01-10601",
+"Sample ID":"S_212",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_212"}
+},
+{
+"Subject ID":"EM-2FLB3-CBS-01-10601",
+"Sample ID":"S_213",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_213"}
+},
+{
+"Subject ID":"EM-2F9R7-CBS-01-10601",
+"Sample ID":"S_214",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_214"}
+},
+{
+"Subject ID":"EM-2FDP0-CBS-01-10601",
+"Sample ID":"S_215",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_215"}
+},
+{
+"Subject ID":"EM-2FHN0-CBS-01-10601",
+"Sample ID":"S_216",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_216"}
+},
+{
+"Subject ID":"EM-2FDB1-CBS-01-10601",
+"Sample ID":"S_217",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_217"}
+},
+{
+"Subject ID":"EM-2FHE0-CBS-01-10601",
+"Sample ID":"S_218",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_218"}
+},
+{
+"Subject ID":"EM-2FJV1-CBS-01-10601",
+"Sample ID":"S_219",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_219"}
+},
+{
+"Subject ID":"EM-2F6X6-CBS-01-10601",
+"Sample ID":"S_22",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_22"}
+},
+{
+"Subject ID":"EM-2FCW6-CBS-01-10601",
+"Sample ID":"S_220",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_220"}
+},
+{
+"Subject ID":"EM-2FJH2-CBS-01-10601",
+"Sample ID":"S_221",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_221"}
+},
+{
+"Subject ID":"EM-2FA11-CBS-01-10601",
+"Sample ID":"S_222",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_222"}
+},
+{
+"Subject ID":"EM-2F3E1-CBS-01-10601",
+"Sample ID":"S_223",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_223"}
+},
+{
+"Subject ID":"EM-2F5U4-CBS-01-10601",
+"Sample ID":"S_224",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_224"}
+},
+{
+"Subject ID":"EM-2FH06-CBS-01-10601",
+"Sample ID":"S_225",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_225"}
+},
+{
+"Subject ID":"EM-2FF32-CBS-01-10601",
+"Sample ID":"S_226",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_226"}
+},
+{
+"Subject ID":"EM-2FHU5-CBS-01-10601",
+"Sample ID":"S_227",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_227"}
+},
+{
+"Subject ID":"EM-2F703-CBS-01-10601",
+"Sample ID":"S_228",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_228"}
+},
+{
+"Subject ID":"EM-2FBR8-CBS-01-10601",
+"Sample ID":"S_229",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_229"}
+},
+{
+"Subject ID":"EM-2F505-CBS-01-10601",
+"Sample ID":"S_23",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_23"}
+},
+{
+"Subject ID":"EM-2F7L2-CBS-01-10601",
+"Sample ID":"S_230",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_230"}
+},
+{
+"Subject ID":"EM-2F8G2-CBS-01-10601",
+"Sample ID":"S_231",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_231"}
+},
+{
+"Subject ID":"EM-2F8X4-CBS-01-10601",
+"Sample ID":"S_232",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_232"}
+},
+{
+"Subject ID":"EM-2FLV9-CBS-01-10601",
+"Sample ID":"S_233",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_233"}
+},
+{
+"Subject ID":"EM-2FEA2-CBS-01-10601",
+"Sample ID":"S_234",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_234"}
+},
+{
+"Subject ID":"EM-2FDJ3-CBS-01-10601",
+"Sample ID":"S_235",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_235"}
+},
+{
+"Subject ID":"EM-2FKK4-CBS-01-10601",
+"Sample ID":"S_236",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_236"}
+},
+{
+"Subject ID":"EM-2F9Y1-CBS-01-10601",
+"Sample ID":"S_237",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_237"}
+},
+{
+"Subject ID":"EM-2F4B7-CBS-01-10601",
+"Sample ID":"S_238",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_238"}
+},
+{
+"Subject ID":"EM-2F4U5-CBS-01-10601",
+"Sample ID":"S_239",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_239"}
+},
+{
+"Subject ID":"EM-2FJ79-CBS-01-10601",
+"Sample ID":"S_24",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_24"}
+},
+{
+"Subject ID":"EM-2F9S4-CBS-01-10601",
+"Sample ID":"S_240",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_240"}
+},
+{
+"Subject ID":"EM-2FK11-CBS-01-10601",
+"Sample ID":"S_241",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_241"}
+},
+{
+"Subject ID":"EM-2FA37-CBS-01-10601",
+"Sample ID":"S_242",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_242"}
+},
+{
+"Subject ID":"EM-2FA94-CBS-01-10601",
+"Sample ID":"S_243",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_243"}
+},
+{
+"Subject ID":"EM-2FCA4-CBS-01-10601",
+"Sample ID":"S_244",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_244"}
+},
+{
+"Subject ID":"EM-2F8D8-CBS-01-10601",
+"Sample ID":"S_245",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_245"}
+},
+{
+"Subject ID":"EM-2FL28-CBS-01-10601",
+"Sample ID":"S_246",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_246"}
+},
+{
+"Subject ID":"EM-2FB51-CBS-01-10601",
+"Sample ID":"S_247",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_247"}
+},
+{
+"Subject ID":"EM-2FF24-CBS-01-10601",
+"Sample ID":"S_248",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_248"}
+},
+{
+"Subject ID":"EM-2F422-CBS-01-10601",
+"Sample ID":"S_249",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_249"}
+},
+{
+"Subject ID":"EM-2FFC7-CBS-01-10601",
+"Sample ID":"S_25",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_25"}
+},
+{
+"Subject ID":"EM-2FG56-CBS-01-10601",
+"Sample ID":"S_250",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_250"}
+},
+{
+"Subject ID":"EM-2FBH0-CBS-01-10601",
+"Sample ID":"S_251",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_251"}
+},
+{
+"Subject ID":"EM-2F3D3-CBS-01-10601",
+"Sample ID":"S_252",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_252"}
+},
+{
+"Subject ID":"EM-2F9V8-CBS-01-10601",
+"Sample ID":"S_253",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_253"}
+},
+{
+"Subject ID":"EM-2F9L0-CBS-01-10601",
+"Sample ID":"S_254",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_254"}
+},
+{
+"Subject ID":"EM-2F5R1-CBS-01-10601",
+"Sample ID":"S_255",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_255"}
+},
+{
+"Subject ID":"EM-2F679-CBS-01-10601",
+"Sample ID":"S_256",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_256"}
+},
+{
+"Subject ID":"EM-2F8V9-CBS-01-10601",
+"Sample ID":"S_257",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_257"}
+},
+{
+"Subject ID":"EM-2FCC0-CBS-01-10601",
+"Sample ID":"S_258",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_258"}
+},
+{
+"Subject ID":"EM-2FKT4-CBS-01-10601",
+"Sample ID":"S_259",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_259"}
+},
+{
+"Subject ID":"EM-2FEL8-CBS-01-10601",
+"Sample ID":"S_26",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_26"}
+},
+{
+"Subject ID":"EM-2FH30-CBS-01-10601",
+"Sample ID":"S_260",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_260"}
+},
+{
+"Subject ID":"EM-2F6S7-CBS-01-10601",
+"Sample ID":"S_261",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_261"}
+},
+{
+"Subject ID":"EM-2FG31-CBS-01-10601",
+"Sample ID":"S_262",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_262"}
+},
+{
+"Subject ID":"EM-2FAU2-CBS-01-10601",
+"Sample ID":"S_263",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_263"}
+},
+{
+"Subject ID":"EM-2FDR6-CBS-01-10601",
+"Sample ID":"S_264",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_264"}
+},
+{
+"Subject ID":"EM-2FEH7-CBS-01-10601",
+"Sample ID":"S_265",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_265"}
+},
+{
+"Subject ID":"EM-2FJA7-CBS-01-10601",
+"Sample ID":"S_266",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_266"}
+},
+{
+"Subject ID":"EM-2FEU8-CBS-01-10601",
+"Sample ID":"S_267",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_267"}
+},
+{
+"Subject ID":"EM-2FAJ6-CBS-01-10601",
+"Sample ID":"S_268",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_268"}
+},
+{
+"Subject ID":"EM-2FH48-CBS-01-10601",
+"Sample ID":"S_269",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_269"}
+},
+{
+"Subject ID":"EM-2FES2-CBS-01-10601",
+"Sample ID":"S_27",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_27"}
+},
+{
+"Subject ID":"EM-2F7R9-CBS-01-10601",
+"Sample ID":"S_270",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_270"}
+},
+{
+"Subject ID":"EM-2FB10-CBS-01-10601",
+"Sample ID":"S_271",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_271"}
+},
+{
+"Subject ID":"EM-2F620-CBS-01-10601",
+"Sample ID":"S_272",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_272"}
+},
+{
+"Subject ID":"EM-2F968-CBS-01-10601",
+"Sample ID":"S_273",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_273"}
+},
+{
+"Subject ID":"EM-2FKS6-CBS-01-10601",
+"Sample ID":"S_275",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_275"}
+},
+{
+"Subject ID":"EM-2FEW4-CBS-01-10601",
+"Sample ID":"S_276",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_276"}
+},
+{
+"Subject ID":"EM-2FAP3-CBS-01-10601",
+"Sample ID":"S_278",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_278"}
+},
+{
+"Subject ID":"EM-2FFW3-CBS-01-10601",
+"Sample ID":"S_279",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_279"}
+},
+{
+"Subject ID":"EM-2FJB5-CBS-01-10601",
+"Sample ID":"S_28",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_28"}
+},
+{
+"Subject ID":"EM-2F7B4-CBS-01-10601",
+"Sample ID":"S_280",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_280"}
+},
+{
+"Subject ID":"EM-2F406-CBS-01-10601",
+"Sample ID":"S_281",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_281"}
+},
+{
+"Subject ID":"EM-2FFN2-CBS-01-10601",
+"Sample ID":"S_282",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_282"}
+},
+{
+"Subject ID":"EM-2FFG8-CBS-01-10601",
+"Sample ID":"S_283",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_283"}
+},
+{
+"Subject ID":"EM-2FGE1-CBS-01-10601",
+"Sample ID":"S_284",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_284"}
+},
+{
+"Subject ID":"EM-2F4H4-CBS-01-10601",
+"Sample ID":"S_285",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_285"}
+},
+{
+"Subject ID":"EM-2FEK0-CBS-01-10601",
+"Sample ID":"S_286",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_286"}
+},
+{
+"Subject ID":"EM-2F4K7-CBS-01-10601",
+"Sample ID":"S_287",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_287"}
+},
+{
+"Subject ID":"EM-2FEF1-CBS-01-10601",
+"Sample ID":"S_288",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_288"}
+},
+{
+"Subject ID":"EM-2FL77-CBS-01-10601",
+"Sample ID":"S_289",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_289"}
+},
+{
+"Subject ID":"EM-2F6M1-CBS-01-10601",
+"Sample ID":"S_29",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_29"}
+},
+{
+"Subject ID":"EM-2FCL0-CBS-01-10601",
+"Sample ID":"S_290",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_290"}
+},
+{
+"Subject ID":"EM-2F893-CBS-01-10601",
+"Sample ID":"S_291",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_291"}
+},
+{
+"Subject ID":"EM-2FF08-CBS-01-10601",
+"Sample ID":"S_292",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_292"}
+},
+{
+"Subject ID":"EM-2FGV4-CBS-01-10601",
+"Sample ID":"S_293",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_293"}
+},
+{
+"Subject ID":"EM-2FDD6-CBS-01-10601",
+"Sample ID":"S_294",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_294"}
+},
+{
+"Subject ID":"EM-2F8F4-CBS-01-10601",
+"Sample ID":"S_295",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_295"}
+},
+{
+"Subject ID":"EM-2FDE4-CBS-01-10601",
+"Sample ID":"S_296",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_296"}
+},
+{
+"Subject ID":"EM-2F8T3-CBS-01-10601",
+"Sample ID":"S_297",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_297"}
+},
+{
+"Subject ID":"EM-2FM19-CBS-01-10601",
+"Sample ID":"S_298",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_298"}
+},
+{
+"Subject ID":"EM-2F4G6-CBS-01-10601",
+"Sample ID":"S_299",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_299"}
+},
+{
+"Subject ID":"EM-2F661-CBS-01-10601",
+"Sample ID":"S_3",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_3"}
+},
+{
+"Subject ID":"EM-2F3X9-CBS-01-10601",
+"Sample ID":"S_30",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_30"}
+},
+{
+"Subject ID":"EM-2FAW8-CBS-01-10601",
+"Sample ID":"S_300",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_300"}
+},
+{
+"Subject ID":"EM-2FBJ5-CBS-01-10601",
+"Sample ID":"S_301",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_301"}
+},
+{
+"Subject ID":"EM-2F497-CBS-01-10601",
+"Sample ID":"S_302",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_302"}
+},
+{
+"Subject ID":"EM-2FAH1-CBS-01-10601",
+"Sample ID":"S_303",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_303"}
+},
+{
+"Subject ID":"EM-2F3U6-CBS-01-10601",
+"Sample ID":"S_304",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_304"}
+},
+{
+"Subject ID":"EM-2FKM0-CBS-01-10601",
+"Sample ID":"S_305",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_305"}
+},
+{
+"Subject ID":"EM-2F6K5-CBS-01-10601",
+"Sample ID":"S_306",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_306"}
+},
+{
+"Subject ID":"EM-2FBM9-CBS-01-10601",
+"Sample ID":"S_307",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_307"}
+},
+{
+"Subject ID":"EM-2FCS4-CBS-01-10601",
+"Sample ID":"S_308",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_308"}
+},
+{
+"Subject ID":"EM-2FAQ1-CBS-01-10601",
+"Sample ID":"S_309",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_309"}
+},
+{
+"Subject ID":"EM-2FFT9-CBS-01-10601",
+"Sample ID":"S_31",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_31"}
+},
+{
+"Subject ID":"EM-2FHR2-CBS-01-10601",
+"Sample ID":"S_310",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_310"}
+},
+{
+"Subject ID":"EM-2FJ53-CBS-01-10601",
+"Sample ID":"S_311",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_311"}
+},
+{
+"Subject ID":"EM-2FF65-CBS-01-10601",
+"Sample ID":"S_312",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_312"}
+},
+{
+"Subject ID":"EM-2F9B2-CBS-01-10601",
+"Sample ID":"S_313",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_313"}
+},
+{
+"Subject ID":"EM-2FM50-CBS-01-10601",
+"Sample ID":"S_314",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_314"}
+},
+{
+"Subject ID":"EM-2FAC2-CBS-01-10601",
+"Sample ID":"S_315",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_315"}
+},
+{
+"Subject ID":"EM-2F547-CBS-01-10601",
+"Sample ID":"S_316",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_316"}
+},
+{
+"Subject ID":"EM-2F5P5-CBS-01-10601",
+"Sample ID":"S_317",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_317"}
+},
+{
+"Subject ID":"EM-2F6J7-CBS-01-10601",
+"Sample ID":"S_318",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_318"}
+},
+{
+"Subject ID":"EM-2FM43-CBS-01-10601",
+"Sample ID":"S_319",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_319"}
+},
+{
+"Subject ID":"EM-2F5B6-CBS-01-10601",
+"Sample ID":"S_32",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_32"}
+},
+{
+"Subject ID":"EM-2FLA5-CBS-01-10601",
+"Sample ID":"S_320",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_320"}
+},
+{
+"Subject ID":"EM-2F778-CBS-01-10601",
+"Sample ID":"S_321",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_321"}
+},
+{
+"Subject ID":"EM-2FHQ4-CBS-01-10601",
+"Sample ID":"S_322",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_322"}
+},
+{
+"Subject ID":"EM-2F3F9-CBS-01-10601",
+"Sample ID":"S_323",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_323"}
+},
+{
+"Subject ID":"EM-2F976-CBS-01-10601",
+"Sample ID":"S_324",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_324"}
+},
+{
+"Subject ID":"EM-2FKQ1-CBS-01-10601",
+"Sample ID":"S_325",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_325"}
+},
+{
+"Subject ID":"EM-2F5K6-CBS-01-10601",
+"Sample ID":"S_326",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_326"}
+},
+{
+"Subject ID":"EM-2F9Q9-CBS-01-10601",
+"Sample ID":"S_327",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_327"}
+},
+{
+"Subject ID":"EM-2FD91-CBS-01-10601",
+"Sample ID":"S_328",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_328"}
+},
+{
+"Subject ID":"EM-2FE25-CBS-01-10601",
+"Sample ID":"S_329",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_329"}
+},
+{
+"Subject ID":"EM-2FD83-CBS-01-10601",
+"Sample ID":"S_33",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_33"}
+},
+{
+"Subject ID":"EM-2FJ87-CBS-01-10601",
+"Sample ID":"S_330",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_330"}
+},
+{
+"Subject ID":"EM-2FEG9-CBS-01-10601",
+"Sample ID":"S_331",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_331"}
+},
+{
+"Subject ID":"EM-2F6V1-CBS-01-10601",
+"Sample ID":"S_332",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_332"}
+},
+{
+"Subject ID":"EM-2FBD8-CBS-01-10601",
+"Sample ID":"S_333",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_333"}
+},
+{
+"Subject ID":"EM-2F885-CBS-01-10601",
+"Sample ID":"S_334",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_334"}
+},
+{
+"Subject ID":"EM-2FJD0-CBS-01-10601",
+"Sample ID":"S_335",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_335"}
+},
+{
+"Subject ID":"EM-2F9X3-CBS-01-10601",
+"Sample ID":"S_336",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_336"}
+},
+{
+"Subject ID":"EM-2FB69-CBS-01-10601",
+"Sample ID":"S_337",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_337"}
+},
+{
+"Subject ID":"EM-2FK03-CBS-01-10601",
+"Sample ID":"S_338",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_338"}
+},
+{
+"Subject ID":"EM-2FB93-CBS-01-10601",
+"Sample ID":"S_339",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_339"}
+},
+{
+"Subject ID":"EM-2F6Q2-CBS-01-10601",
+"Sample ID":"S_34",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_34"}
+},
+{
+"Subject ID":"EM-2F7H1-CBS-01-10601",
+"Sample ID":"S_340",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_340"}
+},
+{
+"Subject ID":"EM-2FAM0-CBS-01-10601",
+"Sample ID":"S_341",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_341"}
+},
+{
+"Subject ID":"EM-2FFM5-CBS-01-10601",
+"Sample ID":"S_342",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_342"}
+},
+{
+"Subject ID":"EM-2F4X8-CBS-01-10601",
+"Sample ID":"S_343",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_343"}
+},
+{
+"Subject ID":"EM-2FH55-CBS-01-10601",
+"Sample ID":"S_344",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_344"}
+},
+{
+"Subject ID":"EM-2F869-CBS-01-10601",
+"Sample ID":"S_345",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_345"}
+},
+{
+"Subject ID":"EM-2FE82-CBS-01-10601",
+"Sample ID":"S_346",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_346"}
+},
+{
+"Subject ID":"EM-2FE66-CBS-01-10601",
+"Sample ID":"S_347",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_347"}
+},
+{
+"Subject ID":"EM-2FFA1-CBS-01-10601",
+"Sample ID":"S_348",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_348"}
+},
+{
+"Subject ID":"EM-2FCR7-CBS-01-10601",
+"Sample ID":"S_349",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_349"}
+},
+{
+"Subject ID":"EM-2F9U0-CBS-01-10601",
+"Sample ID":"S_35",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_35"}
+},
+{
+"Subject ID":"EM-2FJ38-CBS-01-10601",
+"Sample ID":"S_350",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_350"}
+},
+{
+"Subject ID":"EM-2FDH8-CBS-01-10601",
+"Sample ID":"S_351",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_351"}
+},
+{
+"Subject ID":"EM-2F4R2-CBS-01-10601",
+"Sample ID":"S_352",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_352"}
+},
+{
+"Subject ID":"EM-2F8Y2-CBS-01-10601",
+"Sample ID":"S_353",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_353"}
+},
+{
+"Subject ID":"EM-2FAY3-CBS-01-10601",
+"Sample ID":"S_354",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_354"}
+},
+{
+"Subject ID":"EM-2F9A4-CBS-01-10601",
+"Sample ID":"S_355",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_355"}
+},
+{
+"Subject ID":"EM-2FD34-CBS-01-10601",
+"Sample ID":"S_356",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_356"}
+},
+{
+"Subject ID":"EM-2F6N8-CBS-01-10601",
+"Sample ID":"S_358",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_358"}
+},
+{
+"Subject ID":"EM-2F7S6-CBS-01-10601",
+"Sample ID":"S_359",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_359"}
+},
+{
+"Subject ID":"EM-2FG23-CBS-01-10601",
+"Sample ID":"S_36",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_36"}
+},
+{
+"Subject ID":"EM-2FGB8-CBS-01-10601",
+"Sample ID":"S_360",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_360"}
+},
+{
+"Subject ID":"EM-2FLM9-CBS-01-10601",
+"Sample ID":"S_361",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_361"}
+},
+{
+"Subject ID":"EM-2F7N7-CBS-01-10601",
+"Sample ID":"S_362",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_362"}
+},
+{
+"Subject ID":"EM-2F9G1-CBS-01-10601",
+"Sample ID":"S_363",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_363"}
+},
+{
+"Subject ID":"EM-2FBT3-CBS-01-10601",
+"Sample ID":"S_364",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_364"}
+},
+{
+"Subject ID":"EM-2F844-CBS-01-10601",
+"Sample ID":"S_365",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_365"}
+},
+{
+"Subject ID":"EM-2FE09-CBS-01-10601",
+"Sample ID":"S_366",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_366"}
+},
+{
+"Subject ID":"EM-2FL44-CBS-01-10601",
+"Sample ID":"S_367",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_367"}
+},
+{
+"Subject ID":"EM-2FDF2-CBS-01-10601",
+"Sample ID":"S_368",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_368"}
+},
+{
+"Subject ID":"EM-2FCX3-CBS-01-10601",
+"Sample ID":"S_369",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_369"}
+},
+{
+"Subject ID":"EM-2F3B8-CBS-01-10601",
+"Sample ID":"S_37",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_37"}
+},
+{
+"Subject ID":"EM-2FLC1-CBS-01-10601",
+"Sample ID":"S_370",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_370"}
+},
+{
+"Subject ID":"EM-2F3K8-CBS-01-10601",
+"Sample ID":"S_371",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_371"}
+},
+{
+"Subject ID":"EM-2FDX2-CBS-01-10601",
+"Sample ID":"S_372",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_372"}
+},
+{
+"Subject ID":"EM-2F802-CBS-01-10601",
+"Sample ID":"S_373",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_373"}
+},
+{
+"Subject ID":"EM-2FG49-CBS-01-10601",
+"Sample ID":"S_374",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_374"}
+},
+{
+"Subject ID":"EM-2F4Y6-CBS-01-10601",
+"Sample ID":"S_376",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_376"}
+},
+{
+"Subject ID":"EM-2FCP1-CBS-01-10601",
+"Sample ID":"S_377",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_377"}
+},
+{
+"Subject ID":"EM-2FHV3-CBS-01-10601",
+"Sample ID":"S_378",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_378"}
+},
+{
+"Subject ID":"EM-2FJT5-CBS-01-10601",
+"Sample ID":"S_379",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_379"}
+},
+{
+"Subject ID":"EM-2FJM1-CBS-01-10601",
+"Sample ID":"S_38",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_38"}
+},
+{
+"Subject ID":"EM-2F8L1-CBS-01-10601",
+"Sample ID":"S_380",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_380"}
+},
+{
+"Subject ID":"EM-2FHL5-CBS-01-10601",
+"Sample ID":"S_381",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_381"}
+},
+{
+"Subject ID":"EM-2FA60-CBS-01-10601",
+"Sample ID":"S_382",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_382"}
+},
+{
+"Subject ID":"EM-2FFE2-CBS-01-10601",
+"Sample ID":"S_383",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_383"}
+},
+{
+"Subject ID":"EM-2F695-CBS-01-10601",
+"Sample ID":"S_384",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_384"}
+},
+{
+"Subject ID":"EM-2F711-CBS-01-10601",
+"Sample ID":"S_385",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_385"}
+},
+{
+"Subject ID":"EM-2F794-CBS-01-10601",
+"Sample ID":"S_386",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_386"}
+},
+{
+"Subject ID":"EM-2FK78-CBS-01-10601",
+"Sample ID":"S_387",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_387"}
+},
+{
+"Subject ID":"EM-2FKY3-CBS-01-10601",
+"Sample ID":"S_388",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_388"}
+},
+{
+"Subject ID":"EM-2FBU1-CBS-01-10601",
+"Sample ID":"S_389",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_389"}
+},
+{
+"Subject ID":"EM-2FAS6-CBS-01-10601",
+"Sample ID":"S_39",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_39"}
+},
+{
+"Subject ID":"EM-2F5X7-CBS-01-10601",
+"Sample ID":"S_390",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_390"}
+},
+{
+"Subject ID":"EM-2FJU3-CBS-01-10601",
+"Sample ID":"S_391",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_391"}
+},
+{
+"Subject ID":"EM-2F992-CBS-01-10601",
+"Sample ID":"S_392",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_392"}
+},
+{
+"Subject ID":"EM-2F9E5-CBS-01-10601",
+"Sample ID":"S_393",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_393"}
+},
+{
+"Subject ID":"EM-2FA03-CBS-01-10601",
+"Sample ID":"S_394",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_394"}
+},
+{
+"Subject ID":"EM-2F5A8-CBS-01-10601",
+"Sample ID":"S_395",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_395"}
+},
+{
+"Subject ID":"EM-2FF99-CBS-01-10601",
+"Sample ID":"S_396",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_396"}
+},
+{
+"Subject ID":"EM-2F8E6-CBS-01-10601",
+"Sample ID":"S_397",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_397"}
+},
+{
+"Subject ID":"EM-2FHC5-CBS-01-10601",
+"Sample ID":"S_398",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_398"}
+},
+{
+"Subject ID":"EM-2F455-CBS-01-10601",
+"Sample ID":"S_399",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_399"}
+},
+{
+"Subject ID":"EM-2F828-CBS-01-10601",
+"Sample ID":"S_4",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_4"}
+},
+{
+"Subject ID":"EM-2FHS9-CBS-01-10601",
+"Sample ID":"S_40",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_40"}
+},
+{
+"Subject ID":"EM-2FCY1-CBS-01-10601",
+"Sample ID":"S_400",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_400"}
+},
+{
+"Subject ID":"EM-2FJ95-CBS-01-10601",
+"Sample ID":"S_401",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_401"}
+},
+{
+"Subject ID":"EM-2FKH1-CBS-01-10601",
+"Sample ID":"S_402",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_402"}
+},
+{
+"Subject ID":"EM-2FE58-CBS-01-10601",
+"Sample ID":"S_404",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_404"}
+},
+{
+"Subject ID":"EM-2FC01-CBS-01-10601",
+"Sample ID":"S_405",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_405"}
+},
+{
+"Subject ID":"EM-2F9D7-CBS-01-10601",
+"Sample ID":"S_406",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_406"}
+},
+{
+"Subject ID":"EM-2F5V2-CBS-01-10601",
+"Sample ID":"S_407",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_407"}
+},
+{
+"Subject ID":"EM-2F8A5-CBS-01-10601",
+"Sample ID":"S_408",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_408"}
+},
+{
+"Subject ID":"EM-2FKN7-CBS-01-10601",
+"Sample ID":"S_409",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_409"}
+},
+{
+"Subject ID":"EM-2F4S9-CBS-01-10601",
+"Sample ID":"S_41",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_41"}
+},
+{
+"Subject ID":"EM-2F356-CBS-01-10601",
+"Sample ID":"S_410",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_410"}
+},
+{
+"Subject ID":"EM-2FED5-CBS-01-10601",
+"Sample ID":"S_411",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_411"}
+},
+{
+"Subject ID":"EM-2FEX1-CBS-01-10601",
+"Sample ID":"S_412",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_412"}
+},
+{
+"Subject ID":"EM-2FGR3-CBS-01-10601",
+"Sample ID":"S_413",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_413"}
+},
+{
+"Subject ID":"EM-2FH14-CBS-01-10601",
+"Sample ID":"S_414",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_414"}
+},
+{
+"Subject ID":"EM-2FK94-CBS-01-10601",
+"Sample ID":"S_415",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_415"}
+},
+{
+"Subject ID":"EM-2FC50-CBS-01-10601",
+"Sample ID":"S_416",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_416"}
+},
+{
+"Subject ID":"EM-2F3C6-CBS-01-10601",
+"Sample ID":"S_417",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_417"}
+},
+{
+"Subject ID":"EM-2FM27-CBS-01-10601",
+"Sample ID":"S_418",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_418"}
+},
+{
+"Subject ID":"EM-2FGA0-CBS-01-10601",
+"Sample ID":"S_419",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_419"}
+},
+{
+"Subject ID":"EM-2F5H3-CBS-01-10601",
+"Sample ID":"S_42",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_42"}
+},
+{
+"Subject ID":"EM-2FLT3-CBS-01-10601",
+"Sample ID":"S_420",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_420"}
+},
+{
+"Subject ID":"EM-2FJL3-CBS-01-10601",
+"Sample ID":"S_421",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_421"}
+},
+{
+"Subject ID":"EM-2FLW7-CBS-01-10601",
+"Sample ID":"S_422",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_422"}
+},
+{
+"Subject ID":"EM-2FAV0-CBS-01-10601",
+"Sample ID":"S_423",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_423"}
+},
+{
+"Subject ID":"EM-2F4D2-CBS-01-10601",
+"Sample ID":"S_424",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_424"}
+},
+{
+"Subject ID":"EM-2F935-CBS-01-10601",
+"Sample ID":"S_425",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_425"}
+},
+{
+"Subject ID":"EM-2FDV7-CBS-01-10601",
+"Sample ID":"S_426",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_426"}
+},
+{
+"Subject ID":"EM-2F6L3-CBS-01-10601",
+"Sample ID":"S_427",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_427"}
+},
+{
+"Subject ID":"EM-2F4C5-CBS-01-10601",
+"Sample ID":"S_428",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_428"}
+},
+{
+"Subject ID":"EM-2F5C4-CBS-01-10601",
+"Sample ID":"S_429",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_429"}
+},
+{
+"Subject ID":"EM-2FC84-CBS-01-10601",
+"Sample ID":"S_43",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_43"}
+},
+{
+"Subject ID":"EM-2F5N9-CBS-01-10601",
+"Sample ID":"S_431",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_431"}
+},
+{
+"Subject ID":"EM-2F8C1-CBS-01-10601",
+"Sample ID":"S_432",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_432"}
+},
+{
+"Subject ID":"EM-2FBV9-CBS-01-10601",
+"Sample ID":"S_433",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_433"}
+},
+{
+"Subject ID":"EM-2F489-CBS-01-10601",
+"Sample ID":"S_434",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_434"}
+},
+{
+"Subject ID":"EM-2F9N5-CBS-01-10601",
+"Sample ID":"S_435",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_435"}
+},
+{
+"Subject ID":"EM-2FBG2-CBS-01-10601",
+"Sample ID":"S_436",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_436"}
+},
+{
+"Subject ID":"EM-2FLR8-CBS-01-10601",
+"Sample ID":"S_437",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_437"}
+},
+{
+"Subject ID":"EM-2FKX5-CBS-01-10601",
+"Sample ID":"S_438",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_438"}
+},
+{
+"Subject ID":"EM-2F7T4-CBS-01-10601",
+"Sample ID":"S_439",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_439"}
+},
+{
+"Subject ID":"EM-2F4Q4-CBS-01-10601",
+"Sample ID":"S_44",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_44"}
+},
+{
+"Subject ID":"EM-2F4N0-CBS-01-10601",
+"Sample ID":"S_440",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_440"}
+},
+{
+"Subject ID":"EM-2FB85-CBS-01-10601",
+"Sample ID":"S_441",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_441"}
+},
+{
+"Subject ID":"EM-2F3T8-CBS-01-10601",
+"Sample ID":"S_442",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_442"}
+},
+{
+"Subject ID":"EM-2F3L6-CBS-01-10601",
+"Sample ID":"S_443",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_443"}
+},
+{
+"Subject ID":"EM-2F8J5-CBS-01-10601",
+"Sample ID":"S_444",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_444"}
+},
+{
+"Subject ID":"EM-2FAB4-CBS-01-10601",
+"Sample ID":"S_445",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_445"}
+},
+{
+"Subject ID":"EM-2FLX4-CBS-01-10601",
+"Sample ID":"S_446",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_446"}
+},
+{
+"Subject ID":"EM-2FGG7-CBS-01-10601",
+"Sample ID":"S_447",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_447"}
+},
+{
+"Subject ID":"EM-2FCJ4-CBS-01-10601",
+"Sample ID":"S_448",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_448"}
+},
+{
+"Subject ID":"EM-2FK52-CBS-01-10601",
+"Sample ID":"S_449",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_449"}
+},
+{
+"Subject ID":"EM-2FKE7-CBS-01-10601",
+"Sample ID":"S_45",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_45"}
+},
+{
+"Subject ID":"EM-2FGD3-CBS-01-10601",
+"Sample ID":"S_450",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_450"}
+},
+{
+"Subject ID":"EM-2F4M3-CBS-01-10601",
+"Sample ID":"S_451",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_451"}
+},
+{
+"Subject ID":"EM-2F5Y5-CBS-01-10601",
+"Sample ID":"S_452",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_452"}
+},
+{
+"Subject ID":"EM-2F3A0-CBS-01-10601",
+"Sample ID":"S_453",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_453"}
+},
+{
+"Subject ID":"EM-2FGX9-CBS-01-10601",
+"Sample ID":"S_454",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_454"}
+},
+{
+"Subject ID":"EM-2F471-CBS-01-10601",
+"Sample ID":"S_455",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_455"}
+},
+{
+"Subject ID":"EM-2FA86-CBS-01-10601",
+"Sample ID":"S_456",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_456"}
+},
+{
+"Subject ID":"EM-2FCG1-CBS-01-10601",
+"Sample ID":"S_457",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_457"}
+},
+{
+"Subject ID":"EM-2FAK4-CBS-01-10601",
+"Sample ID":"S_458",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_458"}
+},
+{
+"Subject ID":"EM-2FK60-CBS-01-10601",
+"Sample ID":"S_459",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_459"}
+},
+{
+"Subject ID":"EM-2F687-CBS-01-10601",
+"Sample ID":"S_46",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_46"}
+},
+{
+"Subject ID":"EM-2F5F7-CBS-01-10601",
+"Sample ID":"S_460",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_460"}
+},
+{
+"Subject ID":"EM-2F8S5-CBS-01-10601",
+"Sample ID":"S_461",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_461"}
+},
+{
+"Subject ID":"EM-2F6W9-CBS-01-10601",
+"Sample ID":"S_462",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_462"}
+},
+{
+"Subject ID":"EM-2F9M8-CBS-01-10601",
+"Sample ID":"S_463",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_463"}
+},
+{
+"Subject ID":"EM-2FDM7-CBS-01-10601",
+"Sample ID":"S_464",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_464"}
+},
+{
+"Subject ID":"EM-2FDN4-CBS-01-10601",
+"Sample ID":"S_465",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_465"}
+},
+{
+"Subject ID":"EM-2F646-CBS-01-10601",
+"Sample ID":"S_466",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_466"}
+},
+{
+"Subject ID":"EM-2F8P2-CBS-01-10601",
+"Sample ID":"S_467",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_467"}
+},
+{
+"Subject ID":"EM-2F364-CBS-01-10601",
+"Sample ID":"S_468",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_468"}
+},
+{
+"Subject ID":"EM-2FLY2-CBS-01-10601",
+"Sample ID":"S_469",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_469"}
+},
+{
+"Subject ID":"EM-2FGL6-CBS-01-10601",
+"Sample ID":"S_47",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_47"}
+},
+{
+"Subject ID":"EM-2FD75-CBS-01-10601",
+"Sample ID":"S_470",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_470"}
+},
+{
+"Subject ID":"EM-2FJ46-CBS-01-10601",
+"Sample ID":"S_471",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_471"}
+},
+{
+"Subject ID":"EM-2F7X5-CBS-01-10601",
+"Sample ID":"S_472",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_472"}
+},
+{
+"Subject ID":"EM-2FCN5-CBS-01-10601",
+"Sample ID":"S_473",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_473"}
+},
+{
+"Subject ID":"EM-2F414-CBS-01-10601",
+"Sample ID":"S_474",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_474"}
+},
+{
+"Subject ID":"EM-2F4P6-CBS-01-10601",
+"Sample ID":"S_475",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_475"}
+},
+{
+"Subject ID":"EM-2FDK1-CBS-01-10601",
+"Sample ID":"S_476",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_476"}
+},
+{
+"Subject ID":"EM-2FFK9-CBS-01-10601",
+"Sample ID":"S_478",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_478"}
+},
+{
+"Subject ID":"EM-2FJR0-CBS-01-10601",
+"Sample ID":"S_479",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_479"}
+},
+{
+"Subject ID":"EM-2F521-CBS-01-10601",
+"Sample ID":"S_48",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_48"}
+},
+{
+"Subject ID":"EM-2F7M0-CBS-01-10601",
+"Sample ID":"S_480",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_480"}
+},
+{
+"Subject ID":"EM-2F9C0-CBS-01-10601",
+"Sample ID":"S_481",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_481"}
+},
+{
+"Subject ID":"EM-2F927-CBS-01-10601",
+"Sample ID":"S_482",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_482"}
+},
+{
+"Subject ID":"EM-2FD00-CBS-01-10601",
+"Sample ID":"S_483",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_483"}
+},
+{
+"Subject ID":"EM-2FA29-CBS-01-10601",
+"Sample ID":"S_484",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_484"}
+},
+{
+"Subject ID":"EM-2FFF0-CBS-01-10601",
+"Sample ID":"S_485",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_485"}
+},
+{
+"Subject ID":"EM-2FGW2-CBS-01-10601",
+"Sample ID":"S_486",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_486"}
+},
+{
+"Subject ID":"EM-2FD42-CBS-01-10601",
+"Sample ID":"S_487",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_487"}
+},
+{
+"Subject ID":"EM-2FD26-CBS-01-10601",
+"Sample ID":"S_488",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_488"}
+},
+{
+"Subject ID":"EM-2FE33-CBS-01-10601",
+"Sample ID":"S_489",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_489"}
+},
+{
+"Subject ID":"EM-2FBF4-CBS-01-10601",
+"Sample ID":"S_49",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_49"}
+},
+{
+"Subject ID":"EM-2F380-CBS-01-10601",
+"Sample ID":"S_490",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_490"}
+},
+{
+"Subject ID":"EM-2FKB4-CBS-01-10601",
+"Sample ID":"S_491",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_491"}
+},
+{
+"Subject ID":"EM-2FA78-CBS-01-10601",
+"Sample ID":"S_492",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_492"}
+},
+{
+"Subject ID":"EM-2FKW8-CBS-01-10601",
+"Sample ID":"S_493",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_493"}
+},
+{
+"Subject ID":"EM-2FCK2-CBS-01-10601",
+"Sample ID":"S_494",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_494"}
+},
+{
+"Subject ID":"EM-2FDS3-CBS-01-10601",
+"Sample ID":"S_495",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_495"}
+},
+{
+"Subject ID":"EM-2FJN8-CBS-01-10601",
+"Sample ID":"S_496",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_496"}
+},
+{
+"Subject ID":"EM-2FLN6-CBS-01-10601",
+"Sample ID":"S_497",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_497"}
+},
+{
+"Subject ID":"EM-2FGQ5-CBS-01-10601",
+"Sample ID":"S_498",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_498"}
+},
+{
+"Subject ID":"EM-2F7K4-CBS-01-10601",
+"Sample ID":"S_499",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_499"}
+},
+{
+"Subject ID":"EM-2F737-CBS-01-10601",
+"Sample ID":"S_5",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_5"}
+},
+{
+"Subject ID":"EM-2FBC1-CBS-01-10601",
+"Sample ID":"S_50",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_50"}
+},
+{
+"Subject ID":"EM-2FHA9-CBS-01-10601",
+"Sample ID":"S_500",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_500"}
+},
+{
+"Subject ID":"EM-2FAD9-CBS-01-10601",
+"Sample ID":"S_501",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_501"}
+},
+{
+"Subject ID":"EM-2FAE7-CBS-01-10601",
+"Sample ID":"S_502",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_502"}
+},
+{
+"Subject ID":"EM-2FKL2-CBS-01-10601",
+"Sample ID":"S_503",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_503"}
+},
+{
+"Subject ID":"EM-2FDW5-CBS-01-10601",
+"Sample ID":"S_504",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_504"}
+},
+{
+"Subject ID":"EM-2F5T6-CBS-01-10601",
+"Sample ID":"S_505",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_505"}
+},
+{
+"Subject ID":"EM-2F786-CBS-01-10601",
+"Sample ID":"S_506",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_506"}
+},
+{
+"Subject ID":"EM-2FKP3-CBS-01-10601",
+"Sample ID":"S_507",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_507"}
+},
+{
+"Subject ID":"EM-2FBN6-CBS-01-10601",
+"Sample ID":"S_508",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_508"}
+},
+{
+"Subject ID":"EM-2F919-CBS-01-10601",
+"Sample ID":"S_509",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_509"}
+},
+{
+"Subject ID":"EM-2FL51-CBS-01-10601",
+"Sample ID":"S_51",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_51"}
+},
+{
+"Subject ID":"EM-2FJJ7-CBS-01-10601",
+"Sample ID":"S_510",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_510"}
+},
+{
+"Subject ID":"EM-2FA52-CBS-01-10601",
+"Sample ID":"S_511",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_511"}
+},
+{
+"Subject ID":"EM-2FAF5-CBS-01-10601",
+"Sample ID":"S_512",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_512"}
+},
+{
+"Subject ID":"EM-2FF57-CBS-01-10601",
+"Sample ID":"S_513",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_513"}
+},
+{
+"Subject ID":"EM-2F6T5-CBS-01-10601",
+"Sample ID":"S_514",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_514"}
+},
+{
+"Subject ID":"EM-2FJ20-CBS-01-10601",
+"Sample ID":"S_515",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_515"}
+},
+{
+"Subject ID":"EM-2FG72-CBS-01-10601",
+"Sample ID":"S_516",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_516"}
+},
+{
+"Subject ID":"EM-2F7F5-CBS-01-10601",
+"Sample ID":"S_517",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_517"}
+},
+{
+"Subject ID":"EM-2FJG4-CBS-01-10601",
+"Sample ID":"S_518",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_518"}
+},
+{
+"Subject ID":"EM-2FCU0-CBS-01-10601",
+"Sample ID":"S_519",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_519"}
+},
+{
+"Subject ID":"EM-2FFR4-CBS-01-10601",
+"Sample ID":"S_52",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_52"}
+},
+{
+"Subject ID":"EM-2F9J4-CBS-01-10601",
+"Sample ID":"S_520",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_520"}
+},
+{
+"Subject ID":"EM-2F851-CBS-01-10601",
+"Sample ID":"S_521",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_521"}
+},
+{
+"Subject ID":"EM-2FLQ0-CBS-01-10601",
+"Sample ID":"S_522",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_522"}
+},
+{
+"Subject ID":"EM-2F7G3-CBS-01-10601",
+"Sample ID":"S_523",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_523"}
+},
+{
+"Subject ID":"EM-2FH71-CBS-01-10601",
+"Sample ID":"S_524",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_524"}
+},
+{
+"Subject ID":"EM-2FKU2-CBS-01-10601",
+"Sample ID":"S_525",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_525"}
+},
+{
+"Subject ID":"EM-2F9K2-CBS-01-10601",
+"Sample ID":"S_526",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_526"}
+},
+{
+"Subject ID":"EM-2FH22-CBS-01-10601",
+"Sample ID":"S_527",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_527"}
+},
+{
+"Subject ID":"EM-2F5G5-CBS-01-10601",
+"Sample ID":"S_528",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_528"}
+},
+{
+"Subject ID":"EM-2FCM8-CBS-01-10601",
+"Sample ID":"S_529",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_529"}
+},
+{
+"Subject ID":"EM-2FCE5-CBS-01-10601",
+"Sample ID":"S_53",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_53"}
+},
+{
+"Subject ID":"EM-2F752-CBS-01-10601",
+"Sample ID":"S_530",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_530"}
+},
+{
+"Subject ID":"EM-2FLU1-CBS-01-10601",
+"Sample ID":"S_531",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_531"}
+},
+{
+"Subject ID":"EM-2FLF4-CBS-01-10601",
+"Sample ID":"S_532",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_532"}
+},
+{
+"Subject ID":"EM-2F3P7-CBS-01-10601",
+"Sample ID":"S_54",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_54"}
+},
+{
+"Subject ID":"EM-2FCQ9-CBS-01-10601",
+"Sample ID":"S_55",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_55"}
+},
+{
+"Subject ID":"EM-2F7E7-CBS-01-10601",
+"Sample ID":"S_56",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_56"}
+},
+{
+"Subject ID":"EM-2F901-CBS-01-10601",
+"Sample ID":"S_57",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_57"}
+},
+{
+"Subject ID":"EM-2FFD4-CBS-01-10601",
+"Sample ID":"S_58",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_58"}
+},
+{
+"Subject ID":"EM-2F372-CBS-01-10601",
+"Sample ID":"S_59",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_59"}
+},
+{
+"Subject ID":"EM-2FEJ2-CBS-01-10601",
+"Sample ID":"S_6",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_6"}
+},
+{
+"Subject ID":"EM-2FG98-CBS-01-10601",
+"Sample ID":"S_60",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_60"}
+},
+{
+"Subject ID":"EM-2FHX8-CBS-01-10601",
+"Sample ID":"S_61",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_61"}
+},
+{
+"Subject ID":"EM-2F8H0-CBS-01-10601",
+"Sample ID":"S_62",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_62"}
+},
+{
+"Subject ID":"EM-2F430-CBS-01-10601",
+"Sample ID":"S_63",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_63"}
+},
+{
+"Subject ID":"EM-2FC76-CBS-01-10601",
+"Sample ID":"S_64",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_64"}
+},
+{
+"Subject ID":"EM-2F4V3-CBS-01-10601",
+"Sample ID":"S_65",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_65"}
+},
+{
+"Subject ID":"EM-2FD59-CBS-01-10601",
+"Sample ID":"S_66",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_66"}
+},
+{
+"Subject ID":"EM-2FG15-CBS-01-10601",
+"Sample ID":"S_67",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_67"}
+},
+{
+"Subject ID":"EM-2F7P3-CBS-01-10601",
+"Sample ID":"S_68",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_68"}
+},
+{
+"Subject ID":"EM-2FL10-CBS-01-10601",
+"Sample ID":"S_69",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_69"}
+},
+{
+"Subject ID":"EM-2FAA6-CBS-01-10601",
+"Sample ID":"S_7",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_7"}
+},
+{
+"Subject ID":"EM-2FLP2-CBS-01-10601",
+"Sample ID":"S_70",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_70"}
+},
+{
+"Subject ID":"EM-2F8Q0-CBS-01-10601",
+"Sample ID":"S_71",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_71"}
+},
+{
+"Subject ID":"EM-2FF73-CBS-01-10601",
+"Sample ID":"S_72",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_72"}
+},
+{
+"Subject ID":"EM-2FBS5-CBS-01-10601",
+"Sample ID":"S_73",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_73"}
+},
+{
+"Subject ID":"EM-2FD67-CBS-01-10601",
+"Sample ID":"S_74",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_74"}
+},
+{
+"Subject ID":"EM-2F4E0-CBS-01-10601",
+"Sample ID":"S_75",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_75"}
+},
+{
+"Subject ID":"EM-2FEP9-CBS-01-10601",
+"Sample ID":"S_76",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_76"}
+},
+{
+"Subject ID":"EM-2FK29-CBS-01-10601",
+"Sample ID":"S_77",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_77"}
+},
+{
+"Subject ID":"EM-2FCV8-CBS-01-10601",
+"Sample ID":"S_78",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_78"}
+},
+{
+"Subject ID":"EM-2F596-CBS-01-10601",
+"Sample ID":"S_79",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_79"}
+},
+{
+"Subject ID":"EM-2FGF9-CBS-01-10601",
+"Sample ID":"S_8",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_8"}
+},
+{
+"Subject ID":"EM-2F3W2-CBS-01-10601",
+"Sample ID":"S_80",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_80"}
+},
+{
+"Subject ID":"EM-2FKD9-CBS-01-10601",
+"Sample ID":"S_81",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_81"}
+},
+{
+"Subject ID":"EM-2FKR9-CBS-01-10601",
+"Sample ID":"S_82",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_82"}
+},
+{
+"Subject ID":"EM-2F3M4-CBS-01-10601",
+"Sample ID":"S_83",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_83"}
+},
+{
+"Subject ID":"EM-2FAR9-CBS-01-10601",
+"Sample ID":"S_84",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_84"}
+},
+{
+"Subject ID":"EM-2FH97-CBS-01-10601",
+"Sample ID":"S_85",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_85"}
+},
+{
+"Subject ID":"EM-2F7Y3-CBS-01-10601",
+"Sample ID":"S_86",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_86"}
+},
+{
+"Subject ID":"EM-2F6C3-CBS-01-10601",
+"Sample ID":"S_87",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_87"}
+},
+{
+"Subject ID":"EM-2FAN7-CBS-01-10601",
+"Sample ID":"S_88",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_88"}
+},
+{
+"Subject ID":"EM-2F6F6-CBS-01-10601",
+"Sample ID":"S_89",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_89"}
+},
+{
+"Subject ID":"EM-2FC35-CBS-01-10601",
+"Sample ID":"S_9",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_9"}
+},
+{
+"Subject ID":"EM-2FBP2-CBS-01-10601",
+"Sample ID":"S_90",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_90"}
+},
+{
+"Subject ID":"EM-2FGT8-CBS-01-10601",
+"Sample ID":"S_91",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_91"}
+},
+{
+"Subject ID":"EM-2FHP6-CBS-01-10601",
+"Sample ID":"S_92",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_92"}
+},
+{
+"Subject ID":"EM-2F9T2-CBS-01-10601",
+"Sample ID":"S_93",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_93"}
+},
+{
+"Subject ID":"EM-2FBA5-CBS-01-10601",
+"Sample ID":"S_94",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_94"}
+},
+{
+"Subject ID":"EM-2FEQ7-CBS-01-10601",
+"Sample ID":"S_95",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_95"}
+},
+{
+"Subject ID":"EM-2FGY7-CBS-01-10601",
+"Sample ID":"S_96",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_96"}
+},
+{
+"Subject ID":"EM-2F8B3-CBS-01-10601",
+"Sample ID":"S_97",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_97"}
+},
+{
+"Subject ID":"EM-2F729-CBS-01-10601",
+"Sample ID":"S_98",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_98"}
+},
+{
+"Subject ID":"EM-2F943-CBS-01-10601",
+"Sample ID":"S_99",
+"Factors":{"Stuy type":"Study sample"},
+"Additional sample data":{"RAW_FILE_NAME":"S_99"}
+},
+{
+"Subject ID":"EM-2FFJ1-QCSP-01-10601",
+"Sample ID":"SP_1",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_1"}
+},
+{
+"Subject ID":"EM-2F6Y4-QCSP-10-10601",
+"Sample ID":"SP_10",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_10"}
+},
+{
+"Subject ID":"EM-2F513-QCSP-11-10601",
+"Sample ID":"SP_11",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_11"}
+},
+{
+"Subject ID":"EM-2F3J0-QCSP-12-10601",
+"Sample ID":"SP_12",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_12"}
+},
+{
+"Subject ID":"EM-2FGP7-QCSP-13-10601",
+"Sample ID":"SP_13",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_13"}
+},
+{
+"Subject ID":"EM-2FKG3-QCSP-14-10601",
+"Sample ID":"SP_14",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_14"}
+},
+{
+"Subject ID":"EM-2FEV6-QCSP-15-10601",
+"Sample ID":"SP_15",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_15"}
+},
+{
+"Subject ID":"EM-2FE74-QCSP-16-10601",
+"Sample ID":"SP_16",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_16"}
+},
+{
+"Subject ID":"EM-2FGN1-QCSP-17-10601",
+"Sample ID":"SP_17",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_17"}
+},
+{
+"Subject ID":"EM-2FGJ0-QCSP-18-10601",
+"Sample ID":"SP_18",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_18"}
+},
+{
+"Subject ID":"EM-2FGH5-QCSP-19-10601",
+"Sample ID":"SP_19",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_19"}
+},
+{
+"Subject ID":"EM-2FJE8-QCSP-02-10601",
+"Sample ID":"SP_2",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_2"}
+},
+{
+"Subject ID":"EM-2FKV0-QCSP-20-10601",
+"Sample ID":"SP_20",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_20"}
+},
+{
+"Subject ID":"EM-2FBW7-QCSP-21-10601",
+"Sample ID":"SP_21",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_21"}
+},
+{
+"Subject ID":"EM-2FL93-QCSP-22-10601",
+"Sample ID":"SP_22",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_22"}
+},
+{
+"Subject ID":"EM-2F4T7-QCSP-23-10601",
+"Sample ID":"SP_23",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_23"}
+},
+{
+"Subject ID":"EM-2F836-QCSP-24-10601",
+"Sample ID":"SP_24",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_24"}
+},
+{
+"Subject ID":"EM-2FK37-QCSP-25-10601",
+"Sample ID":"SP_25",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_25"}
+},
+{
+"Subject ID":"EM-2FJ12-QCSP-26-10601",
+"Sample ID":"SP_26",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_26"}
+},
+{
+"Subject ID":"EM-2FJC3-QCSP-27-10601",
+"Sample ID":"SP_27",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_27"}
+},
+{
+"Subject ID":"EM-2FDY0-QCSP-28-10601",
+"Sample ID":"SP_28",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_28"}
+},
+{
+"Subject ID":"EM-2FH89-QCSP-29-10601",
+"Sample ID":"SP_29",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_29"}
+},
+{
+"Subject ID":"EM-2FL85-QCSP-03-10601",
+"Sample ID":"SP_3",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_3"}
+},
+{
+"Subject ID":"EM-2FHJ9-QCSP-30-10601",
+"Sample ID":"SP_30",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_30"}
+},
+{
+"Subject ID":"EM-2FL69-QCSP-31-10601",
+"Sample ID":"SP_31",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_31"}
+},
+{
+"Subject ID":"EM-2F877-QCSP-32-10601",
+"Sample ID":"SP_32",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_32"}
+},
+{
+"Subject ID":"EM-2FJX6-QCSP-33-10601",
+"Sample ID":"SP_33",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_33"}
+},
+{
+"Subject ID":"EM-2FHM3-QCSP-34-10601",
+"Sample ID":"SP_34",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_34"}
+},
+{
+"Subject ID":"EM-2F6A7-QCSP-35-10601",
+"Sample ID":"SP_35",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_35"}
+},
+{
+"Subject ID":"EM-2F3Q5-QCSP-36-10601",
+"Sample ID":"SP_36",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_36"}
+},
+{
+"Subject ID":"EM-2FEC8-QCSP-37-10601",
+"Sample ID":"SP_37",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_37"}
+},
+{
+"Subject ID":"EM-2F760-QCSP-38-10601",
+"Sample ID":"SP_38",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_38"}
+},
+{
+"Subject ID":"EM-2FDU9-QCSP-39-10601",
+"Sample ID":"SP_39",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_39"}
+},
+{
+"Subject ID":"EM-2FLD8-QCSP-04-10601",
+"Sample ID":"SP_4",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_4"}
+},
+{
+"Subject ID":"EM-2FCH9-QCSP-40-10601",
+"Sample ID":"SP_40",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_40"}
+},
+{
+"Subject ID":"EM-2FFX0-QCSP-41-10601",
+"Sample ID":"SP_41",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_41"}
+},
+{
+"Subject ID":"EM-2FC43-QCSP-42-10601",
+"Sample ID":"SP_42",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_42"}
+},
+{
+"Subject ID":"EM-2FL02-QCSP-45-10601",
+"Sample ID":"SP_45",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_45"}
+},
+{
+"Subject ID":"EM-2FJW9-QCSP-46-10601",
+"Sample ID":"SP_46",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_46"}
+},
+{
+"Subject ID":"EM-2F9F3-QCSP-47-10601",
+"Sample ID":"SP_47",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_47"}
+},
+{
+"Subject ID":"EM-2FH63-QCSP-48-10601",
+"Sample ID":"SP_48",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_48"}
+},
+{
+"Subject ID":"EM-2FLK3-QCSP-05-10601",
+"Sample ID":"SP_5",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_5"}
+},
+{
+"Subject ID":"EM-2F7V0-QCSP-50-10601",
+"Sample ID":"SP_50",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_50"}
+},
+{
+"Subject ID":"EM-2FKA6-QCSP-51-10601",
+"Sample ID":"SP_51",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_51"}
+},
+{
+"Subject ID":"EM-2FDL9-QCSP-52-10601",
+"Sample ID":"SP_52",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_52"}
+},
+{
+"Subject ID":"EM-2FAG3-QCSP-06-10601",
+"Sample ID":"SP_6",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_6"}
+},
+{
+"Subject ID":"EM-2FGC6-QCSP-07-10601",
+"Sample ID":"SP_7",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_7"}
+},
+{
+"Subject ID":"EM-2F6P4-QCSP-08-10601",
+"Sample ID":"SP_8",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_8"}
+},
+{
+"Subject ID":"EM-2FKJ6-QCSP-09-10601",
+"Sample ID":"SP_9",
+"Factors":{"Stuy type":"Total Study pool"},
+"Additional sample data":{"RAW_FILE_NAME":"SP_9"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Healthy Start is a prospective, pre-birth cohort study that recruited pregnant participants from outpatient prenatal clinics at the University of Colorado Hospital between 2009 and 2014. Eligible participants were 16 years or older with singleton pregnancies, no history of stillbirth or extremely preterm birth (&lt;25 weeks of gestation) and no serious medical conditions, and had not yet completed 24 weeks of gestation at the time of enrollment. Mothers completed two study visits during pregnancy (median gestational ages 17 and 27 weeks). Mother-child pairs were thereafter assessed at birth, and for the child’s follow up, in mid-childhood (median age 4.8 years). For the present project, we will use data from 523 mother-child pairs of the Healthy Start cohort with available information on prenatal PFAS concentrations, available cord plasma samples at delivery, and outcomes of interest.","SAMPLE_TYPE":"Blood (serum)","STORAGE_CONDITIONS":"-80℃"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"N/A"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Study serum samples (50 µL each) and total study pool samples (50 µL each) were prepared and shipped from the LEAD Center at the University of Colorado Denver Anschutz Medical Campus to the NC HHEAR Hub on dry ice. Aliquots of HHEAR reference plasma (50 µL each) and NIST serum (909C) reference material (50 µL each) were provided by the NC HHEAR Hub. All samples were stored under -80° C until lab analysis. All samples were thawed at 4 °C overnight a day before sample preparation. The same volume (50 µL) of the LC-MS grade water was used as blank. Samples, including study samples, total study pool samples, HHEAR reference material, NIST reference material, and blanks were mixed with 400 µL methanol containing 500 ng/mL tryptophan-d5 as internal standard and vortexed by the multiple tube vortex mixer for 2 min at 5000 rpm in room temperature. All samples were centrifuged at 16, 000 rcf for 10 min at 4°C. The supernatant (350 µL) was transferred into a pre-labeled 2.0 mL Lo-bind Eppendorf tube, and then dried by a SpeedVac overnight. For immediate analysis, 100 µL of water-methanol solution (95:5, v/v) was used to reconstitute the dried extracts, and the samples were thoroughly mixed on the multiple tube vortex mixer for 10 min at 5000 rpm in room temperature. All samples were centrifuged at 4°C for 10 min at 16,000 rcf. The supernatant was transferred to pre-labeled autosampler vials for data acquisition by LC-MS.","PROCESSING_STORAGE_CONDITIONS":"On ice","EXTRACT_STORAGE":"Described in summary"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"Reverse phase","INSTRUMENT_NAME":"Thermo Scientific™ Vanquish™ UPHPLC","COLUMN_NAME":"Waters ACQUITY UPLC HSS T3 (100 x 2.1mm,3um)","COLUMN_PRESSURE":"6000-10000","COLUMN_TEMPERATURE":"50","FLOW_GRADIENT":"Time(min) Flow Rate %A %B Curve 1. 0 0.4 99.0 1.0 5 2. 1.00 0.4 99.0 1.0 5 3. 16.00 0.4 1.0 99.0 5 4. 19.00 0.4 1.0 99.0 5 5. 19.50 0.4 99.0 1.0 5 6. 22.00 0.4 99.0 1.0 5","FLOW_RATE":"0.4 ml/min","INJECTION_TEMPERATURE":"8","SOLVENT_A":"100% water; 0.1% formic acid","SOLVENT_B":"100% methanol; 0.1% formic acid","RANDOMIZATION_ORDER":"Randomized","CHROMATOGRAPHY_TYPE":"Reversed phase"},
+
+"ANALYSIS":{"LABORATORY_NAME":"UNC-NRI Sumner/Li lab","ANALYSIS_TYPE":"MS","SOFTWARE_VERSION":"Xcalibur 4.1.31.9","OPERATOR_NAME":"Madison Schroder","DETECTOR_TYPE":"Orbitrap","DATA_FORMAT":"profile"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive HF hybrid Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","MS_COMMENTS":"Instrument: Thermo Q Exactive HFx Software: Xcalibur 4.1.31.9 for data acquisition; Progenesis QI 2.1 for data preprocessing","ION_MODE":"POSITIVE","CAPILLARY_TEMPERATURE":"320 °C","CAPILLARY_VOLTAGE":"3.5 KV","COLLISION_ENERGY":"20-45, ramp","COLLISION_GAS":"N2","DRY_GAS_FLOW":"55","DRY_GAS_TEMP":"400°C","FRAGMENTATION_METHOD":"CID","DESOLVATION_GAS_FLOW":"55","MS_RESULTS_FILE":"ST002049_AN003336_Results.txt UNITS:Normalized intensity Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+

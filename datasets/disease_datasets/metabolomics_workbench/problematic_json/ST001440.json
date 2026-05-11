@@ -1,0 +1,2748 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST001440","ANALYSIS_ID":"AN002405","VERSION":"1","CREATED_ON":"August 4, 2020, 3:30 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Developing preliminary blood metabolomics-based biomarkers of insufficient sleep in humans","PROJECT_TYPE":"Human clinical translational study","PROJECT_SUMMARY":"Study Objective: Identify small molecule biomarkers of insufficient sleep using untargeted plasma metabolomics in humans undergoing experimental insufficient sleep. Methods: We conducted a cross-over laboratory study where 16 normal weight participants (8 men; age 22 ± 5 years; body mass index &lt; 25 kg/m2) completed three baseline days (BL; 9h sleep opportunity per night) followed by five day insufficient (5H; 5h sleep opportunity per night) and adequate (9H; 9h sleep opportunity per night) sleep conditions. Energy balanced diets were provided during baseline, with ad libitum energy intake provided during the insufficient and adequate sleep conditions. Untargeted plasma metabolomics analyses were performed using blood samples collected every 4h across the final 24h of each condition. Biomarker models were developed using logistic regression and linear support vector machine algorithms. Results: The top performing biomarker model was developed by linear support vector machine modeling, consisted of 65 compounds, and discriminated insufficient versus adequate sleep with 74% overall accuracy and a Matthew’s Correlation Coefficient of 0.39. The compounds in the top performing biomarker model were associated with ATP Binding Cassette Transporters in Lipid Homeostasis, Phospholipid Metabolic Process, Plasma Lipoprotein Remodeling, and sphingolipid metabolism. Conclusion: We identified potential metabolomics-based biomarkers of insufficient sleep in humans. Further development and validation of omics-based biomarkers of insufficient sleep will advance our understanding of the negative consequences of insufficient sleep, improve diagnosis of poor sleep health, and identify targets for countermeasures designed to mitigate the negative health consequences of insufficient sleep.","INSTITUTE":"University of Colorado Boulder","DEPARTMENT":"Integrative Physiology","LABORATORY":"Sleep and Chronobiology Laboratory, University of Colorado Boulder","LAST_NAME":"Depner","FIRST_NAME":"Christopher","ADDRESS":"354 UCB","EMAIL":"christopher.depner@colorado.edu","PHONE":"5098799151","FUNDING_SOURCE":"NIH; Sleep Research Society Foundation"},
+
+"STUDY":{"STUDY_TITLE":"Developing preliminary blood metabolomics-based biomarkers of insufficient sleep in humans","STUDY_SUMMARY":"Study Objective: Identify small molecule biomarkers of insufficient sleep using untargeted plasma metabolomics in humans undergoing experimental insufficient sleep. Methods: We conducted a cross-over laboratory study where 16 normal weight participants (8 men; age 22 ± 5 years; body mass index &lt; 25 kg/m2) completed three baseline days (BL; 9h sleep opportunity per night) followed by five day insufficient (5H; 5h sleep opportunity per night) and adequate (9H; 9h sleep opportunity per night) sleep conditions. Energy balanced diets were provided during baseline, with ad libitum energy intake provided during the insufficient and adequate sleep conditions. Untargeted plasma metabolomics analyses were performed using blood samples collected every 4h across the final 24h of each condition. Biomarker models were developed using logistic regression and linear support vector machine algorithms. Results: The top performing biomarker model was developed by linear support vector machine modeling, consisted of 65 compounds, and discriminated insufficient versus adequate sleep with 74% overall accuracy and a Matthew’s Correlation Coefficient of 0.39. The compounds in the top performing biomarker model were associated with ATP Binding Cassette Transporters in Lipid Homeostasis, Phospholipid Metabolic Process, Plasma Lipoprotein Remodeling, and sphingolipid metabolism. Conclusion: We identified potential metabolomics-based biomarkers of insufficient sleep in humans. Further development and validation of omics-based biomarkers of insufficient sleep will advance our understanding of the negative consequences of insufficient sleep, improve diagnosis of poor sleep health, and identify targets for countermeasures designed to mitigate the negative health consequences of insufficient sleep.","INSTITUTE":"University of Colorado Boulder","LAST_NAME":"Depner","FIRST_NAME":"Christopher","ADDRESS":"354 UCB, Clare Small Room 114","EMAIL":"christopher.depner@colorado.edu","PHONE":"5098799151"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","GENDER":"Male and female"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_5H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_01_5H_T0A.d Lipid_Pos_B6_01_5H_T0.d"}
+},
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_5H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_01_5H_T4_RRB4.d Lipid_Pos_B4_01_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_9H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_01_9H_T12.d Lipid_Pos_B2_01_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_9H_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_01_9H_T16.d Lipid_Pos_B6_01_9H_T16.d"}
+},
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_9H_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_01_9H_T20.d Lipid_Pos_B3_01_9H_T20.d"}
+},
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_9H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_01_9H_T4.d Lipid_Pos_B1_01_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_9H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_01_9H_T8.d Lipid_Pos_B5_01_9H_T8.d"}
+},
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_BL_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_01_BL_T0.d Lipid_Pos_B1_01_BL_T0.d"}
+},
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_BL_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_01_BL_T12.d Lipid_Pos_B3_01_BL_T12_B.d"}
+},
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_BL_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_01_BL_T16.d Lipid_Pos_B4_01_BL_T16.d"}
+},
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_BL_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_01_BL_T20.d Lipid_Pos_B2_01_BL_T20.d"}
+},
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_BL_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_01_BL_T4.d Lipid_Pos_B5_01_BL_T4.d"}
+},
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_BL_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_01_BL_T8.d Lipid_Pos_B6_01_BL_T8_B.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_5H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_11_5H_T12.d Lipid_Pos_B2_11_5H_T12.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_5H_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_11_5H_T16.d Lipid_Pos_B7_11_5H_T16.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_5H_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_11_5H_T20.d Lipid_Pos_B4_11_5H_T20.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_5H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_11_5H_T4.d Lipid_Pos_B4_11_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_5H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_11_5H_T8.d Lipid_Pos_B4_11_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_9H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_11_9H_T0.d Lipid_Pos_B6_11_9H_T0.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_9H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_11_9H_T12.d Lipid_Pos_B3_11_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_9H_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_11_9H_T16.d Lipid_Pos_B1_11_9H_T16.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_9H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_11_9H_T4.d Lipid_Pos_B5_11_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_9H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_11_9H_T8.d Lipid_Pos_B1_11_9H_T8.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_BL_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_11_BL_T0.d Lipid_Pos_B4_11_BL_T0.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_BL_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_11_BL_T12.d Lipid_Pos_B6_11_BL_T12.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_BL_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_11_BL_T16A.d Lipid_Pos_B5_11_BL_T16.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_BL_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_11_BL_T20.d Lipid_Pos_B3_11_BL_T20.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_BL_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_11_BL_T4.d Lipid_Pos_B1_11_BL_T4.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_BL_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_11_BL_T8.d Lipid_Pos_B1_11_BL_T8.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_5H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_14_5H_T0.d Lipid_Pos_B1_14_5H_T0_B.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_5H_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_14_5H_T16.d Lipid_Pos_B4_14_5H_T16_Rerun.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_5H_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_14_5H_T20.d Lipid_Pos_B7_14_5H_T20.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_5H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_14_5H_T4_RS.d Lipid_Pos_B5_14_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_5H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_14_5H_T8.d Lipid_Pos_B1_14_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_9H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_14_9H_T0A.d Lipid_Pos_B5_14_9H_T0.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_9H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_14_9H_T12.d Lipid_Pos_B3_14_9H_T12_B.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_9H_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_14_9H_T16.d Lipid_Pos_B5_14_9H_T16.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_9H_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_14_9H_T20B.d Lipid_Pos_B6_14_9H_T20_B.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_9H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_14_9H_T4.d Lipid_Pos_B3_14_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_9H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_14_9H_T8.d Lipid_Pos_B2_14_9H_T8.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_BL_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_14_BL_T0.d Lipid_Pos_B2_14_BL_T0.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_BL_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_14_BL_T12.d Lipid_Pos_B4_14_BL_T12.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_BL_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_14_BL_T16.d Lipid_Pos_B6_14_BL_T16.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_BL_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_14_BL_T20A.d Lipid_Pos_B6_14_BL_T20.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_BL_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_14_BL_T4.d Lipid_Pos_B4_14_BL_T4.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_BL_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_14_BL_T8.d Lipid_Pos_B7_14_BL_T8.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_5H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_16_5H_T0.d Lipid_Pos_B4_16_5H_T0.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_5H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_16_5H_T12.d Lipid_Pos_B5_16_5H_T12.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_5H_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_16_5H_T16.d Lipid_Pos_B4_16_5H_T16_B.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_5H_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_16_5H_T20.d Lipid_Pos_B5_16_5H_T20.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_5H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_16_5H_T4.d Lipid_Pos_B5_16_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_5H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_16_5H_T8.d Lipid_Pos_B1_16_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_9H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_16_9H_T0.d Lipid_Pos_B1_16_9H_T0.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_9H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_16_9H_T12.d Lipid_Pos_B5_16_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_9H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_16_9H_T4.d Lipid_Pos_B1_16_9H_T4_B.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_9H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_16_9H_T8.d Lipid_Pos_B1_16_9H_T8.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_BL_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_16_BL_T0.d Lipid_Pos_B5_16_BL_T0_B.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_BL_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_16_BL_T12.d Lipid_Pos_B4_16_BL_T12.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_BL_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_16_BL_T16.d Lipid_Pos_B6_16_BL_T16.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_BL_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_16_BL_T20.d Lipid_Pos_B1_16_BL_T20.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_BL_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_16_BL_T4.d Lipid_Pos_B4_16_BL_T4.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_BL_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_16_BL_T8.d Lipid_Pos_B6_16_BL_T8.d"}
+},
+{
+"Subject ID":"Subject_2",
+"Sample ID":"2_5H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_02_5H_T0.d Lipid_Pos_B2_02_5H_T0_B.d"}
+},
+{
+"Subject ID":"Subject_2",
+"Sample ID":"2_5H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_02_5H_T12.d Lipid_Pos_B2_02_5H_T12.d"}
+},
+{
+"Subject ID":"Subject_2",
+"Sample ID":"2_5H_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_02_5H_T16A.d Lipid_Pos_B1_02_5H_T16.d"}
+},
+{
+"Subject ID":"Subject_2",
+"Sample ID":"2_5H_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_02_5H_T20.d Lipid_Pos_B4_02_5H_T20.d"}
+},
+{
+"Subject ID":"Subject_2",
+"Sample ID":"2_5H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_02_5H_T4.d Lipid_Pos_B5_02_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_2",
+"Sample ID":"2_5H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_02_5H_T8.d Lipid_Pos_B5_02_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_2",
+"Sample ID":"2_9H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_02_9H_T0_RR.d Lipid_Pos_B2_02_9H_T0.d"}
+},
+{
+"Subject ID":"Subject_2",
+"Sample ID":"2_9H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_02_9H_T12_RR.d Lipid_Pos_B5_02_9H_T12_B.d"}
+},
+{
+"Subject ID":"Subject_2",
+"Sample ID":"2_9H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_02_9H_T4.d Lipid_Pos_B6_02_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_2",
+"Sample ID":"2_9H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_02_9H_T8.d Lipid_Pos_B1_02_9H_T8.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_5H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_04_5H_T0A.d Lipid_Pos_B7_04_5H_T0.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_5H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_04_5H_T12.d Lipid_Pos_B4_04_5H_T12.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_5H_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_04_5H_T16.d Lipid_Pos_B3_04_5H_T16.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_5H_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_04_5H_T20.d Lipid_Pos_B4_04_5H_T20.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_5H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_04_5H_T4.d Lipid_Pos_B2_04_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_5H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_04_5H_T8.d Lipid_Pos_B2_04_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_9H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_04_9H_T0.d Lipid_Pos_B6_04_9H_T0.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_9H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_04_9H_T12.d Lipid_Pos_B6_04_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_9H_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_04_9H_T16.d Lipid_Pos_B1_04_9H_T16.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_9H_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_04_9H_T20.d Lipid_Pos_B4_04_9H_T20_B.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_9H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_04_9H_T4.d Lipid_Pos_B5_04_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_9H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_04_9H_T8.d Lipid_Pos_B3_04_9H_T8_B.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_BL_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_04_BL_T0B.d Lipid_Pos_B3_04_BL_T0.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_BL_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_04_BL_T12.d Lipid_Pos_B7_04_BL_T12.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_BL_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_04_BL_T16.d Lipid_Pos_B6_04_BL_T16.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_BL_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_04_BL_T20.d Lipid_Pos_B7_04_BL_T20.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_BL_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_04_BL_T4.d Lipid_Pos_B3_04_BL_T4.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_BL_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_04_BL_T8.d Lipid_Pos_B4_04_BL_T8.d"}
+},
+{
+"Subject ID":"Subject_8",
+"Sample ID":"8_9H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_08_9H_T0.d Lipid_Pos_B4_08_9H_T0.d"}
+},
+{
+"Subject ID":"Subject_8",
+"Sample ID":"8_9H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_08_9H_T12.d Lipid_Pos_B5_08_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_8",
+"Sample ID":"8_9H_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_08_9H_T16.d Lipid_Pos_B4_08_9H_T16_B.d"}
+},
+{
+"Subject ID":"Subject_8",
+"Sample ID":"8_9H_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_08_9H_T20.d Lipid_Pos_B5_08_9H_T20.d"}
+},
+{
+"Subject ID":"Subject_8",
+"Sample ID":"8_9H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_08_9H_T4.d Lipid_Pos_B2_08_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_5H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_09_5H_T0_RS.d Lipid_Pos_B2_09_5H_T0.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_5H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_09_5H_T12.d Lipid_Pos_B7_09_5H_T12.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_5H_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_09_5H_T16.d Lipid_Pos_B3_09_5H_T16.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_5H_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_09_5H_T20_RRB4.d Lipid_Pos_B6_09_5H_T20.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_5H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_09_5H_T4.d Lipid_Pos_B6_09_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_5H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_09_5H_T8.d Lipid_Pos_B5_09_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_9H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_09_9H_T0.d Lipid_Pos_B3_09_9H_T0.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_9H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_09_9H_T12.d Lipid_Pos_B5_09_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_9H_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_09_9H_T16.d Lipid_Pos_B3_09_9H_T16.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_9H_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_09_9H_T20.d Lipid_Pos_B6_09_9H_T20.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_9H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_09_9H_T4.d Lipid_Pos_B3_09_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_9H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_09_9H_T8.d Lipid_Pos_B2_09_9H_T8_B.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_BL_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_09_BL_T0.d Lipid_Pos_B3_09_BL_T0.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_BL_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_09_BL_T12A.d Lipid_Pos_B1_09_BL_T12.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_BL_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_09_BL_T16.d Lipid_Pos_B2_09_BL_T16.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_BL_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_09_BL_T20A.d Lipid_Pos_B2_09_BL_T20_B.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_BL_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_09_BL_T4.d Lipid_Pos_B2_09_BL_T4.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_BL_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_09_BL_T8A.d Lipid_Pos_B4_09_BL_T8.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_5H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_10_5H_T12.d Lipid_Pos_B5_10_5H_T12.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_5H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_10_5H_T16.d Lipid_Pos_B7_10_5H_T16.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_5H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_10_5H_T4.d Lipid_Pos_B2_10_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_5H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_10_5H_T8.d Lipid_Pos_B2_10_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_9H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_10_9H_T12.d Lipid_Pos_B3_10_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_9H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_10_9H_T16.d Lipid_Pos_B7_10_9H_T16.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_9H_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_10_9H_T20.d Lipid_Pos_B6_10_9H_T20.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_9H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_10_9H_T4.d Lipid_Pos_B7_10_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_9H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_10_9H_T8.d Lipid_Pos_B2_10_9H_T8.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_BL_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_10_BL_T0.d Lipid_Pos_B3_10_BL_T0_B.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_BL_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_10_BL_T12.d Lipid_Pos_B2_10_BL_T12.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_BL_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_10_BL_T16.d Lipid_Pos_B6_10_BL_T16.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_BL_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_10_BL_T20A.d Lipid_Pos_B6_10_BL_T20.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_BL_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_10_BL_T4.d Lipid_Pos_B3_10_BL_T4.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_BL_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_10_BL_T8.d Lipid_Pos_B2_10_BL_T8.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_5H_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_12_5H_T0.d Lipid_Pos_B3_12_5H_T0.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_5H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_12_5H_T12A.d Lipid_Pos_B1_12_5H_T12_B.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_5H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_12_5H_T16.d Lipid_Pos_B2_12_5H_T16_B.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_5H_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_12_5H_T20.d Lipid_Pos_B3_12_5H_T20.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_5H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_12_5H_T4.d Lipid_Pos_B7_12_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_5H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_12_5H_T8.d Lipid_Pos_B5_12_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_9H_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_12_9H_T0.d Lipid_Pos_B4_12_9H_T0.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_9H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_12_9H_T12_RR.d Lipid_Pos_B4_12_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_9H_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_12_9H_T20.d Lipid_Pos_B5_12_9H_T20.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_9H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_12_9H_T4.d Lipid_Pos_B2_12_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_9H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_12_9H_T8.d Lipid_Pos_B2_12_9H_T8.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_BL_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_12_BL_T0.d Lipid_Pos_B3_12_BL_T0.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_BL_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_12_BL_T12.d Lipid_Pos_B7_12_BL_T12.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_BL_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_12_BL_T16.d Lipid_Pos_B2_12_BL_T16.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_BL_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_12_BL_T20.d Lipid_Pos_B7_12_BL_T20.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_BL_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_12_BL_T4.d Lipid_Pos_B5_12_BL_T4.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_BL_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_12_BL_T8.d Lipid_Pos_B2_12_BL_T8.d"}
+},
+{
+"Subject ID":"Subject_13",
+"Sample ID":"13_9H_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_13_9H_T0.d Lipid_Pos_B7_13_9H_T0_B.d"}
+},
+{
+"Subject ID":"Subject_13",
+"Sample ID":"13_9H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_13_9H_T12A.d Lipid_Pos_B1_13_9H_T12_B.d"}
+},
+{
+"Subject ID":"Subject_13",
+"Sample ID":"13_9H_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_13_9H_T20.d Lipid_Pos_B2_13_9H_T20.d"}
+},
+{
+"Subject ID":"Subject_13",
+"Sample ID":"13_9H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_13_9H_T4.d Lipid_Pos_B6_13_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_13",
+"Sample ID":"13_9H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_13_9H_T8.d Lipid_Pos_B7_13_9H_T8.d"}
+},
+{
+"Subject ID":"Subject_13",
+"Sample ID":"13_BL_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_13_BL_T0.d Lipid_Pos_B5_13_BL_T0.d"}
+},
+{
+"Subject ID":"Subject_13",
+"Sample ID":"13_BL_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_13_BL_T12.d Lipid_Pos_B7_13_BL_T12.d"}
+},
+{
+"Subject ID":"Subject_13",
+"Sample ID":"13_BL_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_13_BL_T4B.d Lipid_Pos_B1_13_BL_T4.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_5H_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_15_5H_T0.d Lipid_Pos_B3_15_5H_T0.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_5H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_15_5H_T12.d Lipid_Pos_B6_15_5H_T12.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_5H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_15_5H_T16.d Lipid_Pos_B5_15_5H_T16.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_5H_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_15_5H_T20.d Lipid_Pos_B1_15_5H_T20.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_5H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_15_5H_T4A.d Lipid_Pos_B1_15_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_5H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_15_5H_T8.d Lipid_Pos_B3_15_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_9H_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_15_9H_T0.d Lipid_Pos_B4_15_9H_T0.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_9H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_15_9H_T12.d Lipid_Pos_B6_15_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_9H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_15_9H_T16.d Lipid_Pos_B6_15_9H_T16.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_9H_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_15_9H_T20.d Lipid_Pos_B7_15_9H_T20.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_9H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_15_9H_T4.d Lipid_Pos_B1_15_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_9H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_15_9H_T8.d Lipid_Pos_B1_15_9H_T8.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_BL_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_15_BL_T0.d Lipid_Pos_B6_15_BL_T0.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_BL_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_15_BL_T12.d Lipid_Pos_B2_15_BL_T12.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_BL_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_15_BL_T16.d Lipid_Pos_B6_15_BL_T16.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_BL_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_15_BL_T20.d Lipid_Pos_B7_15_BL_T20.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_BL_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_15_BL_T4.d Lipid_Pos_B4_15_BL_T4.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_BL_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_15_BL_T8B.d Lipid_Pos_B2_15_BL_T8.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_5H_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_17_5H_T0.d Lipid_Pos_B5_17_5H_T0_B.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_5H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_17_5H_T12.d Lipid_Pos_B6_17_5H_T12.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_5H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_17_5H_T16.d Lipid_Pos_B5_17_5H_T16.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_5H_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_17_5H_T20.d Lipid_Pos_B3_17_5H_T20.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_5H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_17_5H_T4.d Lipid_Pos_B2_17_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_5H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_17_5H_T8.d Lipid_Pos_B2_17_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_9H_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_17_9H_T0.d Lipid_Pos_B6_17_9H_T0_B.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_9H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_17_9H_T12.d Lipid_Pos_B4_17_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_9H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_17_9H_T16.d Lipid_Pos_B4_17_9H_T16.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_9H_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_17_9H_T20.d Lipid_Pos_B6_17_9H_T20_B.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_9H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_17_9H_T4.d Lipid_Pos_B3_17_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_9H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_17_9H_T8.d Lipid_Pos_B1_17_9H_T8.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_BL_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_17_BL_T12.d Lipid_Pos_B3_17_BL_T12.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_BL_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_17_BL_T16A.d Lipid_Pos_B1_17_BL_T16.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_BL_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_17_BL_T20.d Lipid_Pos_B1_17_BL_T20.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_BL_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_17_BL_T4.d Lipid_Pos_B6_17_BL_T4.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_BL_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_17_BL_T8.d Lipid_Pos_B4_17_BL_T8.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_5H_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_03_5H_T0.d Lipid_Pos_B4_03_5H_T0_B.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_5H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_03_5H_T12B.d Lipid_Pos_B2_03_5H_T12.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_5H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_03_5H_T16.d Lipid_Pos_B1_03_5H_T16.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_5H_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_03_5H_T20.d Lipid_Pos_B4_03_5H_T20.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_5H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_03_5H_T4A.d Lipid_Pos_B6_03_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_5H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_03_5H_T8.d Lipid_Pos_B5_03_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_9H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_03_9H_T12.d Lipid_Pos_B3_03_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_9H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_03_9H_T16.d Lipid_Pos_B1_03_9H_T16.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_9H_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_03_9H_T20.d Lipid_Pos_B3_03_9H_T20.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_9H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_03_9H_T4.d Lipid_Pos_B4_03_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_9H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_03_9H_T8.d Lipid_Pos_B1_03_9H_T8.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_BL_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_03_BL_T0.d Lipid_Pos_B6_03_BL_T0.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_BL_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_03_BL_T12.d Lipid_Pos_B2_03_BL_T12.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_BL_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_03_BL_T16B.d Lipid_Pos_B1_03_BL_T16.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_BL_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_03_BL_T20.d Lipid_Pos_B3_03_BL_T20.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_BL_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_03_BL_T4.d Lipid_Pos_B7_03_BL_T4_B.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_BL_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_03_BL_T8.d Lipid_Pos_B1_03_BL_T8.d"}
+},
+{
+"Subject ID":"Subject_510",
+"Sample ID":"510_5H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_0510_5H_T12.d Lipid_Pos_B5_0510_5H_T12.d"}
+},
+{
+"Subject ID":"Subject_510",
+"Sample ID":"510_5H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_0510_5H_T16.d Lipid_Pos_B1_0510_5H_T16.d"}
+},
+{
+"Subject ID":"Subject_510",
+"Sample ID":"510_5H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_0510_5H_T4.d Lipid_Pos_B4_0510_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_510",
+"Sample ID":"510_5H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_0510_5H_T8.d Lipid_Pos_B2_0510_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_510",
+"Sample ID":"510_9H_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_0510_9H_T0.d Lipid_Pos_B5_0510_9H_T0.d"}
+},
+{
+"Subject ID":"Subject_510",
+"Sample ID":"510_9H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_0510_9H_T12.d Lipid_Pos_B7_0510_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_510",
+"Sample ID":"510_9H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_0510_9H_T16.d Lipid_Pos_B5_0510_9H_T16.d"}
+},
+{
+"Subject ID":"Subject_510",
+"Sample ID":"510_9H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_0510_9H_T4.d Lipid_Pos_B5_0510_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_510",
+"Sample ID":"510_9H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_0510_9H_T8.d Lipid_Pos_B7_0510_9H_T8_B.d"}
+},
+{
+"Subject ID":"Subject_7",
+"Sample ID":"7_5H_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_07_5H_T0.d Lipid_Pos_B5_07_5H_T0.d"}
+},
+{
+"Subject ID":"Subject_7",
+"Sample ID":"7_5H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_07_5H_T12.d Lipid_Pos_B4_07_5H_T12.d"}
+},
+{
+"Subject ID":"Subject_7",
+"Sample ID":"7_5H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_07_5H_T16.d Lipid_Pos_B5_07_5H_T16_B.d"}
+},
+{
+"Subject ID":"Subject_7",
+"Sample ID":"7_5H_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_07_5H_T20.d Lipid_Pos_B7_07_5H_T20.d"}
+},
+{
+"Subject ID":"Subject_7",
+"Sample ID":"7_5H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_07_5H_T4.d Lipid_Pos_B6_07_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_7",
+"Sample ID":"7_5H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_07_5H_T8.d Lipid_Pos_B4_07_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_7",
+"Sample ID":"7_9H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_07_9H_T12.d Lipid_Pos_B6_07_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_7",
+"Sample ID":"7_9H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_07_9H_T16.d Lipid_Pos_B1_07_9H_T16.d"}
+},
+{
+"Subject ID":"Subject_7",
+"Sample ID":"7_9H_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_07_9H_T20.d Lipid_Pos_B5_07_9H_T20.d"}
+},
+{
+"Subject ID":"Subject_7",
+"Sample ID":"7_9H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_07_9H_T4.d Lipid_Pos_B3_07_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_7",
+"Sample ID":"7_9H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_07_9H_T8.d Lipid_Pos_B2_07_9H_T8.d"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"These blood (plasma) samples were collected through an IV catheter in human participants in a Clinical Translational Study investigating the metabolic consequences of insufficient sleep.","SAMPLE_TYPE":"Blood (plasma)"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"This was a cross-over design with baseline (BL; 9h per night sleep with controlled energy intake), control (9H; 9h per night sleep with ad libitum energy intake), and insufficient sleep (5H; 5h per night sleep with ad libitum energy intake) conditions. Baseline lasted 3 days and control and insufficient sleep conditions lasted 5 days."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"For sample preparation, plasma samples were thawed at room temperature and briefly vortexed. 100 uL of each sample was transferred to a 1.5 mL microcentrifuge tube and kept at 0°C. 10 uL of hydrophobic and hydrophilic standards and spikes at room temperature were added to each sample, and then each sample vortexed for 10s. 400 uL of ice-cold methanol was added to precipitate proteins. Tubes were then vortexed for 10s and then centrifuged for 15 min at 0°C at 18,000 x g. The supernatant was transferred to a clean glass culture tube using a plastic pipette. Samples were dried in glass culture tubes placed under N2 at 35°C for approximately 1h. Using a glass pipette, 3 mL of methyl tert-butyl ether (MTBE) was added to the dried methanol residue in each glass culture tube. Tubes were vortexed for 30s. 750 uL of water was added and tubes were vortexed for 10s. Tubes were centrifuged for 10 min at room temperature at ~200 x g. 2.5 mL of the resulting MTBE layer (hydrophobic fraction) was transferred to a new glass culture tube; the remaining layer was the hydrophilic fraction. 3.0 mL of MTBE was added to the remaining hydrophilic fraction and tubes were vortexed for 10s. These tubes were again centrifuged for 10 min at room temperature at ~200 x g. 3.0 mL of MTBE was aspirated and combined with the first MTBE layer. The MTBE fractions were dried under N2 at 35°C and immediately re-suspended in 200 uL of methanol. Each tube was vortexed for 5s, transferred to a glass auto-sampler vial with a glass insert using a Pasteur pipette. Samples were stored at -80°C. The hydrophilic fractions were dried under N2 at 35°C. 100 uL of water and 400 uL of ice-cold methanol were added to the dried hydrophilic fraction. Tubes were vortexed for 10s and centrifuged immediately at ~200 x g for 1 min. Supernatants from each tube were transferred to a 1.5 mL microcentrifuge tube using a Pasteur pipette. These tubes were then stored at -80°C for 25 min then centrifuged for 15 min at 0°C and 18,000 x g. The supernatant was transferred to a new 1.5 mL microcentrifuge tube using a plastic pipette. These tubes were dried in a vacuum centrifugal concentrator at 45°C and re-suspended in 100 uL of 95:5 water: acetonitrile. Each tube was vortexed for 30s and transferred to a glass auto-sampler vial with a glass insert using a plastic pipette tip. Samples were stored at -80°C."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Agilent 1290","COLUMN_NAME":"Agilent Zorbax RRHD SB-C18 (100 x 2.1mm, 1.8um)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Agilent 6220 TOF","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"The hydrophobic fraction MS conditions were as follows: Agilent 6220 Time-of-Flight (TOF)-MS with dual ESI source, scan rate 2.02 spectra/s, mass range 60–1600 m/z, gas temperature 300°C, gas flow 12.0 L/min, nebulizer 30 psi, skimmer 60V, capillary voltage 4000V, fragmentor 120V, reference masses 121.050873 and 922.009798 (Agilent reference mix).","MS_RESULTS_FILE":"ST001440_AN002405_Results.txt UNITS:raw counts Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST001440","ANALYSIS_ID":"AN002406","VERSION":"1","CREATED_ON":"August 4, 2020, 3:30 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Developing preliminary blood metabolomics-based biomarkers of insufficient sleep in humans","PROJECT_TYPE":"Human clinical translational study","PROJECT_SUMMARY":"Study Objective: Identify small molecule biomarkers of insufficient sleep using untargeted plasma metabolomics in humans undergoing experimental insufficient sleep. Methods: We conducted a cross-over laboratory study where 16 normal weight participants (8 men; age 22 ± 5 years; body mass index &lt; 25 kg/m2) completed three baseline days (BL; 9h sleep opportunity per night) followed by five day insufficient (5H; 5h sleep opportunity per night) and adequate (9H; 9h sleep opportunity per night) sleep conditions. Energy balanced diets were provided during baseline, with ad libitum energy intake provided during the insufficient and adequate sleep conditions. Untargeted plasma metabolomics analyses were performed using blood samples collected every 4h across the final 24h of each condition. Biomarker models were developed using logistic regression and linear support vector machine algorithms. Results: The top performing biomarker model was developed by linear support vector machine modeling, consisted of 65 compounds, and discriminated insufficient versus adequate sleep with 74% overall accuracy and a Matthew’s Correlation Coefficient of 0.39. The compounds in the top performing biomarker model were associated with ATP Binding Cassette Transporters in Lipid Homeostasis, Phospholipid Metabolic Process, Plasma Lipoprotein Remodeling, and sphingolipid metabolism. Conclusion: We identified potential metabolomics-based biomarkers of insufficient sleep in humans. Further development and validation of omics-based biomarkers of insufficient sleep will advance our understanding of the negative consequences of insufficient sleep, improve diagnosis of poor sleep health, and identify targets for countermeasures designed to mitigate the negative health consequences of insufficient sleep.","INSTITUTE":"University of Colorado Boulder","DEPARTMENT":"Integrative Physiology","LABORATORY":"Sleep and Chronobiology Laboratory, University of Colorado Boulder","LAST_NAME":"Depner","FIRST_NAME":"Christopher","ADDRESS":"354 UCB","EMAIL":"christopher.depner@colorado.edu","PHONE":"5098799151","FUNDING_SOURCE":"NIH; Sleep Research Society Foundation"},
+
+"STUDY":{"STUDY_TITLE":"Developing preliminary blood metabolomics-based biomarkers of insufficient sleep in humans","STUDY_SUMMARY":"Study Objective: Identify small molecule biomarkers of insufficient sleep using untargeted plasma metabolomics in humans undergoing experimental insufficient sleep. Methods: We conducted a cross-over laboratory study where 16 normal weight participants (8 men; age 22 ± 5 years; body mass index &lt; 25 kg/m2) completed three baseline days (BL; 9h sleep opportunity per night) followed by five day insufficient (5H; 5h sleep opportunity per night) and adequate (9H; 9h sleep opportunity per night) sleep conditions. Energy balanced diets were provided during baseline, with ad libitum energy intake provided during the insufficient and adequate sleep conditions. Untargeted plasma metabolomics analyses were performed using blood samples collected every 4h across the final 24h of each condition. Biomarker models were developed using logistic regression and linear support vector machine algorithms. Results: The top performing biomarker model was developed by linear support vector machine modeling, consisted of 65 compounds, and discriminated insufficient versus adequate sleep with 74% overall accuracy and a Matthew’s Correlation Coefficient of 0.39. The compounds in the top performing biomarker model were associated with ATP Binding Cassette Transporters in Lipid Homeostasis, Phospholipid Metabolic Process, Plasma Lipoprotein Remodeling, and sphingolipid metabolism. Conclusion: We identified potential metabolomics-based biomarkers of insufficient sleep in humans. Further development and validation of omics-based biomarkers of insufficient sleep will advance our understanding of the negative consequences of insufficient sleep, improve diagnosis of poor sleep health, and identify targets for countermeasures designed to mitigate the negative health consequences of insufficient sleep.","INSTITUTE":"University of Colorado Boulder","LAST_NAME":"Depner","FIRST_NAME":"Christopher","ADDRESS":"354 UCB, Clare Small Room 114","EMAIL":"christopher.depner@colorado.edu","PHONE":"5098799151"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","GENDER":"Male and female"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_5H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_01_5H_T0A.d Lipid_Pos_B6_01_5H_T0.d"}
+},
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_5H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_01_5H_T4_RRB4.d Lipid_Pos_B4_01_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_9H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_01_9H_T12.d Lipid_Pos_B2_01_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_9H_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_01_9H_T16.d Lipid_Pos_B6_01_9H_T16.d"}
+},
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_9H_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_01_9H_T20.d Lipid_Pos_B3_01_9H_T20.d"}
+},
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_9H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_01_9H_T4.d Lipid_Pos_B1_01_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_9H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_01_9H_T8.d Lipid_Pos_B5_01_9H_T8.d"}
+},
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_BL_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_01_BL_T0.d Lipid_Pos_B1_01_BL_T0.d"}
+},
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_BL_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_01_BL_T12.d Lipid_Pos_B3_01_BL_T12_B.d"}
+},
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_BL_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_01_BL_T16.d Lipid_Pos_B4_01_BL_T16.d"}
+},
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_BL_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_01_BL_T20.d Lipid_Pos_B2_01_BL_T20.d"}
+},
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_BL_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_01_BL_T4.d Lipid_Pos_B5_01_BL_T4.d"}
+},
+{
+"Subject ID":"Subject_1",
+"Sample ID":"1_BL_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_01_BL_T8.d Lipid_Pos_B6_01_BL_T8_B.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_5H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_11_5H_T12.d Lipid_Pos_B2_11_5H_T12.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_5H_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_11_5H_T16.d Lipid_Pos_B7_11_5H_T16.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_5H_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_11_5H_T20.d Lipid_Pos_B4_11_5H_T20.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_5H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_11_5H_T4.d Lipid_Pos_B4_11_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_5H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_11_5H_T8.d Lipid_Pos_B4_11_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_9H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_11_9H_T0.d Lipid_Pos_B6_11_9H_T0.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_9H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_11_9H_T12.d Lipid_Pos_B3_11_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_9H_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_11_9H_T16.d Lipid_Pos_B1_11_9H_T16.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_9H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_11_9H_T4.d Lipid_Pos_B5_11_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_9H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_11_9H_T8.d Lipid_Pos_B1_11_9H_T8.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_BL_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_11_BL_T0.d Lipid_Pos_B4_11_BL_T0.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_BL_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_11_BL_T12.d Lipid_Pos_B6_11_BL_T12.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_BL_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_11_BL_T16A.d Lipid_Pos_B5_11_BL_T16.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_BL_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_11_BL_T20.d Lipid_Pos_B3_11_BL_T20.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_BL_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_11_BL_T4.d Lipid_Pos_B1_11_BL_T4.d"}
+},
+{
+"Subject ID":"Subject_11",
+"Sample ID":"11_BL_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_11_BL_T8.d Lipid_Pos_B1_11_BL_T8.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_5H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_14_5H_T0.d Lipid_Pos_B1_14_5H_T0_B.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_5H_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_14_5H_T16.d Lipid_Pos_B4_14_5H_T16_Rerun.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_5H_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_14_5H_T20.d Lipid_Pos_B7_14_5H_T20.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_5H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_14_5H_T4_RS.d Lipid_Pos_B5_14_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_5H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_14_5H_T8.d Lipid_Pos_B1_14_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_9H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_14_9H_T0A.d Lipid_Pos_B5_14_9H_T0.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_9H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_14_9H_T12.d Lipid_Pos_B3_14_9H_T12_B.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_9H_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_14_9H_T16.d Lipid_Pos_B5_14_9H_T16.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_9H_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_14_9H_T20B.d Lipid_Pos_B6_14_9H_T20_B.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_9H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_14_9H_T4.d Lipid_Pos_B3_14_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_9H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_14_9H_T8.d Lipid_Pos_B2_14_9H_T8.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_BL_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_14_BL_T0.d Lipid_Pos_B2_14_BL_T0.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_BL_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_14_BL_T12.d Lipid_Pos_B4_14_BL_T12.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_BL_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_14_BL_T16.d Lipid_Pos_B6_14_BL_T16.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_BL_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_14_BL_T20A.d Lipid_Pos_B6_14_BL_T20.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_BL_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_14_BL_T4.d Lipid_Pos_B4_14_BL_T4.d"}
+},
+{
+"Subject ID":"Subject_14",
+"Sample ID":"14_BL_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_14_BL_T8.d Lipid_Pos_B7_14_BL_T8.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_5H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_16_5H_T0.d Lipid_Pos_B4_16_5H_T0.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_5H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_16_5H_T12.d Lipid_Pos_B5_16_5H_T12.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_5H_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_16_5H_T16.d Lipid_Pos_B4_16_5H_T16_B.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_5H_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_16_5H_T20.d Lipid_Pos_B5_16_5H_T20.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_5H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_16_5H_T4.d Lipid_Pos_B5_16_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_5H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_16_5H_T8.d Lipid_Pos_B1_16_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_9H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_16_9H_T0.d Lipid_Pos_B1_16_9H_T0.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_9H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_16_9H_T12.d Lipid_Pos_B5_16_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_9H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_16_9H_T4.d Lipid_Pos_B1_16_9H_T4_B.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_9H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_16_9H_T8.d Lipid_Pos_B1_16_9H_T8.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_BL_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_16_BL_T0.d Lipid_Pos_B5_16_BL_T0_B.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_BL_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_16_BL_T12.d Lipid_Pos_B4_16_BL_T12.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_BL_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_16_BL_T16.d Lipid_Pos_B6_16_BL_T16.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_BL_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_16_BL_T20.d Lipid_Pos_B1_16_BL_T20.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_BL_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_16_BL_T4.d Lipid_Pos_B4_16_BL_T4.d"}
+},
+{
+"Subject ID":"Subject_16",
+"Sample ID":"16_BL_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_16_BL_T8.d Lipid_Pos_B6_16_BL_T8.d"}
+},
+{
+"Subject ID":"Subject_2",
+"Sample ID":"2_5H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_02_5H_T0.d Lipid_Pos_B2_02_5H_T0_B.d"}
+},
+{
+"Subject ID":"Subject_2",
+"Sample ID":"2_5H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_02_5H_T12.d Lipid_Pos_B2_02_5H_T12.d"}
+},
+{
+"Subject ID":"Subject_2",
+"Sample ID":"2_5H_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_02_5H_T16A.d Lipid_Pos_B1_02_5H_T16.d"}
+},
+{
+"Subject ID":"Subject_2",
+"Sample ID":"2_5H_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_02_5H_T20.d Lipid_Pos_B4_02_5H_T20.d"}
+},
+{
+"Subject ID":"Subject_2",
+"Sample ID":"2_5H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_02_5H_T4.d Lipid_Pos_B5_02_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_2",
+"Sample ID":"2_5H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_02_5H_T8.d Lipid_Pos_B5_02_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_2",
+"Sample ID":"2_9H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_02_9H_T0_RR.d Lipid_Pos_B2_02_9H_T0.d"}
+},
+{
+"Subject ID":"Subject_2",
+"Sample ID":"2_9H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_02_9H_T12_RR.d Lipid_Pos_B5_02_9H_T12_B.d"}
+},
+{
+"Subject ID":"Subject_2",
+"Sample ID":"2_9H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_02_9H_T4.d Lipid_Pos_B6_02_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_2",
+"Sample ID":"2_9H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_02_9H_T8.d Lipid_Pos_B1_02_9H_T8.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_5H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_04_5H_T0A.d Lipid_Pos_B7_04_5H_T0.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_5H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_04_5H_T12.d Lipid_Pos_B4_04_5H_T12.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_5H_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_04_5H_T16.d Lipid_Pos_B3_04_5H_T16.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_5H_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_04_5H_T20.d Lipid_Pos_B4_04_5H_T20.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_5H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_04_5H_T4.d Lipid_Pos_B2_04_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_5H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_04_5H_T8.d Lipid_Pos_B2_04_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_9H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_04_9H_T0.d Lipid_Pos_B6_04_9H_T0.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_9H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_04_9H_T12.d Lipid_Pos_B6_04_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_9H_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_04_9H_T16.d Lipid_Pos_B1_04_9H_T16.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_9H_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_04_9H_T20.d Lipid_Pos_B4_04_9H_T20_B.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_9H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_04_9H_T4.d Lipid_Pos_B5_04_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_9H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_04_9H_T8.d Lipid_Pos_B3_04_9H_T8_B.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_BL_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_04_BL_T0B.d Lipid_Pos_B3_04_BL_T0.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_BL_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_04_BL_T12.d Lipid_Pos_B7_04_BL_T12.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_BL_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_04_BL_T16.d Lipid_Pos_B6_04_BL_T16.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_BL_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_04_BL_T20.d Lipid_Pos_B7_04_BL_T20.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_BL_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_04_BL_T4.d Lipid_Pos_B3_04_BL_T4.d"}
+},
+{
+"Subject ID":"Subject_4",
+"Sample ID":"4_BL_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_04_BL_T8.d Lipid_Pos_B4_04_BL_T8.d"}
+},
+{
+"Subject ID":"Subject_8",
+"Sample ID":"8_9H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_08_9H_T0.d Lipid_Pos_B4_08_9H_T0.d"}
+},
+{
+"Subject ID":"Subject_8",
+"Sample ID":"8_9H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_08_9H_T12.d Lipid_Pos_B5_08_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_8",
+"Sample ID":"8_9H_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_08_9H_T16.d Lipid_Pos_B4_08_9H_T16_B.d"}
+},
+{
+"Subject ID":"Subject_8",
+"Sample ID":"8_9H_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_08_9H_T20.d Lipid_Pos_B5_08_9H_T20.d"}
+},
+{
+"Subject ID":"Subject_8",
+"Sample ID":"8_9H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_08_9H_T4.d Lipid_Pos_B2_08_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_5H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_09_5H_T0_RS.d Lipid_Pos_B2_09_5H_T0.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_5H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_09_5H_T12.d Lipid_Pos_B7_09_5H_T12.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_5H_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_09_5H_T16.d Lipid_Pos_B3_09_5H_T16.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_5H_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_09_5H_T20_RRB4.d Lipid_Pos_B6_09_5H_T20.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_5H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_09_5H_T4.d Lipid_Pos_B6_09_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_5H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_09_5H_T8.d Lipid_Pos_B5_09_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_9H_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_09_9H_T0.d Lipid_Pos_B3_09_9H_T0.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_9H_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_09_9H_T12.d Lipid_Pos_B5_09_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_9H_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_09_9H_T16.d Lipid_Pos_B3_09_9H_T16.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_9H_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_09_9H_T20.d Lipid_Pos_B6_09_9H_T20.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_9H_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_09_9H_T4.d Lipid_Pos_B3_09_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_9H_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_09_9H_T8.d Lipid_Pos_B2_09_9H_T8_B.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_BL_0",
+"Factors":{"Gender":"M","Time":"zero","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_09_BL_T0.d Lipid_Pos_B3_09_BL_T0.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_BL_12",
+"Factors":{"Gender":"M","Time":"12","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_09_BL_T12A.d Lipid_Pos_B1_09_BL_T12.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_BL_16",
+"Factors":{"Gender":"M","Time":"16","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_09_BL_T16.d Lipid_Pos_B2_09_BL_T16.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_BL_20",
+"Factors":{"Gender":"M","Time":"20","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_09_BL_T20A.d Lipid_Pos_B2_09_BL_T20_B.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_BL_4",
+"Factors":{"Gender":"M","Time":"4","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_09_BL_T4.d Lipid_Pos_B2_09_BL_T4.d"}
+},
+{
+"Subject ID":"Subject_9",
+"Sample ID":"9_BL_8",
+"Factors":{"Gender":"M","Time":"8","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_09_BL_T8A.d Lipid_Pos_B4_09_BL_T8.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_5H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_10_5H_T12.d Lipid_Pos_B5_10_5H_T12.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_5H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_10_5H_T16.d Lipid_Pos_B7_10_5H_T16.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_5H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_10_5H_T4.d Lipid_Pos_B2_10_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_5H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_10_5H_T8.d Lipid_Pos_B2_10_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_9H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_10_9H_T12.d Lipid_Pos_B3_10_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_9H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_10_9H_T16.d Lipid_Pos_B7_10_9H_T16.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_9H_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_10_9H_T20.d Lipid_Pos_B6_10_9H_T20.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_9H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_10_9H_T4.d Lipid_Pos_B7_10_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_9H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_10_9H_T8.d Lipid_Pos_B2_10_9H_T8.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_BL_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_10_BL_T0.d Lipid_Pos_B3_10_BL_T0_B.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_BL_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_10_BL_T12.d Lipid_Pos_B2_10_BL_T12.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_BL_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_10_BL_T16.d Lipid_Pos_B6_10_BL_T16.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_BL_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_10_BL_T20A.d Lipid_Pos_B6_10_BL_T20.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_BL_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_10_BL_T4.d Lipid_Pos_B3_10_BL_T4.d"}
+},
+{
+"Subject ID":"Subject_10",
+"Sample ID":"10_BL_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_10_BL_T8.d Lipid_Pos_B2_10_BL_T8.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_5H_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_12_5H_T0.d Lipid_Pos_B3_12_5H_T0.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_5H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_12_5H_T12A.d Lipid_Pos_B1_12_5H_T12_B.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_5H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_12_5H_T16.d Lipid_Pos_B2_12_5H_T16_B.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_5H_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_12_5H_T20.d Lipid_Pos_B3_12_5H_T20.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_5H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_12_5H_T4.d Lipid_Pos_B7_12_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_5H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_12_5H_T8.d Lipid_Pos_B5_12_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_9H_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_12_9H_T0.d Lipid_Pos_B4_12_9H_T0.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_9H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_12_9H_T12_RR.d Lipid_Pos_B4_12_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_9H_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_12_9H_T20.d Lipid_Pos_B5_12_9H_T20.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_9H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_12_9H_T4.d Lipid_Pos_B2_12_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_9H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_12_9H_T8.d Lipid_Pos_B2_12_9H_T8.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_BL_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_12_BL_T0.d Lipid_Pos_B3_12_BL_T0.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_BL_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_12_BL_T12.d Lipid_Pos_B7_12_BL_T12.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_BL_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_12_BL_T16.d Lipid_Pos_B2_12_BL_T16.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_BL_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_12_BL_T20.d Lipid_Pos_B7_12_BL_T20.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_BL_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_12_BL_T4.d Lipid_Pos_B5_12_BL_T4.d"}
+},
+{
+"Subject ID":"Subject_12",
+"Sample ID":"12_BL_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_12_BL_T8.d Lipid_Pos_B2_12_BL_T8.d"}
+},
+{
+"Subject ID":"Subject_13",
+"Sample ID":"13_9H_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_13_9H_T0.d Lipid_Pos_B7_13_9H_T0_B.d"}
+},
+{
+"Subject ID":"Subject_13",
+"Sample ID":"13_9H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_13_9H_T12A.d Lipid_Pos_B1_13_9H_T12_B.d"}
+},
+{
+"Subject ID":"Subject_13",
+"Sample ID":"13_9H_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_13_9H_T20.d Lipid_Pos_B2_13_9H_T20.d"}
+},
+{
+"Subject ID":"Subject_13",
+"Sample ID":"13_9H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_13_9H_T4.d Lipid_Pos_B6_13_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_13",
+"Sample ID":"13_9H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_13_9H_T8.d Lipid_Pos_B7_13_9H_T8.d"}
+},
+{
+"Subject ID":"Subject_13",
+"Sample ID":"13_BL_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_13_BL_T0.d Lipid_Pos_B5_13_BL_T0.d"}
+},
+{
+"Subject ID":"Subject_13",
+"Sample ID":"13_BL_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_13_BL_T12.d Lipid_Pos_B7_13_BL_T12.d"}
+},
+{
+"Subject ID":"Subject_13",
+"Sample ID":"13_BL_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_13_BL_T4B.d Lipid_Pos_B1_13_BL_T4.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_5H_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_15_5H_T0.d Lipid_Pos_B3_15_5H_T0.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_5H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_15_5H_T12.d Lipid_Pos_B6_15_5H_T12.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_5H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_15_5H_T16.d Lipid_Pos_B5_15_5H_T16.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_5H_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_15_5H_T20.d Lipid_Pos_B1_15_5H_T20.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_5H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_15_5H_T4A.d Lipid_Pos_B1_15_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_5H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_15_5H_T8.d Lipid_Pos_B3_15_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_9H_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_15_9H_T0.d Lipid_Pos_B4_15_9H_T0.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_9H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_15_9H_T12.d Lipid_Pos_B6_15_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_9H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_15_9H_T16.d Lipid_Pos_B6_15_9H_T16.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_9H_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_15_9H_T20.d Lipid_Pos_B7_15_9H_T20.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_9H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_15_9H_T4.d Lipid_Pos_B1_15_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_9H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_15_9H_T8.d Lipid_Pos_B1_15_9H_T8.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_BL_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_15_BL_T0.d Lipid_Pos_B6_15_BL_T0.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_BL_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_15_BL_T12.d Lipid_Pos_B2_15_BL_T12.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_BL_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_15_BL_T16.d Lipid_Pos_B6_15_BL_T16.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_BL_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_15_BL_T20.d Lipid_Pos_B7_15_BL_T20.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_BL_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_15_BL_T4.d Lipid_Pos_B4_15_BL_T4.d"}
+},
+{
+"Subject ID":"Subject_15",
+"Sample ID":"15_BL_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_15_BL_T8B.d Lipid_Pos_B2_15_BL_T8.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_5H_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_17_5H_T0.d Lipid_Pos_B5_17_5H_T0_B.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_5H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_17_5H_T12.d Lipid_Pos_B6_17_5H_T12.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_5H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_17_5H_T16.d Lipid_Pos_B5_17_5H_T16.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_5H_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_17_5H_T20.d Lipid_Pos_B3_17_5H_T20.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_5H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_17_5H_T4.d Lipid_Pos_B2_17_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_5H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_17_5H_T8.d Lipid_Pos_B2_17_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_9H_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_17_9H_T0.d Lipid_Pos_B6_17_9H_T0_B.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_9H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_17_9H_T12.d Lipid_Pos_B4_17_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_9H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_17_9H_T16.d Lipid_Pos_B4_17_9H_T16.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_9H_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_17_9H_T20.d Lipid_Pos_B6_17_9H_T20_B.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_9H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_17_9H_T4.d Lipid_Pos_B3_17_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_9H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_17_9H_T8.d Lipid_Pos_B1_17_9H_T8.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_BL_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_17_BL_T12.d Lipid_Pos_B3_17_BL_T12.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_BL_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_17_BL_T16A.d Lipid_Pos_B1_17_BL_T16.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_BL_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_17_BL_T20.d Lipid_Pos_B1_17_BL_T20.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_BL_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_17_BL_T4.d Lipid_Pos_B6_17_BL_T4.d"}
+},
+{
+"Subject ID":"Subject_17",
+"Sample ID":"17_BL_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_17_BL_T8.d Lipid_Pos_B4_17_BL_T8.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_5H_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_03_5H_T0.d Lipid_Pos_B4_03_5H_T0_B.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_5H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_03_5H_T12B.d Lipid_Pos_B2_03_5H_T12.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_5H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_03_5H_T16.d Lipid_Pos_B1_03_5H_T16.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_5H_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_03_5H_T20.d Lipid_Pos_B4_03_5H_T20.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_5H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_03_5H_T4A.d Lipid_Pos_B6_03_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_5H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_03_5H_T8.d Lipid_Pos_B5_03_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_9H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_03_9H_T12.d Lipid_Pos_B3_03_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_9H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_03_9H_T16.d Lipid_Pos_B1_03_9H_T16.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_9H_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B2_03_9H_T20.d Lipid_Pos_B3_03_9H_T20.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_9H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_03_9H_T4.d Lipid_Pos_B4_03_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_9H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_03_9H_T8.d Lipid_Pos_B1_03_9H_T8.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_BL_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_03_BL_T0.d Lipid_Pos_B6_03_BL_T0.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_BL_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_03_BL_T12.d Lipid_Pos_B2_03_BL_T12.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_BL_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_03_BL_T16B.d Lipid_Pos_B1_03_BL_T16.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_BL_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_03_BL_T20.d Lipid_Pos_B3_03_BL_T20.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_BL_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_03_BL_T4.d Lipid_Pos_B7_03_BL_T4_B.d"}
+},
+{
+"Subject ID":"Subject_3",
+"Sample ID":"3_BL_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"BL"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_03_BL_T8.d Lipid_Pos_B1_03_BL_T8.d"}
+},
+{
+"Subject ID":"Subject_510",
+"Sample ID":"510_5H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_0510_5H_T12.d Lipid_Pos_B5_0510_5H_T12.d"}
+},
+{
+"Subject ID":"Subject_510",
+"Sample ID":"510_5H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_0510_5H_T16.d Lipid_Pos_B1_0510_5H_T16.d"}
+},
+{
+"Subject ID":"Subject_510",
+"Sample ID":"510_5H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_0510_5H_T4.d Lipid_Pos_B4_0510_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_510",
+"Sample ID":"510_5H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_0510_5H_T8.d Lipid_Pos_B2_0510_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_510",
+"Sample ID":"510_9H_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_0510_9H_T0.d Lipid_Pos_B5_0510_9H_T0.d"}
+},
+{
+"Subject ID":"Subject_510",
+"Sample ID":"510_9H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_0510_9H_T12.d Lipid_Pos_B7_0510_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_510",
+"Sample ID":"510_9H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_0510_9H_T16.d Lipid_Pos_B5_0510_9H_T16.d"}
+},
+{
+"Subject ID":"Subject_510",
+"Sample ID":"510_9H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B3_0510_9H_T4.d Lipid_Pos_B5_0510_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_510",
+"Sample ID":"510_9H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B9_0510_9H_T8.d Lipid_Pos_B7_0510_9H_T8_B.d"}
+},
+{
+"Subject ID":"Subject_7",
+"Sample ID":"7_5H_0",
+"Factors":{"Gender":"F","Time":"zero","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_07_5H_T0.d Lipid_Pos_B5_07_5H_T0.d"}
+},
+{
+"Subject ID":"Subject_7",
+"Sample ID":"7_5H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_07_5H_T12.d Lipid_Pos_B4_07_5H_T12.d"}
+},
+{
+"Subject ID":"Subject_7",
+"Sample ID":"7_5H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_07_5H_T16.d Lipid_Pos_B5_07_5H_T16_B.d"}
+},
+{
+"Subject ID":"Subject_7",
+"Sample ID":"7_5H_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B6_07_5H_T20.d Lipid_Pos_B7_07_5H_T20.d"}
+},
+{
+"Subject ID":"Subject_7",
+"Sample ID":"7_5H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_07_5H_T4.d Lipid_Pos_B6_07_5H_T4.d"}
+},
+{
+"Subject ID":"Subject_7",
+"Sample ID":"7_5H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"5H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_07_5H_T8.d Lipid_Pos_B4_07_5H_T8.d"}
+},
+{
+"Subject ID":"Subject_7",
+"Sample ID":"7_9H_12",
+"Factors":{"Gender":"F","Time":"12","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B8_07_9H_T12.d Lipid_Pos_B6_07_9H_T12.d"}
+},
+{
+"Subject ID":"Subject_7",
+"Sample ID":"7_9H_16",
+"Factors":{"Gender":"F","Time":"16","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_07_9H_T16.d Lipid_Pos_B1_07_9H_T16.d"}
+},
+{
+"Subject ID":"Subject_7",
+"Sample ID":"7_9H_20",
+"Factors":{"Gender":"F","Time":"20","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B5_07_9H_T20.d Lipid_Pos_B5_07_9H_T20.d"}
+},
+{
+"Subject ID":"Subject_7",
+"Sample ID":"7_9H_4",
+"Factors":{"Gender":"F","Time":"4","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B7_07_9H_T4.d Lipid_Pos_B3_07_9H_T4.d"}
+},
+{
+"Subject ID":"Subject_7",
+"Sample ID":"7_9H_8",
+"Factors":{"Gender":"F","Time":"8","Sleep Window (Hours)":"9H"},
+"Additional sample data":{"RAW_FILE_NAME":"Aqueous_B4_07_9H_T8.d Lipid_Pos_B2_07_9H_T8.d"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"These blood (plasma) samples were collected through an IV catheter in human participants in a Clinical Translational Study investigating the metabolic consequences of insufficient sleep.","SAMPLE_TYPE":"Blood (plasma)"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"This was a cross-over design with baseline (BL; 9h per night sleep with controlled energy intake), control (9H; 9h per night sleep with ad libitum energy intake), and insufficient sleep (5H; 5h per night sleep with ad libitum energy intake) conditions. Baseline lasted 3 days and control and insufficient sleep conditions lasted 5 days."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"For sample preparation, plasma samples were thawed at room temperature and briefly vortexed. 100 uL of each sample was transferred to a 1.5 mL microcentrifuge tube and kept at 0°C. 10 uL of hydrophobic and hydrophilic standards and spikes at room temperature were added to each sample, and then each sample vortexed for 10s. 400 uL of ice-cold methanol was added to precipitate proteins. Tubes were then vortexed for 10s and then centrifuged for 15 min at 0°C at 18,000 x g. The supernatant was transferred to a clean glass culture tube using a plastic pipette. Samples were dried in glass culture tubes placed under N2 at 35°C for approximately 1h. Using a glass pipette, 3 mL of methyl tert-butyl ether (MTBE) was added to the dried methanol residue in each glass culture tube. Tubes were vortexed for 30s. 750 uL of water was added and tubes were vortexed for 10s. Tubes were centrifuged for 10 min at room temperature at ~200 x g. 2.5 mL of the resulting MTBE layer (hydrophobic fraction) was transferred to a new glass culture tube; the remaining layer was the hydrophilic fraction. 3.0 mL of MTBE was added to the remaining hydrophilic fraction and tubes were vortexed for 10s. These tubes were again centrifuged for 10 min at room temperature at ~200 x g. 3.0 mL of MTBE was aspirated and combined with the first MTBE layer. The MTBE fractions were dried under N2 at 35°C and immediately re-suspended in 200 uL of methanol. Each tube was vortexed for 5s, transferred to a glass auto-sampler vial with a glass insert using a Pasteur pipette. Samples were stored at -80°C. The hydrophilic fractions were dried under N2 at 35°C. 100 uL of water and 400 uL of ice-cold methanol were added to the dried hydrophilic fraction. Tubes were vortexed for 10s and centrifuged immediately at ~200 x g for 1 min. Supernatants from each tube were transferred to a 1.5 mL microcentrifuge tube using a Pasteur pipette. These tubes were then stored at -80°C for 25 min then centrifuged for 15 min at 0°C and 18,000 x g. The supernatant was transferred to a new 1.5 mL microcentrifuge tube using a plastic pipette. These tubes were dried in a vacuum centrifugal concentrator at 45°C and re-suspended in 100 uL of 95:5 water: acetonitrile. Each tube was vortexed for 30s and transferred to a glass auto-sampler vial with a glass insert using a plastic pipette tip. Samples were stored at -80°C."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"HILIC","INSTRUMENT_NAME":"Agilent 1200","COLUMN_NAME":"Phenomenex Kinetex HILIC 100A (50 x 2.1 mm, 2.6um)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Agilent 6520 QTOF","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"The hydrophilic fraction mass spectrometry conditions were as follows: Agilent 6520 Quadrupole Time-of-Flight mass spectrometer (Q-TOF-MS) in positive ionization mode with ESI source, mass range 50–1700 m/z, scan rate 2.21, gas temperature 300°C, gas flow 10.0L/min, nebulizer 30 psi, skimmer 60V, capillary voltage 4000V, fragmentor 120V, reference masses 121.050873 and 922.009798 (Agilent reference mix).","MS_RESULTS_FILE":"ST001440_AN002406_Results.txt UNITS:raw counts Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+

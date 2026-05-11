@@ -1,0 +1,68 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST003019","ANALYSIS_ID":"AN004953","VERSION":"1","CREATED_ON":"December 19, 2023, 2:43 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Metabolomic profiling of PMM2-CDG brain organoids part 3","PROJECT_SUMMARY":"Summary PMM2-CDG is a rare inborn error of metabolism caused by deficiency of the PMM enzyme, which leads to impaired protein glycosylation. While the disorder has primarily neurological presentation, there is limited knowledge about the specific brain-related changes that result from PMM deficiency. Utilizing 3D brain organoids derived from individuals with PMM2-CDG, we identified abnormal glucose metabolism in PMM2-CDG organoids, indicating disturbances in metabolic utilization. In this experiment, day 40 organoids were used and GC/MS was performed to specifically quantify sugars such as polyols and hexoses.","INSTITUTE":"Mayo Clinic","LAST_NAME":"Radenkovic","FIRST_NAME":"Silvia","ADDRESS":"200 2nd Ave SW Rochester MN","EMAIL":"radenkovic.silvia@mayo.edu","PHONE":"507(77) 6-6107","FUNDING_SOURCE":"NIH, KU Leuven"},
+
+"STUDY":{"STUDY_TITLE":"Metabolomic profiling of PMM2-CDG brain organoids by GC/MS","STUDY_SUMMARY":"PMM2-CDG is a rare inborn error of metabolism caused by deficiency of the PMM enzyme, which leads to impaired protein glycosylation. While the disorder has primarily neurological presentation, there is limited knowledge about the specific brain-related changes that result from PMM deficiency. Utilizing 3D brain organoids derived from individuals with PMM2-CDG, we identified abnormal glucose metabolism in PMM2-CDG organoids, indicating disturbances in metabolic utilization. In this experiment, day 160 organoids were used.","INSTITUTE":"Mayo Clinic","LAST_NAME":"Radenkovic","FIRST_NAME":"Silvia","ADDRESS":"200 2nd Ave SW Rochester MN, USA","EMAIL":"radenkovic.silvia@mayo.edu","PHONE":"507(77) 6-6107"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mammal","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","GENOTYPE_STRAIN":"WT/PMM2-CDG","AGE_OR_AGE_RANGE":"5-25","GENDER":"Male and female"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"C1",
+"Sample ID":"S1",
+"Factors":{"Genotype":"CTR"},
+"Additional sample data":{"RAW_FILE_NAME":"SR01"}
+},
+{
+"Subject ID":"P1",
+"Sample ID":"S2",
+"Factors":{"Genotype":"PMM2"},
+"Additional sample data":{"RAW_FILE_NAME":"SR02"}
+},
+{
+"Subject ID":"C2",
+"Sample ID":"S3",
+"Factors":{"Genotype":"CTR"},
+"Additional sample data":{"RAW_FILE_NAME":"SR03"}
+},
+{
+"Subject ID":"P2",
+"Sample ID":"S4",
+"Factors":{"Genotype":"PMM2"},
+"Additional sample data":{"RAW_FILE_NAME":"SR04"}
+},
+{
+"Subject ID":"C3",
+"Sample ID":"S5",
+"Factors":{"Genotype":"CTR"},
+"Additional sample data":{"RAW_FILE_NAME":"SR05"}
+},
+{
+"Subject ID":"P3",
+"Sample ID":"S6",
+"Factors":{"Genotype":"PMM2"},
+"Additional sample data":{"RAW_FILE_NAME":"SR06"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Brain were collected at day in vitro 160. Briefly, 5 organoids per cell line were collected and washed three times in DPBS (Gibco). The DPBS was then removed, the organoids flash frozen and kept in -80 °C prior to metabolomics experiments. The metabolites were extracted using two phase extraction protocol. First, the organoids were transferred to lysing matrix tube and 350 µL of ice-cold extraction buffer (80 % MeOH, IS) was added to the sample. Next, the organoids were lyzed with ribolyzer, the lysate transferred to 1.5 mL Eppendorf tube and placed overnight at -80 °C. Further, the samples were centrifuged at 15,000 rpm, 4 °C, 20 min. 100 µL of supernatant was transferred to a fresh Eppendorf tube and 35 µL of ddH20 was added, followed by 800 µL 100% chloroform. The samples were then vortexed and stored at 4 °C overnight. Next, the polar phase was the used for Gas Chromatography/Mass Spectrometry (GC/MS)","SAMPLE_TYPE":"Brain organoids","STORAGE_CONDITIONS":"-80℃"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Samples were not treated"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"The metabolites were extracted from the brain organoids using double phase metabolite extration. Standards containing metabolites of interest were prepared simultaneously and dried overnight together with cellular extracts by vacuum centrifugation at 4 °C. The following day, 20 µL of methoxyamine (MOX) (Sigma Aldrich) was added to the samples and they were incubated for 90 min at 37 °C. Next, 60 µL of N, O-bis(trimethylsilyl)trifluoroacetamide (TMS) (Sigma Aldrich) was added to the samples, which were then incubated at 60 °C for 30 min. Samples were kept overnight in a dry and cool place to allow further derivatization with TMS","PROCESSING_STORAGE_CONDITIONS":"-80℃","EXTRACT_STORAGE":"-80℃","SAMPLE_DERIVATIZATION":"MOX, TMS"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"Agilent 7890A GC (Agilent Technologies) coupled with an HP-5 ms 5 % phenyl methyl silox capillary column (30 m, 0.25 mm, 0.25 um, Agilent Technologies)","CHROMATOGRAPHY_TYPE":"GC","INSTRUMENT_NAME":"Agilent 7890A","COLUMN_NAME":"Agilent HP-5ms (30m x 0.25mm, 0.25um)","SOLVENT_A":"N/A","SOLVENT_B":"N/A","FLOW_GRADIENT":"The temperature gradient applied was as follows: 2 min 100°C, next 175 °C at Δ20 °C/min, followed by an increase to 230 °C at Δ4 °C/min, kept at 230 °C for 3 min, increased to 300 °C at Δ 40°C/min and lastly kept at 300 °C for 5 min. The column was further baked for another 3 min at 325 °C after the gradient.","FLOW_RATE":"NA","COLUMN_TEMPERATURE":"Gradient"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Agilent 7000B","INSTRUMENT_TYPE":"Triple quadrupole","MS_TYPE":"EI","ION_MODE":"NEGATIVE","MS_COMMENTS":"Mass Hunter Workstation software with the Quantitative Analysis Version B.06.00/Build 6.0.388.0 Specific metabolites were identified based on their fragment formula (SIM)/elution time"},
+
+"MS_METABOLITE_DATA":{
+"Units":"AUC",
+
+"Data":[{"Metabolite":"Fructose_oxTMS_307_abundant","S1":"1.315087642","S2":"1.09158405","S3":"0.868233333","S4":"0.741163641","S5":"0.816679025","S6":"0.710954379"},{"Metabolite":"Galactose_oxTMS","S1":"1.00055359","S2":"3.107120254","S3":"0.729658974","S4":"3.040358416","S5":"1.269787436","S6":"1.738929599"},{"Metabolite":"Glucose_oxTMS","S1":"1.065007976","S2":"0.871516994","S3":"0.871790376","S4":"0.589548098","S5":"1.063201648","S6":"0.992997595"},{"Metabolite":"Mannitol_oxTMS","S1":"1.092587181","S2":"0.74129157","S3":"0.924007145","S4":"0.746709126","S5":"0.983405674","S6":"0.783476124"},{"Metabolite":"Sorbitol_oXTMS_307","S1":"1.00583954","S2":"0.808770683","S3":"1.022566337","S4":"0.578601147","S5":"0.971594123","S6":"0.681856687"},{"Metabolite":"Galactitol_oxTMS_307","S1":"1.390668617","S2":"1.008691416","S3":"0.667865773","S4":"0.834605051","S5":"0.94146561","S6":"0.706650726"}],
+
+"Metabolites":[{"metabolite_name":"Fructose_oxTMS_307_abundant"},{"metabolite_name":"Galactose_oxTMS"},{"metabolite_name":"Glucose_oxTMS"},{"metabolite_name":"Mannitol_oxTMS"},{"metabolite_name":"Sorbitol_oXTMS_307"},{"metabolite_name":"Galactitol_oxTMS_307"}]
+}
+
+}
+

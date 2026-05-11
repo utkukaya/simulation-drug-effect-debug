@@ -1,0 +1,1028 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000634","ANALYSIS_ID":"AN000966","VERSION":"1","CREATED_ON":"June 25, 2017, 9:13 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Metabolomic Mechanisms of Dietary Salt Effects on Blood Pressure","PROJECT_SUMMARY":"Enhanced sensitivity of blood pressure to salt intake is observed in approximately 50% of hypertensive patients, reaching 75% in African American hypertensive patients. We recently discovered a novel role of abnormal cellular intermediary metabolism in hypertension in the Dahl salt-sensitive (SS) rat, the most commonly used polygenic, hereditary model of human salt-sensitive hypertension. We propose to test the hypothesis that blood pressure sensitivity to dietary salt intake in human is associated with metabolite changes in the urine. Leveraging the expertise and resources at the Mayo Clinic Metabolomics Resources Core, we propose to perform targeted LC/MS analysis and NMR spectra generation in urine samples obtained from a subset of subjects from the Dietary Approaches to Stop Hypertension – Sodium (DASH2) clinical trial and kidney tissue extract and urine samples from SS rats and a newly generated transgenic rat that overexpresses fumarase (SS.Fh1+). The study will be the first to systematically characterize urinary metabolite profiles associated with blood pressure response to salt in humans. The study is anticipated to generate new insight into the mechanisms (particularly renal mechanisms) underlying salt-sensitive hypertension. Findings of the proposed study could lead to an expanded clinical study as well as mechanistic studies in animal models.","INSTITUTE":"Mayo Clinic","LAST_NAME":"Liang","FIRST_NAME":"Mingyu","ADDRESS":"Medical College of Wisconsin 8701 Watertown Plank Road Milwaukee, WI 53226","EMAIL":"mliang@mcw.edu","PHONE":"414-955-8539"},
+
+"STUDY":{"STUDY_TITLE":"TCA Cycle Metabolites of Dietary Salt Effects on Blood Pressure in Human Urine from DASH2 Clinical Trial (part VII)","STUDY_SUMMARY":"The objective of the study is to identify changes of urinary metabolite profiles associated with different responses to blood pressure to salt. Subjects are derived from The Dietary approaches to stop hypertension (DASH) diet, Sodium Intake and Blood Pressure Trial (Sacks FM et al PMID: 11136953,N Engl J Med. 2001).We choose two groups subjects who meet the following conditions(the two groups are separately named A and B). We chose subjects on the Control diet .These subjects meet the blood pressure criteria described below:Group A subjects conditions: 1) On Control diet. 2) Normotensive subjects: systolic blood pressure from the low sodium visit is less than 140 and the diastolic blood pressure from low sodium visit is less than 90; 3) For group A: Either the systolic blood pressure from the high sodium visit was greater than 10 mmHg higher than the systolic blood pressure from the low sodium visit, or the diastolic blood pressure from the high sodium visit was greater than 10 mmHg higher than the diastolic blood pressure from the low sodium visit; 3) For group B: The systolic blood pressure from the high sodium visit is within 5 mmHg (i.e. +/- 5) from the systolic blood pressure from the low sodium visit, and the diastolic blood pressure from the high sodium visit is within 5 mmHg from the diastolic blood pressure from the low sodium visit. Use gas chromatography/mass spectrometry (GC/MS) analysis, and liquid chromatography/mass spectrometry (LC/MS)analysis to find the differences of metabolic profiles between the high sodium level and the low sodium level, and compare the metabolic profiles of A with the metabolic profiles of B at the low and high sodium level.","INSTITUTE":"Mayo Clinic","LAST_NAME":"Liang","FIRST_NAME":"Mingyu","ADDRESS":"Medical College of Wisconsin 8701 Watertown Plank Road Milwaukee, WI 53226","EMAIL":"mliang@mcw.edu","PHONE":"414-955-8539"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"DASH200394",
+"Sample ID":"Sample #1",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200113",
+"Sample ID":"Sample #2",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200214",
+"Sample ID":"Sample #3",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200143",
+"Sample ID":"Sample #4",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200324",
+"Sample ID":"Sample #5",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200373",
+"Sample ID":"Sample #6",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200309",
+"Sample ID":"Sample #7",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200283",
+"Sample ID":"Sample #8",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200222",
+"Sample ID":"Sample #9",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200169",
+"Sample ID":"Sample #10",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200191",
+"Sample ID":"Sample #11",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200149",
+"Sample ID":"Sample #12",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200267",
+"Sample ID":"Sample #13",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200088",
+"Sample ID":"Sample #14",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200230",
+"Sample ID":"Sample #15",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200065",
+"Sample ID":"Sample #16",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200069",
+"Sample ID":"Sample #17",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200084",
+"Sample ID":"Sample #18",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200058",
+"Sample ID":"Sample #19",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200192",
+"Sample ID":"Sample #20",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200057",
+"Sample ID":"Sample #21",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200278",
+"Sample ID":"Sample #22",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200029",
+"Sample ID":"Sample #23",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200119",
+"Sample ID":"Sample #24",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200057",
+"Sample ID":"Sample #25",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200029",
+"Sample ID":"Sample #26",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200037",
+"Sample ID":"Sample #27",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200037",
+"Sample ID":"Sample #28",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200220",
+"Sample ID":"Sample #29",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200271",
+"Sample ID":"Sample #30",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200045",
+"Sample ID":"Sample #31",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200040",
+"Sample ID":"Sample #32",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200128",
+"Sample ID":"Sample #33",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200406",
+"Sample ID":"Sample # 34",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200398",
+"Sample ID":"Sample # 35",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200160",
+"Sample ID":"Sample # 36",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200031",
+"Sample ID":"Sample # 37",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200407",
+"Sample ID":"Sample # 38",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200105",
+"Sample ID":"Sample # 39",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200020",
+"Sample ID":"Sample # 40",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200046",
+"Sample ID":"Sample # 41",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200338",
+"Sample ID":"Sample # 42",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200149",
+"Sample ID":"Sample # 43",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200264",
+"Sample ID":"Sample # 44",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200067",
+"Sample ID":"Sample # 45",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200150",
+"Sample ID":"Sample # 46",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200084",
+"Sample ID":"Sample # 47",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200264",
+"Sample ID":"Sample # 48",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200267",
+"Sample ID":"Sample # 49",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200150",
+"Sample ID":"Sample # 50",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200381",
+"Sample ID":"Sample # 51",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200222",
+"Sample ID":"Sample # 52",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200087",
+"Sample ID":"Sample # 53",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200067",
+"Sample ID":"Sample # 54",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200142",
+"Sample ID":"Sample # 55",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200119",
+"Sample ID":"Sample # 56",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200346",
+"Sample ID":"Sample # 57",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200185",
+"Sample ID":"Sample # 58",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200371",
+"Sample ID":"Sample # 59",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200290",
+"Sample ID":"Sample # 60",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200220",
+"Sample ID":"Sample # 61",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200071",
+"Sample ID":"Sample # 62",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200024",
+"Sample ID":"Sample # 63",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200370",
+"Sample ID":"Sample # 64",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200250",
+"Sample ID":"Sample # 65",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200333",
+"Sample ID":"Sample # 66",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200186",
+"Sample ID":"Sample # 67",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200128",
+"Sample ID":"Sample # 68",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200258",
+"Sample ID":"Sample # 69",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200398",
+"Sample ID":"Sample # 70",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200406",
+"Sample ID":"Sample # 71",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200142",
+"Sample ID":"Sample # 72",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200309",
+"Sample ID":"Sample # 73",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200407",
+"Sample ID":"Sample # 74",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200233",
+"Sample ID":"Sample # 75",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200158",
+"Sample ID":"Sample # 76",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200339",
+"Sample ID":"Sample # 77",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200020",
+"Sample ID":"Sample # 78",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200381",
+"Sample ID":"Sample # 79",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200046",
+"Sample ID":"Sample # 80",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200346",
+"Sample ID":"Sample # 81",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200371",
+"Sample ID":"Sample # 82",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200087",
+"Sample ID":"Sample # 83",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200185",
+"Sample ID":"Sample # 84",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200043",
+"Sample ID":"Sample # 85",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200245",
+"Sample ID":"Sample # 86",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200186",
+"Sample ID":"Sample # 87",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200043",
+"Sample ID":"Sample # 88",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200040",
+"Sample ID":"Sample # 89",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200088",
+"Sample ID":"Sample # 90",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200058",
+"Sample ID":"Sample # 91",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200233",
+"Sample ID":"Sample # 92",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200250",
+"Sample ID":"Sample # 93",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200192",
+"Sample ID":"Sample # 94",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200252",
+"Sample ID":"Sample # 95",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200045",
+"Sample ID":"Sample # 96",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200283",
+"Sample ID":"Sample # 97",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200353",
+"Sample ID":"Sample # 98",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200230",
+"Sample ID":"Sample # 99",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200386",
+"Sample ID":"Sample # 100",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200368",
+"Sample ID":"Sample # 101",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200227",
+"Sample ID":"Sample # 102",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200249",
+"Sample ID":"Sample # 103",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200069",
+"Sample ID":"Sample # 104",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200334",
+"Sample ID":"Sample # 105",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200198",
+"Sample ID":"Sample # 106",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200334",
+"Sample ID":"Sample # 107",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200252",
+"Sample ID":"Sample # 108",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200261",
+"Sample ID":"Sample # 109",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200174",
+"Sample ID":"Sample # 110",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200065",
+"Sample ID":"Sample # 111",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200245",
+"Sample ID":"Sample # 112",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200214",
+"Sample ID":"Sample # 113",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200031",
+"Sample ID":"Sample # 114",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200368",
+"Sample ID":"Sample # 115",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200386",
+"Sample ID":"Sample # 116",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200237",
+"Sample ID":"Sample # 117",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200227",
+"Sample ID":"Sample # 118",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200237",
+"Sample ID":"Sample # 119",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200249",
+"Sample ID":"Sample # 120",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200198",
+"Sample ID":"Sample # 121",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200353",
+"Sample ID":"Sample # 122",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200174",
+"Sample ID":"Sample # 123",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200373",
+"Sample ID":"Sample # 124",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200324",
+"Sample ID":"Sample # 125",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200142",
+"Sample ID":"Sample # 126",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200105",
+"Sample ID":"Sample # 127",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200113",
+"Sample ID":"Sample # 128",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200158",
+"Sample ID":"Sample # 129",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200394",
+"Sample ID":"Sample # 130",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200333",
+"Sample ID":"Sample # 131",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200338",
+"Sample ID":"Sample # 132",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200261",
+"Sample ID":"Sample # 133",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200278",
+"Sample ID":"Sample # 134",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200258",
+"Sample ID":"Sample # 135",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200271",
+"Sample ID":"Sample # 136",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200290",
+"Sample ID":"Sample # 137",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200169",
+"Sample ID":"Sample # 138",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200191",
+"Sample ID":"Sample # 139",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200071",
+"Sample ID":"Sample # 140",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200370",
+"Sample ID":"Sample # 141",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200024",
+"Sample ID":"Sample # 142",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200143",
+"Sample ID":"Sample # 143",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200339",
+"Sample ID":"Sample # 144",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200042",
+"Sample ID":"Sample # 145",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200077",
+"Sample ID":"Sample # 146",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200085",
+"Sample ID":"Sample # 147",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200179",
+"Sample ID":"Sample # 148",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200325",
+"Sample ID":"Sample # 149",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200403",
+"Sample ID":"Sample # 150",
+"Factors":{"Soduim level":"L","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200013",
+"Sample ID":"Sample # 151",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200171",
+"Sample ID":"Sample # 152",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200276",
+"Sample ID":"Sample # 153",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200282",
+"Sample ID":"Sample # 154",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200409",
+"Sample ID":"Sample # 155",
+"Factors":{"Soduim level":"L","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200042",
+"Sample ID":"Sample # 156",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200077",
+"Sample ID":"Sample # 157",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200085",
+"Sample ID":"Sample # 158",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200179",
+"Sample ID":"Sample # 159",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200325",
+"Sample ID":"Sample # 160",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200403",
+"Sample ID":"Sample # 161",
+"Factors":{"Soduim level":"H","grouping":"A"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200013",
+"Sample ID":"Sample # 162",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200171",
+"Sample ID":"Sample # 163",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200276",
+"Sample ID":"Sample # 164",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200282",
+"Sample ID":"Sample # 165",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+},
+{
+"Subject ID":"DASH200409",
+"Sample ID":"Sample # 166",
+"Factors":{"Soduim level":"H","grouping":"B"},
+"Additional sample data":{"sample type":"human urine"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"The urine samples we have were 24-hour collections occurring in the fourth week on either the low- or the high-sodium intake level. In total, 120 human samples (60 subjects, a low-sodium sample and a high-sodium sample for each subject) will be analyzed."},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"We will analyze urine specimens collected during the Dietary Approaches to Stop Hypertension – Sodium Study (DASH-Sodium or DASH2) clinical trial. More than 400 participants in the study were divided into two groups. One followed a common Western diet, while the other group followed the “healthier” DASH diet. Then each group had three 30 day periods, in random orders, that corresponded to high, intermediate, or low sodium intakes while eating their designated diet. The participants had all of their meals prepared and provided for them during the entire study. It was found that reducing sodium intake significantly reduced blood pressure especially when on the common Western diet. We have obtained urine samples and phenotypic data for a subset of the participants of the DASH2 trial form the NHLBI biospecimen and data repository BioLINCC. We selected two sub-groups of participants on the Western diet. Group A (n=31) exhibited large (>12 mmHg) differences in systolic or diastolic pressure between low- and high-sodium intakes (“salt-sensitive” group). Group B (n=29) showed similar blood pressure (differences <5 mmHg for both systolic and diastolic pressures) between low- and high-sodium intakes (“saltinsensitive” group)."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"2 drops of 6 N HCl was added in every 8 ml urine samples when the 24 hour urine was collected. All urine samples were stored in -80℃ freezer."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"GC","INSTRUMENT_NAME":"Agilent 7890B","COLUMN_NAME":"Agilent HP5-MS (30m Ã— 0.25mm, 0.25 um)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"MS_COMMENTS":"-","INSTRUMENT_NAME":"Agilent 5975C","INSTRUMENT_TYPE":"Single quadrupole","MS_TYPE":"EI","ION_MODE":"POSITIVE"},
+
+"MS_METABOLITE_DATA":{
+"Units":"uM",
+
+"Data":[{"Metabolite":"Lactate","Sample #1":"84.4","Sample #2":"68.2","Sample #3":"487.6","Sample #4":"848.8","Sample #5":"201.4","Sample #6":"26.9","Sample #7":"84.1","Sample #8":"139.2","Sample #9":"211.6","Sample #10":"123.0","Sample #11":"39.3","Sample #12":"94.4","Sample #13":"80.6","Sample #14":"22.4","Sample #15":"115.0","Sample #16":"856.3","Sample #17":"148.3","Sample #18":"75.0","Sample #19":"153.3","Sample #20":"107.6","Sample #21":"797.9","Sample #22":"596.1","Sample #23":"121.6","Sample #24":"2365.1","Sample #25":"194.7","Sample #26":"91.6","Sample #27":"39.7","Sample #28":"50.3","Sample #29":"102.6","Sample #30":"58.2","Sample #31":"132.7","Sample #32":"221.3","Sample #33":"209.1","Sample # 34":"23.7","Sample # 35":"280.6","Sample # 36":"739.3","Sample # 37":"37.0","Sample # 38":"33.9","Sample # 39":"416.3","Sample # 40":"78.5","Sample # 41":"70.7","Sample # 42":"29.6","Sample # 43":"106.5","Sample # 44":"93.5","Sample # 45":"255.7","Sample # 46":"157.4","Sample # 47":"54.5","Sample # 48":"67.6","Sample # 49":"94.6","Sample # 50":"96.4","Sample # 51":"66.8","Sample # 52":"479.2","Sample # 53":"130.3","Sample # 54":"182.0","Sample # 55":"92.1","Sample # 56":"1090.2","Sample # 57":"113.4","Sample # 58":"80.3","Sample # 59":"437.4","Sample # 60":"74.0","Sample # 61":"159.5","Sample # 62":"252.5","Sample # 63":"156.4","Sample # 64":"55.3","Sample # 65":"344.4","Sample # 66":"85.7","Sample # 67":"44.4","Sample # 68":"49.1","Sample # 69":"461.5","Sample # 70":"145.8","Sample # 71":"20.7","Sample # 72":"360.6","Sample # 73":"51.8","Sample # 74":"49.9","Sample # 75":"101.8","Sample # 76":"359.0","Sample # 77":"40.5","Sample # 78":"3724.6","Sample # 79":"50.7","Sample # 80":"49.3","Sample # 81":"72.4","Sample # 82":"206.9","Sample # 83":"50.1","Sample # 84":"161.9","Sample # 85":"55.6","Sample # 86":"362.9","Sample # 87":"60.0","Sample # 88":"45.4","Sample # 89":"122.9","Sample # 90":"20.6","Sample # 91":"154.4","Sample # 92":"64.1","Sample # 93":"235.3","Sample # 94":"256.4","Sample # 95":"154.1","Sample # 96":"53.5","Sample # 97":"94.3","Sample # 98":"662.7","Sample # 99":"272.8","Sample # 100":"528.3","Sample # 101":"199.9","Sample # 102":"84.1","Sample # 103":"323.1","Sample # 104":"925.6","Sample # 105":"103.2","Sample # 106":"531.7","Sample # 107":"330.2","Sample # 108":"132.3","Sample # 109":"226.5","Sample # 110":"301.1","Sample # 111":"466.6","Sample # 112":"60.6","Sample # 113":"230.6","Sample # 114":"38.7","Sample # 115":"187.3","Sample # 116":"449.7","Sample # 117":"92.9","Sample # 118":"50.6","Sample # 119":"73.6","Sample # 120":"441.9","Sample # 121":"872.0","Sample # 122":"222.7","Sample # 123":"607.7","Sample # 124":"54.9","Sample # 125":"181.3","Sample # 126":"186.5","Sample # 127":"707.5","Sample # 128":"84.2","Sample # 129":"312.2","Sample # 130":"46.6","Sample # 131":"140.4","Sample # 132":"28.8","Sample # 133":"122.6","Sample # 134":"98.1","Sample # 135":"643.7","Sample # 136":"744.7","Sample # 137":"69.5","Sample # 138":"151.2","Sample # 139":"87.2","Sample # 140":"259.3","Sample # 141":"116.2","Sample # 142":"378.6","Sample # 143":"423.5","Sample # 144":"29.3","Sample # 145":"169.5","Sample # 146":"244.6","Sample # 147":"138.8","Sample # 148":"141.4","Sample # 149":"127.1","Sample # 150":"172.8","Sample # 151":"126.2","Sample # 152":"75.2","Sample # 153":"134.5","Sample # 154":"164.6","Sample # 155":"1216.3","Sample # 156":"392.4","Sample # 157":"181.5","Sample # 158":"225.7","Sample # 159":"232.2","Sample # 160":"161.9","Sample # 161":"257.4","Sample # 162":"51.2","Sample # 163":"181.5","Sample # 164":"164.9","Sample # 165":"80.1","Sample # 166":"1634.1"},{"Metabolite":"Succinate","Sample #1":"15.5","Sample #2":"13.2","Sample #3":"227.7","Sample #4":"368.7","Sample #5":"36.6","Sample #6":"4.6","Sample #7":"21.1","Sample #8":"14.2","Sample #9":"26.9","Sample #10":"24.4","Sample #11":"7.8","Sample #12":"24.9","Sample #13":"61.0","Sample #14":"46.2","Sample #15":"13.3","Sample #16":"86.0","Sample #17":"68.2","Sample #18":"13.7","Sample #19":"56.0","Sample #20":"2.3","Sample #21":"58.0","Sample #22":"77.9","Sample #23":"17.8","Sample #24":"141.2","Sample #25":"67.7","Sample #26":"23.7","Sample #27":"9.9","Sample #28":"7.2","Sample #29":"13.1","Sample #30":"10.1","Sample #31":"32.3","Sample #32":"176.2","Sample #33":"33.7","Sample # 34":"4.6","Sample # 35":"38.8","Sample # 36":"36.0","Sample # 37":"16.5","Sample # 38":"10.7","Sample # 39":"10.0","Sample # 40":"40.4","Sample # 41":"20.2","Sample # 42":"6.1","Sample # 43":"25.4","Sample # 44":"26.8","Sample # 45":"118.5","Sample # 46":"17.0","Sample # 47":"12.4","Sample # 48":"25.5","Sample # 49":"83.3","Sample # 50":"21.6","Sample # 51":"7.3","Sample # 52":"55.0","Sample # 53":"15.1","Sample # 54":"170.3","Sample # 55":"29.5","Sample # 56":"450.8","Sample # 57":"14.5","Sample # 58":"17.1","Sample # 59":"113.8","Sample # 60":"15.7","Sample # 61":"12.1","Sample # 62":"171.8","Sample # 63":"4.0","Sample # 64":"8.7","Sample # 65":"17.2","Sample # 66":"11.1","Sample # 67":"6.1","Sample # 68":"14.1","Sample # 69":"167.2","Sample # 70":"13.5","Sample # 71":"3.0","Sample # 72":"19.0","Sample # 73":"17.1","Sample # 74":"12.0","Sample # 75":"741.5","Sample # 76":"67.5","Sample # 77":"8.1","Sample # 78":"36.4","Sample # 79":"4.6","Sample # 80":"9.0","Sample # 81":"14.3","Sample # 82":"54.0","Sample # 83":"9.1","Sample # 84":"49.4","Sample # 85":"28.8","Sample # 86":"15.8","Sample # 87":"4.7","Sample # 88":"20.8","Sample # 89":"14.2","Sample # 90":"19.9","Sample # 91":"251.8","Sample # 92":"591.2","Sample # 93":"72.9","Sample # 94":"7.3","Sample # 95":"32.4","Sample # 96":"9.7","Sample # 97":"9.1","Sample # 98":"369.1","Sample # 99":"36.0","Sample # 100":"158.3","Sample # 101":"483.8","Sample # 102":"8.5","Sample # 103":"147.8","Sample # 104":"64.7","Sample # 105":"7.2","Sample # 106":"30.6","Sample # 107":"5.4","Sample # 108":"21.6","Sample # 109":"1545.6","Sample # 110":"82.7","Sample # 111":"68.0","Sample # 112":"15.3","Sample # 113":"61.5","Sample # 114":"18.4","Sample # 115":"375.9","Sample # 116":"574.0","Sample # 117":"24.9","Sample # 118":"5.1","Sample # 119":"19.7","Sample # 120":"25.8","Sample # 121":"71.9","Sample # 122":"62.5","Sample # 123":"429.3","Sample # 124":"7.6","Sample # 125":"27.1","Sample # 126":"118.3","Sample # 127":"71.8","Sample # 128":"22.7","Sample # 129":"18.1","Sample # 130":"9.1","Sample # 131":"5.1","Sample # 132":"3.6","Sample # 133":"1564.3","Sample # 134":"9.7","Sample # 135":"471.5","Sample # 136":"29.0","Sample # 137":"9.8","Sample # 138":"51.0","Sample # 139":"10.7","Sample # 140":"98.1","Sample # 141":"11.9","Sample # 142":"9.5","Sample # 143":"38.4","Sample # 144":"4.9","Sample # 145":"21.6","Sample # 146":"89.7","Sample # 147":"12.5","Sample # 148":"14.1","Sample # 149":"29.9","Sample # 150":"18.0","Sample # 151":"13.2","Sample # 152":"17.6","Sample # 153":"45.1","Sample # 154":"34.3","Sample # 155":"126.2","Sample # 156":"95.5","Sample # 157":"109.6","Sample # 158":"56.4","Sample # 159":"67.7","Sample # 160":"270.1","Sample # 161":"12.8","Sample # 162":"8.9","Sample # 163":"32.1","Sample # 164":"336.4","Sample # 165":"11.2","Sample # 166":"136.4"},{"Metabolite":"Fumarate","Sample #1":"7.2","Sample #2":"5.6","Sample #3":"4.7","Sample #4":"12.2","Sample #5":"17.3","Sample #6":"2.8","Sample #7":"11.2","Sample #8":"8.2","Sample #9":"13.7","Sample #10":"11.4","Sample #11":"4.0","Sample #12":"13.0","Sample #13":"11.9","Sample #14":"5.3","Sample #15":"6.7","Sample #16":"6.5","Sample #17":"10.6","Sample #18":"6.2","Sample #19":"13.1","Sample #20":"3.6","Sample #21":"11.3","Sample #22":"8.6","Sample #23":"14.7","Sample #24":"19.2","Sample #25":"16.1","Sample #26":"13.0","Sample #27":"6.9","Sample #28":"8.6","Sample #29":"8.2","Sample #30":"4.6","Sample #31":"3.1","Sample #32":"4.4","Sample #33":"6.4","Sample # 34":"2.8","Sample # 35":"7.6","Sample # 36":"22.7","Sample # 37":"8.3","Sample # 38":"4.8","Sample # 39":"11.7","Sample # 40":"6.8","Sample # 41":"7.9","Sample # 42":"5.8","Sample # 43":"11.1","Sample # 44":"9.4","Sample # 45":"20.6","Sample # 46":"9.4","Sample # 47":"5.5","Sample # 48":"7.9","Sample # 49":"13.0","Sample # 50":"8.8","Sample # 51":"4.7","Sample # 52":"24.0","Sample # 53":"9.2","Sample # 54":"22.8","Sample # 55":"3.1","Sample # 56":"64.5","Sample # 57":"15.5","Sample # 58":"28.1","Sample # 59":"11.7","Sample # 60":"8.4","Sample # 61":"9.7","Sample # 62":"4.5","Sample # 63":"3.8","Sample # 64":"4.0","Sample # 65":"5.1","Sample # 66":"4.7","Sample # 67":"5.4","Sample # 68":"5.7","Sample # 69":"3.3","Sample # 70":"3.7","Sample # 71":"3.2","Sample # 72":"19.4","Sample # 73":"8.2","Sample # 74":"6.2","Sample # 75":"2.7","Sample # 76":"10.3","Sample # 77":"3.8","Sample # 78":"23.6","Sample # 79":"3.4","Sample # 80":"5.1","Sample # 81":"8.0","Sample # 82":"11.4","Sample # 83":"5.8","Sample # 84":"299.9","Sample # 85":"15.8","Sample # 86":"12.4","Sample # 87":"4.8","Sample # 88":"7.0","Sample # 89":"9.9","Sample # 90":"5.2","Sample # 91":"5.1","Sample # 92":"3.2","Sample # 93":"3.0","Sample # 94":"6.3","Sample # 95":"12.3","Sample # 96":"4.9","Sample # 97":"7.6","Sample # 98":"17.5","Sample # 99":"21.0","Sample # 100":"6.9","Sample # 101":"8.2","Sample # 102":"6.8","Sample # 103":"4.8","Sample # 104":"11.1","Sample # 105":"5.5","Sample # 106":"7.0","Sample # 107":"6.3","Sample # 108":"8.4","Sample # 109":"30.0","Sample # 110":"19.7","Sample # 111":"14.4","Sample # 112":"8.8","Sample # 113":"3.2","Sample # 114":"13.4","Sample # 115":"7.6","Sample # 116":"4.6","Sample # 117":"8.4","Sample # 118":"4.3","Sample # 119":"8.5","Sample # 120":"11.0","Sample # 121":"5.3","Sample # 122":"19.1","Sample # 123":"27.2","Sample # 124":"2.5","Sample # 125":"16.7","Sample # 126":"4.0","Sample # 127":"2.7","Sample # 128":"7.5","Sample # 129":"7.5","Sample # 130":"3.8","Sample # 131":"4.0","Sample # 132":"2.1","Sample # 133":"33.2","Sample # 134":"5.7","Sample # 135":"4.9","Sample # 136":"10.8","Sample # 137":"7.3","Sample # 138":"13.1","Sample # 139":"5.6","Sample # 140":"8.3","Sample # 141":"6.0","Sample # 142":"7.6","Sample # 143":"13.2","Sample # 144":"3.8","Sample # 145":"8.9","Sample # 146":"9.1","Sample # 147":"6.7","Sample # 148":"6.9","Sample # 149":"7.4","Sample # 150":"7.2","Sample # 151":"15.4","Sample # 152":"7.2","Sample # 153":"20.1","Sample # 154":"14.9","Sample # 155":"8.6","Sample # 156":"18.9","Sample # 157":"5.0","Sample # 158":"10.3","Sample # 159":"18.2","Sample # 160":"3.5","Sample # 161":"7.7","Sample # 162":"6.4","Sample # 163":"17.8","Sample # 164":"3.5","Sample # 165":"9.4","Sample # 166":"9.0"},{"Metabolite":"Oxaloacetate","Sample #1":"1.0","Sample #2":"2.1","Sample #3":"2.1","Sample #4":"2.7","Sample #5":"1.5","Sample #6":"1.0","Sample #7":"1.8","Sample #8":"2.3","Sample #9":"1.9","Sample #10":"1.7","Sample #11":"0.7","Sample #12":"1.4","Sample #13":"2.1","Sample #14":"0.6","Sample #15":"1.5","Sample #16":"3.8","Sample #17":"1.2","Sample #18":"1.4","Sample #19":"1.6","Sample #20":"0.3","Sample #21":"2.2","Sample #22":"1.9","Sample #23":"3.0","Sample #24":"1.6","Sample #25":"1.7","Sample #26":"2.7","Sample #27":"1.1","Sample #28":"1.1","Sample #29":"1.1","Sample #30":"1.0","Sample #31":"0.9","Sample #32":"2.4","Sample #33":"1.1","Sample # 34":"0.7","Sample # 35":"0.8","Sample # 36":"1.0","Sample # 37":"1.4","Sample # 38":"0.6","Sample # 39":"2.8","Sample # 40":"0.8","Sample # 41":"1.2","Sample # 42":"0.7","Sample # 43":"0.9","Sample # 44":"0.9","Sample # 45":"1.1","Sample # 46":"1.1","Sample # 47":"1.1","Sample # 48":"0.9","Sample # 49":"1.2","Sample # 50":"1.1","Sample # 51":"1.0","Sample # 52":"1.2","Sample # 53":"1.3","Sample # 54":"1.2","Sample # 55":"0.6","Sample # 56":"0.6","Sample # 57":"1.3","Sample # 58":"1.2","Sample # 59":"1.6","Sample # 60":"1.4","Sample # 61":"1.0","Sample # 62":"1.3","Sample # 63":"0.9","Sample # 64":"1.0","Sample # 65":"1.8","Sample # 66":"0.9","Sample # 67":"1.3","Sample # 68":"1.2","Sample # 69":"1.2","Sample # 70":"0.9","Sample # 71":"1.1","Sample # 72":"1.5","Sample # 73":"1.4","Sample # 74":"1.6","Sample # 75":"0.9","Sample # 76":"1.8","Sample # 77":"0.9","Sample # 78":"2.1","Sample # 79":"0.7","Sample # 80":"1.2","Sample # 81":"1.9","Sample # 82":"3.0","Sample # 83":"1.3","Sample # 84":"1.5","Sample # 85":"1.2","Sample # 86":"1.9","Sample # 87":"1.1","Sample # 88":"1.7","Sample # 89":"1.8","Sample # 90":"0.7","Sample # 91":"0.7","Sample # 92":"1.8","Sample # 93":"3.1","Sample # 94":"1.0","Sample # 95":"1.4","Sample # 96":"1.0","Sample # 97":"1.9","Sample # 98":"2.1","Sample # 99":"2.6","Sample # 100":"1.8","Sample # 101":"0.4","Sample # 102":"1.8","Sample # 103":"2.2","Sample # 104":"1.6","Sample # 105":"1.7","Sample # 106":"2.5","Sample # 107":"1.3","Sample # 108":"2.0","Sample # 109":"1.2","Sample # 110":"1.7","Sample # 111":"2.9","Sample # 112":"2.6","Sample # 113":"2.0","Sample # 114":"1.1","Sample # 115":"1.6","Sample # 116":"5.3","Sample # 117":"2.2","Sample # 118":"1.8","Sample # 119":"2.0","Sample # 120":"3.1","Sample # 121":"4.4","Sample # 122":"3.0","Sample # 123":"2.7","Sample # 124":"1.9","Sample # 125":"2.7","Sample # 126":"1.5","Sample # 127":"1.7","Sample # 128":"3.2","Sample # 129":"3.4","Sample # 130":"0.8","Sample # 131":"2.0","Sample # 132":"0.7","Sample # 133":"3.0","Sample # 134":"2.3","Sample # 135":"1.7","Sample # 136":"1.6","Sample # 137":"1.2","Sample # 138":"1.1","Sample # 139":"0.9","Sample # 140":"1.1","Sample # 141":"1.1","Sample # 142":"1.3","Sample # 143":"1.9","Sample # 144":"0.7","Sample # 145":"1.2","Sample # 146":"0.8","Sample # 147":"0.8","Sample # 148":"1.1","Sample # 149":"4.0","Sample # 150":"1.5","Sample # 151":"1.5","Sample # 152":"1.1","Sample # 153":"1.1","Sample # 154":"0.8","Sample # 155":"3.5","Sample # 156":"1.2","Sample # 157":"1.1","Sample # 158":"1.1","Sample # 159":"0.9","Sample # 160":"0.9","Sample # 161":"0.8","Sample # 162":"0.8","Sample # 163":"1.1","Sample # 164":"1.2","Sample # 165":"1.0","Sample # 166":"0.9"},{"Metabolite":"Ketoglutarate","Sample #1":"116.8","Sample #2":"67.1","Sample #3":"176.8","Sample #4":"116.7","Sample #5":"255.1","Sample #6":"25.3","Sample #7":"124.9","Sample #8":"73.6","Sample #9":"166.3","Sample #10":"130.3","Sample #11":"59.7","Sample #12":"138.8","Sample #13":"139.8","Sample #14":"97.6","Sample #15":"41.6","Sample #16":"120.4","Sample #17":"99.6","Sample #18":"56.2","Sample #19":"351.2","Sample #20":"8.9","Sample #21":"295.6","Sample #22":"91.5","Sample #23":"81.3","Sample #24":"433.4","Sample #25":"210.6","Sample #26":"89.5","Sample #27":"68.6","Sample #28":"64.8","Sample #29":"88.5","Sample #30":"78.4","Sample #31":"98.3","Sample #32":"131.5","Sample #33":"93.8","Sample # 34":"18.2","Sample # 35":"167.1","Sample # 36":"152.1","Sample # 37":"91.2","Sample # 38":"59.2","Sample # 39":"72.0","Sample # 40":"39.5","Sample # 41":"73.8","Sample # 42":"38.7","Sample # 43":"144.0","Sample # 44":"260.5","Sample # 45":"315.5","Sample # 46":"140.2","Sample # 47":"45.7","Sample # 48":"193.8","Sample # 49":"136.8","Sample # 50":"124.6","Sample # 51":"39.3","Sample # 52":"211.1","Sample # 53":"10.2","Sample # 54":"360.5","Sample # 55":"23.7","Sample # 56":"320.7","Sample # 57":"98.3","Sample # 58":"104.4","Sample # 59":"211.2","Sample # 60":"66.0","Sample # 61":"107.7","Sample # 62":"25.4","Sample # 63":"22.0","Sample # 64":"40.7","Sample # 65":"85.2","Sample # 66":"34.5","Sample # 67":"14.4","Sample # 68":"69.5","Sample # 69":"88.8","Sample # 70":"67.2","Sample # 71":"16.1","Sample # 72":"114.4","Sample # 73":"95.1","Sample # 74":"64.1","Sample # 75":"51.4","Sample # 76":"94.3","Sample # 77":"53.9","Sample # 78":"98.7","Sample # 79":"22.8","Sample # 80":"46.2","Sample # 81":"83.3","Sample # 82":"158.8","Sample # 83":"33.3","Sample # 84":"373.1","Sample # 85":"115.9","Sample # 86":"103.9","Sample # 87":"7.5","Sample # 88":"78.5","Sample # 89":"134.2","Sample # 90":"103.0","Sample # 91":"98.4","Sample # 92":"66.0","Sample # 93":"69.3","Sample # 94":"40.3","Sample # 95":"98.1","Sample # 96":"86.0","Sample # 97":"56.8","Sample # 98":"215.0","Sample # 99":"169.7","Sample # 100":"140.0","Sample # 101":"52.5","Sample # 102":"45.5","Sample # 103":"155.6","Sample # 104":"39.0","Sample # 105":"65.3","Sample # 106":"197.8","Sample # 107":"51.8","Sample # 108":"62.9","Sample # 109":"65.0","Sample # 110":"354.5","Sample # 111":"155.8","Sample # 112":"90.9","Sample # 113":"109.9","Sample # 114":"57.4","Sample # 115":"61.0","Sample # 116":"81.5","Sample # 117":"66.2","Sample # 118":"36.5","Sample # 119":"95.5","Sample # 120":"180.1","Sample # 121":"158.0","Sample # 122":"267.0","Sample # 123":"204.6","Sample # 124":"18.5","Sample # 125":"207.6","Sample # 126":"37.7","Sample # 127":"65.6","Sample # 128":"20.8","Sample # 129":"95.2","Sample # 130":"79.8","Sample # 131":"20.3","Sample # 132":"20.0","Sample # 133":"65.6","Sample # 134":"55.6","Sample # 135":"97.5","Sample # 136":"98.9","Sample # 137":"48.8","Sample # 138":"97.4","Sample # 139":"66.4","Sample # 140":"9.9","Sample # 141":"13.7","Sample # 142":"17.8","Sample # 143":"128.0","Sample # 144":"42.5","Sample # 145":"115.4","Sample # 146":"90.1","Sample # 147":"41.3","Sample # 148":"24.8","Sample # 149":"119.8","Sample # 150":"56.5","Sample # 151":"88.2","Sample # 152":"56.7","Sample # 153":"216.0","Sample # 154":"120.8","Sample # 155":"293.4","Sample # 156":"181.1","Sample # 157":"65.2","Sample # 158":"91.4","Sample # 159":"218.7","Sample # 160":"5.5","Sample # 161":"54.5","Sample # 162":"54.4","Sample # 163":"165.3","Sample # 164":"54.5","Sample # 165":"79.3","Sample # 166":"424.8"},{"Metabolite":"Malate","Sample #1":"6.4","Sample #2":"5.8","Sample #3":"73.2","Sample #4":"25.5","Sample #5":"18.1","Sample #6":"1.0","Sample #7":"9.3","Sample #8":"6.8","Sample #9":"10.9","Sample #10":"6.4","Sample #11":"4.6","Sample #12":"17.1","Sample #13":"10.9","Sample #14":"4.7","Sample #15":"9.3","Sample #16":"13.1","Sample #17":"19.9","Sample #18":"2.8","Sample #19":"12.2","Sample #20":"5.7","Sample #21":"16.8","Sample #22":"7.7","Sample #23":"8.4","Sample #24":"137.8","Sample #25":"13.9","Sample #26":"7.2","Sample #27":"5.3","Sample #28":"8.3","Sample #29":"9.5","Sample #30":"2.4","Sample #31":"0.6","Sample #32":"16.6","Sample #33":"4.2","Sample # 34":"1.0","Sample # 35":"5.2","Sample # 36":"37.2","Sample # 37":"7.9","Sample # 38":"2.1","Sample # 39":"11.2","Sample # 40":"0.8","Sample # 41":"5.3","Sample # 42":"3.3","Sample # 43":"12.6","Sample # 44":"7.6","Sample # 45":"20.2","Sample # 46":"9.5","Sample # 47":"2.9","Sample # 48":"6.6","Sample # 49":"10.9","Sample # 50":"9.2","Sample # 51":"3.0","Sample # 52":"25.5","Sample # 53":"14.9","Sample # 54":"21.8","Sample # 55":"2.8","Sample # 56":"268.9","Sample # 57":"29.3","Sample # 58":"9.4","Sample # 59":"14.7","Sample # 60":"5.0","Sample # 61":"13.7","Sample # 62":"1.9","Sample # 63":"2.8","Sample # 64":"3.2","Sample # 65":"11.3","Sample # 66":"3.0","Sample # 67":"3.4","Sample # 68":"3.7","Sample # 69":"12.4","Sample # 70":"2.3","Sample # 71":"0.9","Sample # 72":"24.7","Sample # 73":"5.2","Sample # 74":"2.4","Sample # 75":"2.0","Sample # 76":"12.6","Sample # 77":"2.8","Sample # 78":"31.3","Sample # 79":"2.9","Sample # 80":"4.0","Sample # 81":"12.8","Sample # 82":"11.8","Sample # 83":"3.8","Sample # 84":"25.4","Sample # 85":"25.1","Sample # 86":"15.8","Sample # 87":"5.1","Sample # 88":"6.7","Sample # 89":"8.3","Sample # 90":"4.5","Sample # 91":"2.5","Sample # 92":"1.5","Sample # 93":"15.8","Sample # 94":"9.4","Sample # 95":"7.8","Sample # 96":"5.3","Sample # 97":"16.4","Sample # 98":"75.6","Sample # 99":"18.5","Sample # 100":"13.1","Sample # 101":"9.3","Sample # 102":"2.5","Sample # 103":"7.5","Sample # 104":"31.5","Sample # 105":"3.1","Sample # 106":"6.9","Sample # 107":"4.8","Sample # 108":"6.1","Sample # 109":"2.1","Sample # 110":"23.7","Sample # 111":"12.5","Sample # 112":"6.5","Sample # 113":"11.9","Sample # 114":"13.4","Sample # 115":"1.5","Sample # 116":"90.7","Sample # 117":"5.2","Sample # 118":"1.9","Sample # 119":"4.9","Sample # 120":"10.8","Sample # 121":"4.5","Sample # 122":"22.9","Sample # 123":"71.1","Sample # 124":"1.1","Sample # 125":"15.9","Sample # 126":"1.1","Sample # 127":"15.7","Sample # 128":"10.3","Sample # 129":"7.2","Sample # 130":"3.1","Sample # 131":"2.2","Sample # 132":"1.3","Sample # 133":"1.4","Sample # 134":"4.2","Sample # 135":"27.7","Sample # 136":"4.8","Sample # 137":"3.7","Sample # 138":"10.2","Sample # 139":"6.5","Sample # 140":"26.2","Sample # 141":"5.2","Sample # 142":"5.6","Sample # 143":"6.9","Sample # 144":"2.3","Sample # 145":"6.7","Sample # 146":"8.0","Sample # 147":"3.9","Sample # 148":"5.7","Sample # 149":"15.2","Sample # 150":"4.4","Sample # 151":"18.4","Sample # 152":"5.5","Sample # 153":"20.0","Sample # 154":"13.1","Sample # 155":"29.3","Sample # 156":"21.4","Sample # 157":"4.6","Sample # 158":"13.0","Sample # 159":"14.1","Sample # 160":"1.2","Sample # 161":"2.8","Sample # 162":"4.3","Sample # 163":"10.7","Sample # 164":"3.4","Sample # 165":"6.9","Sample # 166":"34.2"},{"Metabolite":"2-Hydroxyglutarate","Sample #1":"16.2","Sample #2":"21.5","Sample #3":"35.5","Sample #4":"32.0","Sample #5":"27.5","Sample #6":"2.2","Sample #7":"19.2","Sample #8":"16.0","Sample #9":"13.4","Sample #10":"15.1","Sample #11":"11.8","Sample #12":"42.9","Sample #13":"23.5","Sample #14":"16.5","Sample #15":"29.4","Sample #16":"36.5","Sample #17":"58.9","Sample #18":"9.9","Sample #19":"32.9","Sample #20":"5.7","Sample #21":"36.0","Sample #22":"15.2","Sample #23":"22.7","Sample #24":"51.7","Sample #25":"26.1","Sample #26":"24.6","Sample #27":"15.4","Sample #28":"18.1","Sample #29":"21.0","Sample #30":"10.9","Sample #31":"14.8","Sample #32":"26.6","Sample #33":"15.8","Sample # 34":"4.8","Sample # 35":"18.0","Sample # 36":"24.3","Sample # 37":"13.7","Sample # 38":"11.3","Sample # 39":"9.4","Sample # 40":"19.9","Sample # 41":"13.5","Sample # 42":"11.4","Sample # 43":"31.3","Sample # 44":"17.4","Sample # 45":"36.4","Sample # 46":"45.0","Sample # 47":"8.7","Sample # 48":"20.0","Sample # 49":"29.9","Sample # 50":"39.7","Sample # 51":"10.8","Sample # 52":"20.2","Sample # 53":"24.4","Sample # 54":"44.6","Sample # 55":"4.2","Sample # 56":"34.1","Sample # 57":"30.4","Sample # 58":"29.7","Sample # 59":"30.6","Sample # 60":"13.9","Sample # 61":"22.8","Sample # 62":"8.6","Sample # 63":"8.8","Sample # 64":"17.6","Sample # 65":"13.4","Sample # 66":"12.4","Sample # 67":"6.1","Sample # 68":"5.5","Sample # 69":"4.3","Sample # 70":"3.1","Sample # 71":"1.5","Sample # 72":"4.7","Sample # 73":"2.9","Sample # 74":"3.5","Sample # 75":"3.1","Sample # 76":"3.4","Sample # 77":"2.6","Sample # 78":"6.7","Sample # 79":"2.0","Sample # 80":"2.8","Sample # 81":"7.1","Sample # 82":"28.0","Sample # 83":"3.4","Sample # 84":"8.2","Sample # 85":"8.4","Sample # 86":"4.6","Sample # 87":"2.8","Sample # 88":"3.2","Sample # 89":"6.8","Sample # 90":"3.9","Sample # 91":"5.1","Sample # 92":"2.5","Sample # 93":"3.2","Sample # 94":"2.6","Sample # 95":"6.9","Sample # 96":"3.7","Sample # 97":"5.6","Sample # 98":"6.3","Sample # 99":"43.7","Sample # 100":"3.9","Sample # 101":"34.8","Sample # 102":"8.4","Sample # 103":"28.3","Sample # 104":"90.0","Sample # 105":"9.9","Sample # 106":"20.9","Sample # 107":"9.3","Sample # 108":"18.7","Sample # 109":"16.1","Sample # 110":"45.9","Sample # 111":"30.2","Sample # 112":"17.0","Sample # 113":"17.9","Sample # 114":"12.2","Sample # 115":"19.5","Sample # 116":"12.6","Sample # 117":"16.7","Sample # 118":"7.2","Sample # 119":"17.7","Sample # 120":"29.1","Sample # 121":"19.7","Sample # 122":"24.3","Sample # 123":"48.2","Sample # 124":"2.6","Sample # 125":"21.5","Sample # 126":"8.2","Sample # 127":"16.2","Sample # 128":"39.2","Sample # 129":"13.4","Sample # 130":"9.8","Sample # 131":"8.0","Sample # 132":"5.5","Sample # 133":"9.2","Sample # 134":"10.0","Sample # 135":"36.1","Sample # 136":"19.9","Sample # 137":"6.2","Sample # 138":"16.5","Sample # 139":"14.6","Sample # 140":"8.5","Sample # 141":"20.2","Sample # 142":"13.2","Sample # 143":"39.1","Sample # 144":"7.1","Sample # 145":"31.3","Sample # 146":"19.8","Sample # 147":"6.1","Sample # 148":"17.7","Sample # 149":"57.1","Sample # 150":"29.1","Sample # 151":"21.5","Sample # 152":"11.4","Sample # 153":"33.1","Sample # 154":"17.2","Sample # 155":"29.8","Sample # 156":"46.8","Sample # 157":"20.1","Sample # 158":"16.6","Sample # 159":"42.8","Sample # 160":"39.4","Sample # 161":"15.4","Sample # 162":"11.9","Sample # 163":"35.0","Sample # 164":"25.8","Sample # 165":"12.9","Sample # 166":"39.2"},{"Metabolite":"cis-Aconitic Acid","Sample #1":"91.0","Sample #2":"108.2","Sample #3":"129.0","Sample #4":"269.1","Sample #5":"157.9","Sample #6":"49.5","Sample #7":"226.9","Sample #8":"143.4","Sample #9":"186.0","Sample #10":"198.5","Sample #11":"43.3","Sample #12":"195.0","Sample #13":"173.7","Sample #14":"84.6","Sample #15":"156.2","Sample #16":"118.0","Sample #17":"134.3","Sample #18":"166.9","Sample #19":"110.3","Sample #20":"59.3","Sample #21":"170.0","Sample #22":"127.8","Sample #23":"348.8","Sample #24":"160.0","Sample #25":"196.1","Sample #26":"322.6","Sample #27":"122.6","Sample #28":"163.9","Sample #29":"119.7","Sample #30":"137.7","Sample #31":"74.4","Sample #32":"126.7","Sample #33":"87.6","Sample # 34":"66.4","Sample # 35":"141.4","Sample # 36":"182.8","Sample # 37":"86.8","Sample # 38":"60.6","Sample # 39":"66.1","Sample # 40":"74.7","Sample # 41":"139.9","Sample # 42":"116.6","Sample # 43":"148.6","Sample # 44":"84.4","Sample # 45":"982.1","Sample # 46":"161.5","Sample # 47":"103.7","Sample # 48":"61.7","Sample # 49":"152.8","Sample # 50":"141.3","Sample # 51":"46.5","Sample # 52":"203.5","Sample # 53":"102.4","Sample # 54":"127.2","Sample # 55":"33.2","Sample # 56":"105.5","Sample # 57":"199.2","Sample # 58":"100.6","Sample # 59":"189.1","Sample # 60":"191.9","Sample # 61":"108.0","Sample # 62":"154.3","Sample # 63":"66.2","Sample # 64":"65.3","Sample # 65":"86.6","Sample # 66":"120.7","Sample # 67":"109.8","Sample # 68":"104.8","Sample # 69":"40.2","Sample # 70":"65.3","Sample # 71":"95.3","Sample # 72":"154.8","Sample # 73":"173.6","Sample # 74":"128.7","Sample # 75":"121.2","Sample # 76":"108.0","Sample # 77":"51.8","Sample # 78":"195.4","Sample # 79":"41.2","Sample # 80":"119.4","Sample # 81":"184.5","Sample # 82":"180.0","Sample # 83":"96.7","Sample # 84":"161.7","Sample # 85":"166.1","Sample # 86":"177.3","Sample # 87":"60.2","Sample # 88":"83.5","Sample # 89":"115.1","Sample # 90":"64.9","Sample # 91":"85.6","Sample # 92":"143.6","Sample # 93":"73.2","Sample # 94":"113.6","Sample # 95":"193.7","Sample # 96":"74.0","Sample # 97":"158.7","Sample # 98":"181.4","Sample # 99":"521.4","Sample # 100":"156.0","Sample # 101":"110.7","Sample # 102":"142.6","Sample # 103":"80.8","Sample # 104":"171.1","Sample # 105":"92.7","Sample # 106":"82.5","Sample # 107":"89.6","Sample # 108":"105.8","Sample # 109":"115.7","Sample # 110":"232.3","Sample # 111":"155.0","Sample # 112":"114.3","Sample # 113":"72.6","Sample # 114":"96.2","Sample # 115":"117.3","Sample # 116":"90.0","Sample # 117":"120.0","Sample # 118":"100.5","Sample # 119":"123.1","Sample # 120":"101.8","Sample # 121":"70.7","Sample # 122":"151.9","Sample # 123":"341.8","Sample # 124":"36.2","Sample # 125":"118.8","Sample # 126":"32.7","Sample # 127":"52.0","Sample # 128":"68.7","Sample # 129":"71.9","Sample # 130":"29.3","Sample # 131":"82.5","Sample # 132":"27.1","Sample # 133":"72.9","Sample # 134":"69.4","Sample # 135":"56.7","Sample # 136":"113.9","Sample # 137":"129.6","Sample # 138":"300.1","Sample # 139":"39.6","Sample # 140":"175.8","Sample # 141":"52.6","Sample # 142":"73.4","Sample # 143":"305.1","Sample # 144":"82.6","Sample # 145":"122.0","Sample # 146":"118.2","Sample # 147":"121.1","Sample # 148":"61.7","Sample # 149":"584.0","Sample # 150":"116.0","Sample # 151":"106.3","Sample # 152":"123.5","Sample # 153":"203.9","Sample # 154":"235.1","Sample # 155":"163.9","Sample # 156":"210.8","Sample # 157":"98.6","Sample # 158":"80.2","Sample # 159":"167.8","Sample # 160":"84.6","Sample # 161":"77.4","Sample # 162":"62.8","Sample # 163":"309.7","Sample # 164":"95.9","Sample # 165":"108.4","Sample # 166":"202.0"},{"Metabolite":"Citrate","Sample #1":"1509","Sample #2":"2308","Sample #3":"3003","Sample #4":"1864","Sample #5":"3313","Sample #6":"736","Sample #7":"2083","Sample #8":"2206","Sample #9":"4240","Sample #10":"2512","Sample #11":"1216","Sample #12":"2913","Sample #13":"3366","Sample #14":"2545","Sample #15":"866","Sample #16":"3198","Sample #17":"777","Sample #18":"1147","Sample #19":"3750","Sample #20":"185","Sample #21":"4735","Sample #22":"1769","Sample #23":"1646","Sample #24":"7441","Sample #25":"3791","Sample #26":"1626","Sample #27":"1314","Sample #28":"1083","Sample #29":"1821","Sample #30":"920","Sample #31":"1306","Sample #32":"2708","Sample #33":"1310","Sample # 34":"441","Sample # 35":"3244","Sample # 36":"4042","Sample # 37":"903","Sample # 38":"1659","Sample # 39":"1177","Sample # 40":"1392","Sample # 41":"1903","Sample # 42":"935","Sample # 43":"3088","Sample # 44":"3892","Sample # 45":"6027","Sample # 46":"2002","Sample # 47":"1128","Sample # 48":"3580","Sample # 49":"3392","Sample # 50":"1694","Sample # 51":"1468","Sample # 52":"6400","Sample # 53":"1506","Sample # 54":"6857","Sample # 55":"435","Sample # 56":"6073","Sample # 57":"3299","Sample # 58":"1629","Sample # 59":"2484","Sample # 60":"1924","Sample # 61":"1938","Sample # 62":"98","Sample # 63":"413","Sample # 64":"1451","Sample # 65":"2190","Sample # 66":"1079","Sample # 67":"728","Sample # 68":"1150","Sample # 69":"2285","Sample # 70":"905","Sample # 71":"457","Sample # 72":"2846","Sample # 73":"1662","Sample # 74":"1956","Sample # 75":"4","Sample # 76":"2411","Sample # 77":"930","Sample # 78":"2382","Sample # 79":"1062","Sample # 80":"1515","Sample # 81":"1585","Sample # 82":"1986","Sample # 83":"1529","Sample # 84":"3792","Sample # 85":"2310","Sample # 86":"2714","Sample # 87":"704","Sample # 88":"1895","Sample # 89":"3551","Sample # 90":"2320","Sample # 91":"1634","Sample # 92":"8","Sample # 93":"1567","Sample # 94":"630","Sample # 95":"2369","Sample # 96":"1138","Sample # 97":"1631","Sample # 98":"3628","Sample # 99":"2897","Sample # 100":"1578","Sample # 101":"3336","Sample # 102":"495","Sample # 103":"2276","Sample # 104":"134","Sample # 105":"792","Sample # 106":"2410","Sample # 107":"496","Sample # 108":"1385","Sample # 109":"1620","Sample # 110":"4365","Sample # 111":"3240","Sample # 112":"1902","Sample # 113":"1700","Sample # 114":"745","Sample # 115":"1368","Sample # 116":"343","Sample # 117":"1102","Sample # 118":"412","Sample # 119":"1397","Sample # 120":"3052","Sample # 121":"2750","Sample # 122":"4270","Sample # 123":"1387","Sample # 124":"638","Sample # 125":"2856","Sample # 126":"440","Sample # 127":"905","Sample # 128":"2340","Sample # 129":"2330","Sample # 130":"1281","Sample # 131":"660","Sample # 132":"606","Sample # 133":"551","Sample # 134":"1206","Sample # 135":"3244","Sample # 136":"1570","Sample # 137":"1272","Sample # 138":"1999","Sample # 139":"1581","Sample # 140":"136","Sample # 141":"1743","Sample # 142":"1133","Sample # 143":"1362","Sample # 144":"517","Sample # 145":"1922","Sample # 146":"2036","Sample # 147":"680","Sample # 148":"1526","Sample # 149":"2501","Sample # 150":"984","Sample # 151":"1559","Sample # 152":"1369","Sample # 153":"2546","Sample # 154":"3453","Sample # 155":"4127","Sample # 156":"3234","Sample # 157":"1308","Sample # 158":"2156","Sample # 159":"4448","Sample # 160":"1031","Sample # 161":"1092","Sample # 162":"927","Sample # 163":"3300","Sample # 164":"3","Sample # 165":"1920","Sample # 166":"5367"},{"Metabolite":"Isocitrate","Sample #1":"123.0","Sample #2":"164.9","Sample #3":"195.5","Sample #4":"315.5","Sample #5":"280.7","Sample #6":"67.9","Sample #7":"281.5","Sample #8":"196.5","Sample #9":"294.7","Sample #10":"251.4","Sample #11":"63.9","Sample #12":"268.1","Sample #13":"238.1","Sample #14":"112.2","Sample #15":"210.5","Sample #16":"192.9","Sample #17":"152.0","Sample #18":"231.8","Sample #19":"195.9","Sample #20":"78.5","Sample #21":"310.7","Sample #22":"190.2","Sample #23":"458.1","Sample #24":"249.7","Sample #25":"335.0","Sample #26":"437.1","Sample #27":"168.5","Sample #28":"207.8","Sample #29":"141.9","Sample #30":"184.2","Sample #31":"103.4","Sample #32":"171.9","Sample #33":"113.7","Sample # 34":"129.3","Sample # 35":"272.4","Sample # 36":"344.6","Sample # 37":"162.3","Sample # 38":"115.7","Sample # 39":"116.2","Sample # 40":"139.5","Sample # 41":"234.1","Sample # 42":"176.2","Sample # 43":"302.0","Sample # 44":"178.6","Sample # 45":"247.3","Sample # 46":"257.8","Sample # 47":"163.6","Sample # 48":"152.7","Sample # 49":"304.2","Sample # 50":"236.5","Sample # 51":"85.0","Sample # 52":"410.5","Sample # 53":"135.5","Sample # 54":"271.9","Sample # 55":"54.1","Sample # 56":"213.5","Sample # 57":"303.8","Sample # 58":"141.9","Sample # 59":"298.7","Sample # 60":"278.7","Sample # 61":"157.0","Sample # 62":"241.3","Sample # 63":"114.8","Sample # 64":"105.4","Sample # 65":"122.4","Sample # 66":"259.3","Sample # 67":"128.5","Sample # 68":"173.9","Sample # 69":"80.2","Sample # 70":"131.4","Sample # 71":"138.1","Sample # 72":"256.7","Sample # 73":"252.8","Sample # 74":"223.1","Sample # 75":"1.9","Sample # 76":"183.8","Sample # 77":"94.4","Sample # 78":"269.4","Sample # 79":"65.6","Sample # 80":"181.6","Sample # 81":"271.0","Sample # 82":"293.3","Sample # 83":"170.9","Sample # 84":"266.0","Sample # 85":"234.5","Sample # 86":"259.8","Sample # 87":"71.7","Sample # 88":"152.2","Sample # 89":"183.7","Sample # 90":"117.0","Sample # 91":"124.3","Sample # 92":"2.3","Sample # 93":"129.8","Sample # 94":"127.3","Sample # 95":"345.0","Sample # 96":"126.2","Sample # 97":"238.2","Sample # 98":"304.7","Sample # 99":"720.5","Sample # 100":"240.7","Sample # 101":"164.8","Sample # 102":"223.1","Sample # 103":"187.3","Sample # 104":"312.1","Sample # 105":"167.2","Sample # 106":"134.1","Sample # 107":"154.8","Sample # 108":"167.2","Sample # 109":"99.7","Sample # 110":"250.0","Sample # 111":"257.9","Sample # 112":"203.5","Sample # 113":"118.4","Sample # 114":"154.5","Sample # 115":"178.7","Sample # 116":"111.8","Sample # 117":"221.7","Sample # 118":"166.3","Sample # 119":"216.5","Sample # 120":"218.3","Sample # 121":"121.2","Sample # 122":"297.5","Sample # 123":"418.2","Sample # 124":"62.1","Sample # 125":"198.3","Sample # 126":"65.8","Sample # 127":"117.5","Sample # 128":"126.9","Sample # 129":"131.8","Sample # 130":"64.2","Sample # 131":"189.5","Sample # 132":"59.0","Sample # 133":"65.2","Sample # 134":"172.9","Sample # 135":"113.7","Sample # 136":"223.4","Sample # 137":"232.2","Sample # 138":"321.4","Sample # 139":"86.7","Sample # 140":"191.1","Sample # 141":"115.4","Sample # 142":"155.9","Sample # 143":"479.4","Sample # 144":"96.8","Sample # 145":"237.8","Sample # 146":"208.5","Sample # 147":"181.8","Sample # 148":"122.0","Sample # 149":"725.1","Sample # 150":"186.4","Sample # 151":"189.1","Sample # 152":"227.2","Sample # 153":"381.7","Sample # 154":"326.5","Sample # 155":"262.9","Sample # 156":"380.5","Sample # 157":"211.6","Sample # 158":"175.2","Sample # 159":"302.4","Sample # 160":"186.7","Sample # 161":"153.5","Sample # 162":"143.4","Sample # 163":"489.6","Sample # 164":"107.2","Sample # 165":"208.2","Sample # 166":"335.9"}],
+
+"Metabolites":[{"metabolite_name":"Lactate"},{"metabolite_name":"Succinate"},{"metabolite_name":"Fumarate"},{"metabolite_name":"Oxaloacetate"},{"metabolite_name":"Ketoglutarate"},{"metabolite_name":"Malate"},{"metabolite_name":"2-Hydroxyglutarate"},{"metabolite_name":"cis-Aconitic Acid"},{"metabolite_name":"Citrate"},{"metabolite_name":"Isocitrate"}]
+}
+
+}
+

@@ -1,0 +1,5520 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000654","ANALYSIS_ID":"AN000995","VERSION":"1","CREATED_ON":"June 26, 2017, 8:48 am"},
+
+"PROJECT":{"PROJECT_TITLE":"The dystrophic muscle metabolome: effects of exercise and NO donor therapy","PROJECT_SUMMARY":"In Duchenne and Becker muscular dystrophy (DMD, BMD), loss of the cytoskeletal protein dystrophin weakens the sarcolemma and disrupts cellular signaling, rendering the diseased muscles susceptible to contractioninduced damage. We and others have shown that loss of neuronal nitric oxide synthase (nNOSμ) from the sarcolemma of dystrophin-deficient muscle causes functional muscle ischemia during exercise due to unopposed sympathetic vasoconstriction, thereby exacerbating fatigue and injury of the diseased muscles. Genetic and pharmacologic strategies targeting nNOSμ-NO signaling ameliorate functional muscle ischemia, as well as many other features of the dystrophic phenotype in the mdx mouse model of DMD/BMD. These findings suggest that the therapeutic benefit of NO likely extends beyond its vascular effects. A growing body of evidence indicates that NO directly influences muscle metabolism through effects on glucose transport as well as mitochondrial biogenesis and function. Both nNOS-/- mice and mdx mice exhibit muscle mitochondrial dysfunction, decreased resistance to fatigue, and exercise-induced muscle injury, suggesting a causal role of nNOSμ-NO deficiency. However, the specific metabolic changes resulting from reduced NO signaling that might render dystrophic muscle susceptible to fatigue and use-dependent injury remain poorly defined. Therefore, the goal of this pilot metabolomics study is to identify the unique biochemical profiles of skeletal and cardiac muscles of mdx mice to gain further mechanistic insight into the pathophysiological role of NO deficiency in muscular dystrophy. In Aim 1, we will characterize the skeletal and cardiac muscle metabolomes of mdx and nNOS-/- mice at rest and following a single bout of treadmill exercise with the goal of discovering common metabolic signatures caused by loss of NO signaling. In Aim 2, we will evaluate the potential of a NO donor drug that is under development as a therapeutic for DMD/BMD to improve the skeletal and cardiac muscle metabolomes in mdx mice. As a result of this pilot study, we hope to gain new understanding of the metabolic derangements in dystrophin-deficient muscle, insight into the therapeutic effects of NO replacement, and to identify new pathogenic mechanisms and putative therapeutic targets that will form the basis of future grant applications.","INSTITUTE":"Mayo Clinic","LAST_NAME":"Thomas","FIRST_NAME":"Gail","ADDRESS":"Penn State Hershey Heart and Vascular Institute Penn State College of Medicine 500 University Drive, MC H047 Hershey, PA 17033","EMAIL":"gthomas4@hmc.psu.edu","PHONE":"717-531-0003, ext. 287087"},
+
+"STUDY":{"STUDY_TITLE":"Effects of Exercise on Dystrophic Mouse Quadricep Meabolome (part X)","STUDY_SUMMARY":"We will use male C57BL10, mdx, and nNOS-/- mice (n = 10 each group) to characterize the skeletal and cardiac muscle metabolomes. Half of the mice in each group will remain sedentary while the other half will be subjected to a single bout of treadmill exercise to exhaustion. Mice will be euthanized immediately postexercise and blood, hearts, and hindlimb muscles will be harvested and frozen as detailed in the General Methods. The heart and gastrocnemius, soleus, and quadriceps muscles of one hindlimb will be sent to the Mayo Clinic Metabolomics Resource Core. The heart and quadriceps muscle will be used for untargeted metabolomics profiling (LC/MS) while the gastrocnemius and soleus muscles will be used for targeted analyses of amino acids plus amino metabolites, non-esterified fatty acids, and citric acid cycle intermediates.","INSTITUTE":"Mayo Clinic","LAST_NAME":"Thomas","FIRST_NAME":"Gail","ADDRESS":"Penn State Hershey Heart and Vascular Institute Penn State College of Medicine 500 University Drive, MC H047 Hershey, PA 17033","EMAIL":"gthomas4@hmc.psu.edu","PHONE":"717-531-0003, ext. 287087"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mouse","SUBJECT_SPECIES":"Mus musculus","TAXONOMY_ID":"10090"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"ms5940-1",
+"Sample ID":"nC18-25may16-001-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-1",
+"Sample ID":"nC18-25may16-001-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-2",
+"Sample ID":"nC18-25may16-002-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-2",
+"Sample ID":"nC18-25may16-002-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-3",
+"Sample ID":"nC18-25may16-003-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-3",
+"Sample ID":"nC18-25may16-003-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-4",
+"Sample ID":"nC18-25may16-004-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-4",
+"Sample ID":"nC18-25may16-004-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-5",
+"Sample ID":"nC18-25may16-005-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-5",
+"Sample ID":"nC18-25may16-005-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-6",
+"Sample ID":"nC18-25may16-006-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-6",
+"Sample ID":"nC18-25may16-006-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-7",
+"Sample ID":"nC18-25may16-007-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-7",
+"Sample ID":"nC18-25may16-007-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-8",
+"Sample ID":"nC18-25may16-008-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-8",
+"Sample ID":"nC18-25may16-008-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-9",
+"Sample ID":"nC18-25may16-009-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-9",
+"Sample ID":"nC18-25may16-009-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-10",
+"Sample ID":"nC18-25may16-010-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-10",
+"Sample ID":"nC18-25may16-010-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-11",
+"Sample ID":"nC18-25may16-011-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-11",
+"Sample ID":"nC18-25may16-011-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-12",
+"Sample ID":"nC18-25may16-012-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-12",
+"Sample ID":"nC18-25may16-012-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-13",
+"Sample ID":"nC18-25may16-013-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-13",
+"Sample ID":"nC18-25may16-013-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-14",
+"Sample ID":"nC18-25may16-014-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-14",
+"Sample ID":"nC18-25may16-014-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-15",
+"Sample ID":"nC18-25may16-015-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-15",
+"Sample ID":"nC18-25may16-015-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-16",
+"Sample ID":"nC18-25may16-016-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-16",
+"Sample ID":"nC18-25may16-016-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-17",
+"Sample ID":"nC18-25may16-017-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-17",
+"Sample ID":"nC18-25may16-017-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-19",
+"Sample ID":"nC18-25may16-019-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-19",
+"Sample ID":"nC18-25may16-019-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-20",
+"Sample ID":"nC18-25may16-020-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-20",
+"Sample ID":"nC18-25may16-020-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-21",
+"Sample ID":"nC18-25may16-021-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-21",
+"Sample ID":"nC18-25may16-021-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-22",
+"Sample ID":"nC18-25may16-022-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-22",
+"Sample ID":"nC18-25may16-022-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-23",
+"Sample ID":"nC18-25may16-023-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-23",
+"Sample ID":"nC18-25may16-023-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-24",
+"Sample ID":"nC18-25may16-024-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-24",
+"Sample ID":"nC18-25may16-024-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-25",
+"Sample ID":"nC18-25may16-025-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-25",
+"Sample ID":"nC18-25may16-025-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-26",
+"Sample ID":"nC18-25may16-026-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-26",
+"Sample ID":"nC18-25may16-026-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-28",
+"Sample ID":"nC18-25may16-028-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-28",
+"Sample ID":"nC18-25may16-028-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-29",
+"Sample ID":"nC18-25may16-029-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-29",
+"Sample ID":"nC18-25may16-029-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-30",
+"Sample ID":"nC18-25may16-030-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-30",
+"Sample ID":"nC18-25may16-030-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"nNOS-/- 268",
+"Sample ID":"nhilic-25may16-001-r001_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 268",
+"Sample ID":"nhilic-25may16-001-r002_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 260",
+"Sample ID":"nhilic-25may16-002-r001_1",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 260",
+"Sample ID":"nhilic-25may16-002-r002_1",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 271",
+"Sample ID":"nhilic-25may16-003-r001_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 271",
+"Sample ID":"nhilic-25may16-003-r002_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 265",
+"Sample ID":"nhilic-25may16-004-r001_1",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 265",
+"Sample ID":"nhilic-25may16-004-r002_1",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 284",
+"Sample ID":"nhilic-25may16-005-r001_1",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 284",
+"Sample ID":"nhilic-25may16-005-r002_1",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 286",
+"Sample ID":"nhilic-25may16-006-r001_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 286",
+"Sample ID":"nhilic-25may16-006-r002_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 266",
+"Sample ID":"nhilic-25may16-007-r001_1",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 266",
+"Sample ID":"nhilic-25may16-007-r002_1",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 267",
+"Sample ID":"nhilic-25may16-008-r001_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 267",
+"Sample ID":"nhilic-25may16-008-r002_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 275",
+"Sample ID":"nhilic-25may16-009-r001_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 275",
+"Sample ID":"nhilic-25may16-009-r002_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 261",
+"Sample ID":"nhilic-25may16-010-r001_1",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 261",
+"Sample ID":"nhilic-25may16-010-r002_1",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 279",
+"Sample ID":"nhilic-25may16-011-r001_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 279",
+"Sample ID":"nhilic-25may16-011-r002_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 264",
+"Sample ID":"nhilic-25may16-012-r001_1",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 264",
+"Sample ID":"nhilic-25may16-012-r002_1",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 280",
+"Sample ID":"nhilic-25may16-013-r001_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 280",
+"Sample ID":"nhilic-25may16-013-r002_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 288",
+"Sample ID":"nhilic-25may16-014-r001_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 288",
+"Sample ID":"nhilic-25may16-014-r002_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 276",
+"Sample ID":"nhilic-25may16-015-r001_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 276",
+"Sample ID":"nhilic-25may16-015-r002_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 281",
+"Sample ID":"nhilic-25may16-016-r001_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 281",
+"Sample ID":"nhilic-25may16-016-r002_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 270",
+"Sample ID":"nhilic-25may16-017-r001_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 270",
+"Sample ID":"nhilic-25may16-017-r002_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 285",
+"Sample ID":"nhilic-25may16-019-r001_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 285",
+"Sample ID":"nhilic-25may16-019-r002_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 289",
+"Sample ID":"nhilic-25may16-020-r001_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 289",
+"Sample ID":"nhilic-25may16-020-r002_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 277",
+"Sample ID":"nhilic-25may16-021-r001_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 277",
+"Sample ID":"nhilic-25may16-021-r002_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 272",
+"Sample ID":"nhilic-25may16-022-r001_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 272",
+"Sample ID":"nhilic-25may16-022-r002_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 283",
+"Sample ID":"nhilic-25may16-023-r001_1",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 283",
+"Sample ID":"nhilic-25may16-023-r002_1",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 273",
+"Sample ID":"nhilic-25may16-024-r001_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 273",
+"Sample ID":"nhilic-25may16-024-r002_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 278",
+"Sample ID":"nhilic-25may16-025-r001_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 278",
+"Sample ID":"nhilic-25may16-025-r002_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 290",
+"Sample ID":"nhilic-25may16-026-r001_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 290",
+"Sample ID":"nhilic-25may16-026-r002_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 274",
+"Sample ID":"nhilic-25may16-028-r001_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 274",
+"Sample ID":"nhilic-25may16-028-r002_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 282",
+"Sample ID":"nhilic-25may16-029-r001_1",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 282",
+"Sample ID":"nhilic-25may16-029-r002_1",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 287",
+"Sample ID":"nhilic-25may16-030-r001_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 287",
+"Sample ID":"nhilic-25may16-030-r002_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"ms5940-1",
+"Sample ID":"pC18-23may16-001-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-1",
+"Sample ID":"pC18-23may16-001-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-2",
+"Sample ID":"pC18-23may16-002-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-2",
+"Sample ID":"pC18-23may16-002-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-3",
+"Sample ID":"pC18-23may16-003-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-3",
+"Sample ID":"pC18-23may16-003-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-4",
+"Sample ID":"pC18-23may16-004-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-4",
+"Sample ID":"pC18-23may16-004-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-5",
+"Sample ID":"pC18-23may16-005-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-5",
+"Sample ID":"pC18-23may16-005-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-6",
+"Sample ID":"pC18-23may16-006-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-6",
+"Sample ID":"pC18-23may16-006-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-7",
+"Sample ID":"pC18-23may16-007-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-7",
+"Sample ID":"pC18-23may16-007-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-8",
+"Sample ID":"pC18-23may16-008-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-8",
+"Sample ID":"pC18-23may16-008-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-9",
+"Sample ID":"pC18-23may16-009-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-9",
+"Sample ID":"pC18-23may16-009-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-10",
+"Sample ID":"pC18-23may16-010-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-10",
+"Sample ID":"pC18-23may16-010-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-11",
+"Sample ID":"pC18-23may16-011-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-11",
+"Sample ID":"pC18-23may16-011-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-12",
+"Sample ID":"pC18-23may16-012-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-12",
+"Sample ID":"pC18-23may16-012-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-13",
+"Sample ID":"pC18-23may16-013-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-13",
+"Sample ID":"pC18-23may16-013-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-14",
+"Sample ID":"pC18-23may16-014-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-14",
+"Sample ID":"pC18-23may16-014-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-15",
+"Sample ID":"pC18-23may16-015-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-15",
+"Sample ID":"pC18-23may16-015-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-16",
+"Sample ID":"pC18-23may16-016-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-16",
+"Sample ID":"pC18-23may16-016-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-17",
+"Sample ID":"pC18-23may16-017-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-17",
+"Sample ID":"pC18-23may16-017-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-19",
+"Sample ID":"pC18-23may16-019-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-19",
+"Sample ID":"pC18-23may16-019-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-20",
+"Sample ID":"pC18-23may16-020-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-20",
+"Sample ID":"pC18-23may16-020-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-21",
+"Sample ID":"pC18-23may16-021-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-21",
+"Sample ID":"pC18-23may16-021-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-22",
+"Sample ID":"pC18-23may16-022-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-22",
+"Sample ID":"pC18-23may16-022-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-23",
+"Sample ID":"pC18-23may16-023-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-23",
+"Sample ID":"pC18-23may16-023-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-24",
+"Sample ID":"pC18-23may16-024-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-24",
+"Sample ID":"pC18-23may16-024-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-25",
+"Sample ID":"pC18-23may16-025-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-25",
+"Sample ID":"pC18-23may16-025-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-26",
+"Sample ID":"pC18-23may16-026-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-26",
+"Sample ID":"pC18-23may16-026-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-28",
+"Sample ID":"pC18-23may16-028-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-28",
+"Sample ID":"pC18-23may16-028-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-29",
+"Sample ID":"pC18-23may16-029-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-29",
+"Sample ID":"pC18-23may16-029-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-30",
+"Sample ID":"pC18-23may16-030-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-30",
+"Sample ID":"pC18-23may16-030-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"nNOS-/- 268",
+"Sample ID":"philic-24may16-001-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 268",
+"Sample ID":"philic-24may16-001-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 260",
+"Sample ID":"philic-24may16-002-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 260",
+"Sample ID":"philic-24may16-002-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 271",
+"Sample ID":"philic-24may16-003-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 271",
+"Sample ID":"philic-24may16-003-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 265",
+"Sample ID":"philic-24may16-004-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 265",
+"Sample ID":"philic-24may16-004-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 284",
+"Sample ID":"philic-24may16-005-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 284",
+"Sample ID":"philic-24may16-005-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 286",
+"Sample ID":"philic-24may16-006-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 286",
+"Sample ID":"philic-24may16-006-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 266",
+"Sample ID":"philic-24may16-007-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 266",
+"Sample ID":"philic-24may16-007-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 267",
+"Sample ID":"philic-24may16-008-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 267",
+"Sample ID":"philic-24may16-008-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 275",
+"Sample ID":"philic-24may16-009-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 275",
+"Sample ID":"philic-24may16-009-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 261",
+"Sample ID":"philic-24may16-010-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 261",
+"Sample ID":"philic-24may16-010-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 279",
+"Sample ID":"philic-24may16-011-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 279",
+"Sample ID":"philic-24may16-011-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 264",
+"Sample ID":"philic-24may16-012-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 264",
+"Sample ID":"philic-24may16-012-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 280",
+"Sample ID":"philic-24may16-013-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 280",
+"Sample ID":"philic-24may16-013-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 288",
+"Sample ID":"philic-24may16-014-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 288",
+"Sample ID":"philic-24may16-014-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 276",
+"Sample ID":"philic-24may16-015-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 276",
+"Sample ID":"philic-24may16-015-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 281",
+"Sample ID":"philic-24may16-016-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 281",
+"Sample ID":"philic-24may16-016-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 270",
+"Sample ID":"philic-24may16-017-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 270",
+"Sample ID":"philic-24may16-017-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 263",
+"Sample ID":"philic-24may16-018-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 263",
+"Sample ID":"philic-24may16-018-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 285",
+"Sample ID":"philic-24may16-019-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 285",
+"Sample ID":"philic-24may16-019-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 289",
+"Sample ID":"philic-24may16-020-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 289",
+"Sample ID":"philic-24may16-020-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 277",
+"Sample ID":"philic-24may16-021-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 277",
+"Sample ID":"philic-24may16-021-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 272",
+"Sample ID":"philic-24may16-022-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 272",
+"Sample ID":"philic-24may16-022-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 283",
+"Sample ID":"philic-24may16-023-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 283",
+"Sample ID":"philic-24may16-023-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 273",
+"Sample ID":"philic-24may16-024-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 273",
+"Sample ID":"philic-24may16-024-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 278",
+"Sample ID":"philic-24may16-025-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 278",
+"Sample ID":"philic-24may16-025-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 290",
+"Sample ID":"philic-24may16-026-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 290",
+"Sample ID":"philic-24may16-026-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 274",
+"Sample ID":"philic-24may16-028-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 274",
+"Sample ID":"philic-24may16-028-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 282",
+"Sample ID":"philic-24may16-029-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 282",
+"Sample ID":"philic-24may16-029-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 287",
+"Sample ID":"philic-24may16-030-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 287",
+"Sample ID":"philic-24may16-030-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Blood and Tissue Harvesting: Mice will be euthanized and blood will be taken by cardiac puncture, centrifuged, and the plasma will be stored at -80ºC. The heart, diaphragm, and muscles of both hindlimbs (gastrocnemius, soleus, quadriceps) will be dissected and snap frozen in liquid nitrogen. Tibialis anterior and plantaris muscles from both hindlimbs also will be dissected and one set will be snap frozen in liquid nitrogen while the other set will be mounted in OCT and frozen in isopentane cooled by liquid nitrogen. Cryosections will be used to evaluate disease activity and exercise-induced muscle injury by staining with: (a) hematoxylin and eosin to assess gross morphology, cellular infiltration, and necrosis, (b) anti-F4/80 to label macrophages, and (c) anti-IgG or IgM to label damaged muscle fibers."},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Studies will be performed in 12-16 week old male mdx mice, C57BL10 control mice, and nNOS-/- mice obtained from Jackson Laboratory. All protocols will be approved by the Penn State College of Medicine Institutional Animal Care and Use Committee. Treadmill Exercise: Mice will run on a horizontal treadmill (Columbus Instruments) to assess fatigue by a single bout of exercise beginning at 5 m/min for 5 min followed by 1 m/min increases every minute until exhaustion. Electric shocks will not be used to stimulate running due to adverse effects in mdx mice."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"mouse quadriceps untarged metabolomics profiling"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"HILIC","INSTRUMENT_NAME":"Agilent 1290 Infinity","COLUMN_NAME":"Waters Acquity BEH Amide (150 x 2.1mm, 1.7um)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"MS_COMMENTS":"-","INSTRUMENT_NAME":"Agilent 6550 QTOF","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_RESULTS_FILE":"ST000654_AN000995_Results.txt UNITS:intensity"}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000654","ANALYSIS_ID":"AN000996","VERSION":"1","CREATED_ON":"June 26, 2017, 8:48 am"},
+
+"PROJECT":{"PROJECT_TITLE":"The dystrophic muscle metabolome: effects of exercise and NO donor therapy","PROJECT_SUMMARY":"In Duchenne and Becker muscular dystrophy (DMD, BMD), loss of the cytoskeletal protein dystrophin weakens the sarcolemma and disrupts cellular signaling, rendering the diseased muscles susceptible to contractioninduced damage. We and others have shown that loss of neuronal nitric oxide synthase (nNOSμ) from the sarcolemma of dystrophin-deficient muscle causes functional muscle ischemia during exercise due to unopposed sympathetic vasoconstriction, thereby exacerbating fatigue and injury of the diseased muscles. Genetic and pharmacologic strategies targeting nNOSμ-NO signaling ameliorate functional muscle ischemia, as well as many other features of the dystrophic phenotype in the mdx mouse model of DMD/BMD. These findings suggest that the therapeutic benefit of NO likely extends beyond its vascular effects. A growing body of evidence indicates that NO directly influences muscle metabolism through effects on glucose transport as well as mitochondrial biogenesis and function. Both nNOS-/- mice and mdx mice exhibit muscle mitochondrial dysfunction, decreased resistance to fatigue, and exercise-induced muscle injury, suggesting a causal role of nNOSμ-NO deficiency. However, the specific metabolic changes resulting from reduced NO signaling that might render dystrophic muscle susceptible to fatigue and use-dependent injury remain poorly defined. Therefore, the goal of this pilot metabolomics study is to identify the unique biochemical profiles of skeletal and cardiac muscles of mdx mice to gain further mechanistic insight into the pathophysiological role of NO deficiency in muscular dystrophy. In Aim 1, we will characterize the skeletal and cardiac muscle metabolomes of mdx and nNOS-/- mice at rest and following a single bout of treadmill exercise with the goal of discovering common metabolic signatures caused by loss of NO signaling. In Aim 2, we will evaluate the potential of a NO donor drug that is under development as a therapeutic for DMD/BMD to improve the skeletal and cardiac muscle metabolomes in mdx mice. As a result of this pilot study, we hope to gain new understanding of the metabolic derangements in dystrophin-deficient muscle, insight into the therapeutic effects of NO replacement, and to identify new pathogenic mechanisms and putative therapeutic targets that will form the basis of future grant applications.","INSTITUTE":"Mayo Clinic","LAST_NAME":"Thomas","FIRST_NAME":"Gail","ADDRESS":"Penn State Hershey Heart and Vascular Institute Penn State College of Medicine 500 University Drive, MC H047 Hershey, PA 17033","EMAIL":"gthomas4@hmc.psu.edu","PHONE":"717-531-0003, ext. 287087"},
+
+"STUDY":{"STUDY_TITLE":"Effects of Exercise on Dystrophic Mouse Quadricep Meabolome (part X)","STUDY_SUMMARY":"We will use male C57BL10, mdx, and nNOS-/- mice (n = 10 each group) to characterize the skeletal and cardiac muscle metabolomes. Half of the mice in each group will remain sedentary while the other half will be subjected to a single bout of treadmill exercise to exhaustion. Mice will be euthanized immediately postexercise and blood, hearts, and hindlimb muscles will be harvested and frozen as detailed in the General Methods. The heart and gastrocnemius, soleus, and quadriceps muscles of one hindlimb will be sent to the Mayo Clinic Metabolomics Resource Core. The heart and quadriceps muscle will be used for untargeted metabolomics profiling (LC/MS) while the gastrocnemius and soleus muscles will be used for targeted analyses of amino acids plus amino metabolites, non-esterified fatty acids, and citric acid cycle intermediates.","INSTITUTE":"Mayo Clinic","LAST_NAME":"Thomas","FIRST_NAME":"Gail","ADDRESS":"Penn State Hershey Heart and Vascular Institute Penn State College of Medicine 500 University Drive, MC H047 Hershey, PA 17033","EMAIL":"gthomas4@hmc.psu.edu","PHONE":"717-531-0003, ext. 287087"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mouse","SUBJECT_SPECIES":"Mus musculus","TAXONOMY_ID":"10090"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"ms5940-1",
+"Sample ID":"nC18-25may16-001-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-1",
+"Sample ID":"nC18-25may16-001-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-2",
+"Sample ID":"nC18-25may16-002-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-2",
+"Sample ID":"nC18-25may16-002-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-3",
+"Sample ID":"nC18-25may16-003-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-3",
+"Sample ID":"nC18-25may16-003-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-4",
+"Sample ID":"nC18-25may16-004-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-4",
+"Sample ID":"nC18-25may16-004-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-5",
+"Sample ID":"nC18-25may16-005-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-5",
+"Sample ID":"nC18-25may16-005-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-6",
+"Sample ID":"nC18-25may16-006-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-6",
+"Sample ID":"nC18-25may16-006-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-7",
+"Sample ID":"nC18-25may16-007-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-7",
+"Sample ID":"nC18-25may16-007-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-8",
+"Sample ID":"nC18-25may16-008-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-8",
+"Sample ID":"nC18-25may16-008-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-9",
+"Sample ID":"nC18-25may16-009-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-9",
+"Sample ID":"nC18-25may16-009-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-10",
+"Sample ID":"nC18-25may16-010-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-10",
+"Sample ID":"nC18-25may16-010-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-11",
+"Sample ID":"nC18-25may16-011-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-11",
+"Sample ID":"nC18-25may16-011-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-12",
+"Sample ID":"nC18-25may16-012-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-12",
+"Sample ID":"nC18-25may16-012-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-13",
+"Sample ID":"nC18-25may16-013-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-13",
+"Sample ID":"nC18-25may16-013-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-14",
+"Sample ID":"nC18-25may16-014-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-14",
+"Sample ID":"nC18-25may16-014-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-15",
+"Sample ID":"nC18-25may16-015-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-15",
+"Sample ID":"nC18-25may16-015-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-16",
+"Sample ID":"nC18-25may16-016-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-16",
+"Sample ID":"nC18-25may16-016-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-17",
+"Sample ID":"nC18-25may16-017-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-17",
+"Sample ID":"nC18-25may16-017-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-19",
+"Sample ID":"nC18-25may16-019-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-19",
+"Sample ID":"nC18-25may16-019-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-20",
+"Sample ID":"nC18-25may16-020-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-20",
+"Sample ID":"nC18-25may16-020-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-21",
+"Sample ID":"nC18-25may16-021-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-21",
+"Sample ID":"nC18-25may16-021-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-22",
+"Sample ID":"nC18-25may16-022-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-22",
+"Sample ID":"nC18-25may16-022-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-23",
+"Sample ID":"nC18-25may16-023-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-23",
+"Sample ID":"nC18-25may16-023-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-24",
+"Sample ID":"nC18-25may16-024-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-24",
+"Sample ID":"nC18-25may16-024-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-25",
+"Sample ID":"nC18-25may16-025-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-25",
+"Sample ID":"nC18-25may16-025-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-26",
+"Sample ID":"nC18-25may16-026-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-26",
+"Sample ID":"nC18-25may16-026-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-28",
+"Sample ID":"nC18-25may16-028-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-28",
+"Sample ID":"nC18-25may16-028-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-29",
+"Sample ID":"nC18-25may16-029-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-29",
+"Sample ID":"nC18-25may16-029-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-30",
+"Sample ID":"nC18-25may16-030-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-30",
+"Sample ID":"nC18-25may16-030-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"nNOS-/- 268",
+"Sample ID":"nhilic-25may16-001-r001_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 268",
+"Sample ID":"nhilic-25may16-001-r002_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 260",
+"Sample ID":"nhilic-25may16-002-r001_1",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 260",
+"Sample ID":"nhilic-25may16-002-r002_1",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 271",
+"Sample ID":"nhilic-25may16-003-r001_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 271",
+"Sample ID":"nhilic-25may16-003-r002_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 265",
+"Sample ID":"nhilic-25may16-004-r001_1",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 265",
+"Sample ID":"nhilic-25may16-004-r002_1",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 284",
+"Sample ID":"nhilic-25may16-005-r001_1",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 284",
+"Sample ID":"nhilic-25may16-005-r002_1",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 286",
+"Sample ID":"nhilic-25may16-006-r001_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 286",
+"Sample ID":"nhilic-25may16-006-r002_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 266",
+"Sample ID":"nhilic-25may16-007-r001_1",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 266",
+"Sample ID":"nhilic-25may16-007-r002_1",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 267",
+"Sample ID":"nhilic-25may16-008-r001_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 267",
+"Sample ID":"nhilic-25may16-008-r002_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 275",
+"Sample ID":"nhilic-25may16-009-r001_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 275",
+"Sample ID":"nhilic-25may16-009-r002_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 261",
+"Sample ID":"nhilic-25may16-010-r001_1",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 261",
+"Sample ID":"nhilic-25may16-010-r002_1",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 279",
+"Sample ID":"nhilic-25may16-011-r001_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 279",
+"Sample ID":"nhilic-25may16-011-r002_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 264",
+"Sample ID":"nhilic-25may16-012-r001_1",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 264",
+"Sample ID":"nhilic-25may16-012-r002_1",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 280",
+"Sample ID":"nhilic-25may16-013-r001_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 280",
+"Sample ID":"nhilic-25may16-013-r002_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 288",
+"Sample ID":"nhilic-25may16-014-r001_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 288",
+"Sample ID":"nhilic-25may16-014-r002_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 276",
+"Sample ID":"nhilic-25may16-015-r001_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 276",
+"Sample ID":"nhilic-25may16-015-r002_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 281",
+"Sample ID":"nhilic-25may16-016-r001_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 281",
+"Sample ID":"nhilic-25may16-016-r002_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 270",
+"Sample ID":"nhilic-25may16-017-r001_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 270",
+"Sample ID":"nhilic-25may16-017-r002_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 285",
+"Sample ID":"nhilic-25may16-019-r001_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 285",
+"Sample ID":"nhilic-25may16-019-r002_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 289",
+"Sample ID":"nhilic-25may16-020-r001_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 289",
+"Sample ID":"nhilic-25may16-020-r002_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 277",
+"Sample ID":"nhilic-25may16-021-r001_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 277",
+"Sample ID":"nhilic-25may16-021-r002_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 272",
+"Sample ID":"nhilic-25may16-022-r001_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 272",
+"Sample ID":"nhilic-25may16-022-r002_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 283",
+"Sample ID":"nhilic-25may16-023-r001_1",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 283",
+"Sample ID":"nhilic-25may16-023-r002_1",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 273",
+"Sample ID":"nhilic-25may16-024-r001_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 273",
+"Sample ID":"nhilic-25may16-024-r002_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 278",
+"Sample ID":"nhilic-25may16-025-r001_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 278",
+"Sample ID":"nhilic-25may16-025-r002_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 290",
+"Sample ID":"nhilic-25may16-026-r001_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 290",
+"Sample ID":"nhilic-25may16-026-r002_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 274",
+"Sample ID":"nhilic-25may16-028-r001_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 274",
+"Sample ID":"nhilic-25may16-028-r002_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 282",
+"Sample ID":"nhilic-25may16-029-r001_1",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 282",
+"Sample ID":"nhilic-25may16-029-r002_1",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 287",
+"Sample ID":"nhilic-25may16-030-r001_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 287",
+"Sample ID":"nhilic-25may16-030-r002_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"ms5940-1",
+"Sample ID":"pC18-23may16-001-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-1",
+"Sample ID":"pC18-23may16-001-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-2",
+"Sample ID":"pC18-23may16-002-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-2",
+"Sample ID":"pC18-23may16-002-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-3",
+"Sample ID":"pC18-23may16-003-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-3",
+"Sample ID":"pC18-23may16-003-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-4",
+"Sample ID":"pC18-23may16-004-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-4",
+"Sample ID":"pC18-23may16-004-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-5",
+"Sample ID":"pC18-23may16-005-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-5",
+"Sample ID":"pC18-23may16-005-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-6",
+"Sample ID":"pC18-23may16-006-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-6",
+"Sample ID":"pC18-23may16-006-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-7",
+"Sample ID":"pC18-23may16-007-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-7",
+"Sample ID":"pC18-23may16-007-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-8",
+"Sample ID":"pC18-23may16-008-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-8",
+"Sample ID":"pC18-23may16-008-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-9",
+"Sample ID":"pC18-23may16-009-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-9",
+"Sample ID":"pC18-23may16-009-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-10",
+"Sample ID":"pC18-23may16-010-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-10",
+"Sample ID":"pC18-23may16-010-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-11",
+"Sample ID":"pC18-23may16-011-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-11",
+"Sample ID":"pC18-23may16-011-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-12",
+"Sample ID":"pC18-23may16-012-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-12",
+"Sample ID":"pC18-23may16-012-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-13",
+"Sample ID":"pC18-23may16-013-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-13",
+"Sample ID":"pC18-23may16-013-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-14",
+"Sample ID":"pC18-23may16-014-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-14",
+"Sample ID":"pC18-23may16-014-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-15",
+"Sample ID":"pC18-23may16-015-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-15",
+"Sample ID":"pC18-23may16-015-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-16",
+"Sample ID":"pC18-23may16-016-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-16",
+"Sample ID":"pC18-23may16-016-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-17",
+"Sample ID":"pC18-23may16-017-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-17",
+"Sample ID":"pC18-23may16-017-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-19",
+"Sample ID":"pC18-23may16-019-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-19",
+"Sample ID":"pC18-23may16-019-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-20",
+"Sample ID":"pC18-23may16-020-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-20",
+"Sample ID":"pC18-23may16-020-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-21",
+"Sample ID":"pC18-23may16-021-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-21",
+"Sample ID":"pC18-23may16-021-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-22",
+"Sample ID":"pC18-23may16-022-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-22",
+"Sample ID":"pC18-23may16-022-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-23",
+"Sample ID":"pC18-23may16-023-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-23",
+"Sample ID":"pC18-23may16-023-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-24",
+"Sample ID":"pC18-23may16-024-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-24",
+"Sample ID":"pC18-23may16-024-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-25",
+"Sample ID":"pC18-23may16-025-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-25",
+"Sample ID":"pC18-23may16-025-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-26",
+"Sample ID":"pC18-23may16-026-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-26",
+"Sample ID":"pC18-23may16-026-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-28",
+"Sample ID":"pC18-23may16-028-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-28",
+"Sample ID":"pC18-23may16-028-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-29",
+"Sample ID":"pC18-23may16-029-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-29",
+"Sample ID":"pC18-23may16-029-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-30",
+"Sample ID":"pC18-23may16-030-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-30",
+"Sample ID":"pC18-23may16-030-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"nNOS-/- 268",
+"Sample ID":"philic-24may16-001-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 268",
+"Sample ID":"philic-24may16-001-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 260",
+"Sample ID":"philic-24may16-002-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 260",
+"Sample ID":"philic-24may16-002-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 271",
+"Sample ID":"philic-24may16-003-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 271",
+"Sample ID":"philic-24may16-003-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 265",
+"Sample ID":"philic-24may16-004-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 265",
+"Sample ID":"philic-24may16-004-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 284",
+"Sample ID":"philic-24may16-005-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 284",
+"Sample ID":"philic-24may16-005-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 286",
+"Sample ID":"philic-24may16-006-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 286",
+"Sample ID":"philic-24may16-006-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 266",
+"Sample ID":"philic-24may16-007-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 266",
+"Sample ID":"philic-24may16-007-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 267",
+"Sample ID":"philic-24may16-008-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 267",
+"Sample ID":"philic-24may16-008-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 275",
+"Sample ID":"philic-24may16-009-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 275",
+"Sample ID":"philic-24may16-009-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 261",
+"Sample ID":"philic-24may16-010-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 261",
+"Sample ID":"philic-24may16-010-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 279",
+"Sample ID":"philic-24may16-011-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 279",
+"Sample ID":"philic-24may16-011-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 264",
+"Sample ID":"philic-24may16-012-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 264",
+"Sample ID":"philic-24may16-012-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 280",
+"Sample ID":"philic-24may16-013-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 280",
+"Sample ID":"philic-24may16-013-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 288",
+"Sample ID":"philic-24may16-014-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 288",
+"Sample ID":"philic-24may16-014-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 276",
+"Sample ID":"philic-24may16-015-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 276",
+"Sample ID":"philic-24may16-015-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 281",
+"Sample ID":"philic-24may16-016-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 281",
+"Sample ID":"philic-24may16-016-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 270",
+"Sample ID":"philic-24may16-017-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 270",
+"Sample ID":"philic-24may16-017-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 263",
+"Sample ID":"philic-24may16-018-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 263",
+"Sample ID":"philic-24may16-018-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 285",
+"Sample ID":"philic-24may16-019-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 285",
+"Sample ID":"philic-24may16-019-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 289",
+"Sample ID":"philic-24may16-020-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 289",
+"Sample ID":"philic-24may16-020-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 277",
+"Sample ID":"philic-24may16-021-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 277",
+"Sample ID":"philic-24may16-021-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 272",
+"Sample ID":"philic-24may16-022-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 272",
+"Sample ID":"philic-24may16-022-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 283",
+"Sample ID":"philic-24may16-023-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 283",
+"Sample ID":"philic-24may16-023-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 273",
+"Sample ID":"philic-24may16-024-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 273",
+"Sample ID":"philic-24may16-024-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 278",
+"Sample ID":"philic-24may16-025-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 278",
+"Sample ID":"philic-24may16-025-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 290",
+"Sample ID":"philic-24may16-026-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 290",
+"Sample ID":"philic-24may16-026-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 274",
+"Sample ID":"philic-24may16-028-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 274",
+"Sample ID":"philic-24may16-028-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 282",
+"Sample ID":"philic-24may16-029-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 282",
+"Sample ID":"philic-24may16-029-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 287",
+"Sample ID":"philic-24may16-030-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 287",
+"Sample ID":"philic-24may16-030-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Blood and Tissue Harvesting: Mice will be euthanized and blood will be taken by cardiac puncture, centrifuged, and the plasma will be stored at -80ºC. The heart, diaphragm, and muscles of both hindlimbs (gastrocnemius, soleus, quadriceps) will be dissected and snap frozen in liquid nitrogen. Tibialis anterior and plantaris muscles from both hindlimbs also will be dissected and one set will be snap frozen in liquid nitrogen while the other set will be mounted in OCT and frozen in isopentane cooled by liquid nitrogen. Cryosections will be used to evaluate disease activity and exercise-induced muscle injury by staining with: (a) hematoxylin and eosin to assess gross morphology, cellular infiltration, and necrosis, (b) anti-F4/80 to label macrophages, and (c) anti-IgG or IgM to label damaged muscle fibers."},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Studies will be performed in 12-16 week old male mdx mice, C57BL10 control mice, and nNOS-/- mice obtained from Jackson Laboratory. All protocols will be approved by the Penn State College of Medicine Institutional Animal Care and Use Committee. Treadmill Exercise: Mice will run on a horizontal treadmill (Columbus Instruments) to assess fatigue by a single bout of exercise beginning at 5 m/min for 5 min followed by 1 m/min increases every minute until exhaustion. Electric shocks will not be used to stimulate running due to adverse effects in mdx mice."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"mouse quadriceps untarged metabolomics profiling"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"HILIC","INSTRUMENT_NAME":"Agilent 1290 Infinity","COLUMN_NAME":"Waters Acquity BEH Amide (150 x 2.1mm, 1.7um)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"MS_COMMENTS":"-","INSTRUMENT_NAME":"Agilent 6550 QTOF","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_RESULTS_FILE":"ST000654_AN000996_Results.txt UNITS:intensity"}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000654","ANALYSIS_ID":"AN000997","VERSION":"1","CREATED_ON":"June 26, 2017, 8:48 am"},
+
+"PROJECT":{"PROJECT_TITLE":"The dystrophic muscle metabolome: effects of exercise and NO donor therapy","PROJECT_SUMMARY":"In Duchenne and Becker muscular dystrophy (DMD, BMD), loss of the cytoskeletal protein dystrophin weakens the sarcolemma and disrupts cellular signaling, rendering the diseased muscles susceptible to contractioninduced damage. We and others have shown that loss of neuronal nitric oxide synthase (nNOSμ) from the sarcolemma of dystrophin-deficient muscle causes functional muscle ischemia during exercise due to unopposed sympathetic vasoconstriction, thereby exacerbating fatigue and injury of the diseased muscles. Genetic and pharmacologic strategies targeting nNOSμ-NO signaling ameliorate functional muscle ischemia, as well as many other features of the dystrophic phenotype in the mdx mouse model of DMD/BMD. These findings suggest that the therapeutic benefit of NO likely extends beyond its vascular effects. A growing body of evidence indicates that NO directly influences muscle metabolism through effects on glucose transport as well as mitochondrial biogenesis and function. Both nNOS-/- mice and mdx mice exhibit muscle mitochondrial dysfunction, decreased resistance to fatigue, and exercise-induced muscle injury, suggesting a causal role of nNOSμ-NO deficiency. However, the specific metabolic changes resulting from reduced NO signaling that might render dystrophic muscle susceptible to fatigue and use-dependent injury remain poorly defined. Therefore, the goal of this pilot metabolomics study is to identify the unique biochemical profiles of skeletal and cardiac muscles of mdx mice to gain further mechanistic insight into the pathophysiological role of NO deficiency in muscular dystrophy. In Aim 1, we will characterize the skeletal and cardiac muscle metabolomes of mdx and nNOS-/- mice at rest and following a single bout of treadmill exercise with the goal of discovering common metabolic signatures caused by loss of NO signaling. In Aim 2, we will evaluate the potential of a NO donor drug that is under development as a therapeutic for DMD/BMD to improve the skeletal and cardiac muscle metabolomes in mdx mice. As a result of this pilot study, we hope to gain new understanding of the metabolic derangements in dystrophin-deficient muscle, insight into the therapeutic effects of NO replacement, and to identify new pathogenic mechanisms and putative therapeutic targets that will form the basis of future grant applications.","INSTITUTE":"Mayo Clinic","LAST_NAME":"Thomas","FIRST_NAME":"Gail","ADDRESS":"Penn State Hershey Heart and Vascular Institute Penn State College of Medicine 500 University Drive, MC H047 Hershey, PA 17033","EMAIL":"gthomas4@hmc.psu.edu","PHONE":"717-531-0003, ext. 287087"},
+
+"STUDY":{"STUDY_TITLE":"Effects of Exercise on Dystrophic Mouse Quadricep Meabolome (part X)","STUDY_SUMMARY":"We will use male C57BL10, mdx, and nNOS-/- mice (n = 10 each group) to characterize the skeletal and cardiac muscle metabolomes. Half of the mice in each group will remain sedentary while the other half will be subjected to a single bout of treadmill exercise to exhaustion. Mice will be euthanized immediately postexercise and blood, hearts, and hindlimb muscles will be harvested and frozen as detailed in the General Methods. The heart and gastrocnemius, soleus, and quadriceps muscles of one hindlimb will be sent to the Mayo Clinic Metabolomics Resource Core. The heart and quadriceps muscle will be used for untargeted metabolomics profiling (LC/MS) while the gastrocnemius and soleus muscles will be used for targeted analyses of amino acids plus amino metabolites, non-esterified fatty acids, and citric acid cycle intermediates.","INSTITUTE":"Mayo Clinic","LAST_NAME":"Thomas","FIRST_NAME":"Gail","ADDRESS":"Penn State Hershey Heart and Vascular Institute Penn State College of Medicine 500 University Drive, MC H047 Hershey, PA 17033","EMAIL":"gthomas4@hmc.psu.edu","PHONE":"717-531-0003, ext. 287087"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mouse","SUBJECT_SPECIES":"Mus musculus","TAXONOMY_ID":"10090"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"ms5940-1",
+"Sample ID":"nC18-25may16-001-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-1",
+"Sample ID":"nC18-25may16-001-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-2",
+"Sample ID":"nC18-25may16-002-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-2",
+"Sample ID":"nC18-25may16-002-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-3",
+"Sample ID":"nC18-25may16-003-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-3",
+"Sample ID":"nC18-25may16-003-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-4",
+"Sample ID":"nC18-25may16-004-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-4",
+"Sample ID":"nC18-25may16-004-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-5",
+"Sample ID":"nC18-25may16-005-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-5",
+"Sample ID":"nC18-25may16-005-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-6",
+"Sample ID":"nC18-25may16-006-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-6",
+"Sample ID":"nC18-25may16-006-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-7",
+"Sample ID":"nC18-25may16-007-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-7",
+"Sample ID":"nC18-25may16-007-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-8",
+"Sample ID":"nC18-25may16-008-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-8",
+"Sample ID":"nC18-25may16-008-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-9",
+"Sample ID":"nC18-25may16-009-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-9",
+"Sample ID":"nC18-25may16-009-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-10",
+"Sample ID":"nC18-25may16-010-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-10",
+"Sample ID":"nC18-25may16-010-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-11",
+"Sample ID":"nC18-25may16-011-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-11",
+"Sample ID":"nC18-25may16-011-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-12",
+"Sample ID":"nC18-25may16-012-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-12",
+"Sample ID":"nC18-25may16-012-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-13",
+"Sample ID":"nC18-25may16-013-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-13",
+"Sample ID":"nC18-25may16-013-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-14",
+"Sample ID":"nC18-25may16-014-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-14",
+"Sample ID":"nC18-25may16-014-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-15",
+"Sample ID":"nC18-25may16-015-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-15",
+"Sample ID":"nC18-25may16-015-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-16",
+"Sample ID":"nC18-25may16-016-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-16",
+"Sample ID":"nC18-25may16-016-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-17",
+"Sample ID":"nC18-25may16-017-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-17",
+"Sample ID":"nC18-25may16-017-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-19",
+"Sample ID":"nC18-25may16-019-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-19",
+"Sample ID":"nC18-25may16-019-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-20",
+"Sample ID":"nC18-25may16-020-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-20",
+"Sample ID":"nC18-25may16-020-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-21",
+"Sample ID":"nC18-25may16-021-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-21",
+"Sample ID":"nC18-25may16-021-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-22",
+"Sample ID":"nC18-25may16-022-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-22",
+"Sample ID":"nC18-25may16-022-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-23",
+"Sample ID":"nC18-25may16-023-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-23",
+"Sample ID":"nC18-25may16-023-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-24",
+"Sample ID":"nC18-25may16-024-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-24",
+"Sample ID":"nC18-25may16-024-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-25",
+"Sample ID":"nC18-25may16-025-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-25",
+"Sample ID":"nC18-25may16-025-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-26",
+"Sample ID":"nC18-25may16-026-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-26",
+"Sample ID":"nC18-25may16-026-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-28",
+"Sample ID":"nC18-25may16-028-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-28",
+"Sample ID":"nC18-25may16-028-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-29",
+"Sample ID":"nC18-25may16-029-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-29",
+"Sample ID":"nC18-25may16-029-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-30",
+"Sample ID":"nC18-25may16-030-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-30",
+"Sample ID":"nC18-25may16-030-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"nNOS-/- 268",
+"Sample ID":"nhilic-25may16-001-r001_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 268",
+"Sample ID":"nhilic-25may16-001-r002_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 260",
+"Sample ID":"nhilic-25may16-002-r001_1",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 260",
+"Sample ID":"nhilic-25may16-002-r002_1",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 271",
+"Sample ID":"nhilic-25may16-003-r001_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 271",
+"Sample ID":"nhilic-25may16-003-r002_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 265",
+"Sample ID":"nhilic-25may16-004-r001_1",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 265",
+"Sample ID":"nhilic-25may16-004-r002_1",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 284",
+"Sample ID":"nhilic-25may16-005-r001_1",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 284",
+"Sample ID":"nhilic-25may16-005-r002_1",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 286",
+"Sample ID":"nhilic-25may16-006-r001_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 286",
+"Sample ID":"nhilic-25may16-006-r002_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 266",
+"Sample ID":"nhilic-25may16-007-r001_1",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 266",
+"Sample ID":"nhilic-25may16-007-r002_1",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 267",
+"Sample ID":"nhilic-25may16-008-r001_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 267",
+"Sample ID":"nhilic-25may16-008-r002_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 275",
+"Sample ID":"nhilic-25may16-009-r001_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 275",
+"Sample ID":"nhilic-25may16-009-r002_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 261",
+"Sample ID":"nhilic-25may16-010-r001_1",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 261",
+"Sample ID":"nhilic-25may16-010-r002_1",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 279",
+"Sample ID":"nhilic-25may16-011-r001_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 279",
+"Sample ID":"nhilic-25may16-011-r002_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 264",
+"Sample ID":"nhilic-25may16-012-r001_1",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 264",
+"Sample ID":"nhilic-25may16-012-r002_1",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 280",
+"Sample ID":"nhilic-25may16-013-r001_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 280",
+"Sample ID":"nhilic-25may16-013-r002_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 288",
+"Sample ID":"nhilic-25may16-014-r001_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 288",
+"Sample ID":"nhilic-25may16-014-r002_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 276",
+"Sample ID":"nhilic-25may16-015-r001_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 276",
+"Sample ID":"nhilic-25may16-015-r002_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 281",
+"Sample ID":"nhilic-25may16-016-r001_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 281",
+"Sample ID":"nhilic-25may16-016-r002_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 270",
+"Sample ID":"nhilic-25may16-017-r001_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 270",
+"Sample ID":"nhilic-25may16-017-r002_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 285",
+"Sample ID":"nhilic-25may16-019-r001_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 285",
+"Sample ID":"nhilic-25may16-019-r002_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 289",
+"Sample ID":"nhilic-25may16-020-r001_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 289",
+"Sample ID":"nhilic-25may16-020-r002_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 277",
+"Sample ID":"nhilic-25may16-021-r001_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 277",
+"Sample ID":"nhilic-25may16-021-r002_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 272",
+"Sample ID":"nhilic-25may16-022-r001_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 272",
+"Sample ID":"nhilic-25may16-022-r002_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 283",
+"Sample ID":"nhilic-25may16-023-r001_1",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 283",
+"Sample ID":"nhilic-25may16-023-r002_1",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 273",
+"Sample ID":"nhilic-25may16-024-r001_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 273",
+"Sample ID":"nhilic-25may16-024-r002_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 278",
+"Sample ID":"nhilic-25may16-025-r001_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 278",
+"Sample ID":"nhilic-25may16-025-r002_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 290",
+"Sample ID":"nhilic-25may16-026-r001_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 290",
+"Sample ID":"nhilic-25may16-026-r002_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 274",
+"Sample ID":"nhilic-25may16-028-r001_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 274",
+"Sample ID":"nhilic-25may16-028-r002_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 282",
+"Sample ID":"nhilic-25may16-029-r001_1",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 282",
+"Sample ID":"nhilic-25may16-029-r002_1",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 287",
+"Sample ID":"nhilic-25may16-030-r001_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 287",
+"Sample ID":"nhilic-25may16-030-r002_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"ms5940-1",
+"Sample ID":"pC18-23may16-001-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-1",
+"Sample ID":"pC18-23may16-001-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-2",
+"Sample ID":"pC18-23may16-002-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-2",
+"Sample ID":"pC18-23may16-002-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-3",
+"Sample ID":"pC18-23may16-003-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-3",
+"Sample ID":"pC18-23may16-003-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-4",
+"Sample ID":"pC18-23may16-004-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-4",
+"Sample ID":"pC18-23may16-004-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-5",
+"Sample ID":"pC18-23may16-005-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-5",
+"Sample ID":"pC18-23may16-005-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-6",
+"Sample ID":"pC18-23may16-006-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-6",
+"Sample ID":"pC18-23may16-006-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-7",
+"Sample ID":"pC18-23may16-007-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-7",
+"Sample ID":"pC18-23may16-007-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-8",
+"Sample ID":"pC18-23may16-008-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-8",
+"Sample ID":"pC18-23may16-008-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-9",
+"Sample ID":"pC18-23may16-009-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-9",
+"Sample ID":"pC18-23may16-009-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-10",
+"Sample ID":"pC18-23may16-010-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-10",
+"Sample ID":"pC18-23may16-010-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-11",
+"Sample ID":"pC18-23may16-011-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-11",
+"Sample ID":"pC18-23may16-011-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-12",
+"Sample ID":"pC18-23may16-012-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-12",
+"Sample ID":"pC18-23may16-012-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-13",
+"Sample ID":"pC18-23may16-013-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-13",
+"Sample ID":"pC18-23may16-013-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-14",
+"Sample ID":"pC18-23may16-014-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-14",
+"Sample ID":"pC18-23may16-014-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-15",
+"Sample ID":"pC18-23may16-015-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-15",
+"Sample ID":"pC18-23may16-015-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-16",
+"Sample ID":"pC18-23may16-016-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-16",
+"Sample ID":"pC18-23may16-016-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-17",
+"Sample ID":"pC18-23may16-017-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-17",
+"Sample ID":"pC18-23may16-017-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-19",
+"Sample ID":"pC18-23may16-019-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-19",
+"Sample ID":"pC18-23may16-019-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-20",
+"Sample ID":"pC18-23may16-020-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-20",
+"Sample ID":"pC18-23may16-020-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-21",
+"Sample ID":"pC18-23may16-021-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-21",
+"Sample ID":"pC18-23may16-021-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-22",
+"Sample ID":"pC18-23may16-022-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-22",
+"Sample ID":"pC18-23may16-022-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-23",
+"Sample ID":"pC18-23may16-023-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-23",
+"Sample ID":"pC18-23may16-023-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-24",
+"Sample ID":"pC18-23may16-024-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-24",
+"Sample ID":"pC18-23may16-024-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-25",
+"Sample ID":"pC18-23may16-025-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-25",
+"Sample ID":"pC18-23may16-025-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-26",
+"Sample ID":"pC18-23may16-026-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-26",
+"Sample ID":"pC18-23may16-026-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-28",
+"Sample ID":"pC18-23may16-028-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-28",
+"Sample ID":"pC18-23may16-028-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-29",
+"Sample ID":"pC18-23may16-029-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-29",
+"Sample ID":"pC18-23may16-029-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-30",
+"Sample ID":"pC18-23may16-030-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-30",
+"Sample ID":"pC18-23may16-030-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"nNOS-/- 268",
+"Sample ID":"philic-24may16-001-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 268",
+"Sample ID":"philic-24may16-001-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 260",
+"Sample ID":"philic-24may16-002-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 260",
+"Sample ID":"philic-24may16-002-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 271",
+"Sample ID":"philic-24may16-003-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 271",
+"Sample ID":"philic-24may16-003-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 265",
+"Sample ID":"philic-24may16-004-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 265",
+"Sample ID":"philic-24may16-004-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 284",
+"Sample ID":"philic-24may16-005-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 284",
+"Sample ID":"philic-24may16-005-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 286",
+"Sample ID":"philic-24may16-006-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 286",
+"Sample ID":"philic-24may16-006-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 266",
+"Sample ID":"philic-24may16-007-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 266",
+"Sample ID":"philic-24may16-007-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 267",
+"Sample ID":"philic-24may16-008-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 267",
+"Sample ID":"philic-24may16-008-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 275",
+"Sample ID":"philic-24may16-009-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 275",
+"Sample ID":"philic-24may16-009-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 261",
+"Sample ID":"philic-24may16-010-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 261",
+"Sample ID":"philic-24may16-010-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 279",
+"Sample ID":"philic-24may16-011-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 279",
+"Sample ID":"philic-24may16-011-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 264",
+"Sample ID":"philic-24may16-012-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 264",
+"Sample ID":"philic-24may16-012-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 280",
+"Sample ID":"philic-24may16-013-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 280",
+"Sample ID":"philic-24may16-013-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 288",
+"Sample ID":"philic-24may16-014-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 288",
+"Sample ID":"philic-24may16-014-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 276",
+"Sample ID":"philic-24may16-015-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 276",
+"Sample ID":"philic-24may16-015-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 281",
+"Sample ID":"philic-24may16-016-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 281",
+"Sample ID":"philic-24may16-016-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 270",
+"Sample ID":"philic-24may16-017-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 270",
+"Sample ID":"philic-24may16-017-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 263",
+"Sample ID":"philic-24may16-018-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 263",
+"Sample ID":"philic-24may16-018-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 285",
+"Sample ID":"philic-24may16-019-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 285",
+"Sample ID":"philic-24may16-019-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 289",
+"Sample ID":"philic-24may16-020-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 289",
+"Sample ID":"philic-24may16-020-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 277",
+"Sample ID":"philic-24may16-021-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 277",
+"Sample ID":"philic-24may16-021-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 272",
+"Sample ID":"philic-24may16-022-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 272",
+"Sample ID":"philic-24may16-022-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 283",
+"Sample ID":"philic-24may16-023-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 283",
+"Sample ID":"philic-24may16-023-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 273",
+"Sample ID":"philic-24may16-024-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 273",
+"Sample ID":"philic-24may16-024-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 278",
+"Sample ID":"philic-24may16-025-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 278",
+"Sample ID":"philic-24may16-025-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 290",
+"Sample ID":"philic-24may16-026-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 290",
+"Sample ID":"philic-24may16-026-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 274",
+"Sample ID":"philic-24may16-028-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 274",
+"Sample ID":"philic-24may16-028-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 282",
+"Sample ID":"philic-24may16-029-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 282",
+"Sample ID":"philic-24may16-029-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 287",
+"Sample ID":"philic-24may16-030-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 287",
+"Sample ID":"philic-24may16-030-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Blood and Tissue Harvesting: Mice will be euthanized and blood will be taken by cardiac puncture, centrifuged, and the plasma will be stored at -80ºC. The heart, diaphragm, and muscles of both hindlimbs (gastrocnemius, soleus, quadriceps) will be dissected and snap frozen in liquid nitrogen. Tibialis anterior and plantaris muscles from both hindlimbs also will be dissected and one set will be snap frozen in liquid nitrogen while the other set will be mounted in OCT and frozen in isopentane cooled by liquid nitrogen. Cryosections will be used to evaluate disease activity and exercise-induced muscle injury by staining with: (a) hematoxylin and eosin to assess gross morphology, cellular infiltration, and necrosis, (b) anti-F4/80 to label macrophages, and (c) anti-IgG or IgM to label damaged muscle fibers."},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Studies will be performed in 12-16 week old male mdx mice, C57BL10 control mice, and nNOS-/- mice obtained from Jackson Laboratory. All protocols will be approved by the Penn State College of Medicine Institutional Animal Care and Use Committee. Treadmill Exercise: Mice will run on a horizontal treadmill (Columbus Instruments) to assess fatigue by a single bout of exercise beginning at 5 m/min for 5 min followed by 1 m/min increases every minute until exhaustion. Electric shocks will not be used to stimulate running due to adverse effects in mdx mice."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"mouse quadriceps untarged metabolomics profiling"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Agilent 1290 Infinity","COLUMN_NAME":"Waters Acquity HSS C18 (150 x 2.1mm, 1.8um)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"MS_COMMENTS":"-","INSTRUMENT_NAME":"Agilent 6550 QTOF","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_RESULTS_FILE":"ST000654_AN000997_Results.txt UNITS:intensity"}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000654","ANALYSIS_ID":"AN000998","VERSION":"1","CREATED_ON":"June 26, 2017, 8:48 am"},
+
+"PROJECT":{"PROJECT_TITLE":"The dystrophic muscle metabolome: effects of exercise and NO donor therapy","PROJECT_SUMMARY":"In Duchenne and Becker muscular dystrophy (DMD, BMD), loss of the cytoskeletal protein dystrophin weakens the sarcolemma and disrupts cellular signaling, rendering the diseased muscles susceptible to contractioninduced damage. We and others have shown that loss of neuronal nitric oxide synthase (nNOSμ) from the sarcolemma of dystrophin-deficient muscle causes functional muscle ischemia during exercise due to unopposed sympathetic vasoconstriction, thereby exacerbating fatigue and injury of the diseased muscles. Genetic and pharmacologic strategies targeting nNOSμ-NO signaling ameliorate functional muscle ischemia, as well as many other features of the dystrophic phenotype in the mdx mouse model of DMD/BMD. These findings suggest that the therapeutic benefit of NO likely extends beyond its vascular effects. A growing body of evidence indicates that NO directly influences muscle metabolism through effects on glucose transport as well as mitochondrial biogenesis and function. Both nNOS-/- mice and mdx mice exhibit muscle mitochondrial dysfunction, decreased resistance to fatigue, and exercise-induced muscle injury, suggesting a causal role of nNOSμ-NO deficiency. However, the specific metabolic changes resulting from reduced NO signaling that might render dystrophic muscle susceptible to fatigue and use-dependent injury remain poorly defined. Therefore, the goal of this pilot metabolomics study is to identify the unique biochemical profiles of skeletal and cardiac muscles of mdx mice to gain further mechanistic insight into the pathophysiological role of NO deficiency in muscular dystrophy. In Aim 1, we will characterize the skeletal and cardiac muscle metabolomes of mdx and nNOS-/- mice at rest and following a single bout of treadmill exercise with the goal of discovering common metabolic signatures caused by loss of NO signaling. In Aim 2, we will evaluate the potential of a NO donor drug that is under development as a therapeutic for DMD/BMD to improve the skeletal and cardiac muscle metabolomes in mdx mice. As a result of this pilot study, we hope to gain new understanding of the metabolic derangements in dystrophin-deficient muscle, insight into the therapeutic effects of NO replacement, and to identify new pathogenic mechanisms and putative therapeutic targets that will form the basis of future grant applications.","INSTITUTE":"Mayo Clinic","LAST_NAME":"Thomas","FIRST_NAME":"Gail","ADDRESS":"Penn State Hershey Heart and Vascular Institute Penn State College of Medicine 500 University Drive, MC H047 Hershey, PA 17033","EMAIL":"gthomas4@hmc.psu.edu","PHONE":"717-531-0003, ext. 287087"},
+
+"STUDY":{"STUDY_TITLE":"Effects of Exercise on Dystrophic Mouse Quadricep Meabolome (part X)","STUDY_SUMMARY":"We will use male C57BL10, mdx, and nNOS-/- mice (n = 10 each group) to characterize the skeletal and cardiac muscle metabolomes. Half of the mice in each group will remain sedentary while the other half will be subjected to a single bout of treadmill exercise to exhaustion. Mice will be euthanized immediately postexercise and blood, hearts, and hindlimb muscles will be harvested and frozen as detailed in the General Methods. The heart and gastrocnemius, soleus, and quadriceps muscles of one hindlimb will be sent to the Mayo Clinic Metabolomics Resource Core. The heart and quadriceps muscle will be used for untargeted metabolomics profiling (LC/MS) while the gastrocnemius and soleus muscles will be used for targeted analyses of amino acids plus amino metabolites, non-esterified fatty acids, and citric acid cycle intermediates.","INSTITUTE":"Mayo Clinic","LAST_NAME":"Thomas","FIRST_NAME":"Gail","ADDRESS":"Penn State Hershey Heart and Vascular Institute Penn State College of Medicine 500 University Drive, MC H047 Hershey, PA 17033","EMAIL":"gthomas4@hmc.psu.edu","PHONE":"717-531-0003, ext. 287087"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Mouse","SUBJECT_SPECIES":"Mus musculus","TAXONOMY_ID":"10090"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"ms5940-1",
+"Sample ID":"nC18-25may16-001-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-1",
+"Sample ID":"nC18-25may16-001-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-2",
+"Sample ID":"nC18-25may16-002-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-2",
+"Sample ID":"nC18-25may16-002-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-3",
+"Sample ID":"nC18-25may16-003-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-3",
+"Sample ID":"nC18-25may16-003-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-4",
+"Sample ID":"nC18-25may16-004-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-4",
+"Sample ID":"nC18-25may16-004-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-5",
+"Sample ID":"nC18-25may16-005-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-5",
+"Sample ID":"nC18-25may16-005-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-6",
+"Sample ID":"nC18-25may16-006-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-6",
+"Sample ID":"nC18-25may16-006-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-7",
+"Sample ID":"nC18-25may16-007-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-7",
+"Sample ID":"nC18-25may16-007-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-8",
+"Sample ID":"nC18-25may16-008-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-8",
+"Sample ID":"nC18-25may16-008-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-9",
+"Sample ID":"nC18-25may16-009-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-9",
+"Sample ID":"nC18-25may16-009-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-10",
+"Sample ID":"nC18-25may16-010-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-10",
+"Sample ID":"nC18-25may16-010-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-11",
+"Sample ID":"nC18-25may16-011-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-11",
+"Sample ID":"nC18-25may16-011-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-12",
+"Sample ID":"nC18-25may16-012-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-12",
+"Sample ID":"nC18-25may16-012-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-13",
+"Sample ID":"nC18-25may16-013-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-13",
+"Sample ID":"nC18-25may16-013-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-14",
+"Sample ID":"nC18-25may16-014-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-14",
+"Sample ID":"nC18-25may16-014-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-15",
+"Sample ID":"nC18-25may16-015-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-15",
+"Sample ID":"nC18-25may16-015-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-16",
+"Sample ID":"nC18-25may16-016-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-16",
+"Sample ID":"nC18-25may16-016-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-17",
+"Sample ID":"nC18-25may16-017-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-17",
+"Sample ID":"nC18-25may16-017-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-19",
+"Sample ID":"nC18-25may16-019-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-19",
+"Sample ID":"nC18-25may16-019-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-20",
+"Sample ID":"nC18-25may16-020-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-20",
+"Sample ID":"nC18-25may16-020-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-21",
+"Sample ID":"nC18-25may16-021-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-21",
+"Sample ID":"nC18-25may16-021-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-22",
+"Sample ID":"nC18-25may16-022-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-22",
+"Sample ID":"nC18-25may16-022-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-23",
+"Sample ID":"nC18-25may16-023-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-23",
+"Sample ID":"nC18-25may16-023-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-24",
+"Sample ID":"nC18-25may16-024-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-24",
+"Sample ID":"nC18-25may16-024-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-25",
+"Sample ID":"nC18-25may16-025-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-25",
+"Sample ID":"nC18-25may16-025-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-26",
+"Sample ID":"nC18-25may16-026-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-26",
+"Sample ID":"nC18-25may16-026-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-28",
+"Sample ID":"nC18-25may16-028-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-28",
+"Sample ID":"nC18-25may16-028-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-29",
+"Sample ID":"nC18-25may16-029-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-29",
+"Sample ID":"nC18-25may16-029-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-30",
+"Sample ID":"nC18-25may16-030-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"ms5940-30",
+"Sample ID":"nC18-25may16-030-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NC18"}
+},
+{
+"Subject ID":"nNOS-/- 268",
+"Sample ID":"nhilic-25may16-001-r001_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 268",
+"Sample ID":"nhilic-25may16-001-r002_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 260",
+"Sample ID":"nhilic-25may16-002-r001_1",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 260",
+"Sample ID":"nhilic-25may16-002-r002_1",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 271",
+"Sample ID":"nhilic-25may16-003-r001_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 271",
+"Sample ID":"nhilic-25may16-003-r002_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 265",
+"Sample ID":"nhilic-25may16-004-r001_1",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 265",
+"Sample ID":"nhilic-25may16-004-r002_1",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 284",
+"Sample ID":"nhilic-25may16-005-r001_1",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 284",
+"Sample ID":"nhilic-25may16-005-r002_1",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 286",
+"Sample ID":"nhilic-25may16-006-r001_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 286",
+"Sample ID":"nhilic-25may16-006-r002_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 266",
+"Sample ID":"nhilic-25may16-007-r001_1",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 266",
+"Sample ID":"nhilic-25may16-007-r002_1",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 267",
+"Sample ID":"nhilic-25may16-008-r001_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 267",
+"Sample ID":"nhilic-25may16-008-r002_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 275",
+"Sample ID":"nhilic-25may16-009-r001_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 275",
+"Sample ID":"nhilic-25may16-009-r002_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 261",
+"Sample ID":"nhilic-25may16-010-r001_1",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 261",
+"Sample ID":"nhilic-25may16-010-r002_1",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 279",
+"Sample ID":"nhilic-25may16-011-r001_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 279",
+"Sample ID":"nhilic-25may16-011-r002_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 264",
+"Sample ID":"nhilic-25may16-012-r001_1",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 264",
+"Sample ID":"nhilic-25may16-012-r002_1",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 280",
+"Sample ID":"nhilic-25may16-013-r001_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 280",
+"Sample ID":"nhilic-25may16-013-r002_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 288",
+"Sample ID":"nhilic-25may16-014-r001_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 288",
+"Sample ID":"nhilic-25may16-014-r002_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 276",
+"Sample ID":"nhilic-25may16-015-r001_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 276",
+"Sample ID":"nhilic-25may16-015-r002_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 281",
+"Sample ID":"nhilic-25may16-016-r001_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 281",
+"Sample ID":"nhilic-25may16-016-r002_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 270",
+"Sample ID":"nhilic-25may16-017-r001_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 270",
+"Sample ID":"nhilic-25may16-017-r002_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 285",
+"Sample ID":"nhilic-25may16-019-r001_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 285",
+"Sample ID":"nhilic-25may16-019-r002_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 289",
+"Sample ID":"nhilic-25may16-020-r001_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 289",
+"Sample ID":"nhilic-25may16-020-r002_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 277",
+"Sample ID":"nhilic-25may16-021-r001_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 277",
+"Sample ID":"nhilic-25may16-021-r002_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 272",
+"Sample ID":"nhilic-25may16-022-r001_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 272",
+"Sample ID":"nhilic-25may16-022-r002_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 283",
+"Sample ID":"nhilic-25may16-023-r001_1",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 283",
+"Sample ID":"nhilic-25may16-023-r002_1",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 273",
+"Sample ID":"nhilic-25may16-024-r001_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 273",
+"Sample ID":"nhilic-25may16-024-r002_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 278",
+"Sample ID":"nhilic-25may16-025-r001_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 278",
+"Sample ID":"nhilic-25may16-025-r002_1",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 290",
+"Sample ID":"nhilic-25may16-026-r001_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 290",
+"Sample ID":"nhilic-25may16-026-r002_1",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 274",
+"Sample ID":"nhilic-25may16-028-r001_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 274",
+"Sample ID":"nhilic-25may16-028-r002_1",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 282",
+"Sample ID":"nhilic-25may16-029-r001_1",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"MDX 282",
+"Sample ID":"nhilic-25may16-029-r002_1",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 287",
+"Sample ID":"nhilic-25may16-030-r001_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"BL10 287",
+"Sample ID":"nhilic-25may16-030-r002_1",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"NHILIC"}
+},
+{
+"Subject ID":"ms5940-1",
+"Sample ID":"pC18-23may16-001-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-1",
+"Sample ID":"pC18-23may16-001-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-2",
+"Sample ID":"pC18-23may16-002-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-2",
+"Sample ID":"pC18-23may16-002-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-3",
+"Sample ID":"pC18-23may16-003-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-3",
+"Sample ID":"pC18-23may16-003-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-4",
+"Sample ID":"pC18-23may16-004-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-4",
+"Sample ID":"pC18-23may16-004-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-5",
+"Sample ID":"pC18-23may16-005-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-5",
+"Sample ID":"pC18-23may16-005-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-6",
+"Sample ID":"pC18-23may16-006-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-6",
+"Sample ID":"pC18-23may16-006-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-7",
+"Sample ID":"pC18-23may16-007-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-7",
+"Sample ID":"pC18-23may16-007-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-8",
+"Sample ID":"pC18-23may16-008-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-8",
+"Sample ID":"pC18-23may16-008-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-9",
+"Sample ID":"pC18-23may16-009-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-9",
+"Sample ID":"pC18-23may16-009-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-10",
+"Sample ID":"pC18-23may16-010-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-10",
+"Sample ID":"pC18-23may16-010-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-11",
+"Sample ID":"pC18-23may16-011-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-11",
+"Sample ID":"pC18-23may16-011-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-12",
+"Sample ID":"pC18-23may16-012-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-12",
+"Sample ID":"pC18-23may16-012-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-13",
+"Sample ID":"pC18-23may16-013-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-13",
+"Sample ID":"pC18-23may16-013-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-14",
+"Sample ID":"pC18-23may16-014-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-14",
+"Sample ID":"pC18-23may16-014-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-15",
+"Sample ID":"pC18-23may16-015-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-15",
+"Sample ID":"pC18-23may16-015-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-16",
+"Sample ID":"pC18-23may16-016-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-16",
+"Sample ID":"pC18-23may16-016-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-17",
+"Sample ID":"pC18-23may16-017-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-17",
+"Sample ID":"pC18-23may16-017-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-19",
+"Sample ID":"pC18-23may16-019-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-19",
+"Sample ID":"pC18-23may16-019-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-20",
+"Sample ID":"pC18-23may16-020-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-20",
+"Sample ID":"pC18-23may16-020-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-21",
+"Sample ID":"pC18-23may16-021-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-21",
+"Sample ID":"pC18-23may16-021-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-22",
+"Sample ID":"pC18-23may16-022-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-22",
+"Sample ID":"pC18-23may16-022-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-23",
+"Sample ID":"pC18-23may16-023-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-23",
+"Sample ID":"pC18-23may16-023-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-24",
+"Sample ID":"pC18-23may16-024-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-24",
+"Sample ID":"pC18-23may16-024-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-25",
+"Sample ID":"pC18-23may16-025-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-25",
+"Sample ID":"pC18-23may16-025-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-26",
+"Sample ID":"pC18-23may16-026-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-26",
+"Sample ID":"pC18-23may16-026-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-28",
+"Sample ID":"pC18-23may16-028-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-28",
+"Sample ID":"pC18-23may16-028-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-29",
+"Sample ID":"pC18-23may16-029-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-29",
+"Sample ID":"pC18-23may16-029-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-30",
+"Sample ID":"pC18-23may16-030-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"ms5940-30",
+"Sample ID":"pC18-23may16-030-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PC18"}
+},
+{
+"Subject ID":"nNOS-/- 268",
+"Sample ID":"philic-24may16-001-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 268",
+"Sample ID":"philic-24may16-001-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 260",
+"Sample ID":"philic-24may16-002-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 260",
+"Sample ID":"philic-24may16-002-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 271",
+"Sample ID":"philic-24may16-003-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 271",
+"Sample ID":"philic-24may16-003-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 265",
+"Sample ID":"philic-24may16-004-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 265",
+"Sample ID":"philic-24may16-004-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 284",
+"Sample ID":"philic-24may16-005-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 284",
+"Sample ID":"philic-24may16-005-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 286",
+"Sample ID":"philic-24may16-006-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 286",
+"Sample ID":"philic-24may16-006-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 266",
+"Sample ID":"philic-24may16-007-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 266",
+"Sample ID":"philic-24may16-007-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 267",
+"Sample ID":"philic-24may16-008-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 267",
+"Sample ID":"philic-24may16-008-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 275",
+"Sample ID":"philic-24may16-009-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 275",
+"Sample ID":"philic-24may16-009-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 261",
+"Sample ID":"philic-24may16-010-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 261",
+"Sample ID":"philic-24may16-010-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 279",
+"Sample ID":"philic-24may16-011-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 279",
+"Sample ID":"philic-24may16-011-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 264",
+"Sample ID":"philic-24may16-012-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 264",
+"Sample ID":"philic-24may16-012-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 280",
+"Sample ID":"philic-24may16-013-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 280",
+"Sample ID":"philic-24may16-013-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 288",
+"Sample ID":"philic-24may16-014-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 288",
+"Sample ID":"philic-24may16-014-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 276",
+"Sample ID":"philic-24may16-015-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 276",
+"Sample ID":"philic-24may16-015-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 281",
+"Sample ID":"philic-24may16-016-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 281",
+"Sample ID":"philic-24may16-016-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 270",
+"Sample ID":"philic-24may16-017-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 270",
+"Sample ID":"philic-24may16-017-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 263",
+"Sample ID":"philic-24may16-018-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 263",
+"Sample ID":"philic-24may16-018-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 285",
+"Sample ID":"philic-24may16-019-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 285",
+"Sample ID":"philic-24may16-019-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 289",
+"Sample ID":"philic-24may16-020-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 289",
+"Sample ID":"philic-24may16-020-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 277",
+"Sample ID":"philic-24may16-021-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 277",
+"Sample ID":"philic-24may16-021-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 272",
+"Sample ID":"philic-24may16-022-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 272",
+"Sample ID":"philic-24may16-022-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 283",
+"Sample ID":"philic-24may16-023-r001",
+"Factors":{"Group":"RUN-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 283",
+"Sample ID":"philic-24may16-023-r002",
+"Factors":{"Group":"RUN-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 273",
+"Sample ID":"philic-24may16-024-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 273",
+"Sample ID":"philic-24may16-024-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 278",
+"Sample ID":"philic-24may16-025-r001",
+"Factors":{"Group":"RUN-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 278",
+"Sample ID":"philic-24may16-025-r002",
+"Factors":{"Group":"RUN-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 290",
+"Sample ID":"philic-24may16-026-r001",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 290",
+"Sample ID":"philic-24may16-026-r002",
+"Factors":{"Group":"RUN-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 274",
+"Sample ID":"philic-24may16-028-r001",
+"Factors":{"Group":"SED-nNOS-/-","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"nNOS-/- 274",
+"Sample ID":"philic-24may16-028-r002",
+"Factors":{"Group":"SED-nNOS-/-","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 282",
+"Sample ID":"philic-24may16-029-r001",
+"Factors":{"Group":"SED-MDX","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"MDX 282",
+"Sample ID":"philic-24may16-029-r002",
+"Factors":{"Group":"SED-MDX","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 287",
+"Sample ID":"philic-24may16-030-r001",
+"Factors":{"Group":"SED-BL10 Control","rep":"1"},
+"Additional sample data":{"chromatography":"PHILIC"}
+},
+{
+"Subject ID":"BL10 287",
+"Sample ID":"philic-24may16-030-r002",
+"Factors":{"Group":"SED-BL10 Control","rep":"2"},
+"Additional sample data":{"chromatography":"PHILIC"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Blood and Tissue Harvesting: Mice will be euthanized and blood will be taken by cardiac puncture, centrifuged, and the plasma will be stored at -80ºC. The heart, diaphragm, and muscles of both hindlimbs (gastrocnemius, soleus, quadriceps) will be dissected and snap frozen in liquid nitrogen. Tibialis anterior and plantaris muscles from both hindlimbs also will be dissected and one set will be snap frozen in liquid nitrogen while the other set will be mounted in OCT and frozen in isopentane cooled by liquid nitrogen. Cryosections will be used to evaluate disease activity and exercise-induced muscle injury by staining with: (a) hematoxylin and eosin to assess gross morphology, cellular infiltration, and necrosis, (b) anti-F4/80 to label macrophages, and (c) anti-IgG or IgM to label damaged muscle fibers."},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Studies will be performed in 12-16 week old male mdx mice, C57BL10 control mice, and nNOS-/- mice obtained from Jackson Laboratory. All protocols will be approved by the Penn State College of Medicine Institutional Animal Care and Use Committee. Treadmill Exercise: Mice will run on a horizontal treadmill (Columbus Instruments) to assess fatigue by a single bout of exercise beginning at 5 m/min for 5 min followed by 1 m/min increases every minute until exhaustion. Electric shocks will not be used to stimulate running due to adverse effects in mdx mice."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"mouse quadriceps untarged metabolomics profiling"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Agilent 1290 Infinity","COLUMN_NAME":"Waters Acquity HSS C18 (150 x 2.1mm, 1.8um)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"MS_COMMENTS":"-","INSTRUMENT_NAME":"Agilent 6550 QTOF","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_RESULTS_FILE":"ST000654_AN000998_Results.txt UNITS:intensity"}
+
+}
+

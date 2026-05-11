@@ -1,0 +1,665 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST000800","ANALYSIS_ID":"AN001272","VERSION":"1","CREATED_ON":"July 20, 2017, 12:56 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"Insights into myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) phenotypes through comprehensive metabolomics","PROJECT_SUMMARY":"The pathogenesis of ME/CFS, a disease characterized by unexplained debilitating fatigue, cognitive dysfunction, sleep disturbances, orthostatic intolerance, fever, lymphadenopathy and irritable bowel syndrome (IBS), is poorly understood. There are no validated diagnostic tests or interventions to mitigate disease. Here we report association modeling, biomarker discovery, biochemical enrichment analysis and topological network visualization of plasma metabolomic, fecal bacterial metagenomic and clinical data from 50 ME/CFS patients and 50 healthy controls.","INSTITUTE":"Columbia University","DEPARTMENT":"Center for Infection and Immunity, Mailman School of Public Health","LAST_NAME":"Lipkin","FIRST_NAME":"Ian","ADDRESS":"722 West 168th Street, Room 1703a, New York, NY USA 10032","EMAIL":"wil2001@columbia.edu","PHONE":"212-342-9044"},
+
+"STUDY":{"STUDY_TITLE":"Insights into myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) phenotypes through comprehensive metabolomics","STUDY_TYPE":"Observational","STUDY_SUMMARY":"The pathogenesis of ME/CFS, a disease characterized by unexplained debilitating fatigue, cognitive dysfunction, sleep disturbances, orthostatic intolerance, fever, lymphadenopathy and irritable bowel syndrome (IBS), is poorly understood. There are no validated diagnostic tests or interventions to mitigate disease. Here we report association modeling, biomarker discovery, biochemical enrichment analysis and topological network visualization of plasma metabolomic, fecal bacterial metagenomic and clinical data from 50 ME/CFS patients and 50 healthy controls. Through targeted and untargeted metabolomics analyses we confirm earlier reports of specific alterations in plasma levels of choline, carnitine and complex lipid metabolism in ME/CFS. We also demonstrate that patients with ME/CFS and IBS have a unique metabolomic profile that includes increased plasma levels of ceramide, a waxy lipid implicated in suppression of electron transport, insulin and leptin resistance and apoptosis. Integration of fecal metagenomic and plasma metabolomic data resulted in a stronger predictive model of ME/CFS (cross-validated AUC=0.836) than either metagenomic (cross-validated AUC=0.745) or metabolomic (cross-validated AUC=0.820) analysis alone. Our findings may provide insights into the pathogenesis of ME/CFS and ME/CFS subtypes, and suggest pathways for the development of diagnostic and therapeutic strategies.","INSTITUTE":"University of California, Davis","DEPARTMENT":"Genome and Biomedical Sciences Facility","LABORATORY":"WCMC Metabolomics Core","LAST_NAME":"Fiehn","FIRST_NAME":"Oliver","ADDRESS":"1315 Genome and Biomedical Sciences Facility, 451 Health Sciences Drive, Davis, CA 95616","EMAIL":"ofiehn@ucdavis.edu","PHONE":"(530) 754-8258","STUDY_COMMENTS":"Key: mecfs : 1 in this column indicates case, while 0 indicates control Ibs: 1 in this column indicates the patient does have disease, 0 indicates free of ibs"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"Biorec003_CSH_tLipkin020.d",
+"Sample ID":"Biorec003",
+"Factors":{"CaseStatus":"-","SEX":"-","AGE_DICH":"-"},
+"Additional sample data":{"BMI_DICH":"-","height (in.)":"-","weight (lbs.)":"-","bmi":"-","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Biorec004_CSH_tLipkin030.d",
+"Sample ID":"Biorec004",
+"Factors":{"CaseStatus":"-","SEX":"-","AGE_DICH":"-"},
+"Additional sample data":{"BMI_DICH":"-","height (in.)":"-","weight (lbs.)":"-","bmi":"-","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Biorec005_CSH_tLipkin040.d",
+"Sample ID":"Biorec005",
+"Factors":{"CaseStatus":"-","SEX":"-","AGE_DICH":"-"},
+"Additional sample data":{"BMI_DICH":"-","height (in.)":"-","weight (lbs.)":"-","bmi":"-","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Biorec006_CSH_tLipkin050.d",
+"Sample ID":"Biorec006",
+"Factors":{"CaseStatus":"-","SEX":"-","AGE_DICH":"-"},
+"Additional sample data":{"BMI_DICH":"-","height (in.)":"-","weight (lbs.)":"-","bmi":"-","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Biorec007_CSH_tLipkin060.d",
+"Sample ID":"Biorec007",
+"Factors":{"CaseStatus":"-","SEX":"-","AGE_DICH":"-"},
+"Additional sample data":{"BMI_DICH":"-","height (in.)":"-","weight (lbs.)":"-","bmi":"-","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Biorec010_CSH_tLipkin090.d",
+"Sample ID":"Biorec010",
+"Factors":{"CaseStatus":"-","SEX":"-","AGE_DICH":"-"},
+"Additional sample data":{"BMI_DICH":"-","height (in.)":"-","weight (lbs.)":"-","bmi":"-","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Biorec011_CSH_tLipkin0102.d",
+"Sample ID":"Biorec011",
+"Factors":{"CaseStatus":"-","SEX":"-","AGE_DICH":"-"},
+"Additional sample data":{"BMI_DICH":"-","height (in.)":"-","weight (lbs.)":"-","bmi":"-","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin072_CSH_ESP-0007_001.d",
+"Sample ID":"ESP-0007",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"70","weight (lbs.)":"154","bmi":"22.09","MECFS":"1","IBS":"1"}
+},
+{
+"Subject ID":"Lipkin085_CSH_ESP-0020_002.d",
+"Sample ID":"ESP-0020",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"70","weight (lbs.)":"230","bmi":"33","MECFS":"1","IBS":"1"}
+},
+{
+"Subject ID":"Lipkin027_CSH_ESP-0033_003.d",
+"Sample ID":"ESP-0033",
+"Factors":{"CaseStatus":"Case","SEX":"Male","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"75","weight (lbs.)":"252","bmi":"31.49","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin081_CSH_ESP-0046_004.d",
+"Sample ID":"ESP-0046",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"61","weight (lbs.)":"148","bmi":"27.96","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin034_CSH_ESP-0059_005.d",
+"Sample ID":"ESP-0059",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"68","weight (lbs.)":"140","bmi":"21.28","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin065_CSH_ESP-0072_006.d",
+"Sample ID":"ESP-0072",
+"Factors":{"CaseStatus":"Case","SEX":"Male","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"76","weight (lbs.)":"206","bmi":"25.07","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin029_CSH_ESP-0085_007.d",
+"Sample ID":"ESP-0085",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"64","weight (lbs.)":"175","bmi":"30.04","MECFS":"1","IBS":"1"}
+},
+{
+"Subject ID":"Lipkin048_CSH_ESP-0098_008.d",
+"Sample ID":"ESP-0098",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"58","weight (lbs.)":"130","bmi":"27.17","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin047_CSH_ESP-0111_009.d",
+"Sample ID":"ESP-0111",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"67","weight (lbs.)":"165.4","bmi":"25.9","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin069_CSH_ESP-0124_010.d",
+"Sample ID":"ESP-0124",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"65","weight (lbs.)":"143","bmi":"23.79","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin038_CSH_ESP-0137_011.d",
+"Sample ID":"ESP-0137",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"72","weight (lbs.)":"147","bmi":"19.93","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin050_CSH_ESP-0150_012.d",
+"Sample ID":"ESP-0150",
+"Factors":{"CaseStatus":"Control","SEX":"Male","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"68","weight (lbs.)":"158","bmi":"24.02","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin096_CSH_ESP-0163_013.d",
+"Sample ID":"ESP-0163",
+"Factors":{"CaseStatus":"Control","SEX":"Male","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"72","weight (lbs.)":"178","bmi":"24.14","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin037_CSH_ESP-0176_014.d",
+"Sample ID":"ESP-0176",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"67","weight (lbs.)":"125","bmi":"19.58","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin049_CSH_ESP-0189_015.d",
+"Sample ID":"ESP-0189",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"64","weight (lbs.)":"200","bmi":"34.33","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin063_CSH_ESP-0202_016.d",
+"Sample ID":"ESP-0202",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"62","weight (lbs.)":"140","bmi":"25.6","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin083_CSH_ESP-0215_017.d",
+"Sample ID":"ESP-0215",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"64","weight (lbs.)":"150","bmi":"25.74","MECFS":"1","IBS":"1"}
+},
+{
+"Subject ID":"Lipkin057_CSH_ESP-0228_018.d",
+"Sample ID":"ESP-0228",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"64","weight (lbs.)":"124.6","bmi":"21.39","MECFS":"1","IBS":"1"}
+},
+{
+"Subject ID":"Lipkin074_CSH_ESP-0241_019.d",
+"Sample ID":"ESP-0241",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"62.5","weight (lbs.)":"180","bmi":"32.39","MECFS":"1","IBS":"1"}
+},
+{
+"Subject ID":"Lipkin062_CSH_ESP-0254_020.d",
+"Sample ID":"ESP-0254",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"64","weight (lbs.)":"118","bmi":"20.25","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin076_CSH_ESP-0267_021.d",
+"Sample ID":"ESP-0267",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"63","weight (lbs.)":"156","bmi":"27.63","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin101_CSH_ESP-0280_022.d",
+"Sample ID":"ESP-0280",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"69","weight (lbs.)":"207","bmi":"30.57","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin039_CSH_ESP-0293_023.d",
+"Sample ID":"ESP-0293",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"61","weight (lbs.)":"160","bmi":"30.23","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin056_CSH_ESP-0306_024.d",
+"Sample ID":"ESP-0306",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"67","weight (lbs.)":"230","bmi":"36.02","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin064_CSH_ESP-0319_025.d",
+"Sample ID":"ESP-0319",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"62","weight (lbs.)":"120","bmi":"21.95","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin095_CSH_ESP-0332_026.d",
+"Sample ID":"ESP-0332",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"68.5","weight (lbs.)":"140.5","bmi":"21.05","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin013_CSH_ESP-0345_027.d",
+"Sample ID":"ESP-0345",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"67","weight (lbs.)":"145","bmi":"22.71","MECFS":"1","IBS":"1"}
+},
+{
+"Subject ID":"Lipkin017_CSH_ESP-0358_028.d",
+"Sample ID":"ESP-0358",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"65","weight (lbs.)":"128.8","bmi":"21.43","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin002_CSH_ESP-0371_029.d",
+"Sample ID":"ESP-0371",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"62","weight (lbs.)":"231","bmi":"42.25","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin001_CSH_ESP-0384_030.d",
+"Sample ID":"ESP-0384",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"65","weight (lbs.)":"159","bmi":"26.46","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin021_CSH_ESP-0397_031.d",
+"Sample ID":"ESP-0397",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"71","weight (lbs.)":"149","bmi":"20.78","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin044_CSH_ESP-0410_032.d",
+"Sample ID":"ESP-0410",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"60","weight (lbs.)":"157.4","bmi":"30.74","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin032_CSH_ESP-0423_033.d",
+"Sample ID":"ESP-0423",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"64","weight (lbs.)":"166.4","bmi":"28.56","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin094_CSH_ESP-0436_034.d",
+"Sample ID":"ESP-0436",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"63","weight (lbs.)":"122","bmi":"21.61","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin042_CSH_ESP-0449_035.d",
+"Sample ID":"ESP-0449",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"63","weight (lbs.)":"170","bmi":"30.11","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin007_CSH_ESP-0462_036.d",
+"Sample ID":"ESP-0462",
+"Factors":{"CaseStatus":"Case","SEX":"Male","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"68","weight (lbs.)":"189","bmi":"28.73","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin082_CSH_ESP-0475_037.d",
+"Sample ID":"ESP-0475",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"64","weight (lbs.)":"142","bmi":"24.37","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin004_CSH_ESP-0488_038.d",
+"Sample ID":"ESP-0488",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"63","weight (lbs.)":"150","bmi":"26.57","MECFS":"1","IBS":"1"}
+},
+{
+"Subject ID":"Lipkin024_CSH_ESP-0501_039.d",
+"Sample ID":"ESP-0501",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"64","weight (lbs.)":"160","bmi":"27.46","MECFS":"1","IBS":"1"}
+},
+{
+"Subject ID":"Lipkin073_CSH_ESP-0514_040.d",
+"Sample ID":"ESP-0514",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"65","weight (lbs.)":"144","bmi":"23.96","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin033_CSH_ESP-0527_041.d",
+"Sample ID":"ESP-0527",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"65","weight (lbs.)":"120","bmi":"19.97","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin019_CSH_ESP-0540_042.d",
+"Sample ID":"ESP-0540",
+"Factors":{"CaseStatus":"Control","SEX":"Male","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"72","weight (lbs.)":"160","bmi":"21.7","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin071_CSH_ESP-0553_043.d",
+"Sample ID":"ESP-0553",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"64","weight (lbs.)":"153","bmi":"26.26","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin005_CSH_ESP-0566_044.d",
+"Sample ID":"ESP-0566",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"68","weight (lbs.)":"168","bmi":"25.54","MECFS":"1","IBS":"1"}
+},
+{
+"Subject ID":"Lipkin053_CSH_ESP-0579_045.d",
+"Sample ID":"ESP-0579",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"65","weight (lbs.)":"135","bmi":"22.46","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin035_CSH_ESP-0592_046.d",
+"Sample ID":"ESP-0592",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"64","weight (lbs.)":"150","bmi":"25.74","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin089_CSH_ESP-0605_047.d",
+"Sample ID":"ESP-0605",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"61","weight (lbs.)":"96.6","bmi":"18.25","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin043_CSH_ESP-0618_048.d",
+"Sample ID":"ESP-0618",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"61","weight (lbs.)":"120","bmi":"22.67","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin023_CSH_ESP-0631_049.d",
+"Sample ID":"ESP-0631",
+"Factors":{"CaseStatus":"Control","SEX":"Male","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"72","weight (lbs.)":"194","bmi":"26.31","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin020_CSH_ESP-0644_050.d",
+"Sample ID":"ESP-0644",
+"Factors":{"CaseStatus":"Case","SEX":"Male","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"67.5","weight (lbs.)":"160","bmi":"24.69","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin092_CSH_ESP-0657_051.d",
+"Sample ID":"ESP-0657",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"61","weight (lbs.)":"137.8","bmi":"26.03","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin009_CSH_ESP-0670_052.d",
+"Sample ID":"ESP-0670",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"63","weight (lbs.)":"175.8","bmi":"31.14","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin040_CSH_ESP-0683_053.d",
+"Sample ID":"ESP-0683",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"67","weight (lbs.)":"125","bmi":"19.58","MECFS":"1","IBS":"1"}
+},
+{
+"Subject ID":"Lipkin012_CSH_ESP-0696_054.d",
+"Sample ID":"ESP-0696",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"67","weight (lbs.)":"194.6","bmi":"30.48","MECFS":"1","IBS":"1"}
+},
+{
+"Subject ID":"Lipkin080_CSH_ESP-0709_055.d",
+"Sample ID":"ESP-0709",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"63","weight (lbs.)":"132","bmi":"23.38","MECFS":"1","IBS":"1"}
+},
+{
+"Subject ID":"Lipkin028_CSH_ESP-0722_056.d",
+"Sample ID":"ESP-0722",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"66","weight (lbs.)":"205","bmi":"33.08","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin077_CSH_ESP-0735_057.d",
+"Sample ID":"ESP-0735",
+"Factors":{"CaseStatus":"Control","SEX":"Male","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"71","weight (lbs.)":"175","bmi":"24.4","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin099_CSH_ESP-0748_058.d",
+"Sample ID":"ESP-0748",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"65","weight (lbs.)":"130","bmi":"21.63","MECFS":"1","IBS":"1"}
+},
+{
+"Subject ID":"Lipkin054_CSH_ESP-0761_059.d",
+"Sample ID":"ESP-0761",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"58.8","weight (lbs.)":"115","bmi":"23.38","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin088_CSH_ESP-0774_060.d",
+"Sample ID":"ESP-0774",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"66","weight (lbs.)":"138","bmi":"22.27","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin097_CSH_ESP-0787_061.d",
+"Sample ID":"ESP-0787",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"64","weight (lbs.)":"158","bmi":"27.12","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin078_CSH_ESP-0800_062.d",
+"Sample ID":"ESP-0800",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"66","weight (lbs.)":"138","bmi":"22.27","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin008_CSH_ESP-0813_063.d",
+"Sample ID":"ESP-0813",
+"Factors":{"CaseStatus":"Case","SEX":"Male","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"70","weight (lbs.)":"185","bmi":"26.54","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin066_CSH_ESP-0826_064.d",
+"Sample ID":"ESP-0826",
+"Factors":{"CaseStatus":"Case","SEX":"Male","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"67","weight (lbs.)":"195","bmi":"30.54","MECFS":"1","IBS":"1"}
+},
+{
+"Subject ID":"Lipkin018_CSH_ESP-0839_065.d",
+"Sample ID":"ESP-0839",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"72","weight (lbs.)":"179","bmi":"24.27","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin058_CSH_ESP-0852_066.d",
+"Sample ID":"ESP-0852",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"68","weight (lbs.)":"217","bmi":"32.99","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin016_CSH_ESP-0865_067.d",
+"Sample ID":"ESP-0865",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"65","weight (lbs.)":"124","bmi":"20.63","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin051_CSH_ESP-0878_068.d",
+"Sample ID":"ESP-0878",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"67","weight (lbs.)":"192.2","bmi":"30.1","MECFS":"1","IBS":"1"}
+},
+{
+"Subject ID":"Lipkin068_CSH_ESP-0891_069.d",
+"Sample ID":"ESP-0891",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"63.5","weight (lbs.)":"219","bmi":"38.18","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin011_CSH_ESP-0904_070.d",
+"Sample ID":"ESP-0904",
+"Factors":{"CaseStatus":"Case","SEX":"Male","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"68","weight (lbs.)":"164","bmi":"24.93","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin059_CSH_ESP-0917_071.d",
+"Sample ID":"ESP-0917",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"65","weight (lbs.)":"178","bmi":"29.62","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin014_CSH_ESP-0930_072.d",
+"Sample ID":"ESP-0930",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"66","weight (lbs.)":"140","bmi":"22.59","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin100_CSH_ESP-0943_073.d",
+"Sample ID":"ESP-0943",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"68","weight (lbs.)":"150","bmi":"22.8","MECFS":"1","IBS":"1"}
+},
+{
+"Subject ID":"Lipkin046_CSH_ESP-0956_074.d",
+"Sample ID":"ESP-0956",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"61","weight (lbs.)":"146","bmi":"27.58","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin060_CSH_ESP-0969_075.d",
+"Sample ID":"ESP-0969",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"62","weight (lbs.)":"136","bmi":"24.87","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin075_CSH_ESP-0982_076.d",
+"Sample ID":"ESP-0982",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"66","weight (lbs.)":"154","bmi":"24.85","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin093_CSH_ESP-0995_077.d",
+"Sample ID":"ESP-0995",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"67.5","weight (lbs.)":"140","bmi":"21.6","MECFS":"1","IBS":"1"}
+},
+{
+"Subject ID":"Lipkin086_CSH_ESP-1008_078.d",
+"Sample ID":"ESP-1008",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"60","weight (lbs.)":"140","bmi":"27.34","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin067_CSH_ESP-1021_079.d",
+"Sample ID":"ESP-1021",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"64","weight (lbs.)":"135","bmi":"23.17","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin091_CSH_ESP-1034_080.d",
+"Sample ID":"ESP-1034",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"64","weight (lbs.)":"218","bmi":"37.42","MECFS":"1","IBS":"1"}
+},
+{
+"Subject ID":"Lipkin055_CSH_ESP-1047_081.d",
+"Sample ID":"ESP-1047",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"62","weight (lbs.)":"115","bmi":"21.03","MECFS":"1","IBS":"1"}
+},
+{
+"Subject ID":"Lipkin070_CSH_ESP-1060_082.d",
+"Sample ID":"ESP-1060",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"64","weight (lbs.)":"130","bmi":"22.31","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin003_CSH_ESP-1073_083.d",
+"Sample ID":"ESP-1073",
+"Factors":{"CaseStatus":"Control","SEX":"Male","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"65","weight (lbs.)":"180","bmi":"29.95","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin006_CSH_ESP-1086_084.d",
+"Sample ID":"ESP-1086",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"68","weight (lbs.)":"143","bmi":"21.74","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin045_CSH_ESP-1099_085.d",
+"Sample ID":"ESP-1099",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"61","weight (lbs.)":"120","bmi":"22.67","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin031_CSH_ESP-1112_086.d",
+"Sample ID":"ESP-1112",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"64","weight (lbs.)":"149","bmi":"25.57","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin087_CSH_ESP-1125_087.d",
+"Sample ID":"ESP-1125",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"69","weight (lbs.)":"234","bmi":"34.55","MECFS":"1","IBS":"1"}
+},
+{
+"Subject ID":"Lipkin102_CSH_ESP-1138_088.d",
+"Sample ID":"ESP-1138",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"70","weight (lbs.)":"208","bmi":"29.84","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin079_CSH_ESP-1151_089.d",
+"Sample ID":"ESP-1151",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"65.5","weight (lbs.)":"150.2","bmi":"24.61","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin061_CSH_ESP-1164_090.d",
+"Sample ID":"ESP-1164",
+"Factors":{"CaseStatus":"Case","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"65","weight (lbs.)":"177","bmi":"29.45","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin090_CSH_ESP-1177_091.d",
+"Sample ID":"ESP-1177",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"63","weight (lbs.)":"162.6","bmi":"28.8","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin015_CSH_ESP-1190_092.d",
+"Sample ID":"ESP-1190",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"63","weight (lbs.)":"130","bmi":"23.03","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin026_CSH_ESP-1203_093.d",
+"Sample ID":"ESP-1203",
+"Factors":{"CaseStatus":"Case","SEX":"Male","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"71","weight (lbs.)":"215","bmi":"29.98","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin052_CSH_ESP-1216_094.d",
+"Sample ID":"ESP-1216",
+"Factors":{"CaseStatus":"Control","SEX":"Male","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"70","weight (lbs.)":"172","bmi":"24.68","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin098_CSH_ESP-1229_095.d",
+"Sample ID":"ESP-1229",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"67","weight (lbs.)":"139","bmi":"21.77","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin030_CSH_ESP-1255_096.d",
+"Sample ID":"ESP-1255",
+"Factors":{"CaseStatus":"Case","SEX":"Male","AGE_DICH":"over50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"70","weight (lbs.)":"168","bmi":"24.1","MECFS":"1","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin041_CSH_ESP-1268_097.d",
+"Sample ID":"ESP-1268",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"66.6","weight (lbs.)":"170","bmi":"26.94","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin084_CSH_ESP-1281_098.d",
+"Sample ID":"ESP-1281",
+"Factors":{"CaseStatus":"Control","SEX":"Male","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Overweight.Obese","height (in.)":"68","weight (lbs.)":"206","bmi":"31.32","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin022_CSH_ESP-1294_099.d",
+"Sample ID":"ESP-1294",
+"Factors":{"CaseStatus":"Control","SEX":"Female","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"66","weight (lbs.)":"120","bmi":"19.37","MECFS":"-","IBS":"-"}
+},
+{
+"Subject ID":"Lipkin010_CSH_ESP-1307_100.d",
+"Sample ID":"ESP-1307",
+"Factors":{"CaseStatus":"Control","SEX":"Male","AGE_DICH":"20_50"},
+"Additional sample data":{"BMI_DICH":"Underweight.Normal","height (in.)":"76","weight (lbs.)":"185","bmi":"22.52","MECFS":"-","IBS":"-"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Subjects included 50 cases and 50 controls from the Chronic Fatigue Initiative (CFI) Cohort (28) recruited at 4 sites across the US who met the 1994 CDC Fukuda and/or Canadian consensus criteria for ME/CFS.","SAMPLE_TYPE":"Blood","BLOOD_SERUM_OR_PLASMA":"Plasma"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Subjects included 50 cases and 50 controls from the Chronic Fatigue Initiative (CFI) Cohort (28) recruited at 4 sites across the US who met the 1994 CDC Fukuda and/or Canadian consensus criteria for ME/CFS."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"1.Thaw each 20 μL plasma aliquot at room temperature (see Aliquoting TEDDY samples SOP). Once thawed (~10min) place liquid plasma samples on ice. 2. Add 225 μL cold “MeOH with QC mix” (see SOP “QC mix for LC-MS lipid analysis”). Keep MeOH on ice during extraction 3. Vortex each sample for 10s, keeping the rest on ice during all the extraction. 4. Add 750 μL of cold MTBE with 22:1 CE, keep MTBE on ice during extraction 5. Vortex for 10s 6. Shake for 6min at 4°C in the orbital mixer. 7. Add 188 μL room temperature LC/MS grade water. 8. Vortex for 20 s 9. Centrifuge for 2 min @ 14,000 rcf (12300 rpm) 10. Remove supernatant, splitting into two aliquots of 350 μL, keeping one at –20°C for backup 11. Dry samples to complete dryness in the speed vacuum concentration system","SAMPLEPREP_PROTOCOL_FILENAME":"SOP_Extraction_of_plasma.pdf"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Agilent 6550","COLUMN_NAME":"Waters Acquity CSH C18 (100 x 2.1mm, 1.7um) 1.7um Pre-Column","FLOW_GRADIENT":"15% B to 99% B","FLOW_RATE":"0.6 mL/min","COLUMN_TEMPERATURE":"65 C","METHODS_FILENAME":"Data Dictionary Fiehn laboratory_CSH QTOF lipidomics_05-29-2014.pdf","SOLVENT_A":"60:40 Acetonitrile:Water +10mM Ammonium Acetate +10mM Acetic Acid","SOLVENT_B":"9:1 Isopropanol:Acetonitrile +10mM Ammonium Acetate +10mM Acetic Acid","COLUMN_PRESSURE":"450-850 bar","INJECTION_TEMPERATURE":"4 C","INTERNAL_STANDARD":"See data dictionary","RETENTION_TIME":"See data dictionary","SAMPLE_INJECTION":"5.0 uL","ANALYTICAL_TIME":"13 min","CAPILLARY_VOLTAGE":"3500 eV","TIME_PROGRAM":"15 min","WEAK_WASH_SOLVENT_NAME":"Isopropanol","STRONG_WASH_SOLVENT_NAME":"Isopropanol","TARGET_SAMPLE_TEMPERATURE":"Autosampler temp 4 C","RANDOMIZATION_ORDER":"Excel generated"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","DETECTOR_TYPE":"TOF MCP","SOFTWARE_VERSION":"MassHunter","DATA_FORMAT":".d"},
+
+"MS":{"MS_COMMENTS":"-","INSTRUMENT_NAME":"Agilent 6550 QTOF","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","CAPILLARY_VOLTAGE":"3500 eV","COLLISION_ENERGY":"40 eV","COLLISION_GAS":"Nitrogen","DRY_GAS_FLOW":"13L/min","DRY_GAS_TEMP":"200 C","FRAGMENT_VOLTAGE":"175 eV","FRAGMENTATION_METHOD":"Auto MS/MS","ION_SOURCE_TEMPERATURE":"325 C","ION_SPRAY_VOLTAGE":"1000","IONIZATION":"Neg","PRECURSOR_TYPE":"Intact Molecule","REAGENT_GAS":"Nitrogen","SOURCE_TEMPERATURE":"325 C","DATAFORMAT":".d","DESOLVATION_GAS_FLOW":"11 L/min","DESOLVATION_TEMPERATURE":"350 C","NEBULIZER":"35 psig","OCTPOLE_VOLTAGE":"750","RESOLUTION_SETTING":"Extended Dyamic Range","SCAN_RANGE_MOVERZ":"60-1700 Da","SCANNING_CYCLE":"2 Hz","SCANNING_RANGE":"60-1700 Da","SKIMMER_VOLTAGE":"65","MS_RESULTS_FILE":"ST000800_AN001272_Results.txt UNITS:Counts"}
+
+}

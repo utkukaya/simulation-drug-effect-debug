@@ -1,0 +1,1430 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST001365","ANALYSIS_ID":"AN002272","VERSION":"1","CREATED_ON":"April 27, 2020, 9:52 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Antibiotics in Cystic Fibrosis Sputum","PROJECT_SUMMARY":"Antibiotics have enormous impact on microbial communities, yet many studies focused on microbiome and health are confounded by limited information about antibiotic exposure. Given that antibiotics have diverse pharmacokinetic and antibacterial properties, investigating the type, concentration and location would help us understand what microbes encounter at an infection site. Here, we developed Liquid Chromatography Mass Spectrometry (LC-MS) methods to detect 18 antibiotics in clinical samples using cystic fibrosis sputum as an application. Three liquid extraction methods were compared with spike-in controls of antibiotics on the Waters Acquity Quattro Premier XE. Extraction with dithiothreitol captured the most antibiotics and was then used to detect antibiotics in sputum samples from 11 people with cystic fibrosis in comparison to self-reported antibiotic use. For the sputum samples, the Quattro Premier XE method detected nanomolar or micromolar concentrations of 16 antibiotics. In 71 of the 158 sputum samples, at least one antibiotic that was not reported by the subject was detected by the LC-MS method, a discordance largely explained by alternating usage and the long half-life of azithromycin. For ~37% of samples, antibiotics were marked by the subject but were not detected, which has implications for in vivo antibiotic penetrance and efficacy. Our study takes the first step in detecting antibiotics at the infection site, with future goals of incorporating accurate antibiotic data into microbiome studies.","INSTITUTE":"University of California, Irvine","DEPARTMENT":"Molecular Biology & Biochemistry","LABORATORY":"Katrine Whiteson","LAST_NAME":"Gallagher","FIRST_NAME":"Tara","ADDRESS":"3315 McGaugh Hall, UC IRVINE, Irvine, CA, 92697, USA","EMAIL":"tgallagh@uci.edu","PHONE":"9498243509"},
+
+"STUDY":{"STUDY_TITLE":"Antibiotics in Cystic Fibrosis Sputum","STUDY_TYPE":"Clinical","STUDY_SUMMARY":"Detection of 18 antibiotics in 171 cystic fibrosis sputum samples from the Phase 1 Clinical Study.","INSTITUTE":"University of California, Irvine","LAST_NAME":"Gallagher","FIRST_NAME":"Tara","ADDRESS":"3315 McGaugh Hall, UC IRVINE, Irvine, CA, 92697, USA","EMAIL":"tgallagh@uci.edu","PHONE":"9498243509"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","AGE_OR_AGE_RANGE":"21-56","GENDER":"Male and female","HUMAN_INCLUSION_CRITERIA":"Cystic Fibrosis, adults"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank1",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-1"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank2",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-2"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_12270",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-3"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank1a",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-4"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank2a",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-5"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Water_ABS_0",
+"Factors":{"Factor":"Standard"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-6"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Water_ABS_140",
+"Factors":{"Factor":"Standard"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-7"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Water_ABS_410",
+"Factors":{"Factor":"Standard"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-8"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Water_ABS_1230",
+"Factors":{"Factor":"Standard"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-9"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Water_ABS_3700",
+"Factors":{"Factor":"Standard"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-10"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Water_ABS_1000",
+"Factors":{"Factor":"Standard"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-11"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Water_ABS_3000",
+"Factors":{"Factor":"Standard"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-12"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Water_ABS_10000",
+"Factors":{"Factor":"Standard"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-13"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank1b",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-14"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank2b",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-15"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank3b",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-16"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Minus80aliquot",
+"Factors":{"Factor":"Storage_QC"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-17"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank1A",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-18"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank2A",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-19"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank3A",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-20"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_15139",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-21"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5307",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-22"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_6517",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-23"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5573",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-24"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1163",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-25"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5331",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-26"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_9039",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-27"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5548",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-28"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5552",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-29"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_13359",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-30"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank4",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-31"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank5",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-32"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_13285",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-33"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1033",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-34"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1142",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-35"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_9080",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-36"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1162",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-37"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_4157",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-38"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1035",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-39"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5306",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-40"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_8329",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-41"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_9283",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-42"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank6",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-43"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank7",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-44"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_6512",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-45"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_9248",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-46"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_6510",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-47"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_9082",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-48"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1056",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-49"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_13358",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-50"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_13333",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-51"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_4137",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-52"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5110",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-53"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_11159",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-54"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank8",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-55"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank9",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-56"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_8308",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-57"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_8306",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-58"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_10138",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-59"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1058",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-60"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5571",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-61"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5112",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-62"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank10",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-63"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC1_10uMPOOL",
+"Factors":{"Factor":"QC_pool"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-64"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank11",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-65"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank12",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-66"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_15155",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-67"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5334",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-68"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5135",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-69"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_13334",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-70"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_9246",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-71"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_4136",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-72"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_11157",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-73"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_15138",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-74"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_11160",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-75"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5137",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-76"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank14",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-77"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank15",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-78"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1363",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-79"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_6489",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-80"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_9251",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-81"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_9042",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-82"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1055",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-83"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1059",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-84"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_6495",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-85"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_12293",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-86"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_12296",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-87"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_13284",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-88"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank16",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-89"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank17",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-90"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1360",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-91"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_9083",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-92"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5305",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-93"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_13354",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-94"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_11181",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-95"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_8324",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-96"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_12269",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-97"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_9081",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-98"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_10155",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-99"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5335",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-100"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank18",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-101"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank19",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-102"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_15141",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-103"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_12291",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-104"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1359",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-105"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_10139",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-106"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_6516",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-107"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_9084",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-108"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5550",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-109"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_6493",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-110"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_9041",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-111"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_15159",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-112"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank20",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-113"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank21",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-114"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_13332",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-115"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_15136",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-116"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1361",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-117"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_4135",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-118"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_8305",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-119"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank22",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-120"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC2_10uMPOOL",
+"Factors":{"Factor":"QC_pool"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-121"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank23",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-122"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank24",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-123"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank25",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-124"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_4159",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-125"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_6491",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-126"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5574",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-127"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1158",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-128"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5333",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-129"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_11180",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-130"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_13357",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-131"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_15140",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-132"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_15134",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-133"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_8304",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-134"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank26",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-135"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank27",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-136"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_11185",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-137"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_15158",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-138"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_13288",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-139"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1034",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-140"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_9284",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-141"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_4139",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-142"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1159",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-143"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5336",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-144"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1160",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-145"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1362",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-146"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank28",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-147"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank29",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-148"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_8330",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-149"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_11186",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-150"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5572",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-151"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_13283",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-152"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_8331",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-153"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1038",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-154"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_6496",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-155"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5551",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-156"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_13356",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-157"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5549",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-158"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank30",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-159"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank31",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-160"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_12267",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-161"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_9282",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-162"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1161",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-163"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_6490",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-164"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1054",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-165"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_15162",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-166"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5113",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-167"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_4155",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-168"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_9043",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-169"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1140",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-170"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank32",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-171"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank33",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-172"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5136",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-173"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5570",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-174"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_8325",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-175"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_11162",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-176"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank34",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-177"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"QC3_10uMPOOL",
+"Factors":{"Factor":"QC_pool"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-178"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank35",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-179"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank36",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-180"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_4140",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-181"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_11187",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-182"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_9250",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-183"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_12294",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-184"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_6515",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-185"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_4138",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-186"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_13355",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-187"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_9285",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-188"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_6494",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-189"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5332",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-190"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank37",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-191"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank38",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-192"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5138",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-193"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_9247",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-194"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_10159",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-195"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_13286",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-196"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_4156",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-197"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_6513",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-198"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_9040",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-199"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_11182",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-200"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_9038",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-201"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1310",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-202"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank39",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-203"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank40",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-204"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_4158",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-205"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_10141",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-206"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_8303",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-207"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5575",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-208"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5111",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-209"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_12292",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-210"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_9286",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-211"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_11158",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-212"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1137",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-213"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_8327",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-214"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank41",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-215"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank42",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-216"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_9287",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-217"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_13287",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-218"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1138",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-219"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_15137",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-220"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1141",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-221"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_8307",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-222"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_11161",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-223"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_9249",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-224"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_12295",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-225"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_5547",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-226"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank43",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-227"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"WaterBlank44",
+"Factors":{"Factor":"Blank"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-228"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_9085",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-229"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_13309",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-230"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_4154",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-231"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_6492",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-232"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"Sample_1036",
+"Factors":{"Factor":"CF_sample"},
+"Additional sample data":{"RAW_FILE_NAME":"tgallagh_phase1_100918-233"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Sputum samples from 11 subjects with cystic fibrosis were selected from a larger airway microbiome study that was approved by the University of Michigan Medical School Institutional Review Board. Subjects were 6 males and 5 females, age 21 to 56 years (median 37). Sputum samples were collected by subjects at home and stored at 4˚C for up to 23 days and then transferred to -80˚C.","SAMPLE_TYPE":"Sputum","STORAGE_CONDITIONS":"Described in summary"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"The goal of this study was to determine which antibiotics are present in cystic fibrosis sputum using a LC-MS method. There were no experimental conditions. The types of samples included in the LC-MS run were: cystic fibrosis sputum, external standard curve, quality control pools of external standards run every ~50 samples, and washes (blanks)."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"The extraction solvent was chilled 1% DTT and spiked with 1.33 µM of both internal standards, linezolid-d3 and levofloxacin-d8. Solvent (150 µL) was added to 50 µL of sputum. The samples were vortexed for 30 seconds, shaken at 4˚C on a shaking platform with moderate agitation for 15 minutes, and centrifuged at 13,200 RCF for 10 minutes at 4˚C. The supernatant was pipetted into amber glass vials and injected directly into the LC-MS.","PROCESSING_STORAGE_CONDITIONS":"On ice","EXTRACT_STORAGE":"On ice"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Waters Acquity I-Class","COLUMN_NAME":"Waters Acquity BEH C18 (50 x 2.1mm, 1.7 um)","FLOW_RATE":"0.3 ml/min","COLUMN_TEMPERATURE":"50","METHODS_FILENAME":"qopt_A2B2_3g_c9_5min.wvhp","SOLVENT_A":"0.1% v/v formic acid and 2 mM ammonium acetate in water","SOLVENT_B":"d 0.1% v/v formic acid and 2 mM ammonium acetate in methanol","INJECTION_TEMPERATURE":"10"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","ANALYSIS_PROTOCOL_FILE":"CF_antibiotics_quant.mdb","ACQUISITION_PARAMETERS_FILE":"CF_antibiotics.exp"},
+
+"MS":{"INSTRUMENT_NAME":"Waters Quattro Premier XE","INSTRUMENT_TYPE":"Triple quadrupole","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"The retention times (RT) and MS/MS parameters for reach antibiotic were determined using the QuanOpt function in the Waters Masslynx software. Peaks were automatically picked and filtered in QuanLynx. Downstream filtering was conducted in R. Data were imported into R and the following criteria for filtering were applied: minimum peak area under the curve of 20 and signal to noise ratio of 10. Because several of the antibiotics had high carry-over rates (including ciprofloxacin, levofloxacin, and trimethoprim), sample peaks were also filtered out when the AUC was lower than the wash ran directly before the sample. Scripts can be found at the following github link: https://github.com/tgallagh/LCMS_Antibiotics.","CAPILLARY_VOLTAGE":"3.3 kV","COLLISION_GAS":"Nitrogen","SOURCE_TEMPERATURE":"125","DESOLVATION_GAS_FLOW":"800 L/h","DESOLVATION_TEMPERATURE":"400"},
+
+"MS_METABOLITE_DATA":{
+"Units":"micromolar",
+
+"Data":[{"Metabolite":"Levofloxacind","Sample_10138":"0.39","Sample_10139":"0.20","Sample_10141":"0.04","Sample_10155":"0.19","Sample_10159":"0.08","Sample_1033":"0.00","Sample_1034":"0.15","Sample_1035":"0.21","Sample_1036":"0.07","Sample_1038":"0.23","Sample_1054":"0.10","Sample_1055":"0.12","Sample_1056":"0.32","Sample_1058":"0.17","Sample_1059":"0.13","Sample_11157":"0.33","Sample_11158":"0.09","Sample_11159":"0.29","Sample_11160":"0.26","Sample_11161":"0.14","Sample_11162":"0.18","Sample_11180":"0.14","Sample_11181":"0.25","Sample_11182":"0.06","Sample_11185":"0.16","Sample_11186":"0.13","Sample_11187":"0.09","Sample_1137":"0.05","Sample_1138":"0.05","Sample_1140":"0.13","Sample_1141":"0.07","Sample_1142":"0.09","Sample_1158":"0.18","Sample_1159":"0.12","Sample_1160":"0.00","Sample_1161":"0.11","Sample_1162":"0.10","Sample_1163":"0.04","Sample_12267":"0.26","Sample_12269":"0.43","Sample_12270":"0.18","Sample_12291":"0.47","Sample_12292":"0.07","Sample_12293":"0.60","Sample_12294":"0.19","Sample_12295":"0.14","Sample_12296":"0.28","Sample_1310":"0.06","Sample_13283":"0.14","Sample_13284":"0.23","Sample_13285":"0.12","Sample_13286":"0.09","Sample_13287":"0.11","Sample_13288":"0.11","Sample_13309":"0.10","Sample_13332":"0.16","Sample_13333":"0.23","Sample_13334":"0.23","Sample_13354":"0.27","Sample_13355":"0.12","Sample_13356":"0.11","Sample_13357":"0.26","Sample_13358":"0.14","Sample_13359":"0.41","Sample_1359":"0.13","Sample_1360":"0.21","Sample_1361":"0.09","Sample_1362":"0.00","Sample_1363":"0.13","Sample_15134":"0.17","Sample_15136":"0.14","Sample_15137":"0.07","Sample_15138":"0.29","Sample_15139":"0.07","Sample_15140":"0.29","Sample_15141":"0.12","Sample_15155":"0.24","Sample_15158":"0.16","Sample_15159":"0.15","Sample_15162":"0.13","Sample_4135":"0.60","Sample_4136":"0.31","Sample_4137":"0.43","Sample_4138":"0.18","Sample_4139":"0.22","Sample_4140":"0.16","Sample_4154":"0.08","Sample_4155":"0.14","Sample_4156":"0.08","Sample_4157":"0.20","Sample_4158":"0.09","Sample_4159":"0.24","Sample_5110":"0.64","Sample_5111":"0.09","Sample_5112":"0.79","Sample_5113":"0.18","Sample_5135":"0.84","Sample_5136":"0.20","Sample_5137":"0.38","Sample_5138":"0.28","Sample_5305":"0.36","Sample_5306":"0.25","Sample_5307":"0.16","Sample_5331":"0.29","Sample_5332":"0.23","Sample_5333":"0.35","Sample_5334":"0.34","Sample_5335":"0.59","Sample_5336":"0.52","Sample_5547":"0.14","Sample_5548":"0.44","Sample_5549":"0.44","Sample_5550":"0.52","Sample_5551":"0.52","Sample_5552":"0.48","Sample_5570":"0.22","Sample_5571":"0.67","Sample_5572":"0.28","Sample_5573":"0.15","Sample_5574":"0.37","Sample_5575":"0.09","Sample_6489":"0.24","Sample_6490":"0.19","Sample_6491":"0.12","Sample_6492":"0.00","Sample_6493":"0.15","Sample_6494":"0.09","Sample_6495":"0.23","Sample_6496":"0.14","Sample_6510":"0.45","Sample_6512":"0.32","Sample_6513":"0.12","Sample_6515":"0.11","Sample_6516":"0.16","Sample_6517":"0.09","Sample_8303":"0.07","Sample_8304":"0.46","Sample_8305":"0.18","Sample_8306":"0.27","Sample_8307":"0.13","Sample_8308":"0.31","Sample_8324":"0.23","Sample_8325":"0.10","Sample_8327":"0.07","Sample_8329":"0.14","Sample_8330":"0.24","Sample_8331":"0.33","Sample_9038":"0.08","Sample_9039":"0.14","Sample_9040":"0.12","Sample_9041":"0.27","Sample_9042":"0.38","Sample_9043":"0.36","Sample_9080":"0.16","Sample_9081":"0.69","Sample_9082":"0.51","Sample_9083":"0.27","Sample_9084":"0.54","Sample_9085":"0.12","Sample_9246":"0.38","Sample_9247":"0.12","Sample_9248":"0.35","Sample_9249":"0.13","Sample_9250":"0.15","Sample_9251":"0.32","Sample_9282":"0.39","Sample_9283":"0.33","Sample_9284":"0.51","Sample_9285":"0.14","Sample_9286":"0.07","Sample_9287":"0.14","Water_ABS_0":"1.29","Water_ABS_1000":"0.57","Water_ABS_10000":"0.17","Water_ABS_1230":"1.43","Water_ABS_140":"1.30","Water_ABS_3000":"0.39","Water_ABS_3700":"1.51","Water_ABS_410":"1.33","WaterBlank1":"0.00","WaterBlank10":"0.00","WaterBlank11":"0.00","WaterBlank12":"0.00","WaterBlank14":"0.00","WaterBlank15":"0.00","WaterBlank16":"0.00","WaterBlank17":"0.00","WaterBlank18":"0.00","WaterBlank19":"0.00","WaterBlank1a":"0.00","WaterBlank1A":"0.00","WaterBlank1b":"0.00","WaterBlank2":"0.00","WaterBlank20":"0.00","WaterBlank21":"0.00","WaterBlank22":"0.00","WaterBlank23":"0.00","WaterBlank24":"0.00","WaterBlank25":"0.00","WaterBlank26":"0.00","WaterBlank27":"0.00","WaterBlank28":"0.00","WaterBlank29":"0.00","WaterBlank2a":"0.00","WaterBlank2A":"0.00","WaterBlank2b":"0.00","WaterBlank30":"0.00","WaterBlank31":"0.00","WaterBlank32":"0.00","WaterBlank33":"0.00","WaterBlank34":"0.00","WaterBlank35":"0.00","WaterBlank36":"0.00","WaterBlank37":"0.00","WaterBlank38":"0.00","WaterBlank39":"0.00","WaterBlank3A":"0.00","WaterBlank3b":"0.00","WaterBlank4":"0.00","WaterBlank40":"0.00","WaterBlank41":"0.00","WaterBlank42":"0.00","WaterBlank43":"0.00","WaterBlank44":"0.00","WaterBlank5":"0.00","WaterBlank6":"0.00","WaterBlank7":"0.00","WaterBlank8":"0.00","WaterBlank9":"0.00","Minus80aliquot":"0.00","QC1_10uMPOOL":"0.00","QC2_10uMPOOL":"0.00","QC3_10uMPOOL":"0.00"},{"Metabolite":"Linezolidd","Sample_10138":"0.22","Sample_10139":"0.00","Sample_10141":"0.01","Sample_10155":"0.17","Sample_10159":"0.06","Sample_1033":"0.00","Sample_1034":"0.11","Sample_1035":"0.04","Sample_1036":"0.10","Sample_1038":"0.11","Sample_1054":"0.05","Sample_1055":"0.06","Sample_1056":"0.21","Sample_1058":"0.27","Sample_1059":"0.11","Sample_11157":"0.15","Sample_11158":"0.04","Sample_11159":"0.23","Sample_11160":"0.13","Sample_11161":"0.07","Sample_11162":"0.03","Sample_11180":"0.07","Sample_11181":"0.21","Sample_11182":"0.00","Sample_11185":"0.06","Sample_11186":"0.16","Sample_11187":"0.03","Sample_1137":"0.01","Sample_1138":"0.04","Sample_1140":"0.04","Sample_1141":"0.03","Sample_1142":"0.05","Sample_1158":"0.06","Sample_1159":"0.13","Sample_1160":"0.00","Sample_1161":"0.05","Sample_1162":"0.08","Sample_1163":"0.06","Sample_12267":"0.09","Sample_12269":"0.31","Sample_12270":"0.35","Sample_12291":"0.44","Sample_12292":"0.03","Sample_12293":"0.16","Sample_12294":"0.05","Sample_12295":"0.12","Sample_12296":"0.18","Sample_1310":"0.03","Sample_13283":"0.05","Sample_13284":"0.13","Sample_13285":"0.07","Sample_13286":"0.05","Sample_13287":"0.05","Sample_13288":"0.07","Sample_13309":"0.09","Sample_13332":"0.08","Sample_13333":"0.32","Sample_13334":"0.28","Sample_13354":"0.18","Sample_13355":"0.03","Sample_13356":"0.09","Sample_13357":"0.08","Sample_13358":"0.16","Sample_13359":"0.09","Sample_1359":"0.28","Sample_1360":"0.09","Sample_1361":"0.09","Sample_1362":"0.00","Sample_1363":"0.15","Sample_15134":"0.09","Sample_15136":"0.06","Sample_15137":"0.03","Sample_15138":"0.10","Sample_15139":"0.10","Sample_15140":"0.10","Sample_15141":"0.17","Sample_15155":"0.30","Sample_15158":"0.11","Sample_15159":"0.07","Sample_15162":"0.05","Sample_4135":"0.19","Sample_4136":"0.15","Sample_4137":"0.31","Sample_4138":"0.02","Sample_4139":"0.13","Sample_4140":"0.02","Sample_4154":"0.06","Sample_4155":"0.03","Sample_4156":"0.02","Sample_4157":"0.06","Sample_4158":"0.03","Sample_4159":"0.10","Sample_5110":"0.38","Sample_5111":"0.02","Sample_5112":"0.53","Sample_5113":"0.06","Sample_5135":"0.54","Sample_5136":"0.05","Sample_5137":"0.47","Sample_5138":"0.05","Sample_5305":"0.16","Sample_5306":"0.07","Sample_5307":"0.14","Sample_5331":"0.15","Sample_5332":"0.04","Sample_5333":"0.09","Sample_5334":"0.32","Sample_5335":"0.36","Sample_5336":"0.26","Sample_5547":"0.07","Sample_5548":"0.10","Sample_5549":"0.10","Sample_5550":"0.00","Sample_5551":"0.13","Sample_5552":"0.10","Sample_5570":"0.04","Sample_5571":"0.45","Sample_5572":"0.15","Sample_5573":"0.14","Sample_5574":"0.15","Sample_5575":"0.03","Sample_6489":"0.09","Sample_6490":"0.04","Sample_6491":"0.03","Sample_6492":"0.05","Sample_6493":"0.08","Sample_6494":"0.01","Sample_6495":"0.11","Sample_6496":"0.03","Sample_6510":"0.11","Sample_6512":"0.04","Sample_6513":"0.07","Sample_6515":"0.02","Sample_6516":"0.29","Sample_6517":"0.11","Sample_8303":"0.03","Sample_8304":"0.15","Sample_8305":"0.11","Sample_8306":"0.30","Sample_8307":"0.05","Sample_8308":"0.24","Sample_8324":"0.15","Sample_8325":"0.02","Sample_8327":"0.02","Sample_8329":"0.03","Sample_8330":"0.16","Sample_8331":"0.12","Sample_9038":"0.02","Sample_9039":"0.09","Sample_9040":"0.12","Sample_9041":"0.21","Sample_9042":"0.23","Sample_9043":"0.14","Sample_9080":"0.07","Sample_9081":"0.38","Sample_9082":"0.13","Sample_9083":"0.15","Sample_9084":"0.00","Sample_9085":"0.10","Sample_9246":"0.17","Sample_9247":"0.05","Sample_9248":"0.12","Sample_9249":"0.11","Sample_9250":"0.03","Sample_9251":"0.17","Sample_9282":"0.12","Sample_9283":"0.09","Sample_9284":"0.22","Sample_9285":"0.02","Sample_9286":"0.03","Sample_9287":"0.09","Water_ABS_0":"1.03","Water_ABS_1000":"1.08","Water_ABS_10000":"0.64","Water_ABS_1230":"1.10","Water_ABS_140":"1.10","Water_ABS_3000":"0.92","Water_ABS_3700":"1.06","Water_ABS_410":"1.07","WaterBlank1":"0.00","WaterBlank10":"0.00","WaterBlank11":"0.00","WaterBlank12":"0.00","WaterBlank14":"0.00","WaterBlank15":"0.00","WaterBlank16":"0.00","WaterBlank17":"0.00","WaterBlank18":"0.00","WaterBlank19":"0.00","WaterBlank1a":"0.00","WaterBlank1A":"0.00","WaterBlank1b":"0.00","WaterBlank2":"0.00","WaterBlank20":"0.00","WaterBlank21":"0.00","WaterBlank22":"0.00","WaterBlank23":"0.00","WaterBlank24":"0.00","WaterBlank25":"0.00","WaterBlank26":"0.00","WaterBlank27":"0.00","WaterBlank28":"0.00","WaterBlank29":"0.00","WaterBlank2a":"0.00","WaterBlank2A":"0.00","WaterBlank2b":"0.00","WaterBlank30":"0.00","WaterBlank31":"0.00","WaterBlank32":"0.00","WaterBlank33":"0.00","WaterBlank34":"0.00","WaterBlank35":"0.00","WaterBlank36":"0.00","WaterBlank37":"0.00","WaterBlank38":"0.00","WaterBlank39":"0.00","WaterBlank3A":"0.00","WaterBlank3b":"0.00","WaterBlank4":"0.00","WaterBlank40":"0.00","WaterBlank41":"0.00","WaterBlank42":"0.00","WaterBlank43":"0.00","WaterBlank44":"0.00","WaterBlank5":"0.00","WaterBlank6":"0.00","WaterBlank7":"0.00","WaterBlank8":"0.00","WaterBlank9":"0.00","Minus80aliquot":"0.00","QC1_10uMPOOL":"0.00","QC2_10uMPOOL":"0.00","QC3_10uMPOOL":"0.00"},{"Metabolite":"Amikacin","Sample_10138":"0.00","Sample_10139":"0.00","Sample_10141":"0.00","Sample_10155":"0.00","Sample_10159":"0.00","Sample_1033":"0.00","Sample_1034":"0.00","Sample_1035":"0.00","Sample_1036":"0.00","Sample_1038":"0.00","Sample_1054":"0.00","Sample_1055":"0.00","Sample_1056":"0.00","Sample_1058":"0.00","Sample_1059":"0.00","Sample_11157":"0.00","Sample_11158":"0.00","Sample_11159":"0.00","Sample_11160":"0.00","Sample_11161":"0.00","Sample_11162":"0.00","Sample_11180":"0.00","Sample_11181":"0.00","Sample_11182":"0.00","Sample_11185":"0.00","Sample_11186":"0.00","Sample_11187":"0.00","Sample_1137":"0.00","Sample_1138":"0.00","Sample_1140":"0.00","Sample_1141":"0.00","Sample_1142":"0.00","Sample_1158":"0.00","Sample_1159":"0.00","Sample_1160":"0.00","Sample_1161":"0.00","Sample_1162":"0.00","Sample_1163":"0.00","Sample_12267":"0.00","Sample_12269":"0.00","Sample_12270":"0.00","Sample_12291":"0.00","Sample_12292":"0.00","Sample_12293":"0.00","Sample_12294":"0.00","Sample_12295":"0.00","Sample_12296":"0.00","Sample_1310":"0.00","Sample_13283":"0.00","Sample_13284":"0.00","Sample_13285":"0.00","Sample_13286":"0.00","Sample_13287":"0.00","Sample_13288":"0.00","Sample_13309":"0.00","Sample_13332":"0.00","Sample_13333":"0.00","Sample_13334":"0.00","Sample_13354":"0.00","Sample_13355":"0.00","Sample_13356":"0.00","Sample_13357":"0.00","Sample_13358":"0.00","Sample_13359":"0.00","Sample_1359":"0.00","Sample_1360":"0.00","Sample_1361":"0.00","Sample_1362":"0.00","Sample_1363":"0.00","Sample_15134":"0.00","Sample_15136":"0.00","Sample_15137":"0.00","Sample_15138":"0.00","Sample_15139":"0.00","Sample_15140":"0.00","Sample_15141":"0.00","Sample_15155":"0.00","Sample_15158":"0.00","Sample_15159":"0.00","Sample_15162":"0.00","Sample_4135":"0.00","Sample_4136":"0.00","Sample_4137":"0.00","Sample_4138":"0.00","Sample_4139":"0.00","Sample_4140":"0.00","Sample_4154":"0.00","Sample_4155":"0.00","Sample_4156":"0.00","Sample_4157":"0.00","Sample_4158":"0.00","Sample_4159":"0.00","Sample_5110":"0.00","Sample_5111":"0.00","Sample_5112":"0.00","Sample_5113":"0.00","Sample_5135":"0.00","Sample_5136":"0.00","Sample_5137":"0.00","Sample_5138":"0.00","Sample_5305":"0.00","Sample_5306":"0.00","Sample_5307":"0.00","Sample_5331":"0.00","Sample_5332":"0.00","Sample_5333":"0.00","Sample_5334":"0.00","Sample_5335":"0.00","Sample_5336":"0.00","Sample_5547":"0.00","Sample_5548":"0.00","Sample_5549":"0.00","Sample_5550":"0.00","Sample_5551":"0.00","Sample_5552":"0.00","Sample_5570":"0.00","Sample_5571":"0.00","Sample_5572":"0.00","Sample_5573":"0.00","Sample_5574":"0.00","Sample_5575":"0.00","Sample_6489":"0.00","Sample_6490":"0.00","Sample_6491":"0.00","Sample_6492":"0.00","Sample_6493":"0.00","Sample_6494":"0.00","Sample_6495":"0.00","Sample_6496":"0.00","Sample_6510":"0.00","Sample_6512":"0.00","Sample_6513":"0.00","Sample_6515":"0.00","Sample_6516":"0.00","Sample_6517":"0.00","Sample_8303":"0.00","Sample_8304":"0.00","Sample_8305":"0.00","Sample_8306":"0.00","Sample_8307":"0.00","Sample_8308":"0.00","Sample_8324":"0.00","Sample_8325":"0.00","Sample_8327":"0.00","Sample_8329":"0.00","Sample_8330":"0.00","Sample_8331":"0.00","Sample_9038":"0.00","Sample_9039":"0.00","Sample_9040":"0.00","Sample_9041":"0.00","Sample_9042":"0.00","Sample_9043":"0.00","Sample_9080":"0.00","Sample_9081":"0.00","Sample_9082":"0.00","Sample_9083":"0.00","Sample_9084":"0.00","Sample_9085":"0.00","Sample_9246":"0.00","Sample_9247":"0.00","Sample_9248":"0.00","Sample_9249":"0.00","Sample_9250":"0.00","Sample_9251":"0.00","Sample_9282":"0.00","Sample_9283":"0.00","Sample_9284":"0.00","Sample_9285":"0.00","Sample_9286":"0.00","Sample_9287":"0.00","Water_ABS_0":"0.00","Water_ABS_1000":"1.99","Water_ABS_10000":"10.07","Water_ABS_1230":"0.32","Water_ABS_140":"0.00","Water_ABS_3000":"2.28","Water_ABS_3700":"1.46","Water_ABS_410":"0.00","WaterBlank1":"2.00","WaterBlank10":"0.00","WaterBlank11":"13.08","WaterBlank12":"4.15","WaterBlank14":"0.00","WaterBlank15":"5.53","WaterBlank16":"2.64","WaterBlank17":"0.85","WaterBlank18":"0.00","WaterBlank19":"0.00","WaterBlank1a":"4.69","WaterBlank1A":"0.00","WaterBlank1b":"0.00","WaterBlank2":"0.00","WaterBlank20":"0.00","WaterBlank21":"0.00","WaterBlank22":"1.68","WaterBlank23":"4.45","WaterBlank24":"0.00","WaterBlank25":"0.00","WaterBlank26":"1.68","WaterBlank27":"3.74","WaterBlank28":"9.67","WaterBlank29":"8.20","WaterBlank2a":"5.56","WaterBlank2A":"0.00","WaterBlank2b":"0.00","WaterBlank30":"0.00","WaterBlank31":"0.00","WaterBlank32":"0.00","WaterBlank33":"0.00","WaterBlank34":"1.68","WaterBlank35":"17.67","WaterBlank36":"0.00","WaterBlank37":"1.62","WaterBlank38":"14.78","WaterBlank39":"4.11","WaterBlank3A":"18.88","WaterBlank3b":"6.09","WaterBlank4":"0.00","WaterBlank40":"15.07","WaterBlank41":"0.00","WaterBlank42":"0.00","WaterBlank43":"0.00","WaterBlank44":"6.04","WaterBlank5":"0.00","WaterBlank6":"4.75","WaterBlank7":"2.88","WaterBlank8":"0.00","WaterBlank9":"0.00","Minus80aliquot":"154.23","QC1_10uMPOOL":"136.81","QC2_10uMPOOL":"119.09","QC3_10uMPOOL":"118.52"},{"Metabolite":"Amoxicillin","Sample_10138":"0.00","Sample_10139":"0.00","Sample_10141":"0.00","Sample_10155":"0.00","Sample_10159":"0.00","Sample_1033":"0.00","Sample_1034":"0.00","Sample_1035":"0.00","Sample_1036":"0.00","Sample_1038":"0.00","Sample_1054":"0.00","Sample_1055":"0.00","Sample_1056":"0.00","Sample_1058":"0.00","Sample_1059":"0.00","Sample_11157":"0.00","Sample_11158":"0.00","Sample_11159":"0.00","Sample_11160":"0.00","Sample_11161":"0.00","Sample_11162":"0.00","Sample_11180":"0.00","Sample_11181":"0.00","Sample_11182":"0.00","Sample_11185":"0.00","Sample_11186":"0.00","Sample_11187":"0.00","Sample_1137":"0.00","Sample_1138":"0.00","Sample_1140":"0.00","Sample_1141":"0.00","Sample_1142":"0.00","Sample_1158":"0.00","Sample_1159":"0.00","Sample_1160":"0.00","Sample_1161":"0.00","Sample_1162":"0.00","Sample_1163":"0.00","Sample_12267":"0.00","Sample_12269":"0.00","Sample_12270":"0.00","Sample_12291":"0.00","Sample_12292":"0.00","Sample_12293":"0.00","Sample_12294":"0.00","Sample_12295":"0.00","Sample_12296":"0.00","Sample_1310":"0.00","Sample_13283":"0.00","Sample_13284":"0.00","Sample_13285":"0.00","Sample_13286":"0.00","Sample_13287":"0.00","Sample_13288":"0.00","Sample_13309":"0.00","Sample_13332":"0.00","Sample_13333":"0.00","Sample_13334":"0.00","Sample_13354":"0.00","Sample_13355":"0.00","Sample_13356":"0.00","Sample_13357":"0.00","Sample_13358":"0.00","Sample_13359":"0.00","Sample_1359":"0.00","Sample_1360":"0.00","Sample_1361":"0.00","Sample_1362":"0.00","Sample_1363":"0.00","Sample_15134":"0.00","Sample_15136":"0.00","Sample_15137":"0.00","Sample_15138":"0.00","Sample_15139":"0.00","Sample_15140":"0.00","Sample_15141":"0.00","Sample_15155":"0.00","Sample_15158":"0.00","Sample_15159":"0.00","Sample_15162":"0.00","Sample_4135":"0.00","Sample_4136":"0.00","Sample_4137":"0.00","Sample_4138":"0.00","Sample_4139":"0.00","Sample_4140":"0.00","Sample_4154":"0.00","Sample_4155":"0.00","Sample_4156":"0.00","Sample_4157":"0.00","Sample_4158":"0.00","Sample_4159":"0.00","Sample_5110":"0.00","Sample_5111":"0.00","Sample_5112":"0.00","Sample_5113":"0.00","Sample_5135":"0.00","Sample_5136":"0.00","Sample_5137":"0.00","Sample_5138":"0.00","Sample_5305":"0.00","Sample_5306":"0.00","Sample_5307":"0.00","Sample_5331":"0.00","Sample_5332":"0.00","Sample_5333":"0.00","Sample_5334":"0.00","Sample_5335":"0.00","Sample_5336":"0.00","Sample_5547":"0.00","Sample_5548":"0.00","Sample_5549":"0.00","Sample_5550":"0.00","Sample_5551":"0.00","Sample_5552":"0.00","Sample_5570":"0.00","Sample_5571":"0.00","Sample_5572":"0.00","Sample_5573":"0.00","Sample_5574":"0.00","Sample_5575":"0.00","Sample_6489":"0.00","Sample_6490":"0.00","Sample_6491":"0.00","Sample_6492":"0.00","Sample_6493":"0.00","Sample_6494":"0.00","Sample_6495":"0.00","Sample_6496":"0.00","Sample_6510":"0.00","Sample_6512":"0.00","Sample_6513":"0.00","Sample_6515":"0.00","Sample_6516":"0.00","Sample_6517":"0.00","Sample_8303":"0.00","Sample_8304":"0.00","Sample_8305":"0.00","Sample_8306":"0.00","Sample_8307":"0.00","Sample_8308":"0.00","Sample_8324":"0.00","Sample_8325":"0.00","Sample_8327":"0.00","Sample_8329":"0.00","Sample_8330":"0.00","Sample_8331":"0.00","Sample_9038":"0.00","Sample_9039":"0.00","Sample_9040":"0.00","Sample_9041":"0.00","Sample_9042":"0.00","Sample_9043":"0.00","Sample_9080":"0.00","Sample_9081":"0.00","Sample_9082":"0.00","Sample_9083":"0.00","Sample_9084":"0.00","Sample_9085":"0.00","Sample_9246":"0.00","Sample_9247":"0.00","Sample_9248":"0.00","Sample_9249":"0.00","Sample_9250":"0.00","Sample_9251":"0.00","Sample_9282":"0.00","Sample_9283":"0.00","Sample_9284":"0.00","Sample_9285":"0.00","Sample_9286":"0.00","Sample_9287":"0.00","Water_ABS_0":"0.00","Water_ABS_1000":"1.40","Water_ABS_10000":"10.01","Water_ABS_1230":"0.13","Water_ABS_140":"0.02","Water_ABS_3000":"3.17","Water_ABS_3700":"0.18","Water_ABS_410":"0.02","WaterBlank1":"0.00","WaterBlank10":"0.06","WaterBlank11":"0.00","WaterBlank12":"0.56","WaterBlank14":"0.00","WaterBlank15":"0.48","WaterBlank16":"0.00","WaterBlank17":"0.00","WaterBlank18":"0.00","WaterBlank19":"0.38","WaterBlank1a":"0.00","WaterBlank1A":"4.69","WaterBlank1b":"0.00","WaterBlank2":"7.13","WaterBlank20":"1.76","WaterBlank21":"0.00","WaterBlank22":"0.00","WaterBlank23":"0.00","WaterBlank24":"0.00","WaterBlank25":"2.09","WaterBlank26":"0.44","WaterBlank27":"0.00","WaterBlank28":"0.00","WaterBlank29":"0.00","WaterBlank2a":"0.44","WaterBlank2A":"8.41","WaterBlank2b":"0.00","WaterBlank30":"0.00","WaterBlank31":"0.00","WaterBlank32":"0.00","WaterBlank33":"0.00","WaterBlank34":"0.00","WaterBlank35":"0.37","WaterBlank36":"3.87","WaterBlank37":"0.00","WaterBlank38":"0.00","WaterBlank39":"0.00","WaterBlank3A":"4.67","WaterBlank3b":"0.37","WaterBlank4":"0.35","WaterBlank40":"0.00","WaterBlank41":"0.73","WaterBlank42":"0.00","WaterBlank43":"0.00","WaterBlank44":"0.00","WaterBlank5":"0.53","WaterBlank6":"0.00","WaterBlank7":"0.12","WaterBlank8":"0.00","WaterBlank9":"0.41","Minus80aliquot":"355.82","QC1_10uMPOOL":"257.94","QC2_10uMPOOL":"260.17","QC3_10uMPOOL":"0.00"},{"Metabolite":"Ampicillin","Sample_10138":"0.00","Sample_10139":"0.00","Sample_10141":"0.00","Sample_10155":"0.00","Sample_10159":"0.00","Sample_1033":"0.00","Sample_1034":"0.00","Sample_1035":"0.00","Sample_1036":"0.00","Sample_1038":"0.00","Sample_1054":"0.00","Sample_1055":"0.00","Sample_1056":"0.00","Sample_1058":"0.00","Sample_1059":"0.00","Sample_11157":"0.00","Sample_11158":"0.00","Sample_11159":"0.00","Sample_11160":"0.00","Sample_11161":"0.00","Sample_11162":"0.00","Sample_11180":"0.00","Sample_11181":"0.00","Sample_11182":"0.00","Sample_11185":"0.00","Sample_11186":"0.00","Sample_11187":"0.00","Sample_1137":"0.00","Sample_1138":"0.00","Sample_1140":"0.00","Sample_1141":"0.00","Sample_1142":"0.00","Sample_1158":"0.00","Sample_1159":"0.35","Sample_1160":"0.00","Sample_1161":"0.00","Sample_1162":"0.00","Sample_1163":"0.00","Sample_12267":"0.00","Sample_12269":"0.00","Sample_12270":"0.00","Sample_12291":"0.00","Sample_12292":"0.00","Sample_12293":"0.00","Sample_12294":"0.00","Sample_12295":"0.00","Sample_12296":"0.00","Sample_1310":"0.00","Sample_13283":"0.00","Sample_13284":"0.00","Sample_13285":"0.00","Sample_13286":"0.00","Sample_13287":"0.00","Sample_13288":"0.00","Sample_13309":"0.00","Sample_13332":"0.00","Sample_13333":"0.00","Sample_13334":"0.00","Sample_13354":"0.00","Sample_13355":"0.00","Sample_13356":"0.00","Sample_13357":"0.00","Sample_13358":"0.00","Sample_13359":"0.00","Sample_1359":"0.00","Sample_1360":"0.00","Sample_1361":"0.00","Sample_1362":"0.00","Sample_1363":"0.00","Sample_15134":"0.00","Sample_15136":"0.00","Sample_15137":"0.00","Sample_15138":"0.00","Sample_15139":"0.00","Sample_15140":"0.00","Sample_15141":"0.00","Sample_15155":"0.00","Sample_15158":"0.00","Sample_15159":"0.00","Sample_15162":"0.00","Sample_4135":"0.00","Sample_4136":"0.00","Sample_4137":"0.00","Sample_4138":"0.00","Sample_4139":"0.00","Sample_4140":"0.00","Sample_4154":"0.00","Sample_4155":"0.00","Sample_4156":"0.00","Sample_4157":"0.00","Sample_4158":"0.00","Sample_4159":"0.00","Sample_5110":"0.00","Sample_5111":"0.00","Sample_5112":"0.00","Sample_5113":"0.00","Sample_5135":"0.00","Sample_5136":"0.00","Sample_5137":"0.00","Sample_5138":"0.00","Sample_5305":"0.00","Sample_5306":"0.00","Sample_5307":"0.00","Sample_5331":"0.00","Sample_5332":"0.00","Sample_5333":"0.00","Sample_5334":"0.00","Sample_5335":"0.00","Sample_5336":"0.00","Sample_5547":"0.00","Sample_5548":"0.00","Sample_5549":"0.00","Sample_5550":"0.00","Sample_5551":"0.00","Sample_5552":"0.00","Sample_5570":"0.00","Sample_5571":"0.00","Sample_5572":"0.00","Sample_5573":"0.00","Sample_5574":"0.00","Sample_5575":"0.00","Sample_6489":"0.00","Sample_6490":"0.00","Sample_6491":"0.00","Sample_6492":"0.00","Sample_6493":"0.00","Sample_6494":"0.00","Sample_6495":"0.00","Sample_6496":"0.00","Sample_6510":"0.00","Sample_6512":"0.00","Sample_6513":"0.00","Sample_6515":"0.00","Sample_6516":"0.00","Sample_6517":"0.00","Sample_8303":"0.00","Sample_8304":"0.00","Sample_8305":"0.00","Sample_8306":"0.00","Sample_8307":"0.00","Sample_8308":"0.00","Sample_8324":"0.00","Sample_8325":"0.00","Sample_8327":"0.00","Sample_8329":"0.00","Sample_8330":"0.00","Sample_8331":"0.00","Sample_9038":"0.00","Sample_9039":"0.00","Sample_9040":"0.00","Sample_9041":"0.00","Sample_9042":"0.00","Sample_9043":"0.00","Sample_9080":"0.00","Sample_9081":"0.00","Sample_9082":"0.00","Sample_9083":"0.00","Sample_9084":"0.00","Sample_9085":"0.00","Sample_9246":"0.00","Sample_9247":"0.00","Sample_9248":"0.00","Sample_9249":"0.00","Sample_9250":"0.00","Sample_9251":"0.00","Sample_9282":"0.00","Sample_9283":"0.00","Sample_9284":"0.00","Sample_9285":"0.00","Sample_9286":"0.00","Sample_9287":"0.00","Water_ABS_0":"0.00","Water_ABS_1000":"1.26","Water_ABS_10000":"10.00","Water_ABS_1230":"0.09","Water_ABS_140":"0.02","Water_ABS_3000":"3.27","Water_ABS_3700":"0.23","Water_ABS_410":"0.04","WaterBlank1":"0.00","WaterBlank10":"0.00","WaterBlank11":"0.00","WaterBlank12":"1.61","WaterBlank14":"0.00","WaterBlank15":"0.00","WaterBlank16":"0.00","WaterBlank17":"0.00","WaterBlank18":"0.10","WaterBlank19":"0.82","WaterBlank1a":"0.17","WaterBlank1A":"8.73","WaterBlank1b":"0.00","WaterBlank2":"8.62","WaterBlank20":"1.10","WaterBlank21":"0.09","WaterBlank22":"0.13","WaterBlank23":"0.00","WaterBlank24":"2.95","WaterBlank25":"5.41","WaterBlank26":"0.00","WaterBlank27":"0.00","WaterBlank28":"3.45","WaterBlank29":"0.00","WaterBlank2a":"0.46","WaterBlank2A":"6.74","WaterBlank2b":"3.18","WaterBlank30":"0.00","WaterBlank31":"0.00","WaterBlank32":"0.00","WaterBlank33":"0.00","WaterBlank34":"0.86","WaterBlank35":"0.00","WaterBlank36":"4.69","WaterBlank37":"0.00","WaterBlank38":"0.00","WaterBlank39":"3.33","WaterBlank3A":"5.89","WaterBlank3b":"0.00","WaterBlank4":"0.21","WaterBlank40":"2.53","WaterBlank41":"0.45","WaterBlank42":"0.00","WaterBlank43":"0.00","WaterBlank44":"0.00","WaterBlank5":"0.05","WaterBlank6":"0.00","WaterBlank7":"0.00","WaterBlank8":"0.49","WaterBlank9":"0.00","Minus80aliquot":"331.74","QC1_10uMPOOL":"935.97","QC2_10uMPOOL":"619.89","QC3_10uMPOOL":"0.00"},{"Metabolite":"Azithromycin","Sample_10138":"158.68","Sample_10139":"0.00","Sample_10141":"492.64","Sample_10155":"113.35","Sample_10159":"109.29","Sample_1033":"0.00","Sample_1034":"290.84","Sample_1035":"1876.61","Sample_1036":"196.90","Sample_1038":"211.91","Sample_1054":"522.11","Sample_1055":"546.35","Sample_1056":"81.47","Sample_1058":"202.56","Sample_1059":"235.30","Sample_11157":"86.16","Sample_11158":"35.98","Sample_11159":"116.92","Sample_11160":"96.34","Sample_11161":"109.42","Sample_11162":"293.98","Sample_11180":"679.96","Sample_11181":"272.33","Sample_11182":"0.00","Sample_11185":"533.71","Sample_11186":"246.31","Sample_11187":"313.99","Sample_1137":"964.97","Sample_1138":"767.42","Sample_1140":"560.40","Sample_1141":"2367.47","Sample_1142":"442.17","Sample_1158":"1009.00","Sample_1159":"483.16","Sample_1160":"0.00","Sample_1161":"595.49","Sample_1162":"271.40","Sample_1163":"232.85","Sample_12267":"38.39","Sample_12269":"29.26","Sample_12270":"11.98","Sample_12291":"16.85","Sample_12292":"41.54","Sample_12293":"50.32","Sample_12294":"50.53","Sample_12295":"18.68","Sample_12296":"64.55","Sample_1310":"185.85","Sample_13283":"262.49","Sample_13284":"148.51","Sample_13285":"68.04","Sample_13286":"76.46","Sample_13287":"164.93","Sample_13288":"231.99","Sample_13309":"267.68","Sample_13332":"134.36","Sample_13333":"120.16","Sample_13334":"188.03","Sample_13354":"357.76","Sample_13355":"341.20","Sample_13356":"255.28","Sample_13357":"414.06","Sample_13358":"0.00","Sample_13359":"81.42","Sample_1359":"156.64","Sample_1360":"840.48","Sample_1361":"756.54","Sample_1362":"0.00","Sample_1363":"234.49","Sample_15134":"0.00","Sample_15136":"0.00","Sample_15137":"0.00","Sample_15138":"0.00","Sample_15139":"0.00","Sample_15140":"0.00","Sample_15141":"0.00","Sample_15155":"0.00","Sample_15158":"0.00","Sample_15159":"0.00","Sample_15162":"0.00","Sample_4135":"22.57","Sample_4136":"76.94","Sample_4137":"96.61","Sample_4138":"221.39","Sample_4139":"121.29","Sample_4140":"164.39","Sample_4154":"82.24","Sample_4155":"193.69","Sample_4156":"77.69","Sample_4157":"80.19","Sample_4158":"27.50","Sample_4159":"93.57","Sample_5110":"27.15","Sample_5111":"17.69","Sample_5112":"9.07","Sample_5113":"30.95","Sample_5135":"6.82","Sample_5136":"43.31","Sample_5137":"28.49","Sample_5138":"55.07","Sample_5305":"10.31","Sample_5306":"13.71","Sample_5307":"6.71","Sample_5331":"3.53","Sample_5332":"16.25","Sample_5333":"92.17","Sample_5334":"12.55","Sample_5335":"5.03","Sample_5336":"4.86","Sample_5547":"37.08","Sample_5548":"16.42","Sample_5549":"24.01","Sample_5550":"0.00","Sample_5551":"9.32","Sample_5552":"9.17","Sample_5570":"26.74","Sample_5571":"8.91","Sample_5572":"11.23","Sample_5573":"4.93","Sample_5574":"17.29","Sample_5575":"12.72","Sample_6489":"376.99","Sample_6490":"392.69","Sample_6491":"1921.64","Sample_6492":"270.51","Sample_6493":"337.10","Sample_6494":"444.55","Sample_6495":"311.24","Sample_6496":"909.19","Sample_6510":"603.39","Sample_6512":"2096.00","Sample_6513":"60.66","Sample_6515":"731.82","Sample_6516":"259.25","Sample_6517":"113.74","Sample_8303":"72.47","Sample_8304":"205.71","Sample_8305":"776.63","Sample_8306":"258.05","Sample_8307":"1015.80","Sample_8308":"353.02","Sample_8324":"571.11","Sample_8325":"515.37","Sample_8327":"282.92","Sample_8329":"3386.77","Sample_8330":"683.47","Sample_8331":"420.96","Sample_9038":"242.87","Sample_9039":"35.15","Sample_9040":"23.40","Sample_9041":"25.70","Sample_9042":"40.16","Sample_9043":"15.48","Sample_9080":"41.44","Sample_9081":"21.40","Sample_9082":"228.60","Sample_9083":"129.95","Sample_9084":"0.00","Sample_9085":"67.11","Sample_9246":"145.85","Sample_9247":"45.23","Sample_9248":"89.54","Sample_9249":"42.86","Sample_9250":"235.00","Sample_9251":"57.70","Sample_9282":"29.41","Sample_9283":"128.44","Sample_9284":"22.97","Sample_9285":"130.84","Sample_9286":"51.81","Sample_9287":"36.16","Water_ABS_0":"0.00","Water_ABS_1000":"1.04","Water_ABS_10000":"9.73","Water_ABS_1230":"0.29","Water_ABS_140":"0.01","Water_ABS_3000":"3.54","Water_ABS_3700":"0.32","Water_ABS_410":"0.01","WaterBlank1":"17.66","WaterBlank10":"3.32","WaterBlank11":"292.84","WaterBlank12":"1.77","WaterBlank14":"0.00","WaterBlank15":"11.49","WaterBlank16":"46.29","WaterBlank17":"4.70","WaterBlank18":"21.53","WaterBlank19":"14.01","WaterBlank1a":"0.00","WaterBlank1A":"0.00","WaterBlank1b":"0.55","WaterBlank2":"0.00","WaterBlank20":"0.00","WaterBlank21":"0.00","WaterBlank22":"0.00","WaterBlank23":"0.00","WaterBlank24":"0.00","WaterBlank25":"0.00","WaterBlank26":"2.15","WaterBlank27":"45.82","WaterBlank28":"523.93","WaterBlank29":"148.47","WaterBlank2a":"6.03","WaterBlank2A":"0.00","WaterBlank2b":"0.00","WaterBlank30":"7.30","WaterBlank31":"0.00","WaterBlank32":"7.00","WaterBlank33":"0.00","WaterBlank34":"0.00","WaterBlank35":"159.01","WaterBlank36":"235.73","WaterBlank37":"0.00","WaterBlank38":"86.09","WaterBlank39":"14.12","WaterBlank3A":"177.46","WaterBlank3b":"10.46","WaterBlank4":"0.00","WaterBlank40":"0.00","WaterBlank41":"5.20","WaterBlank42":"0.00","WaterBlank43":"6.18","WaterBlank44":"0.00","WaterBlank5":"0.00","WaterBlank6":"28.70","WaterBlank7":"8.89","WaterBlank8":"6.20","WaterBlank9":"27.00","Minus80aliquot":"2417.31","QC1_10uMPOOL":"10702.12","QC2_10uMPOOL":"11331.24","QC3_10uMPOOL":"14909.98"},{"Metabolite":"Aztreonam","Sample_10138":"0.00","Sample_10139":"0.00","Sample_10141":"0.00","Sample_10155":"0.00","Sample_10159":"0.00","Sample_1033":"0.00","Sample_1034":"0.00","Sample_1035":"0.00","Sample_1036":"0.00","Sample_1038":"0.00","Sample_1054":"0.00","Sample_1055":"0.00","Sample_1056":"0.00","Sample_1058":"4.97","Sample_1059":"15.13","Sample_11157":"9.86","Sample_11158":"0.00","Sample_11159":"16.86","Sample_11160":"5.99","Sample_11161":"0.00","Sample_11162":"0.00","Sample_11180":"0.00","Sample_11181":"0.00","Sample_11182":"0.00","Sample_11185":"0.00","Sample_11186":"0.00","Sample_11187":"0.00","Sample_1137":"0.00","Sample_1138":"0.00","Sample_1140":"0.00","Sample_1141":"0.00","Sample_1142":"0.00","Sample_1158":"0.00","Sample_1159":"0.00","Sample_1160":"0.00","Sample_1161":"0.00","Sample_1162":"0.00","Sample_1163":"0.00","Sample_12267":"0.00","Sample_12269":"0.00","Sample_12270":"1.46","Sample_12291":"0.00","Sample_12292":"0.00","Sample_12293":"0.00","Sample_12294":"0.00","Sample_12295":"0.00","Sample_12296":"0.00","Sample_1310":"0.00","Sample_13283":"0.00","Sample_13284":"0.00","Sample_13285":"0.00","Sample_13286":"0.00","Sample_13287":"0.00","Sample_13288":"0.00","Sample_13309":"0.00","Sample_13332":"0.00","Sample_13333":"0.00","Sample_13334":"0.00","Sample_13354":"0.00","Sample_13355":"0.00","Sample_13356":"0.00","Sample_13357":"0.00","Sample_13358":"0.00","Sample_13359":"0.00","Sample_1359":"0.00","Sample_1360":"0.00","Sample_1361":"0.00","Sample_1362":"0.00","Sample_1363":"0.00","Sample_15134":"0.00","Sample_15136":"0.00","Sample_15137":"0.00","Sample_15138":"0.00","Sample_15139":"0.00","Sample_15140":"0.00","Sample_15141":"0.00","Sample_15155":"0.00","Sample_15158":"0.00","Sample_15159":"0.00","Sample_15162":"0.00","Sample_4135":"0.00","Sample_4136":"0.00","Sample_4137":"0.00","Sample_4138":"0.00","Sample_4139":"0.00","Sample_4140":"0.00","Sample_4154":"0.00","Sample_4155":"0.00","Sample_4156":"0.00","Sample_4157":"0.00","Sample_4158":"0.00","Sample_4159":"0.00","Sample_5110":"0.00","Sample_5111":"0.00","Sample_5112":"0.00","Sample_5113":"0.00","Sample_5135":"0.00","Sample_5136":"0.00","Sample_5137":"0.00","Sample_5138":"0.00","Sample_5305":"0.00","Sample_5306":"1.89","Sample_5307":"1.66","Sample_5331":"0.00","Sample_5332":"0.00","Sample_5333":"0.00","Sample_5334":"0.00","Sample_5335":"0.00","Sample_5336":"0.00","Sample_5547":"0.00","Sample_5548":"0.00","Sample_5549":"0.00","Sample_5550":"0.00","Sample_5551":"0.00","Sample_5552":"0.00","Sample_5570":"0.00","Sample_5571":"0.00","Sample_5572":"0.00","Sample_5573":"0.00","Sample_5574":"0.00","Sample_5575":"0.00","Sample_6489":"0.00","Sample_6490":"0.00","Sample_6491":"82.95","Sample_6492":"0.00","Sample_6493":"13.41","Sample_6494":"19.58","Sample_6495":"34.59","Sample_6496":"0.00","Sample_6510":"18.20","Sample_6512":"17.19","Sample_6513":"0.00","Sample_6515":"0.00","Sample_6516":"0.00","Sample_6517":"0.00","Sample_8303":"0.00","Sample_8304":"0.00","Sample_8305":"0.00","Sample_8306":"0.00","Sample_8307":"0.00","Sample_8308":"0.00","Sample_8324":"0.00","Sample_8325":"0.00","Sample_8327":"0.00","Sample_8329":"0.00","Sample_8330":"0.00","Sample_8331":"0.00","Sample_9038":"1.28","Sample_9039":"29.21","Sample_9040":"9.34","Sample_9041":"81.67","Sample_9042":"8.16","Sample_9043":"25.50","Sample_9080":"0.00","Sample_9081":"0.00","Sample_9082":"0.00","Sample_9083":"0.00","Sample_9084":"0.00","Sample_9085":"0.00","Sample_9246":"27.22","Sample_9247":"3.33","Sample_9248":"26.35","Sample_9249":"0.00","Sample_9250":"0.00","Sample_9251":"30.53","Sample_9282":"0.00","Sample_9283":"0.00","Sample_9284":"0.00","Sample_9285":"0.00","Sample_9286":"0.00","Sample_9287":"0.00","Water_ABS_0":"0.00","Water_ABS_1000":"1.21","Water_ABS_10000":"10.00","Water_ABS_1230":"0.08","Water_ABS_140":"0.03","Water_ABS_3000":"3.30","Water_ABS_3700":"0.22","Water_ABS_410":"0.04","WaterBlank1":"0.00","WaterBlank10":"0.00","WaterBlank11":"2.64","WaterBlank12":"3.12","WaterBlank14":"0.00","WaterBlank15":"0.29","WaterBlank16":"0.41","WaterBlank17":"0.54","WaterBlank18":"0.00","WaterBlank19":"0.00","WaterBlank1a":"0.15","WaterBlank1A":"5.91","WaterBlank1b":"0.00","WaterBlank2":"0.00","WaterBlank20":"11.41","WaterBlank21":"0.83","WaterBlank22":"0.00","WaterBlank23":"0.00","WaterBlank24":"0.00","WaterBlank25":"1.03","WaterBlank26":"0.00","WaterBlank27":"0.00","WaterBlank28":"0.13","WaterBlank29":"0.06","WaterBlank2a":"0.15","WaterBlank2A":"6.29","WaterBlank2b":"0.00","WaterBlank30":"0.00","WaterBlank31":"0.00","WaterBlank32":"0.00","WaterBlank33":"0.00","WaterBlank34":"0.88","WaterBlank35":"13.01","WaterBlank36":"2.85","WaterBlank37":"4.60","WaterBlank38":"0.00","WaterBlank39":"1.79","WaterBlank3A":"0.82","WaterBlank3b":"0.52","WaterBlank4":"0.00","WaterBlank40":"0.00","WaterBlank41":"0.00","WaterBlank42":"0.00","WaterBlank43":"0.16","WaterBlank44":"0.37","WaterBlank5":"0.37","WaterBlank6":"0.00","WaterBlank7":"0.00","WaterBlank8":"0.00","WaterBlank9":"0.00","Minus80aliquot":"325.06","QC1_10uMPOOL":"275.13","QC2_10uMPOOL":"288.22","QC3_10uMPOOL":"0.00"},{"Metabolite":"Cefepime","Sample_10138":"0.00","Sample_10139":"0.00","Sample_10141":"0.00","Sample_10155":"0.00","Sample_10159":"0.00","Sample_1033":"0.00","Sample_1034":"0.00","Sample_1035":"0.00","Sample_1036":"0.00","Sample_1038":"0.00","Sample_1054":"0.00","Sample_1055":"0.00","Sample_1056":"0.00","Sample_1058":"0.00","Sample_1059":"0.00","Sample_11157":"0.00","Sample_11158":"0.00","Sample_11159":"0.00","Sample_11160":"0.00","Sample_11161":"0.00","Sample_11162":"0.00","Sample_11180":"0.00","Sample_11181":"0.00","Sample_11182":"0.00","Sample_11185":"0.00","Sample_11186":"0.00","Sample_11187":"0.00","Sample_1137":"0.00","Sample_1138":"0.00","Sample_1140":"0.00","Sample_1141":"0.00","Sample_1142":"0.00","Sample_1158":"0.00","Sample_1159":"0.00","Sample_1160":"0.00","Sample_1161":"0.00","Sample_1162":"0.00","Sample_1163":"0.00","Sample_12267":"0.00","Sample_12269":"0.00","Sample_12270":"0.00","Sample_12291":"0.00","Sample_12292":"0.00","Sample_12293":"0.00","Sample_12294":"0.00","Sample_12295":"0.00","Sample_12296":"0.00","Sample_1310":"0.00","Sample_13283":"0.00","Sample_13284":"0.00","Sample_13285":"0.00","Sample_13286":"0.00","Sample_13287":"0.00","Sample_13288":"0.00","Sample_13309":"0.00","Sample_13332":"0.00","Sample_13333":"0.00","Sample_13334":"0.00","Sample_13354":"0.00","Sample_13355":"0.00","Sample_13356":"0.00","Sample_13357":"0.00","Sample_13358":"0.00","Sample_13359":"0.00","Sample_1359":"0.00","Sample_1360":"0.00","Sample_1361":"0.00","Sample_1362":"0.00","Sample_1363":"0.00","Sample_15134":"0.00","Sample_15136":"0.00","Sample_15137":"0.00","Sample_15138":"0.00","Sample_15139":"0.00","Sample_15140":"0.00","Sample_15141":"0.00","Sample_15155":"0.00","Sample_15158":"0.00","Sample_15159":"0.00","Sample_15162":"0.00","Sample_4135":"0.00","Sample_4136":"0.00","Sample_4137":"0.00","Sample_4138":"0.00","Sample_4139":"0.00","Sample_4140":"0.00","Sample_4154":"0.00","Sample_4155":"0.00","Sample_4156":"0.00","Sample_4157":"0.00","Sample_4158":"0.00","Sample_4159":"0.00","Sample_5110":"0.00","Sample_5111":"0.00","Sample_5112":"0.00","Sample_5113":"0.00","Sample_5135":"0.00","Sample_5136":"0.00","Sample_5137":"0.00","Sample_5138":"0.00","Sample_5305":"0.00","Sample_5306":"0.00","Sample_5307":"0.00","Sample_5331":"0.00","Sample_5332":"0.00","Sample_5333":"0.00","Sample_5334":"0.00","Sample_5335":"0.00","Sample_5336":"0.00","Sample_5547":"0.00","Sample_5548":"0.00","Sample_5549":"0.00","Sample_5550":"0.00","Sample_5551":"0.00","Sample_5552":"0.00","Sample_5570":"0.00","Sample_5571":"0.00","Sample_5572":"0.00","Sample_5573":"0.00","Sample_5574":"0.00","Sample_5575":"0.00","Sample_6489":"0.00","Sample_6490":"0.00","Sample_6491":"0.00","Sample_6492":"0.00","Sample_6493":"0.00","Sample_6494":"0.00","Sample_6495":"0.00","Sample_6496":"0.00","Sample_6510":"0.00","Sample_6512":"0.00","Sample_6513":"0.00","Sample_6515":"0.00","Sample_6516":"0.00","Sample_6517":"0.00","Sample_8303":"0.00","Sample_8304":"0.00","Sample_8305":"0.00","Sample_8306":"0.00","Sample_8307":"0.00","Sample_8308":"0.00","Sample_8324":"0.00","Sample_8325":"0.00","Sample_8327":"0.00","Sample_8329":"0.00","Sample_8330":"0.00","Sample_8331":"0.00","Sample_9038":"0.00","Sample_9039":"0.00","Sample_9040":"0.00","Sample_9041":"0.00","Sample_9042":"0.00","Sample_9043":"0.00","Sample_9080":"0.00","Sample_9081":"0.00","Sample_9082":"0.00","Sample_9083":"0.00","Sample_9084":"0.00","Sample_9085":"0.00","Sample_9246":"0.00","Sample_9247":"0.00","Sample_9248":"0.00","Sample_9249":"0.00","Sample_9250":"0.00","Sample_9251":"0.00","Sample_9282":"0.00","Sample_9283":"0.00","Sample_9284":"0.00","Sample_9285":"0.00","Sample_9286":"0.00","Sample_9287":"0.00","Water_ABS_0":"0.00","Water_ABS_1000":"0.44","Water_ABS_10000":"9.99","Water_ABS_1230":"0.00","Water_ABS_140":"0.00","Water_ABS_3000":"3.47","Water_ABS_3700":"0.00","Water_ABS_410":"0.25","WaterBlank1":"0.00","WaterBlank10":"0.00","WaterBlank11":"0.00","WaterBlank12":"0.00","WaterBlank14":"0.00","WaterBlank15":"0.00","WaterBlank16":"3.63","WaterBlank17":"9.72","WaterBlank18":"0.00","WaterBlank19":"9.85","WaterBlank1a":"0.00","WaterBlank1A":"0.00","WaterBlank1b":"0.00","WaterBlank2":"0.00","WaterBlank20":"0.00","WaterBlank21":"0.00","WaterBlank22":"0.00","WaterBlank23":"0.00","WaterBlank24":"38.18","WaterBlank25":"0.00","WaterBlank26":"0.00","WaterBlank27":"0.00","WaterBlank28":"0.00","WaterBlank29":"0.00","WaterBlank2a":"0.00","WaterBlank2A":"0.00","WaterBlank2b":"14.84","WaterBlank30":"0.00","WaterBlank31":"19.00","WaterBlank32":"0.00","WaterBlank33":"0.00","WaterBlank34":"0.00","WaterBlank35":"40.77","WaterBlank36":"0.00","WaterBlank37":"0.00","WaterBlank38":"6.68","WaterBlank39":"0.00","WaterBlank3A":"0.00","WaterBlank3b":"10.14","WaterBlank4":"7.23","WaterBlank40":"70.85","WaterBlank41":"36.12","WaterBlank42":"0.00","WaterBlank43":"13.10","WaterBlank44":"0.00","WaterBlank5":"2.16","WaterBlank6":"0.00","WaterBlank7":"2.68","WaterBlank8":"0.00","WaterBlank9":"0.00","Minus80aliquot":"277.63","QC1_10uMPOOL":"279.60","QC2_10uMPOOL":"327.33","QC3_10uMPOOL":"0.00"},{"Metabolite":"Ceftazidime","Sample_10138":"0.00","Sample_10139":"0.00","Sample_10141":"0.00","Sample_10155":"0.00","Sample_10159":"0.00","Sample_1033":"0.00","Sample_1034":"0.00","Sample_1035":"0.00","Sample_1036":"0.00","Sample_1038":"0.00","Sample_1054":"0.00","Sample_1055":"0.00","Sample_1056":"0.00","Sample_1058":"0.00","Sample_1059":"0.00","Sample_11157":"0.00","Sample_11158":"0.00","Sample_11159":"0.00","Sample_11160":"0.00","Sample_11161":"0.00","Sample_11162":"0.00","Sample_11180":"0.00","Sample_11181":"0.00","Sample_11182":"0.00","Sample_11185":"0.00","Sample_11186":"0.00","Sample_11187":"0.00","Sample_1137":"0.00","Sample_1138":"0.00","Sample_1140":"0.00","Sample_1141":"0.00","Sample_1142":"0.00","Sample_1158":"0.00","Sample_1159":"0.00","Sample_1160":"0.00","Sample_1161":"0.00","Sample_1162":"0.00","Sample_1163":"0.00","Sample_12267":"0.00","Sample_12269":"0.00","Sample_12270":"0.00","Sample_12291":"0.00","Sample_12292":"0.00","Sample_12293":"0.00","Sample_12294":"0.00","Sample_12295":"0.00","Sample_12296":"0.00","Sample_1310":"0.00","Sample_13283":"0.00","Sample_13284":"0.00","Sample_13285":"0.00","Sample_13286":"0.00","Sample_13287":"0.00","Sample_13288":"0.00","Sample_13309":"0.00","Sample_13332":"0.00","Sample_13333":"0.00","Sample_13334":"0.00","Sample_13354":"0.00","Sample_13355":"0.00","Sample_13356":"0.00","Sample_13357":"0.00","Sample_13358":"20.84","Sample_13359":"15.28","Sample_1359":"0.00","Sample_1360":"0.00","Sample_1361":"0.00","Sample_1362":"0.00","Sample_1363":"0.00","Sample_15134":"0.00","Sample_15136":"0.00","Sample_15137":"0.00","Sample_15138":"0.00","Sample_15139":"0.00","Sample_15140":"0.00","Sample_15141":"0.00","Sample_15155":"0.00","Sample_15158":"0.00","Sample_15159":"0.00","Sample_15162":"0.00","Sample_4135":"0.00","Sample_4136":"0.00","Sample_4137":"0.00","Sample_4138":"0.00","Sample_4139":"0.00","Sample_4140":"0.00","Sample_4154":"0.00","Sample_4155":"0.00","Sample_4156":"0.00","Sample_4157":"0.00","Sample_4158":"0.00","Sample_4159":"0.00","Sample_5110":"0.00","Sample_5111":"0.00","Sample_5112":"0.00","Sample_5113":"0.00","Sample_5135":"0.00","Sample_5136":"0.00","Sample_5137":"0.00","Sample_5138":"0.00","Sample_5305":"0.00","Sample_5306":"0.00","Sample_5307":"0.00","Sample_5331":"0.00","Sample_5332":"0.00","Sample_5333":"0.00","Sample_5334":"0.00","Sample_5335":"0.00","Sample_5336":"0.00","Sample_5547":"0.00","Sample_5548":"0.00","Sample_5549":"0.00","Sample_5550":"0.00","Sample_5551":"0.00","Sample_5552":"0.00","Sample_5570":"0.00","Sample_5571":"0.00","Sample_5572":"0.00","Sample_5573":"0.00","Sample_5574":"0.00","Sample_5575":"0.00","Sample_6489":"0.00","Sample_6490":"0.00","Sample_6491":"0.00","Sample_6492":"0.00","Sample_6493":"0.00","Sample_6494":"0.00","Sample_6495":"0.00","Sample_6496":"0.00","Sample_6510":"0.00","Sample_6512":"0.00","Sample_6513":"0.00","Sample_6515":"0.00","Sample_6516":"9.31","Sample_6517":"30.00","Sample_8303":"0.00","Sample_8304":"0.00","Sample_8305":"0.00","Sample_8306":"0.00","Sample_8307":"0.00","Sample_8308":"0.00","Sample_8324":"0.00","Sample_8325":"0.00","Sample_8327":"0.00","Sample_8329":"0.00","Sample_8330":"0.00","Sample_8331":"0.00","Sample_9038":"0.00","Sample_9039":"0.00","Sample_9040":"0.00","Sample_9041":"0.00","Sample_9042":"0.00","Sample_9043":"0.00","Sample_9080":"0.00","Sample_9081":"0.00","Sample_9082":"0.00","Sample_9083":"0.00","Sample_9084":"0.00","Sample_9085":"0.00","Sample_9246":"0.00","Sample_9247":"0.00","Sample_9248":"0.00","Sample_9249":"0.00","Sample_9250":"0.00","Sample_9251":"0.00","Sample_9282":"0.00","Sample_9283":"0.00","Sample_9284":"0.00","Sample_9285":"0.00","Sample_9286":"0.00","Sample_9287":"0.00","Water_ABS_0":"0.00","Water_ABS_1000":"0.90","Water_ABS_10000":"9.99","Water_ABS_1230":"0.24","Water_ABS_140":"0.00","Water_ABS_3000":"3.38","Water_ABS_3700":"0.00","Water_ABS_410":"0.00","WaterBlank1":"0.00","WaterBlank10":"2.40","WaterBlank11":"0.00","WaterBlank12":"2.00","WaterBlank14":"0.43","WaterBlank15":"0.00","WaterBlank16":"2.07","WaterBlank17":"1.14","WaterBlank18":"1.05","WaterBlank19":"0.00","WaterBlank1a":"0.00","WaterBlank1A":"2.39","WaterBlank1b":"0.00","WaterBlank2":"16.36","WaterBlank20":"0.00","WaterBlank21":"2.46","WaterBlank22":"0.00","WaterBlank23":"0.00","WaterBlank24":"0.00","WaterBlank25":"0.00","WaterBlank26":"0.00","WaterBlank27":"0.00","WaterBlank28":"0.00","WaterBlank29":"0.00","WaterBlank2a":"2.74","WaterBlank2A":"0.00","WaterBlank2b":"0.00","WaterBlank30":"0.00","WaterBlank31":"0.00","WaterBlank32":"0.00","WaterBlank33":"0.00","WaterBlank34":"0.00","WaterBlank35":"8.14","WaterBlank36":"0.00","WaterBlank37":"2.65","WaterBlank38":"2.04","WaterBlank39":"0.00","WaterBlank3A":"0.00","WaterBlank3b":"0.00","WaterBlank4":"4.70","WaterBlank40":"0.00","WaterBlank41":"4.76","WaterBlank42":"0.00","WaterBlank43":"0.00","WaterBlank44":"8.80","WaterBlank5":"0.77","WaterBlank6":"0.00","WaterBlank7":"4.03","WaterBlank8":"2.69","WaterBlank9":"1.51","Minus80aliquot":"361.18","QC1_10uMPOOL":"217.57","QC2_10uMPOOL":"218.94","QC3_10uMPOOL":"0.00"},{"Metabolite":"Ceftriaxone","Sample_10138":"0.00","Sample_10139":"0.00","Sample_10141":"0.00","Sample_10155":"0.00","Sample_10159":"0.00","Sample_1033":"0.00","Sample_1034":"0.00","Sample_1035":"0.00","Sample_1036":"3.90","Sample_1038":"0.00","Sample_1054":"0.00","Sample_1055":"0.00","Sample_1056":"0.00","Sample_1058":"0.00","Sample_1059":"0.00","Sample_11157":"0.00","Sample_11158":"0.00","Sample_11159":"0.00","Sample_11160":"0.00","Sample_11161":"0.00","Sample_11162":"0.00","Sample_11180":"3.46","Sample_11181":"0.00","Sample_11182":"0.00","Sample_11185":"0.00","Sample_11186":"0.00","Sample_11187":"0.00","Sample_1137":"0.00","Sample_1138":"0.00","Sample_1140":"0.00","Sample_1141":"0.00","Sample_1142":"0.00","Sample_1158":"0.00","Sample_1159":"0.00","Sample_1160":"0.00","Sample_1161":"0.00","Sample_1162":"0.00","Sample_1163":"0.00","Sample_12267":"0.00","Sample_12269":"0.00","Sample_12270":"0.00","Sample_12291":"0.00","Sample_12292":"0.00","Sample_12293":"0.00","Sample_12294":"0.00","Sample_12295":"0.00","Sample_12296":"0.00","Sample_1310":"0.00","Sample_13283":"0.00","Sample_13284":"0.00","Sample_13285":"0.00","Sample_13286":"0.00","Sample_13287":"0.00","Sample_13288":"0.00","Sample_13309":"0.00","Sample_13332":"0.00","Sample_13333":"0.00","Sample_13334":"0.00","Sample_13354":"0.00","Sample_13355":"0.00","Sample_13356":"0.00","Sample_13357":"0.00","Sample_13358":"0.00","Sample_13359":"0.00","Sample_1359":"0.00","Sample_1360":"0.00","Sample_1361":"0.00","Sample_1362":"0.00","Sample_1363":"0.00","Sample_15134":"0.00","Sample_15136":"0.00","Sample_15137":"0.00","Sample_15138":"0.00","Sample_15139":"0.00","Sample_15140":"0.00","Sample_15141":"0.00","Sample_15155":"0.00","Sample_15158":"0.00","Sample_15159":"0.00","Sample_15162":"0.00","Sample_4135":"0.00","Sample_4136":"0.00","Sample_4137":"0.00","Sample_4138":"0.00","Sample_4139":"0.00","Sample_4140":"0.00","Sample_4154":"0.00","Sample_4155":"0.00","Sample_4156":"0.00","Sample_4157":"0.00","Sample_4158":"0.00","Sample_4159":"0.00","Sample_5110":"0.00","Sample_5111":"0.00","Sample_5112":"0.00","Sample_5113":"0.00","Sample_5135":"0.00","Sample_5136":"0.00","Sample_5137":"0.00","Sample_5138":"0.00","Sample_5305":"0.00","Sample_5306":"0.00","Sample_5307":"0.00","Sample_5331":"0.00","Sample_5332":"0.00","Sample_5333":"0.00","Sample_5334":"0.00","Sample_5335":"0.00","Sample_5336":"0.00","Sample_5547":"0.00","Sample_5548":"0.00","Sample_5549":"0.00","Sample_5550":"0.00","Sample_5551":"0.00","Sample_5552":"0.00","Sample_5570":"0.00","Sample_5571":"0.00","Sample_5572":"0.00","Sample_5573":"0.00","Sample_5574":"0.00","Sample_5575":"0.00","Sample_6489":"0.00","Sample_6490":"0.00","Sample_6491":"0.00","Sample_6492":"0.00","Sample_6493":"0.00","Sample_6494":"0.00","Sample_6495":"0.00","Sample_6496":"0.00","Sample_6510":"0.00","Sample_6512":"0.00","Sample_6513":"0.00","Sample_6515":"0.00","Sample_6516":"0.00","Sample_6517":"0.00","Sample_8303":"0.00","Sample_8304":"0.00","Sample_8305":"0.00","Sample_8306":"0.00","Sample_8307":"0.00","Sample_8308":"0.00","Sample_8324":"0.00","Sample_8325":"0.00","Sample_8327":"0.00","Sample_8329":"0.00","Sample_8330":"0.00","Sample_8331":"0.00","Sample_9038":"0.00","Sample_9039":"0.00","Sample_9040":"0.00","Sample_9041":"0.00","Sample_9042":"0.00","Sample_9043":"0.00","Sample_9080":"0.00","Sample_9081":"0.00","Sample_9082":"0.00","Sample_9083":"0.00","Sample_9084":"0.00","Sample_9085":"0.00","Sample_9246":"0.00","Sample_9247":"0.00","Sample_9248":"0.00","Sample_9249":"0.00","Sample_9250":"0.00","Sample_9251":"0.00","Sample_9282":"0.00","Sample_9283":"0.00","Sample_9284":"0.00","Sample_9285":"0.00","Sample_9286":"0.00","Sample_9287":"0.00","Water_ABS_0":"0.02","Water_ABS_1000":"1.19","Water_ABS_10000":"10.00","Water_ABS_1230":"0.09","Water_ABS_140":"0.02","Water_ABS_3000":"3.32","Water_ABS_3700":"0.09","Water_ABS_410":"0.02","WaterBlank1":"0.00","WaterBlank10":"0.00","WaterBlank11":"37.88","WaterBlank12":"14.97","WaterBlank14":"0.00","WaterBlank15":"0.00","WaterBlank16":"0.00","WaterBlank17":"0.00","WaterBlank18":"3.64","WaterBlank19":"0.00","WaterBlank1a":"0.00","WaterBlank1A":"34.53","WaterBlank1b":"0.00","WaterBlank2":"20.96","WaterBlank20":"5.41","WaterBlank21":"0.00","WaterBlank22":"0.00","WaterBlank23":"0.00","WaterBlank24":"30.24","WaterBlank25":"0.00","WaterBlank26":"0.00","WaterBlank27":"0.00","WaterBlank28":"2.77","WaterBlank29":"0.00","WaterBlank2a":"0.00","WaterBlank2A":"17.31","WaterBlank2b":"0.78","WaterBlank30":"0.00","WaterBlank31":"0.59","WaterBlank32":"2.75","WaterBlank33":"0.00","WaterBlank34":"0.00","WaterBlank35":"59.29","WaterBlank36":"28.76","WaterBlank37":"2.95","WaterBlank38":"0.00","WaterBlank39":"11.76","WaterBlank3A":"0.00","WaterBlank3b":"7.83","WaterBlank4":"0.00","WaterBlank40":"0.00","WaterBlank41":"0.00","WaterBlank42":"0.00","WaterBlank43":"3.18","WaterBlank44":"0.00","WaterBlank5":"1.39","WaterBlank6":"0.54","WaterBlank7":"1.55","WaterBlank8":"1.54","WaterBlank9":"1.03","Minus80aliquot":"326.50","QC1_10uMPOOL":"288.48","QC2_10uMPOOL":"288.60","QC3_10uMPOOL":"0.00"},{"Metabolite":"Ciprofloxacin","Sample_10138":"0.00","Sample_10139":"0.00","Sample_10141":"0.00","Sample_10155":"0.00","Sample_10159":"0.00","Sample_1033":"0.00","Sample_1034":"0.00","Sample_1035":"0.00","Sample_1036":"0.00","Sample_1038":"0.00","Sample_1054":"0.00","Sample_1055":"0.00","Sample_1056":"0.00","Sample_1058":"0.00","Sample_1059":"0.00","Sample_11157":"0.00","Sample_11158":"0.00","Sample_11159":"0.00","Sample_11160":"0.00","Sample_11161":"0.00","Sample_11162":"0.00","Sample_11180":"0.00","Sample_11181":"0.00","Sample_11182":"0.00","Sample_11185":"6.22","Sample_11186":"6.35","Sample_11187":"3.08","Sample_1137":"0.00","Sample_1138":"0.00","Sample_1140":"0.00","Sample_1141":"0.00","Sample_1142":"0.00","Sample_1158":"0.00","Sample_1159":"0.00","Sample_1160":"0.00","Sample_1161":"0.00","Sample_1162":"0.00","Sample_1163":"0.00","Sample_12267":"0.00","Sample_12269":"0.00","Sample_12270":"0.00","Sample_12291":"0.00","Sample_12292":"0.00","Sample_12293":"0.00","Sample_12294":"0.00","Sample_12295":"0.00","Sample_12296":"0.00","Sample_1310":"0.00","Sample_13283":"0.00","Sample_13284":"0.00","Sample_13285":"0.00","Sample_13286":"0.00","Sample_13287":"0.00","Sample_13288":"0.00","Sample_13309":"0.00","Sample_13332":"0.00","Sample_13333":"0.00","Sample_13334":"0.00","Sample_13354":"0.00","Sample_13355":"0.00","Sample_13356":"0.00","Sample_13357":"0.00","Sample_13358":"0.00","Sample_13359":"0.00","Sample_1359":"0.00","Sample_1360":"0.00","Sample_1361":"0.00","Sample_1362":"0.00","Sample_1363":"0.00","Sample_15134":"0.00","Sample_15136":"0.00","Sample_15137":"0.00","Sample_15138":"0.00","Sample_15139":"0.00","Sample_15140":"0.00","Sample_15141":"0.00","Sample_15155":"0.00","Sample_15158":"0.00","Sample_15159":"0.00","Sample_15162":"0.00","Sample_4135":"6.78","Sample_4136":"7.12","Sample_4137":"5.62","Sample_4138":"5.77","Sample_4139":"8.71","Sample_4140":"4.96","Sample_4154":"0.00","Sample_4155":"0.00","Sample_4156":"0.00","Sample_4157":"8.27","Sample_4158":"6.03","Sample_4159":"13.35","Sample_5110":"0.00","Sample_5111":"0.00","Sample_5112":"0.00","Sample_5113":"0.00","Sample_5135":"0.00","Sample_5136":"0.00","Sample_5137":"0.00","Sample_5138":"3.32","Sample_5305":"0.00","Sample_5306":"0.00","Sample_5307":"0.00","Sample_5331":"0.00","Sample_5332":"0.00","Sample_5333":"0.00","Sample_5334":"6.13","Sample_5335":"4.95","Sample_5336":"6.57","Sample_5547":"0.00","Sample_5548":"0.00","Sample_5549":"0.00","Sample_5550":"0.00","Sample_5551":"0.00","Sample_5552":"0.00","Sample_5570":"0.00","Sample_5571":"0.00","Sample_5572":"0.00","Sample_5573":"6.57","Sample_5574":"5.62","Sample_5575":"5.75","Sample_6489":"0.00","Sample_6490":"0.00","Sample_6491":"0.00","Sample_6492":"0.00","Sample_6493":"0.00","Sample_6494":"0.00","Sample_6495":"0.00","Sample_6496":"0.00","Sample_6510":"0.00","Sample_6512":"0.00","Sample_6513":"0.00","Sample_6515":"0.00","Sample_6516":"0.00","Sample_6517":"0.00","Sample_8303":"0.00","Sample_8304":"0.00","Sample_8305":"0.00","Sample_8306":"0.00","Sample_8307":"0.00","Sample_8308":"0.00","Sample_8324":"0.00","Sample_8325":"0.00","Sample_8327":"0.00","Sample_8329":"0.00","Sample_8330":"0.00","Sample_8331":"0.00","Sample_9038":"0.00","Sample_9039":"0.00","Sample_9040":"0.00","Sample_9041":"0.00","Sample_9042":"0.00","Sample_9043":"0.00","Sample_9080":"0.00","Sample_9081":"0.00","Sample_9082":"0.00","Sample_9083":"5.93","Sample_9084":"2.79","Sample_9085":"5.11","Sample_9246":"0.00","Sample_9247":"0.00","Sample_9248":"0.00","Sample_9249":"0.00","Sample_9250":"0.00","Sample_9251":"0.00","Sample_9282":"0.00","Sample_9283":"0.00","Sample_9284":"0.00","Sample_9285":"0.00","Sample_9286":"0.00","Sample_9287":"0.00","Water_ABS_0":"0.39","Water_ABS_1000":"1.67","Water_ABS_10000":"10.03","Water_ABS_1230":"0.57","Water_ABS_140":"0.41","Water_ABS_3000":"2.91","Water_ABS_3700":"0.73","Water_ABS_410":"0.46","WaterBlank1":"0.00","WaterBlank10":"0.00","WaterBlank11":"9.43","WaterBlank12":"8.50","WaterBlank14":"1.10","WaterBlank15":"1.65","WaterBlank16":"0.49","WaterBlank17":"1.17","WaterBlank18":"3.53","WaterBlank19":"1.50","WaterBlank1a":"1.04","WaterBlank1A":"11.69","WaterBlank1b":"0.00","WaterBlank2":"28.84","WaterBlank20":"0.92","WaterBlank21":"1.10","WaterBlank22":"2.02","WaterBlank23":"0.00","WaterBlank24":"6.34","WaterBlank25":"8.39","WaterBlank26":"1.59","WaterBlank27":"0.00","WaterBlank28":"4.44","WaterBlank29":"2.48","WaterBlank2a":"2.05","WaterBlank2A":"11.95","WaterBlank2b":"5.41","WaterBlank30":"0.00","WaterBlank31":"0.00","WaterBlank32":"0.69","WaterBlank33":"0.00","WaterBlank34":"0.80","WaterBlank35":"9.42","WaterBlank36":"0.00","WaterBlank37":"0.00","WaterBlank38":"0.00","WaterBlank39":"0.75","WaterBlank3A":"8.71","WaterBlank3b":"4.79","WaterBlank4":"1.99","WaterBlank40":"1.79","WaterBlank41":"0.00","WaterBlank42":"0.00","WaterBlank43":"0.50","WaterBlank44":"1.76","WaterBlank5":"2.31","WaterBlank6":"1.12","WaterBlank7":"2.19","WaterBlank8":"0.00","WaterBlank9":"0.00","Minus80aliquot":"375.23","QC1_10uMPOOL":"408.15","QC2_10uMPOOL":"450.16","QC3_10uMPOOL":"0.00"},{"Metabolite":"Levofloxacin","Sample_10138":"0.00","Sample_10139":"0.00","Sample_10141":"0.00","Sample_10155":"0.00","Sample_10159":"0.00","Sample_1033":"0.00","Sample_1034":"0.00","Sample_1035":"0.00","Sample_1036":"0.00","Sample_1038":"0.00","Sample_1054":"0.00","Sample_1055":"0.00","Sample_1056":"0.00","Sample_1058":"0.00","Sample_1059":"0.00","Sample_11157":"0.00","Sample_11158":"0.00","Sample_11159":"0.00","Sample_11160":"0.00","Sample_11161":"0.00","Sample_11162":"0.00","Sample_11180":"0.00","Sample_11181":"0.00","Sample_11182":"0.00","Sample_11185":"0.00","Sample_11186":"0.00","Sample_11187":"0.00","Sample_1137":"0.00","Sample_1138":"0.00","Sample_1140":"0.00","Sample_1141":"0.00","Sample_1142":"0.00","Sample_1158":"0.00","Sample_1159":"0.00","Sample_1160":"0.00","Sample_1161":"6.41","Sample_1162":"8.90","Sample_1163":"12.84","Sample_12267":"0.00","Sample_12269":"0.00","Sample_12270":"0.00","Sample_12291":"0.00","Sample_12292":"0.00","Sample_12293":"0.00","Sample_12294":"0.00","Sample_12295":"0.00","Sample_12296":"0.00","Sample_1310":"0.00","Sample_13283":"0.00","Sample_13284":"0.00","Sample_13285":"0.00","Sample_13286":"0.00","Sample_13287":"0.00","Sample_13288":"0.00","Sample_13309":"0.00","Sample_13332":"0.00","Sample_13333":"0.00","Sample_13334":"0.00","Sample_13354":"0.00","Sample_13355":"0.00","Sample_13356":"0.00","Sample_13357":"0.00","Sample_13358":"0.00","Sample_13359":"0.00","Sample_1359":"0.00","Sample_1360":"0.00","Sample_1361":"0.00","Sample_1362":"0.00","Sample_1363":"0.00","Sample_15134":"0.00","Sample_15136":"0.00","Sample_15137":"0.00","Sample_15138":"0.00","Sample_15139":"0.00","Sample_15140":"0.00","Sample_15141":"0.00","Sample_15155":"0.00","Sample_15158":"0.00","Sample_15159":"0.00","Sample_15162":"0.00","Sample_4135":"0.00","Sample_4136":"0.00","Sample_4137":"0.00","Sample_4138":"0.00","Sample_4139":"0.00","Sample_4140":"0.00","Sample_4154":"0.00","Sample_4155":"0.00","Sample_4156":"0.00","Sample_4157":"0.00","Sample_4158":"0.00","Sample_4159":"0.00","Sample_5110":"0.00","Sample_5111":"0.00","Sample_5112":"0.00","Sample_5113":"0.00","Sample_5135":"0.00","Sample_5136":"0.00","Sample_5137":"0.00","Sample_5138":"0.00","Sample_5305":"0.00","Sample_5306":"0.00","Sample_5307":"0.00","Sample_5331":"0.46","Sample_5332":"0.00","Sample_5333":"0.00","Sample_5334":"0.00","Sample_5335":"0.00","Sample_5336":"0.00","Sample_5547":"0.00","Sample_5548":"0.00","Sample_5549":"0.00","Sample_5550":"0.00","Sample_5551":"0.00","Sample_5552":"0.00","Sample_5570":"0.00","Sample_5571":"0.00","Sample_5572":"0.00","Sample_5573":"0.00","Sample_5574":"0.00","Sample_5575":"0.00","Sample_6489":"0.00","Sample_6490":"0.00","Sample_6491":"0.00","Sample_6492":"0.00","Sample_6493":"0.00","Sample_6494":"0.00","Sample_6495":"0.00","Sample_6496":"0.00","Sample_6510":"0.00","Sample_6512":"0.00","Sample_6513":"0.00","Sample_6515":"0.00","Sample_6516":"0.00","Sample_6517":"0.00","Sample_8303":"0.00","Sample_8304":"0.00","Sample_8305":"0.00","Sample_8306":"0.00","Sample_8307":"0.00","Sample_8308":"0.00","Sample_8324":"0.00","Sample_8325":"0.00","Sample_8327":"0.00","Sample_8329":"0.00","Sample_8330":"0.00","Sample_8331":"0.00","Sample_9038":"0.00","Sample_9039":"0.00","Sample_9040":"0.00","Sample_9041":"0.00","Sample_9042":"0.00","Sample_9043":"0.00","Sample_9080":"0.00","Sample_9081":"0.00","Sample_9082":"0.00","Sample_9083":"0.00","Sample_9084":"0.00","Sample_9085":"0.00","Sample_9246":"0.00","Sample_9247":"0.00","Sample_9248":"0.00","Sample_9249":"0.00","Sample_9250":"0.00","Sample_9251":"0.00","Sample_9282":"0.00","Sample_9283":"0.00","Sample_9284":"0.00","Sample_9285":"0.00","Sample_9286":"0.00","Sample_9287":"0.00","Water_ABS_0":"0.00","Water_ABS_1000":"1.51","Water_ABS_10000":"10.02","Water_ABS_1230":"0.14","Water_ABS_140":"0.00","Water_ABS_3000":"3.04","Water_ABS_3700":"0.34","Water_ABS_410":"0.04","WaterBlank1":"0.00","WaterBlank10":"0.00","WaterBlank11":"6.25","WaterBlank12":"2.87","WaterBlank14":"0.00","WaterBlank15":"0.00","WaterBlank16":"0.05","WaterBlank17":"0.21","WaterBlank18":"0.35","WaterBlank19":"0.00","WaterBlank1a":"0.00","WaterBlank1A":"9.38","WaterBlank1b":"0.00","WaterBlank2":"7.71","WaterBlank20":"0.36","WaterBlank21":"0.09","WaterBlank22":"0.15","WaterBlank23":"0.00","WaterBlank24":"0.00","WaterBlank25":"0.00","WaterBlank26":"0.19","WaterBlank27":"0.00","WaterBlank28":"0.48","WaterBlank29":"0.89","WaterBlank2a":"0.06","WaterBlank2A":"10.21","WaterBlank2b":"3.55","WaterBlank30":"0.00","WaterBlank31":"0.21","WaterBlank32":"0.10","WaterBlank33":"0.00","WaterBlank34":"0.00","WaterBlank35":"9.98","WaterBlank36":"6.61","WaterBlank37":"0.01","WaterBlank38":"0.00","WaterBlank39":"0.25","WaterBlank3A":"8.23","WaterBlank3b":"2.69","WaterBlank4":"0.00","WaterBlank40":"0.00","WaterBlank41":"0.00","WaterBlank42":"0.00","WaterBlank43":"0.03","WaterBlank44":"0.62","WaterBlank5":"0.00","WaterBlank6":"0.00","WaterBlank7":"1.14","WaterBlank8":"0.28","WaterBlank9":"1.20","Minus80aliquot":"324.96","QC1_10uMPOOL":"450.55","QC2_10uMPOOL":"364.59","QC3_10uMPOOL":"0.00"},{"Metabolite":"Linezolid","Sample_10138":"0.00","Sample_10139":"0.00","Sample_10141":"0.00","Sample_10155":"0.00","Sample_10159":"0.00","Sample_1033":"0.00","Sample_1034":"0.00","Sample_1035":"0.00","Sample_1036":"0.00","Sample_1038":"0.00","Sample_1054":"0.00","Sample_1055":"0.00","Sample_1056":"0.00","Sample_1058":"0.00","Sample_1059":"0.00","Sample_11157":"0.00","Sample_11158":"0.00","Sample_11159":"0.00","Sample_11160":"0.00","Sample_11161":"0.00","Sample_11162":"0.00","Sample_11180":"0.00","Sample_11181":"0.00","Sample_11182":"0.00","Sample_11185":"0.00","Sample_11186":"0.00","Sample_11187":"0.00","Sample_1137":"0.00","Sample_1138":"0.00","Sample_1140":"0.00","Sample_1141":"0.00","Sample_1142":"0.00","Sample_1158":"0.00","Sample_1159":"0.00","Sample_1160":"0.00","Sample_1161":"0.00","Sample_1162":"0.00","Sample_1163":"0.00","Sample_12267":"0.00","Sample_12269":"0.00","Sample_12270":"0.00","Sample_12291":"0.00","Sample_12292":"0.00","Sample_12293":"0.00","Sample_12294":"0.00","Sample_12295":"0.00","Sample_12296":"0.00","Sample_1310":"0.00","Sample_13283":"0.00","Sample_13284":"0.00","Sample_13285":"0.00","Sample_13286":"0.00","Sample_13287":"0.00","Sample_13288":"0.00","Sample_13309":"0.00","Sample_13332":"0.00","Sample_13333":"0.00","Sample_13334":"0.00","Sample_13354":"0.00","Sample_13355":"0.00","Sample_13356":"0.00","Sample_13357":"0.00","Sample_13358":"0.00","Sample_13359":"0.00","Sample_1359":"0.00","Sample_1360":"0.00","Sample_1361":"0.00","Sample_1362":"0.00","Sample_1363":"126.30","Sample_15134":"0.00","Sample_15136":"0.00","Sample_15137":"0.00","Sample_15138":"0.00","Sample_15139":"0.00","Sample_15140":"0.00","Sample_15141":"0.00","Sample_15155":"0.00","Sample_15158":"0.00","Sample_15159":"0.00","Sample_15162":"0.00","Sample_4135":"0.00","Sample_4136":"0.00","Sample_4137":"0.00","Sample_4138":"0.00","Sample_4139":"0.00","Sample_4140":"0.00","Sample_4154":"0.00","Sample_4155":"0.00","Sample_4156":"0.00","Sample_4157":"0.00","Sample_4158":"0.00","Sample_4159":"0.00","Sample_5110":"0.00","Sample_5111":"0.00","Sample_5112":"0.00","Sample_5113":"0.00","Sample_5135":"0.00","Sample_5136":"0.00","Sample_5137":"0.00","Sample_5138":"0.00","Sample_5305":"0.00","Sample_5306":"0.00","Sample_5307":"0.00","Sample_5331":"0.00","Sample_5332":"0.00","Sample_5333":"0.00","Sample_5334":"0.00","Sample_5335":"0.00","Sample_5336":"0.00","Sample_5547":"0.00","Sample_5548":"0.00","Sample_5549":"0.00","Sample_5550":"0.00","Sample_5551":"0.00","Sample_5552":"0.00","Sample_5570":"0.00","Sample_5571":"0.00","Sample_5572":"0.00","Sample_5573":"0.00","Sample_5574":"0.00","Sample_5575":"0.00","Sample_6489":"0.00","Sample_6490":"0.00","Sample_6491":"0.00","Sample_6492":"0.00","Sample_6493":"0.00","Sample_6494":"0.00","Sample_6495":"0.00","Sample_6496":"0.00","Sample_6510":"0.00","Sample_6512":"0.00","Sample_6513":"0.00","Sample_6515":"0.00","Sample_6516":"0.00","Sample_6517":"0.00","Sample_8303":"0.00","Sample_8304":"0.00","Sample_8305":"0.00","Sample_8306":"0.00","Sample_8307":"0.00","Sample_8308":"0.00","Sample_8324":"0.00","Sample_8325":"0.00","Sample_8327":"0.00","Sample_8329":"0.00","Sample_8330":"0.00","Sample_8331":"0.00","Sample_9038":"0.00","Sample_9039":"0.00","Sample_9040":"0.00","Sample_9041":"0.00","Sample_9042":"0.00","Sample_9043":"0.00","Sample_9080":"0.00","Sample_9081":"0.00","Sample_9082":"0.00","Sample_9083":"0.00","Sample_9084":"0.00","Sample_9085":"0.00","Sample_9246":"0.00","Sample_9247":"0.00","Sample_9248":"0.00","Sample_9249":"0.00","Sample_9250":"0.00","Sample_9251":"0.00","Sample_9282":"0.00","Sample_9283":"0.00","Sample_9284":"0.00","Sample_9285":"0.00","Sample_9286":"0.00","Sample_9287":"0.00","Water_ABS_0":"0.00","Water_ABS_1000":"0.80","Water_ABS_10000":"10.71","Water_ABS_1230":"0.11","Water_ABS_140":"0.02","Water_ABS_3000":"2.97","Water_ABS_3700":"0.30","Water_ABS_410":"0.04","WaterBlank1":"11.04","WaterBlank10":"1.00","WaterBlank11":"0.00","WaterBlank12":"11.65","WaterBlank14":"0.00","WaterBlank15":"1.49","WaterBlank16":"0.12","WaterBlank17":"0.02","WaterBlank18":"0.00","WaterBlank19":"0.00","WaterBlank1a":"0.00","WaterBlank1A":"468.68","WaterBlank1b":"4.41","WaterBlank2":"0.00","WaterBlank20":"0.00","WaterBlank21":"1.78","WaterBlank22":"0.14","WaterBlank23":"56.39","WaterBlank24":"4.20","WaterBlank25":"0.00","WaterBlank26":"0.24","WaterBlank27":"0.00","WaterBlank28":"1.32","WaterBlank29":"0.00","WaterBlank2a":"0.54","WaterBlank2A":"0.00","WaterBlank2b":"0.00","WaterBlank30":"0.04","WaterBlank31":"0.00","WaterBlank32":"0.04","WaterBlank33":"0.07","WaterBlank34":"0.03","WaterBlank35":"183.33","WaterBlank36":"40.05","WaterBlank37":"0.00","WaterBlank38":"0.00","WaterBlank39":"0.05","WaterBlank3A":"475.96","WaterBlank3b":"1.84","WaterBlank4":"0.00","WaterBlank40":"1.70","WaterBlank41":"0.00","WaterBlank42":"0.00","WaterBlank43":"0.00","WaterBlank44":"0.14","WaterBlank5":"19.58","WaterBlank6":"2.02","WaterBlank7":"7.64","WaterBlank8":"0.00","WaterBlank9":"12.77","Minus80aliquot":"4928.66","QC1_10uMPOOL":"4667.76","QC2_10uMPOOL":"2137.16","QC3_10uMPOOL":"2190.31"},{"Metabolite":"Meropenem","Sample_10138":"0.00","Sample_10139":"0.00","Sample_10141":"0.00","Sample_10155":"0.00","Sample_10159":"0.00","Sample_1033":"0.00","Sample_1034":"0.00","Sample_1035":"0.00","Sample_1036":"0.00","Sample_1038":"0.00","Sample_1054":"0.00","Sample_1055":"0.00","Sample_1056":"0.00","Sample_1058":"0.00","Sample_1059":"0.00","Sample_11157":"0.00","Sample_11158":"0.00","Sample_11159":"0.00","Sample_11160":"0.00","Sample_11161":"0.00","Sample_11162":"0.00","Sample_11180":"0.00","Sample_11181":"0.00","Sample_11182":"0.00","Sample_11185":"0.00","Sample_11186":"0.00","Sample_11187":"0.00","Sample_1137":"0.00","Sample_1138":"0.00","Sample_1140":"0.00","Sample_1141":"0.00","Sample_1142":"0.00","Sample_1158":"0.00","Sample_1159":"0.00","Sample_1160":"0.00","Sample_1161":"0.00","Sample_1162":"0.00","Sample_1163":"0.00","Sample_12267":"0.00","Sample_12269":"0.00","Sample_12270":"0.00","Sample_12291":"0.00","Sample_12292":"0.00","Sample_12293":"0.00","Sample_12294":"0.00","Sample_12295":"0.00","Sample_12296":"0.00","Sample_1310":"0.00","Sample_13283":"0.00","Sample_13284":"0.00","Sample_13285":"0.00","Sample_13286":"0.00","Sample_13287":"0.00","Sample_13288":"0.00","Sample_13309":"0.00","Sample_13332":"0.00","Sample_13333":"0.00","Sample_13334":"0.00","Sample_13354":"0.00","Sample_13355":"0.00","Sample_13356":"0.00","Sample_13357":"0.00","Sample_13358":"0.00","Sample_13359":"0.00","Sample_1359":"0.00","Sample_1360":"0.00","Sample_1361":"0.00","Sample_1362":"0.00","Sample_1363":"0.00","Sample_15134":"0.00","Sample_15136":"0.00","Sample_15137":"0.00","Sample_15138":"0.00","Sample_15139":"0.00","Sample_15140":"0.00","Sample_15141":"0.00","Sample_15155":"0.00","Sample_15158":"0.00","Sample_15159":"0.00","Sample_15162":"0.00","Sample_4135":"0.00","Sample_4136":"0.00","Sample_4137":"0.00","Sample_4138":"0.00","Sample_4139":"0.00","Sample_4140":"0.00","Sample_4154":"0.00","Sample_4155":"0.00","Sample_4156":"0.00","Sample_4157":"0.00","Sample_4158":"0.00","Sample_4159":"0.00","Sample_5110":"0.00","Sample_5111":"0.00","Sample_5112":"0.00","Sample_5113":"0.00","Sample_5135":"0.00","Sample_5136":"0.00","Sample_5137":"0.00","Sample_5138":"0.00","Sample_5305":"0.00","Sample_5306":"0.00","Sample_5307":"0.00","Sample_5331":"0.00","Sample_5332":"0.00","Sample_5333":"0.00","Sample_5334":"0.00","Sample_5335":"0.00","Sample_5336":"0.00","Sample_5547":"0.00","Sample_5548":"0.00","Sample_5549":"0.00","Sample_5550":"0.00","Sample_5551":"0.00","Sample_5552":"0.00","Sample_5570":"0.00","Sample_5571":"0.00","Sample_5572":"0.00","Sample_5573":"0.00","Sample_5574":"0.00","Sample_5575":"0.00","Sample_6489":"0.00","Sample_6490":"0.00","Sample_6491":"0.00","Sample_6492":"0.00","Sample_6493":"0.00","Sample_6494":"0.00","Sample_6495":"0.00","Sample_6496":"0.00","Sample_6510":"0.00","Sample_6512":"0.00","Sample_6513":"0.00","Sample_6515":"0.00","Sample_6516":"0.00","Sample_6517":"0.00","Sample_8303":"0.00","Sample_8304":"0.00","Sample_8305":"0.00","Sample_8306":"0.00","Sample_8307":"0.00","Sample_8308":"0.00","Sample_8324":"0.00","Sample_8325":"0.00","Sample_8327":"0.00","Sample_8329":"0.00","Sample_8330":"0.00","Sample_8331":"0.00","Sample_9038":"0.00","Sample_9039":"0.00","Sample_9040":"0.00","Sample_9041":"0.00","Sample_9042":"0.00","Sample_9043":"0.00","Sample_9080":"0.00","Sample_9081":"0.00","Sample_9082":"0.00","Sample_9083":"0.00","Sample_9084":"0.00","Sample_9085":"0.00","Sample_9246":"0.00","Sample_9247":"0.00","Sample_9248":"0.00","Sample_9249":"0.00","Sample_9250":"0.00","Sample_9251":"0.00","Sample_9282":"0.00","Sample_9283":"0.00","Sample_9284":"0.00","Sample_9285":"0.00","Sample_9286":"0.00","Sample_9287":"0.00","Water_ABS_0":"0.00","Water_ABS_1000":"1.48","Water_ABS_10000":"10.08","Water_ABS_1230":"0.09","Water_ABS_140":"0.02","Water_ABS_3000":"2.90","Water_ABS_3700":"0.36","Water_ABS_410":"0.03","WaterBlank1":"0.00","WaterBlank10":"0.00","WaterBlank11":"0.00","WaterBlank12":"0.00","WaterBlank14":"0.00","WaterBlank15":"0.00","WaterBlank16":"0.00","WaterBlank17":"0.00","WaterBlank18":"0.00","WaterBlank19":"0.00","WaterBlank1a":"0.00","WaterBlank1A":"0.00","WaterBlank1b":"0.00","WaterBlank2":"0.00","WaterBlank20":"0.00","WaterBlank21":"0.00","WaterBlank22":"0.00","WaterBlank23":"0.00","WaterBlank24":"0.00","WaterBlank25":"0.00","WaterBlank26":"0.00","WaterBlank27":"0.00","WaterBlank28":"0.00","WaterBlank29":"0.00","WaterBlank2a":"0.00","WaterBlank2A":"0.00","WaterBlank2b":"0.00","WaterBlank30":"0.00","WaterBlank31":"0.00","WaterBlank32":"0.00","WaterBlank33":"0.00","WaterBlank34":"0.00","WaterBlank35":"0.00","WaterBlank36":"0.00","WaterBlank37":"0.00","WaterBlank38":"0.00","WaterBlank39":"0.00","WaterBlank3A":"0.00","WaterBlank3b":"0.00","WaterBlank4":"0.00","WaterBlank40":"0.00","WaterBlank41":"0.00","WaterBlank42":"0.00","WaterBlank43":"0.00","WaterBlank44":"0.00","WaterBlank5":"0.00","WaterBlank6":"0.00","WaterBlank7":"0.00","WaterBlank8":"0.00","WaterBlank9":"0.00","Minus80aliquot":"0.00","QC1_10uMPOOL":"0.00","QC2_10uMPOOL":"0.00","QC3_10uMPOOL":"0.00"},{"Metabolite":"Piperacillin","Sample_10138":"0.00","Sample_10139":"0.00","Sample_10141":"0.00","Sample_10155":"0.00","Sample_10159":"0.00","Sample_1033":"0.00","Sample_1034":"0.00","Sample_1035":"0.00","Sample_1036":"0.00","Sample_1038":"0.00","Sample_1054":"0.00","Sample_1055":"0.00","Sample_1056":"0.00","Sample_1058":"0.00","Sample_1059":"0.00","Sample_11157":"0.00","Sample_11158":"0.00","Sample_11159":"0.00","Sample_11160":"0.00","Sample_11161":"0.00","Sample_11162":"0.00","Sample_11180":"0.00","Sample_11181":"0.00","Sample_11182":"0.00","Sample_11185":"0.00","Sample_11186":"0.00","Sample_11187":"0.00","Sample_1137":"0.00","Sample_1138":"0.00","Sample_1140":"0.00","Sample_1141":"0.00","Sample_1142":"0.00","Sample_1158":"0.00","Sample_1159":"0.00","Sample_1160":"0.00","Sample_1161":"0.00","Sample_1162":"0.00","Sample_1163":"0.00","Sample_12267":"0.00","Sample_12269":"0.00","Sample_12270":"0.00","Sample_12291":"0.00","Sample_12292":"0.00","Sample_12293":"0.00","Sample_12294":"0.00","Sample_12295":"0.00","Sample_12296":"0.00","Sample_1310":"0.00","Sample_13283":"0.00","Sample_13284":"0.00","Sample_13285":"0.00","Sample_13286":"0.00","Sample_13287":"0.00","Sample_13288":"0.00","Sample_13309":"0.00","Sample_13332":"0.00","Sample_13333":"0.00","Sample_13334":"0.00","Sample_13354":"0.00","Sample_13355":"0.00","Sample_13356":"0.00","Sample_13357":"0.00","Sample_13358":"0.00","Sample_13359":"0.00","Sample_1359":"0.00","Sample_1360":"0.00","Sample_1361":"0.00","Sample_1362":"0.00","Sample_1363":"0.00","Sample_15134":"0.00","Sample_15136":"0.00","Sample_15137":"0.00","Sample_15138":"0.00","Sample_15139":"0.00","Sample_15140":"0.00","Sample_15141":"0.00","Sample_15155":"0.00","Sample_15158":"0.00","Sample_15159":"0.00","Sample_15162":"0.00","Sample_4135":"0.00","Sample_4136":"0.00","Sample_4137":"0.00","Sample_4138":"0.00","Sample_4139":"0.00","Sample_4140":"0.00","Sample_4154":"0.00","Sample_4155":"0.00","Sample_4156":"0.00","Sample_4157":"0.00","Sample_4158":"0.00","Sample_4159":"0.00","Sample_5110":"0.00","Sample_5111":"0.00","Sample_5112":"0.00","Sample_5113":"0.00","Sample_5135":"0.00","Sample_5136":"0.00","Sample_5137":"0.00","Sample_5138":"0.00","Sample_5305":"0.00","Sample_5306":"0.00","Sample_5307":"0.00","Sample_5331":"0.00","Sample_5332":"0.00","Sample_5333":"0.00","Sample_5334":"0.00","Sample_5335":"0.00","Sample_5336":"0.00","Sample_5547":"0.00","Sample_5548":"0.00","Sample_5549":"0.00","Sample_5550":"0.00","Sample_5551":"0.00","Sample_5552":"0.00","Sample_5570":"0.00","Sample_5571":"0.00","Sample_5572":"0.00","Sample_5573":"0.00","Sample_5574":"0.00","Sample_5575":"0.00","Sample_6489":"0.00","Sample_6490":"0.00","Sample_6491":"0.00","Sample_6492":"0.00","Sample_6493":"0.00","Sample_6494":"0.00","Sample_6495":"0.00","Sample_6496":"0.00","Sample_6510":"0.00","Sample_6512":"0.00","Sample_6513":"0.00","Sample_6515":"0.00","Sample_6516":"0.00","Sample_6517":"0.00","Sample_8303":"0.00","Sample_8304":"0.00","Sample_8305":"0.00","Sample_8306":"0.00","Sample_8307":"0.00","Sample_8308":"0.00","Sample_8324":"0.00","Sample_8325":"0.00","Sample_8327":"0.00","Sample_8329":"0.00","Sample_8330":"0.00","Sample_8331":"0.00","Sample_9038":"0.00","Sample_9039":"0.00","Sample_9040":"0.00","Sample_9041":"3.53","Sample_9042":"0.00","Sample_9043":"0.00","Sample_9080":"0.00","Sample_9081":"0.00","Sample_9082":"0.00","Sample_9083":"0.00","Sample_9084":"0.00","Sample_9085":"0.00","Sample_9246":"0.00","Sample_9247":"0.00","Sample_9248":"0.00","Sample_9249":"0.00","Sample_9250":"0.00","Sample_9251":"0.00","Sample_9282":"0.00","Sample_9283":"0.00","Sample_9284":"0.00","Sample_9285":"0.00","Sample_9286":"0.00","Sample_9287":"0.00","Water_ABS_0":"0.00","Water_ABS_1000":"1.74","Water_ABS_10000":"10.03","Water_ABS_1230":"1.20","Water_ABS_140":"1.18","Water_ABS_3000":"2.90","Water_ABS_3700":"1.25","Water_ABS_410":"1.19","WaterBlank1":"0.00","WaterBlank10":"1.17","WaterBlank11":"6.67","WaterBlank12":"1.88","WaterBlank14":"1.19","WaterBlank15":"1.20","WaterBlank16":"0.00","WaterBlank17":"1.28","WaterBlank18":"0.00","WaterBlank19":"0.00","WaterBlank1a":"0.00","WaterBlank1A":"8.00","WaterBlank1b":"0.00","WaterBlank2":"0.00","WaterBlank20":"1.42","WaterBlank21":"0.00","WaterBlank22":"1.21","WaterBlank23":"0.00","WaterBlank24":"1.69","WaterBlank25":"0.00","WaterBlank26":"0.00","WaterBlank27":"0.00","WaterBlank28":"1.26","WaterBlank29":"1.42","WaterBlank2a":"0.00","WaterBlank2A":"7.69","WaterBlank2b":"3.77","WaterBlank30":"0.00","WaterBlank31":"1.18","WaterBlank32":"1.29","WaterBlank33":"0.00","WaterBlank34":"1.25","WaterBlank35":"28.35","WaterBlank36":"0.00","WaterBlank37":"1.21","WaterBlank38":"1.61","WaterBlank39":"1.51","WaterBlank3A":"1.72","WaterBlank3b":"2.11","WaterBlank4":"1.44","WaterBlank40":"2.22","WaterBlank41":"0.00","WaterBlank42":"0.00","WaterBlank43":"1.25","WaterBlank44":"0.00","WaterBlank5":"1.26","WaterBlank6":"0.00","WaterBlank7":"1.30","WaterBlank8":"0.00","WaterBlank9":"0.00","Minus80aliquot":"225.20","QC1_10uMPOOL":"151.16","QC2_10uMPOOL":"138.08","QC3_10uMPOOL":"0.00"},{"Metabolite":"Sulfamethoxazole","Sample_10138":"0.00","Sample_10139":"0.00","Sample_10141":"0.00","Sample_10155":"0.00","Sample_10159":"4.16","Sample_1033":"0.00","Sample_1034":"0.00","Sample_1035":"0.00","Sample_1036":"0.00","Sample_1038":"0.00","Sample_1054":"0.00","Sample_1055":"0.00","Sample_1056":"0.00","Sample_1058":"0.00","Sample_1059":"0.00","Sample_11157":"0.00","Sample_11158":"0.00","Sample_11159":"0.00","Sample_11160":"0.00","Sample_11161":"0.00","Sample_11162":"0.00","Sample_11180":"0.00","Sample_11181":"0.00","Sample_11182":"0.00","Sample_11185":"0.00","Sample_11186":"0.00","Sample_11187":"0.00","Sample_1137":"0.00","Sample_1138":"0.00","Sample_1140":"0.00","Sample_1141":"0.00","Sample_1142":"0.00","Sample_1158":"0.00","Sample_1159":"0.00","Sample_1160":"0.00","Sample_1161":"0.00","Sample_1162":"0.00","Sample_1163":"0.00","Sample_12267":"0.00","Sample_12269":"0.00","Sample_12270":"0.00","Sample_12291":"0.00","Sample_12292":"0.00","Sample_12293":"0.00","Sample_12294":"0.00","Sample_12295":"20.95","Sample_12296":"23.53","Sample_1310":"0.00","Sample_13283":"0.00","Sample_13284":"0.00","Sample_13285":"0.00","Sample_13286":"0.00","Sample_13287":"0.00","Sample_13288":"0.00","Sample_13309":"0.00","Sample_13332":"0.00","Sample_13333":"0.00","Sample_13334":"0.00","Sample_13354":"0.00","Sample_13355":"0.00","Sample_13356":"0.00","Sample_13357":"0.00","Sample_13358":"0.00","Sample_13359":"0.00","Sample_1359":"0.00","Sample_1360":"0.00","Sample_1361":"0.00","Sample_1362":"0.00","Sample_1363":"0.00","Sample_15134":"0.00","Sample_15136":"0.00","Sample_15137":"0.00","Sample_15138":"0.00","Sample_15139":"0.00","Sample_15140":"0.00","Sample_15141":"0.00","Sample_15155":"0.00","Sample_15158":"0.00","Sample_15159":"0.00","Sample_15162":"0.00","Sample_4135":"0.00","Sample_4136":"0.00","Sample_4137":"0.00","Sample_4138":"0.00","Sample_4139":"0.00","Sample_4140":"0.00","Sample_4154":"0.00","Sample_4155":"0.00","Sample_4156":"0.00","Sample_4157":"0.00","Sample_4158":"0.00","Sample_4159":"0.00","Sample_5110":"0.00","Sample_5111":"0.00","Sample_5112":"0.00","Sample_5113":"0.00","Sample_5135":"0.00","Sample_5136":"0.00","Sample_5137":"0.00","Sample_5138":"0.00","Sample_5305":"0.00","Sample_5306":"0.00","Sample_5307":"0.00","Sample_5331":"0.00","Sample_5332":"0.00","Sample_5333":"0.00","Sample_5334":"0.00","Sample_5335":"0.00","Sample_5336":"0.00","Sample_5547":"0.00","Sample_5548":"0.00","Sample_5549":"0.00","Sample_5550":"0.00","Sample_5551":"0.00","Sample_5552":"0.00","Sample_5570":"0.00","Sample_5571":"0.00","Sample_5572":"0.00","Sample_5573":"0.00","Sample_5574":"0.00","Sample_5575":"0.00","Sample_6489":"0.00","Sample_6490":"0.00","Sample_6491":"0.00","Sample_6492":"0.00","Sample_6493":"0.00","Sample_6494":"0.00","Sample_6495":"0.00","Sample_6496":"0.00","Sample_6510":"0.00","Sample_6512":"0.00","Sample_6513":"0.00","Sample_6515":"0.00","Sample_6516":"0.00","Sample_6517":"0.00","Sample_8303":"0.00","Sample_8304":"0.00","Sample_8305":"0.00","Sample_8306":"0.00","Sample_8307":"0.00","Sample_8308":"0.00","Sample_8324":"0.00","Sample_8325":"0.00","Sample_8327":"0.00","Sample_8329":"11.75","Sample_8330":"12.89","Sample_8331":"4.99","Sample_9038":"0.00","Sample_9039":"0.00","Sample_9040":"0.00","Sample_9041":"0.00","Sample_9042":"0.00","Sample_9043":"0.00","Sample_9080":"0.00","Sample_9081":"0.00","Sample_9082":"0.00","Sample_9083":"0.00","Sample_9084":"0.00","Sample_9085":"0.00","Sample_9246":"0.00","Sample_9247":"0.00","Sample_9248":"0.00","Sample_9249":"0.00","Sample_9250":"0.00","Sample_9251":"0.00","Sample_9282":"0.00","Sample_9283":"0.00","Sample_9284":"0.00","Sample_9285":"0.00","Sample_9286":"0.00","Sample_9287":"0.00","Water_ABS_0":"0.01","Water_ABS_1000":"1.19","Water_ABS_10000":"9.99","Water_ABS_1230":"0.08","Water_ABS_140":"0.02","Water_ABS_3000":"3.35","Water_ABS_3700":"0.22","Water_ABS_410":"0.03","WaterBlank1":"0.00","WaterBlank10":"0.44","WaterBlank11":"0.00","WaterBlank12":"2.93","WaterBlank14":"0.00","WaterBlank15":"0.08","WaterBlank16":"0.00","WaterBlank17":"1.13","WaterBlank18":"0.10","WaterBlank19":"0.00","WaterBlank1a":"0.00","WaterBlank1A":"7.59","WaterBlank1b":"0.00","WaterBlank2":"2.30","WaterBlank20":"0.53","WaterBlank21":"0.00","WaterBlank22":"0.19","WaterBlank23":"0.00","WaterBlank24":"0.00","WaterBlank25":"0.00","WaterBlank26":"0.08","WaterBlank27":"0.00","WaterBlank28":"0.08","WaterBlank29":"0.14","WaterBlank2a":"0.00","WaterBlank2A":"10.02","WaterBlank2b":"0.49","WaterBlank30":"0.00","WaterBlank31":"0.00","WaterBlank32":"0.06","WaterBlank33":"0.00","WaterBlank34":"0.01","WaterBlank35":"5.21","WaterBlank36":"0.00","WaterBlank37":"0.00","WaterBlank38":"0.00","WaterBlank39":"1.67","WaterBlank3A":"4.32","WaterBlank3b":"0.43","WaterBlank4":"0.27","WaterBlank40":"0.00","WaterBlank41":"0.00","WaterBlank42":"0.00","WaterBlank43":"0.08","WaterBlank44":"0.48","WaterBlank5":"0.74","WaterBlank6":"0.20","WaterBlank7":"0.11","WaterBlank8":"0.00","WaterBlank9":"0.40","Minus80aliquot":"340.45","QC1_10uMPOOL":"398.16","QC2_10uMPOOL":"337.58","QC3_10uMPOOL":"0.00"},{"Metabolite":"Tobramycin","Sample_10138":"0.00","Sample_10139":"0.00","Sample_10141":"0.00","Sample_10155":"0.00","Sample_10159":"0.00","Sample_1033":"0.00","Sample_1034":"0.00","Sample_1035":"0.00","Sample_1036":"0.00","Sample_1038":"0.00","Sample_1054":"0.00","Sample_1055":"0.00","Sample_1056":"0.00","Sample_1058":"0.00","Sample_1059":"0.00","Sample_11157":"0.00","Sample_11158":"0.00","Sample_11159":"0.00","Sample_11160":"0.00","Sample_11161":"0.00","Sample_11162":"0.00","Sample_11180":"0.00","Sample_11181":"0.00","Sample_11182":"0.00","Sample_11185":"0.00","Sample_11186":"0.00","Sample_11187":"0.00","Sample_1137":"0.00","Sample_1138":"0.00","Sample_1140":"0.00","Sample_1141":"0.00","Sample_1142":"0.00","Sample_1158":"0.00","Sample_1159":"0.00","Sample_1160":"0.00","Sample_1161":"0.00","Sample_1162":"0.00","Sample_1163":"0.00","Sample_12267":"0.00","Sample_12269":"0.00","Sample_12270":"0.00","Sample_12291":"0.00","Sample_12292":"0.00","Sample_12293":"0.00","Sample_12294":"0.00","Sample_12295":"0.00","Sample_12296":"0.00","Sample_1310":"0.00","Sample_13283":"0.00","Sample_13284":"0.00","Sample_13285":"0.00","Sample_13286":"0.00","Sample_13287":"0.00","Sample_13288":"0.00","Sample_13309":"0.00","Sample_13332":"0.00","Sample_13333":"0.00","Sample_13334":"0.00","Sample_13354":"0.00","Sample_13355":"0.00","Sample_13356":"0.00","Sample_13357":"0.00","Sample_13358":"19.88","Sample_13359":"14.10","Sample_1359":"0.00","Sample_1360":"0.00","Sample_1361":"0.00","Sample_1362":"0.00","Sample_1363":"0.00","Sample_15134":"0.00","Sample_15136":"0.00","Sample_15137":"0.00","Sample_15138":"0.00","Sample_15139":"0.00","Sample_15140":"0.00","Sample_15141":"0.00","Sample_15155":"0.00","Sample_15158":"0.00","Sample_15159":"0.00","Sample_15162":"0.00","Sample_4135":"0.00","Sample_4136":"0.00","Sample_4137":"0.00","Sample_4138":"0.00","Sample_4139":"0.00","Sample_4140":"0.00","Sample_4154":"0.00","Sample_4155":"0.00","Sample_4156":"0.00","Sample_4157":"0.00","Sample_4158":"0.00","Sample_4159":"0.00","Sample_5110":"0.00","Sample_5111":"0.00","Sample_5112":"0.00","Sample_5113":"0.00","Sample_5135":"0.00","Sample_5136":"0.00","Sample_5137":"0.00","Sample_5138":"0.00","Sample_5305":"0.00","Sample_5306":"0.00","Sample_5307":"0.00","Sample_5331":"0.00","Sample_5332":"0.00","Sample_5333":"0.00","Sample_5334":"0.00","Sample_5335":"0.00","Sample_5336":"0.00","Sample_5547":"0.00","Sample_5548":"0.00","Sample_5549":"0.00","Sample_5550":"0.00","Sample_5551":"0.00","Sample_5552":"0.00","Sample_5570":"0.00","Sample_5571":"0.00","Sample_5572":"0.00","Sample_5573":"0.00","Sample_5574":"0.00","Sample_5575":"0.00","Sample_6489":"0.00","Sample_6490":"0.00","Sample_6491":"0.00","Sample_6492":"0.00","Sample_6493":"0.00","Sample_6494":"0.00","Sample_6495":"0.00","Sample_6496":"0.00","Sample_6510":"0.00","Sample_6512":"0.00","Sample_6513":"0.00","Sample_6515":"0.00","Sample_6516":"9.18","Sample_6517":"30.13","Sample_8303":"0.00","Sample_8304":"0.00","Sample_8305":"0.00","Sample_8306":"0.00","Sample_8307":"0.00","Sample_8308":"0.00","Sample_8324":"0.00","Sample_8325":"0.00","Sample_8327":"0.00","Sample_8329":"0.00","Sample_8330":"0.00","Sample_8331":"0.00","Sample_9038":"0.00","Sample_9039":"0.00","Sample_9040":"0.00","Sample_9041":"0.00","Sample_9042":"0.00","Sample_9043":"0.00","Sample_9080":"0.00","Sample_9081":"0.00","Sample_9082":"0.00","Sample_9083":"0.00","Sample_9084":"0.00","Sample_9085":"0.00","Sample_9246":"0.00","Sample_9247":"0.00","Sample_9248":"0.00","Sample_9249":"0.00","Sample_9250":"0.00","Sample_9251":"0.00","Sample_9282":"0.00","Sample_9283":"0.00","Sample_9284":"0.00","Sample_9285":"0.00","Sample_9286":"0.00","Sample_9287":"0.00","Water_ABS_0":"0.00","Water_ABS_1000":"0.93","Water_ABS_10000":"9.99","Water_ABS_1230":"0.08","Water_ABS_140":"0.02","Water_ABS_3000":"3.39","Water_ABS_3700":"0.33","Water_ABS_410":"0.06","WaterBlank1":"0.00","WaterBlank10":"0.00","WaterBlank11":"0.00","WaterBlank12":"0.00","WaterBlank14":"0.33","WaterBlank15":"0.00","WaterBlank16":"0.00","WaterBlank17":"0.99","WaterBlank18":"1.41","WaterBlank19":"0.00","WaterBlank1a":"0.00","WaterBlank1A":"0.16","WaterBlank1b":"0.00","WaterBlank2":"0.00","WaterBlank20":"0.00","WaterBlank21":"1.28","WaterBlank22":"0.35","WaterBlank23":"0.00","WaterBlank24":"0.00","WaterBlank25":"1.79","WaterBlank26":"0.96","WaterBlank27":"0.00","WaterBlank28":"0.56","WaterBlank29":"1.17","WaterBlank2a":"0.00","WaterBlank2A":"2.14","WaterBlank2b":"0.13","WaterBlank30":"0.00","WaterBlank31":"1.68","WaterBlank32":"0.00","WaterBlank33":"0.00","WaterBlank34":"0.55","WaterBlank35":"0.00","WaterBlank36":"4.26","WaterBlank37":"0.00","WaterBlank38":"0.00","WaterBlank39":"0.00","WaterBlank3A":"0.00","WaterBlank3b":"0.00","WaterBlank4":"0.00","WaterBlank40":"0.00","WaterBlank41":"0.28","WaterBlank42":"0.00","WaterBlank43":"0.00","WaterBlank44":"0.00","WaterBlank5":"0.98","WaterBlank6":"0.00","WaterBlank7":"0.00","WaterBlank8":"0.14","WaterBlank9":"0.00","Minus80aliquot":"316.32","QC1_10uMPOOL":"218.77","QC2_10uMPOOL":"216.82","QC3_10uMPOOL":"0.00"},{"Metabolite":"Trimethoprim","Sample_10138":"0.00","Sample_10139":"0.00","Sample_10141":"0.00","Sample_10155":"0.00","Sample_10159":"13.50","Sample_1033":"0.00","Sample_1034":"0.00","Sample_1035":"0.00","Sample_1036":"0.00","Sample_1038":"0.00","Sample_1054":"0.00","Sample_1055":"0.00","Sample_1056":"0.00","Sample_1058":"0.00","Sample_1059":"0.00","Sample_11157":"0.00","Sample_11158":"0.00","Sample_11159":"0.00","Sample_11160":"0.00","Sample_11161":"0.00","Sample_11162":"0.00","Sample_11180":"0.00","Sample_11181":"0.00","Sample_11182":"0.00","Sample_11185":"0.00","Sample_11186":"0.00","Sample_11187":"0.00","Sample_1137":"0.00","Sample_1138":"0.00","Sample_1140":"0.00","Sample_1141":"0.00","Sample_1142":"0.00","Sample_1158":"0.00","Sample_1159":"0.00","Sample_1160":"0.00","Sample_1161":"0.00","Sample_1162":"0.00","Sample_1163":"0.00","Sample_12267":"0.00","Sample_12269":"0.00","Sample_12270":"0.00","Sample_12291":"0.00","Sample_12292":"0.00","Sample_12293":"0.00","Sample_12294":"0.00","Sample_12295":"0.00","Sample_12296":"12.86","Sample_1310":"0.00","Sample_13283":"0.00","Sample_13284":"0.00","Sample_13285":"0.00","Sample_13286":"0.00","Sample_13287":"0.00","Sample_13288":"0.00","Sample_13309":"0.00","Sample_13332":"0.00","Sample_13333":"0.00","Sample_13334":"0.00","Sample_13354":"0.00","Sample_13355":"0.00","Sample_13356":"0.00","Sample_13357":"0.00","Sample_13358":"0.00","Sample_13359":"0.00","Sample_1359":"0.00","Sample_1360":"0.00","Sample_1361":"0.00","Sample_1362":"0.00","Sample_1363":"0.00","Sample_15134":"0.00","Sample_15136":"0.00","Sample_15137":"0.00","Sample_15138":"0.00","Sample_15139":"0.00","Sample_15140":"0.00","Sample_15141":"0.00","Sample_15155":"0.00","Sample_15158":"0.00","Sample_15159":"0.00","Sample_15162":"0.00","Sample_4135":"0.00","Sample_4136":"0.00","Sample_4137":"0.00","Sample_4138":"0.00","Sample_4139":"0.00","Sample_4140":"0.00","Sample_4154":"0.00","Sample_4155":"0.00","Sample_4156":"0.00","Sample_4157":"0.00","Sample_4158":"0.00","Sample_4159":"0.00","Sample_5110":"0.00","Sample_5111":"0.00","Sample_5112":"0.00","Sample_5113":"0.00","Sample_5135":"0.00","Sample_5136":"0.00","Sample_5137":"0.00","Sample_5138":"0.00","Sample_5305":"0.00","Sample_5306":"0.00","Sample_5307":"0.00","Sample_5331":"0.00","Sample_5332":"0.00","Sample_5333":"0.00","Sample_5334":"0.00","Sample_5335":"0.00","Sample_5336":"0.00","Sample_5547":"0.00","Sample_5548":"0.00","Sample_5549":"0.00","Sample_5550":"0.00","Sample_5551":"0.00","Sample_5552":"0.00","Sample_5570":"0.00","Sample_5571":"0.00","Sample_5572":"0.00","Sample_5573":"0.00","Sample_5574":"0.00","Sample_5575":"0.00","Sample_6489":"0.00","Sample_6490":"0.00","Sample_6491":"0.00","Sample_6492":"0.00","Sample_6493":"0.00","Sample_6494":"0.00","Sample_6495":"0.00","Sample_6496":"0.00","Sample_6510":"0.00","Sample_6512":"0.00","Sample_6513":"0.00","Sample_6515":"0.00","Sample_6516":"0.00","Sample_6517":"0.00","Sample_8303":"0.00","Sample_8304":"0.00","Sample_8305":"0.00","Sample_8306":"0.00","Sample_8307":"0.00","Sample_8308":"0.00","Sample_8324":"0.00","Sample_8325":"0.00","Sample_8327":"0.00","Sample_8329":"29.93","Sample_8330":"25.05","Sample_8331":"11.49","Sample_9038":"0.00","Sample_9039":"0.00","Sample_9040":"0.00","Sample_9041":"0.00","Sample_9042":"0.00","Sample_9043":"0.00","Sample_9080":"0.00","Sample_9081":"0.00","Sample_9082":"0.00","Sample_9083":"0.00","Sample_9084":"0.00","Sample_9085":"0.00","Sample_9246":"0.00","Sample_9247":"0.00","Sample_9248":"0.00","Sample_9249":"0.00","Sample_9250":"0.00","Sample_9251":"0.00","Sample_9282":"0.00","Sample_9283":"0.00","Sample_9284":"0.00","Sample_9285":"0.00","Sample_9286":"0.00","Sample_9287":"0.00","Water_ABS_0":"0.00","Water_ABS_1000":"1.67","Water_ABS_10000":"10.04","Water_ABS_1230":"0.36","Water_ABS_140":"0.00","Water_ABS_3000":"2.86","Water_ABS_3700":"0.60","Water_ABS_410":"0.15","WaterBlank1":"0.00","WaterBlank10":"0.01","WaterBlank11":"2.26","WaterBlank12":"1.78","WaterBlank14":"0.09","WaterBlank15":"0.00","WaterBlank16":"0.67","WaterBlank17":"0.44","WaterBlank18":"0.00","WaterBlank19":"0.00","WaterBlank1a":"0.00","WaterBlank1A":"6.56","WaterBlank1b":"0.00","WaterBlank2":"3.89","WaterBlank20":"0.00","WaterBlank21":"0.00","WaterBlank22":"0.00","WaterBlank23":"0.00","WaterBlank24":"0.00","WaterBlank25":"0.00","WaterBlank26":"0.22","WaterBlank27":"0.00","WaterBlank28":"0.59","WaterBlank29":"0.00","WaterBlank2a":"0.05","WaterBlank2A":"7.63","WaterBlank2b":"0.00","WaterBlank30":"0.00","WaterBlank31":"0.00","WaterBlank32":"0.00","WaterBlank33":"0.00","WaterBlank34":"0.37","WaterBlank35":"6.20","WaterBlank36":"0.00","WaterBlank37":"0.00","WaterBlank38":"0.00","WaterBlank39":"0.00","WaterBlank3A":"0.00","WaterBlank3b":"3.00","WaterBlank4":"0.00","WaterBlank40":"1.54","WaterBlank41":"0.00","WaterBlank42":"0.00","WaterBlank43":"0.00","WaterBlank44":"2.24","WaterBlank5":"0.00","WaterBlank6":"1.41","WaterBlank7":"2.83","WaterBlank8":"0.00","WaterBlank9":"0.38","Minus80aliquot":"273.69","QC1_10uMPOOL":"358.39","QC2_10uMPOOL":"369.91","QC3_10uMPOOL":"0.00"}],
+
+"Metabolites":[{"Metabolite":"Levofloxacind","m/z":"371.1","Retention time (min)":"2.93","PubChem":"46782054"},{"Metabolite":"Linezolidd","m/z":"341.1","Retention time (min)":"3.34","PubChem":"25217322"},{"Metabolite":"Amikacin","m/z":"585.98","Retention time (min)":"0.39","PubChem":"37768"},{"Metabolite":"Amoxicillin","m/z":"365.98","Retention time (min)":"1.08","PubChem":"33613"},{"Metabolite":"Ampicillin","m/z":"350","Retention time (min)":"3.14","PubChem":"6249"},{"Metabolite":"Azithromycin","m/z":"749.25","Retention time (min)":"3.44","PubChem":"447043"},{"Metabolite":"Aztreonam","m/z":"435.94","Retention time (min)":"2.61","PubChem":"5742832"},{"Metabolite":"Cefepime","m/z":"480.99","Retention time (min)":"0.81","PubChem":"5479537"},{"Metabolite":"Ceftazidime","m/z":"546.91","Retention time (min)":"2.08","PubChem":"5481173"},{"Metabolite":"Ceftriaxone","m/z":"554.85","Retention time (min)":"2.95","PubChem":"5479530"},{"Metabolite":"Ciprofloxacin","m/z":"332.08","Retention time (min)":"3.04","PubChem":"2764"},{"Metabolite":"Levofloxacin","m/z":"362.07","Retention time (min)":"2.93","PubChem":"149096"},{"Metabolite":"Linezolid","m/z":"338.1","Retention time (min)":"3.34","PubChem":"441401"},{"Metabolite":"Meropenem","m/z":"384.07","Retention time (min)":"2.34","PubChem":"441130"},{"Metabolite":"Piperacillin","m/z":"518.04","Retention time (min)":"3.46","PubChem":"43672"},{"Metabolite":"Sulfamethoxazole","m/z":"254.03","Retention time (min)":"3.04","PubChem":"5329"},{"Metabolite":"Tobramycin","m/z":"467.96","Retention time (min)":"2.08","PubChem":"36294"},{"Metabolite":"Trimethoprim","m/z":"291.11","Retention time (min)":"2.89","PubChem":"5578"}]
+}
+
+}
+

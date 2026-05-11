@@ -1,0 +1,992 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST002119","ANALYSIS_ID":"AN003467","VERSION":"1","CREATED_ON":"March 31, 2022, 8:01 am"},
+
+"PROJECT":{"PROJECT_TITLE":"MNK2 deficiency potentiates beta-cell regeneration via hypertranslation","PROJECT_SUMMARY":"Regenerating pancreatic beta-cells is a potential curative approach for diabetes. We previously identified the small molecule CID661578 as a potent inducer of beta-cell regeneration but its target and mechanism of action have remained unknown. We now screened 257 million yeast clones and determined that CID661578 targets MAP kinase-interacting serine/threonine kinase 2 (MNK2), an interaction we genetically validated in vivo. CID661578 increased beta-cell neogenesis from ductal cells in zebrafish, neonatal pig islet aggregates and human pancreatic ductal organoids. Mechanistically, we found that CID661578 boosts protein synthesis and regeneration by blocking MNK2 from binding eIF4G in the translation initiation complex at the mRNA cap. Unexpectedly, this blocking activity augmented eIF4E-phosphorylation depending on MNK1 and bolstered the interaction between eIF4E and eIF4G, which is necessary for both hypertranslation and beta-cell regeneration. Taken together, our findings demonstrate a targetable role of MNK2-controlled translation in beta-cell regeneration, a role that warrants further investigation in diabetes.","INSTITUTE":"North Carolina State University","LAST_NAME":"Liu","FIRST_NAME":"Xiaojing","ADDRESS":"Polk Hall, RM 128","EMAIL":"xliu68@ncsu.edu","PHONE":"9195154387"},
+
+"STUDY":{"STUDY_TITLE":"Metabolomics analysis of zebrafish response to CID661578 treatment","STUDY_SUMMARY":"zebrafish larvae were treated with DMSO or CID661578 for 24 hours prior to global metabolomics analysis (n=6). Metabolites were extracted from pools of 10 zebrafish larvae at 5 dpf using a 80% methanol-based extraction method. Samples were dried in speed vac and stored in -80C freezer until ready for LC-MS analysis.","INSTITUTE":"North Carolina State University","LAST_NAME":"Liu","FIRST_NAME":"Xiaojing","ADDRESS":"Polk Hall, RM 128","EMAIL":"xliu68@ncsu.edu","PHONE":"9195154387"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Fish","SUBJECT_SPECIES":"Danio rerio","TAXONOMY_ID":"7955"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"DMSO1",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO1.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO2",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO2.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO3",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO3.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO4",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO4.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO5",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO5.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO6",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO6.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID1",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID1.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID2",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID2.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID3",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID3.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID4",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID4.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID5",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID5.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID6",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID6.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO1_Pos",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO1_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO2_Pos",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO2_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO3_Pos",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO3_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO4_Pos",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO4_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO5_Pos",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO5_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO6_Pos",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO6_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID1_Pos",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID1_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID2_Pos",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID2_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID3_Pos",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID3_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID4_Pos",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID4_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID5_Pos",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID5_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID6_Pos",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID6_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO1_Neg",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO1_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO2_Neg",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO2_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO3_Neg",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO3_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO4_Neg",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO4_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO5_Neg",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO5_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO6_Neg",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO6_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID1_Neg",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID1_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID2_Neg",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID2_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID3_Neg",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID3_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID4_Neg",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID4_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID5_Neg",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID5_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID6_Neg",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID6_Neg.raw"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"zebrafish larvae were treated with DMSO or CID661578 for 24 hours prior to global metabolomics analysis (n=6). Metabolites were extracted from pools of 10 zebrafish larvae at 5 dpf using a 80% methanol/water-based extraction method. Detailed metabolite extraction was described previously using 80% methanol/water as solvent (PMID: 24410464, PMID: 24894601, PMID: 25795660) and dry pellets were stored in -80 °C freezer until ready for LC-MS analysis. Pellets were reconstituted into 30 μL of sample solvent (water:methanol:acetonitrile, 2:1:1, v/v), and 5 μL was injected into the LC-MS.","SAMPLE_TYPE":"new"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Chemicals (DMSO orCID661578) were added to the E3 medium for larvae to reach final concentration of 10 uM. Pools of 10 wild-type (WT) larvae at 5 dpf were used for each of the 6 independent biological replicates for DMSO or CID661578 treatment from 4-5 dpf."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Intracellular metabolites were harvested as described previously using 80% methanol/water as solvent (PMID: 24410464, PMID: 24894601, PMID: 25795660) and dry pellets were stored in -80 °C freezer until ready for LC-MS analysis. For metabolite analysis, pellets were reconstituted into 30 μL of sample solvent (water:methanol:acetonitrile, 2:1:1, v/v), and 5 μL was injected into the LC-MS."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"HILIC method is for general metabolomics analysis.","CHROMATOGRAPHY_TYPE":"HILIC","INSTRUMENT_NAME":"Thermo Dionex Ultimate 3000","COLUMN_NAME":"Waters Xbridge amide (100 × 2.1 mm i.d., 3.5 μm)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive Plus Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"It was operated in the full-scan mode (positive/negative switching) with the resolution set at 70 000 (at m/z 200).LC-MS data were analyzed using Sieve 2.0 (Thermo Scientific), and the integrated area under metabolite peak was used to compare the relative abundance of each metabolite in different samples in the same batch."},
+
+"MS_METABOLITE_DATA":{
+"Units":"ion counts",
+
+"Data":[{"Metabolite":"2-aminoacrylic acid","DMSO1":"9244850.322","DMSO2":"9977140.512","DMSO3":"9645668.745","DMSO4":"10329862.08","DMSO5":"11114481.48","DMSO6":"10894670.41","CID1":"15172594.07","CID2":"14480787.27","CID3":"16194341.57","CID4":"11146506.47","CID5":"14860872.96","CID6":"14424588.85"},{"Metabolite":"N-Methylethanolamine phosphate","DMSO1":"1058409.738","DMSO2":"1080977.439","DMSO3":"1176786.615","DMSO4":"1317183.546","DMSO5":"1418910.099","DMSO6":"1127708.802","CID1":"1886562.075","CID2":"2100170.586","CID3":"2014020.495","CID4":"1778464.257","CID5":"1895807.382","CID6":"1976814.954"},{"Metabolite":"creatinine","DMSO1":"533469644.5","DMSO2":"443387061.5","DMSO3":"502954086.4","DMSO4":"628264656.4","DMSO5":"352422145.3","DMSO6":"233197159.2","CID1":"253724917.8","CID2":"394753702.9","CID3":"205137615.9","CID4":"338908442.4","CID5":"158730094.7","CID6":"169154558.4"},{"Metabolite":"creatine","DMSO1":"6760961066","DMSO2":"6853183175","DMSO3":"6784328709","DMSO4":"6768126972","DMSO5":"7349291481","DMSO6":"7717364492","CID1":"7118916834","CID2":"7436679824","CID3":"7466655957","CID4":"6966350141","CID5":"8034663174","CID6":"7770288054"},{"Metabolite":"Phosphodimethylethanolamine","DMSO1":"833938.152","DMSO2":"688365.312","DMSO3":"822152.424","DMSO4":"921903.861","DMSO5":"1084625.214","DMSO6":"767894.253","CID1":"1388696.892","CID2":"1600093.779","CID3":"1579492.572","CID4":"1495598.484","CID5":"1373068.617","CID6":"1274809.665"},{"Metabolite":"5,6-dihydrothymine","DMSO1":"3407093.262","DMSO2":"3032190.468","DMSO3":"3156279.027","DMSO4":"3618401.094","DMSO5":"3275806.65","DMSO6":"2573205.225","CID1":"2373404.715","CID2":"2617943.571","CID3":"2580167.823","CID4":"2170676.925","CID5":"2298607.845","CID6":"1992281.538"},{"Metabolite":"2-deoxy-D-ribose","DMSO1":"304526.007","DMSO2":"407586.195","DMSO3":"382481.937","DMSO4":"372915.471","DMSO5":"431874.918","DMSO6":"335118.711","CID1":"311529.759","CID2":"228051.87","CID3":"197616.615","CID4":"54473.445","CID5":"239044.797","CID6":"141195.138"},{"Metabolite":"2-keto-4-methylthiobutyrate","DMSO1":"1175728.491","DMSO2":"1478443.347","DMSO3":"1572429.558","DMSO4":"1762332.801","DMSO5":"1312776.45","DMSO6":"1423701.603","CID1":"1267637.853","CID2":"1490199.171","CID3":"1638362.712","CID4":"1013517.519","CID5":"1297235.481","CID6":"1031509.899"},{"Metabolite":"L-cysteinylglycine","DMSO1":"160855.347","DMSO2":"13563.702","DMSO3":"18754.575","DMSO4":"36132.456","DMSO5":"25506.24","DMSO6":"28564.68","CID1":"1000","CID2":"12565.098","CID3":"25041.51","CID4":"1000","CID5":"1000","CID6":"1000"},{"Metabolite":"choline phosphate","DMSO1":"752695473.6","DMSO2":"661193789.5","DMSO3":"574360803.1","DMSO4":"854029502.9","DMSO5":"837500093.1","DMSO6":"836382191.3","CID1":"652625022.8","CID2":"858407614.6","CID3":"710322743.5","CID4":"737175704.1","CID5":"813213290","CID6":"717189548.8"},{"Metabolite":"Urocanate","DMSO1":"9250171.725","DMSO2":"10415245.44","DMSO3":"13016961.94","DMSO4":"14802101.68","DMSO5":"8606846.757","DMSO6":"7860689.4","CID1":"7531645.071","CID2":"10829004.94","CID3":"11218174.23","CID4":"30341569.58","CID5":"7546778.049","CID6":"12479376.47"},{"Metabolite":"Methylimidazoleacetic acid","DMSO1":"19847874.85","DMSO2":"16723384.38","DMSO3":"27184165.12","DMSO4":"20676407.43","DMSO5":"21638670.27","DMSO6":"21185981.13","CID1":"13096054.64","CID2":"10570324.25","CID3":"14069335.74","CID4":"13851189.29","CID5":"7833032.664","CID6":"9841787.799"},{"Metabolite":"4-Imidazolone-5-propanoate","DMSO1":"53227.674","DMSO2":"85894.749","DMSO3":"62499.213","DMSO4":"178742.598","DMSO5":"96803.916","DMSO6":"88116.705","CID1":"3606990.213","CID2":"5047003.011","CID3":"3336125.649","CID4":"10799990.39","CID5":"4166468.331","CID6":"4748125.209"},{"Metabolite":"D-Alanyl-D-alanine","DMSO1":"1475562.063","DMSO2":"2241472.455","DMSO3":"1746893.814","DMSO4":"1640040.279","DMSO5":"1225731.51","DMSO6":"1361852.013","CID1":"1008464.061","CID2":"1113242.16","CID3":"833736.39","CID4":"874169.649","CID5":"724565.091","CID6":"659668.095"},{"Metabolite":"citr_L[e]","DMSO1":"15887212.14","DMSO2":"17145857.69","DMSO3":"19316678.46","DMSO4":"18202205.3","DMSO5":"16887352.48","DMSO6":"15736185.32","CID1":"16421791.88","CID2":"17661938.85","CID3":"16464276.38","CID4":"20295654.89","CID5":"16448534.24","CID6":"15002264.62"},{"Metabolite":"D-Glucosamine","DMSO1":"12230.433","DMSO2":"1000","DMSO3":"1000","DMSO4":"1000","DMSO5":"1000","DMSO6":"1000","CID1":"27762.192","CID2":"9902.553","CID3":"1000","CID4":"1000","CID5":"1000","CID6":"1000"},{"Metabolite":"benzoate","DMSO1":"16957782.39","DMSO2":"26587880.34","DMSO3":"27168233.6","DMSO4":"18432645.6","DMSO5":"23591689.22","DMSO6":"17897229.01","CID1":"39348155.26","CID2":"35340442.87","CID3":"36914085.52","CID4":"25887591.74","CID5":"31095845.36","CID6":"31479888.12"},{"Metabolite":"4-trimethylammoniobutanal","DMSO1":"108091.956","DMSO2":"37660.356","DMSO3":"33126.588","DMSO4":"45256.155","DMSO5":"20621.538","DMSO6":"17575.089","CID1":"48707.742","CID2":"64622.298","CID3":"60690.57","CID4":"67790.421","CID5":"42119.316","CID6":"24423.204"},{"Metabolite":"anthranilate","DMSO1":"10476495.14","DMSO2":"9216394.635","DMSO3":"10092571.28","DMSO4":"10912977.05","DMSO5":"10725558.52","DMSO6":"12327686.57","CID1":"3582346.116","CID2":"3461075.439","CID3":"3272315.604","CID4":"3069829.254","CID5":"3710237.049","CID6":"3542774.301"},{"Metabolite":"N(2)-acetyl-L-ornithine","DMSO1":"4388008.182","DMSO2":"6731824.893","DMSO3":"10136545.61","DMSO4":"6207845.055","DMSO5":"6216693.501","DMSO6":"4412711.454","CID1":"5834212.446","CID2":"6710306.397","CID3":"7720320.213","CID4":"8886213.819","CID5":"4627483.218","CID6":"5398795.935"},{"Metabolite":"2-phenylethanamine","DMSO1":"987503.4","DMSO2":"842308.059","DMSO3":"853622.901","DMSO4":"786500.484","DMSO5":"945251.886","DMSO6":"1024160.049","CID1":"349867.86","CID2":"291832.131","CID3":"247765.17","CID4":"277022.82","CID5":"392104.029","CID6":"346265.463"},{"Metabolite":"dopaminochrome","DMSO1":"2060675.085","DMSO2":"1567773.891","DMSO3":"2875059.255","DMSO4":"2539455.519","DMSO5":"2991625.383","DMSO6":"2666047.323","CID1":"2045705.394","CID2":"2303102.811","CID3":"1578596.097","CID4":"1433235.912","CID5":"2465582.94","CID6":"2918077.449"},{"Metabolite":"Pyridoxal","DMSO1":"1512380.802","DMSO2":"1371728.814","DMSO3":"3489822.165","DMSO4":"2752642.974","DMSO5":"4046210.73","DMSO6":"3450678.813","CID1":"2688260.193","CID2":"3294314.754","CID3":"2017915.911","CID4":"2163964.473","CID5":"3564118.575","CID6":"4461353.28"},{"Metabolite":"sn-Glycero-3-phosphocholine","DMSO1":"324560155.9","DMSO2":"600756985.7","DMSO3":"731223577.6","DMSO4":"405283179.4","DMSO5":"470386186.1","DMSO6":"383987359.1","CID1":"745066197.8","CID2":"688383809.5","CID3":"886913737.2","CID4":"379959401.1","CID5":"424431095.8","CID6":"482935610.2"},{"Metabolite":"5-amino-1-(5-phospho-D-ribosyl)imidazole","DMSO1":"1000","DMSO2":"26667.792","DMSO3":"37614.681","DMSO4":"12762.126","DMSO5":"22538.028","DMSO6":"1000","CID1":"1000","CID2":"1000","CID3":"69243.762","CID4":"58430.118","CID5":"10675.92","CID6":"40996.626"},{"Metabolite":"coumarin","DMSO1":"8885519.313","DMSO2":"12889292.9","DMSO3":"13796932.14","DMSO4":"9279369.756","DMSO5":"11554148.59","DMSO6":"9300492.537","CID1":"20480124.52","CID2":"17604027.89","CID3":"18365106.75","CID4":"12868384.71","CID5":"15281147.97","CID6":"15337841.78"},{"Metabolite":"N6N6N6-Trimethyl-L-lysine","DMSO1":"20312249.9","DMSO2":"27074823.21","DMSO3":"32245551.72","DMSO4":"20599173.28","DMSO5":"22550997.09","DMSO6":"21674558.19","CID1":"50892531.66","CID2":"50883083.3","CID3":"54520623.79","CID4":"121293060.7","CID5":"41316088.31","CID6":"43608665.8"},{"Metabolite":"L-Alanyl-L-leucine","DMSO1":"35133352.44","DMSO2":"32271377.28","DMSO3":"55010422.24","DMSO4":"39013938.26","DMSO5":"32661287.16","DMSO6":"33631719.68","CID1":"43117558.26","CID2":"49654782.27","CID3":"43211677.84","CID4":"31198237.56","CID5":"35750730.89","CID6":"36976038.52"},{"Metabolite":"3-Hydroxy-N6N6N6-trimethyl-L-lysine","DMSO1":"349814.655","DMSO2":"509758.83","DMSO3":"491099.922","DMSO4":"466712.226","DMSO5":"432384.882","DMSO6":"455809.818","CID1":"558386.598","CID2":"528703.833","CID3":"415519.899","CID4":"504550.689","CID5":"522010.479","CID6":"467919.537"},{"Metabolite":"C9H13N5O3(4)","DMSO1":"5819546.541","DMSO2":"5070927.252","DMSO3":"5890159.506","DMSO4":"5085736.377","DMSO5":"6807309.168","DMSO6":"6046437.372","CID1":"5214572.562","CID2":"5466487.947","CID3":"5623243.665","CID4":"2319905.784","CID5":"5282310.882","CID6":"3649232.325"},{"Metabolite":"N-methyl-467-trihydroxy-1234-tetrahydroisoquinoline","DMSO1":"26783.64","DMSO2":"68441.292","DMSO3":"8833.851","DMSO4":"8250.72","DMSO5":"1000","DMSO6":"22996.467","CID1":"33604.041","CID2":"49871.718","CID3":"35068.887","CID4":"52141.767","CID5":"1000","CID6":"9714.36"},{"Metabolite":"xanthosine","DMSO1":"44923.056","DMSO2":"95971.725","DMSO3":"81418.914","DMSO4":"78166.062","DMSO5":"79312.476","DMSO6":"58586.412","CID1":"453937.479","CID2":"349735.344","CID3":"327779.196","CID4":"835005.684","CID5":"297902.448","CID6":"274572.96"},{"Metabolite":"glutathione","DMSO1":"30845396.58","DMSO2":"9177726.603","DMSO3":"8747732.511","DMSO4":"10003433.62","DMSO5":"9529450.707","DMSO6":"11658451.29","CID1":"4064825.889","CID2":"5210904.783","CID3":"12064210.78","CID4":"4211676.837","CID5":"6993293.211","CID6":"4190063.988"},{"Metabolite":"beta-carboline","DMSO1":"339965.061","DMSO2":"131072.379","DMSO3":"307925.988","DMSO4":"185267.484","DMSO5":"149218.824","DMSO6":"190435.44","CID1":"581576.145","CID2":"442146.48","CID3":"671312.919","CID4":"809111.202","CID5":"394034.619","CID6":"458997.933"},{"Metabolite":"N1,N12-diacetylspermidine","DMSO1":"111290.148","DMSO2":"241100.871","DMSO3":"445612.179","DMSO4":"147004.065","DMSO5":"150324.732","DMSO6":"170287.575","CID1":"339967.665","CID2":"247488.873","CID3":"230101.065","CID4":"1106461.623","CID5":"193108.965","CID6":"156277.602"},{"Metabolite":"lysyl-proline","DMSO1":"615084.9","DMSO2":"1484202.822","DMSO3":"2035749.813","DMSO4":"521506.821","DMSO5":"723923.592","DMSO6":"465540.264","CID1":"3223598.412","CID2":"1965925.368","CID3":"2236138.575","CID4":"3852449.04","CID5":"1228514.406","CID6":"1772559.999"},{"Metabolite":"N-Ribosylnicotinamide","DMSO1":"22612211.55","DMSO2":"28782788.31","DMSO3":"27895211.25","DMSO4":"21747586.94","DMSO5":"22511972.43","DMSO6":"22135902.72","CID1":"25020202.61","CID2":"22687386.03","CID3":"26384380.87","CID4":"18850522.01","CID5":"23021514.43","CID6":"22212027.24"},{"Metabolite":"3,5-dihydroxy-3,4-dihydro-1,4-benzothiazine","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"5-Methylthioadenosine","DMSO1":"19324972.36","DMSO2":"19040262.33","DMSO3":"28288811.62","DMSO4":"25479456.07","DMSO5":"20837217.58","DMSO6":"21987110.93","CID1":"13784346.46","CID2":"13898378.75","CID3":"12143692.07","CID4":"36027297.46","CID5":"14582480.3","CID6":"14376817.33"},{"Metabolite":"N-acetylneuraminic acid","DMSO1":"1549950.006","DMSO2":"1503732.138","DMSO3":"1503808.467","DMSO4":"1750882.599","DMSO5":"1516918.905","DMSO6":"1466566.194","CID1":"1241990.703","CID2":"1471450.656","CID3":"1388762.055","CID4":"1466043.858","CID5":"1392044.139","CID6":"989981.529"},{"Metabolite":"NeuNGc","DMSO1":"435244.587","DMSO2":"523554.975","DMSO3":"517447.842","DMSO4":"417882.834","DMSO5":"374230.485","DMSO6":"671473.32","CID1":"393444.255","CID2":"304016.832","CID3":"313860.399","CID4":"336051.522","CID5":"377921.133","CID6":"208363.185"},{"Metabolite":"thiamine","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"S-(2-Methylpropanoyl)-dihydrolipoamide","DMSO1":"1000","DMSO2":"21224.619","DMSO3":"36283.149","DMSO4":"23752.128","DMSO5":"1000","DMSO6":"21680.178","CID1":"1000","CID2":"12766.689","CID3":"17121.312","CID4":"1000","CID5":"16802.916","CID6":"1000"},{"Metabolite":"12S-HHT","DMSO1":"644018.565","DMSO2":"421514.97","DMSO3":"566804.07","DMSO4":"405345.81","DMSO5":"384274.191","DMSO6":"477964.623","CID1":"723186.597","CID2":"453076.326","CID3":"970630.566","CID4":"540246.012","CID5":"469618.653","CID6":"463448.85"},{"Metabolite":"CDP-ethanolamine","DMSO1":"1445352.396","DMSO2":"1519455.945","DMSO3":"1698013.527","DMSO4":"1843026.672","DMSO5":"1704410.664","DMSO6":"1737332.097","CID1":"1931094.768","CID2":"2223788.817","CID3":"1950536.547","CID4":"2094353.91","CID5":"2059163.127","CID6":"1980774.522"},{"Metabolite":"Acetyl adenylate","DMSO1":"1000","DMSO2":"1000","DMSO3":"17328.87","DMSO4":"1000","DMSO5":"1000","DMSO6":"1000","CID1":"1000","CID2":"1000","CID3":"1000","CID4":"1000","CID5":"1000","CID6":"1000"},{"Metabolite":"(S)-2-[5-Amino-1-(5-phospho-D-ribosyl)imidazole-4-carboxamido]succinate","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"beta-1-4-mannose-N-acetylglucosamine","DMSO1":"63914.01","DMSO2":"41233.998","DMSO3":"66260.142","DMSO4":"106566.993","DMSO5":"49767.471","DMSO6":"85137.288","CID1":"42251.451","CID2":"1000","CID3":"34997.664","CID4":"30257.22","CID5":"25860.6","CID6":"28148.124"},{"Metabolite":"CMP-N-trimethyl-2-aminoethylphosphonate","DMSO1":"400801.107","DMSO2":"153154.248","DMSO3":"47782.416","DMSO4":"184282.725","DMSO5":"206066.586","DMSO6":"239755.863","CID1":"153679.572","CID2":"180972.207","CID3":"210814.215","CID4":"273812.4","CID5":"162760.272","CID6":"192225.588"},{"Metabolite":"CDPcholine","DMSO1":"2914446.894","DMSO2":"1411656.423","DMSO3":"1274916.429","DMSO4":"2955569.808","DMSO5":"2123051.838","DMSO6":"2813899.815","CID1":"1775318.757","CID2":"2321806.344","CID3":"1917209.262","CID4":"4306522.221","CID5":"2739816.381","CID6":"2542845.162"},{"Metabolite":"gama-glutamylglutathione","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"5-S-glutathionyl-dopamine","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"GSSG","DMSO1":"25946406.33","DMSO2":"30573366.98","DMSO3":"31058910.55","DMSO4":"35693241.11","DMSO5":"35572222.81","DMSO6":"31944666.41","CID1":"36673255.81","CID2":"39327356.77","CID3":"31936062.41","CID4":"22637106.43","CID5":"34623149.11","CID6":"33545254.88"},{"Metabolite":"CMP-N-acetyl-beta-neuraminate","DMSO1":"3154557.978","DMSO2":"3961327.437","DMSO3":"4039725.282","DMSO4":"4954573.137","DMSO5":"4291839.486","DMSO6":"4271132.178","CID1":"4537282.578","CID2":"4861521.315","CID3":"4052594.082","CID4":"3273701.859","CID5":"3911791.779","CID6":"4517803.629"},{"Metabolite":"Flavin adenine dinucleotide oxidized","DMSO1":"270874.2","DMSO2":"168665.091","DMSO3":"230199.03","DMSO4":"231759.051","DMSO5":"240175.086","DMSO6":"221250.576","CID1":"276037.962","CID2":"296529.882","CID3":"268993.947","CID4":"204988.032","CID5":"269236.098","CID6":"244349.583"},{"Metabolite":"13-carboxy-gama-tocopherol","DMSO1":"6048265.983","DMSO2":"5125240.221","DMSO3":"5730094.728","DMSO4":"5233214.379","DMSO5":"5698623.102","DMSO6":"5634551.301","CID1":"5388380.976","CID2":"5045442.546","CID3":"5478018.618","CID4":"4697255.622","CID5":"4721074.203","CID6":"4912644.462"},{"Metabolite":"13'-Hydroxy-alpha-tocotrienol","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"bilirubin","DMSO1":"115961.079","DMSO2":"90432.156","DMSO3":"161738.046","DMSO4":"64229.535","DMSO5":"130217.208","DMSO6":"103805.43","CID1":"153297.243","CID2":"148406.166","CID3":"188409.771","CID4":"143231.463","CID5":"103295.625","CID6":"90658.401"},{"Metabolite":"C4H9NO2(4)","DMSO1":"42063811.06","DMSO2":"41674346.22","DMSO3":"45482797.07","DMSO4":"40168855.47","DMSO5":"45247488.32","DMSO6":"40023045.26","CID1":"58066475.44","CID2":"55670338.52","CID3":"56659115.62","CID4":"42902885.74","CID5":"50691238.74","CID6":"55589522.09"},{"Metabolite":"Ureidopropionic acid/Glycyl-glycine","DMSO1":"75783377.05","DMSO2":"86147502.71","DMSO3":"77820411.55","DMSO4":"84195576.58","DMSO5":"83227967.88","DMSO6":"78466277.92","CID1":"62465432.97","CID2":"56931103.5","CID3":"49726032.07","CID4":"24597145.79","CID5":"52965871.05","CID6":"46833747.02"},{"Metabolite":"histamine","DMSO1":"1403718.24","DMSO2":"1132522.227","DMSO3":"1064103.066","DMSO4":"1434636.075","DMSO5":"1432433.211","DMSO6":"1329203.301","CID1":"809050.449","CID2":"1175935.236","CID3":"1012252.773","CID4":"2198754.333","CID5":"1154404.884","CID6":"941120.694"},{"Metabolite":"acetamidopropanal","DMSO1":"629942183.9","DMSO2":"588198774.6","DMSO3":"536732420.2","DMSO4":"643081481.3","DMSO5":"766401020","DMSO6":"635154585.7","CID1":"293767635.1","CID2":"277679005.3","CID3":"243912958.4","CID4":"182010953.5","CID5":"277053904.2","CID6":"248735633"},{"Metabolite":"Ornithine","DMSO1":"8740620.999","DMSO2":"19488096.09","DMSO3":"19603349.06","DMSO4":"13446667.95","DMSO5":"11049814.25","DMSO6":"10459948.25","CID1":"19132837.09","CID2":"15428671.78","CID3":"18864690.42","CID4":"11131320.94","CID5":"13252615.14","CID6":"13479657.12"},{"Metabolite":"3-Ureidoisobutyrate/Glycylsarcosine","DMSO1":"1005741019","DMSO2":"982307809.5","DMSO3":"920840141.2","DMSO4":"1073259302","DMSO5":"984409019.6","DMSO6":"811393651.3","CID1":"649853856.4","CID2":"728760929.4","CID3":"554407991.2","CID4":"296994380.1","CID5":"590867465.3","CID6":"512386568.7"},{"Metabolite":"C6H11NO3(4)","DMSO1":"7551461.856","DMSO2":"7668152.67","DMSO3":"7204646.733","DMSO4":"6808413.099","DMSO5":"6502986.54","DMSO6":"6234742.239","CID1":"7676792.247","CID2":"7840801.116","CID3":"6471459.549","CID4":"6058037.565","CID5":"6204445.011","CID6":"5395895.796"},{"Metabolite":"(R)-mevalonate","DMSO1":"5969010.534","DMSO2":"5897276.685","DMSO3":"5295537.093","DMSO4":"6148819.452","DMSO5":"5353252.128","DMSO6":"4348087.995","CID1":"3505612.584","CID2":"3927771.171","CID3":"2989300.89","CID4":"1595982.327","CID5":"3287399.019","CID6":"2971955.943"},{"Metabolite":"spermidine dialdehyde-2","DMSO1":"16845618.45","DMSO2":"16912139.85","DMSO3":"15832739.67","DMSO4":"16669965.92","DMSO5":"16907694.59","DMSO6":"16711882.77","CID1":"16407228.72","CID2":"14069705.76","CID3":"14476969.43","CID4":"12061847.93","CID5":"14040344.59","CID6":"13655687.55"},{"Metabolite":"acetylcholine/4-(trimethylammonio)butanoate","DMSO1":"154641702.3","DMSO2":"138489431.3","DMSO3":"122082971.4","DMSO4":"148761937.8","DMSO5":"157121044.8","DMSO6":"141812840.9","CID1":"123465441.9","CID2":"132891508.9","CID3":"129316587","CID4":"109266395","CID5":"128365527.4","CID6":"105166598.7"},{"Metabolite":"isoputreanine/putreanine","DMSO1":"12060938.75","DMSO2":"15132033.59","DMSO3":"15502875.84","DMSO4":"11637501.81","DMSO5":"12025623.62","DMSO6":"11644812.21","CID1":"19166021.18","CID2":"16080226.23","CID3":"14237999.44","CID4":"14673737.54","CID5":"13331994.94","CID6":"13130797.94"},{"Metabolite":"Glycylproline/L-Prolinylglycine","DMSO1":"786899.853","DMSO2":"1431070.935","DMSO3":"1640336.451","DMSO4":"1124601.174","DMSO5":"960690.75","DMSO6":"956879.892","CID1":"1404358.017","CID2":"1371284.946","CID3":"1445569.932","CID4":"1550131.002","CID5":"1075771.413","CID6":"1136177.277"},{"Metabolite":"N-Acetylmethionine","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"Glycylleucine","DMSO1":"3792146.349","DMSO2":"4278987.732","DMSO3":"4544128.056","DMSO4":"3636969.393","DMSO5":"3403113.678","DMSO6":"2849748.045","CID1":"4731635.046","CID2":"4464530.364","CID3":"5537409.084","CID4":"8589077.13","CID5":"3163201.839","CID6":"3152492.874"},{"Metabolite":"gama-L-glutamyl-L-alanine/5-L-Glutamyl-L-alanine-1","DMSO1":"91705.11","DMSO2":"119879.595","DMSO3":"103486.284","DMSO4":"84461.373","DMSO5":"155420.538","DMSO6":"97527.612","CID1":"20033.76","CID2":"12497.88","CID3":"19297.32","CID4":"1000","CID5":"29805.54","CID6":"18556.92"},{"Metabolite":"C9H8O3(3)","DMSO1":"57533792.72","DMSO2":"87145452.8","DMSO3":"92951325.55","DMSO4":"60959120.05","DMSO5":"78733863.98","DMSO6":"60605305.97","CID1":"134449917.4","CID2":"119005823.2","CID3":"123332618.9","CID4":"87813305.47","CID5":"101520001.9","CID6":"105847025.6"},{"Metabolite":"pseudoecgonine/ecgonine","DMSO1":"520215.693","DMSO2":"439328.616","DMSO3":"545984.454","DMSO4":"398936.328","DMSO5":"366717.663","DMSO6":"385510.887","CID1":"1196387.286","CID2":"885667.137","CID3":"788714.97","CID4":"1764879.03","CID5":"582283.209","CID6":"557094.096"},{"Metabolite":"limonene/(+)-alpha-pinene","DMSO1":"1278300.834","DMSO2":"1083142.911","DMSO3":"1217184.018","DMSO4":"1088496.141","DMSO5":"1088458.014","DMSO6":"1076683.179","CID1":"1220785.482","CID2":"1106606.898","CID3":"1630122.759","CID4":"1029150.9","CID5":"959772.477","CID6":"950253.303"},{"Metabolite":"(-)-Salsolinol/NN-dimethyldopaminequinone-1","DMSO1":"790720.11","DMSO2":"798194.925","DMSO3":"888958.713","DMSO4":"646368.429","DMSO5":"700942.902","DMSO6":"644706.381","CID1":"859455.945","CID2":"870637.725","CID3":"1802885.007","CID4":"748136.568","CID5":"749584.203","CID6":"699176.445"},{"Metabolite":"Xanthurenic acid","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"L-kynurenine/Formyl-5-hydroxykynurenamine","DMSO1":"1520501.01","DMSO2":"1104786.996","DMSO3":"2019193.044","DMSO4":"988350.672","DMSO5":"521733.918","DMSO6":"553409.436","CID1":"1566132.504","CID2":"2216266.557","CID3":"1750136.1","CID4":"3779958.525","CID5":"2465392.47","CID6":"2074664.691"},{"Metabolite":"sphingosine/(2S)-1-hydroxy-3-oxooctadecan-2-aminium","DMSO1":"1666095.39","DMSO2":"1208672.64","DMSO3":"1815750.885","DMSO4":"1295154.474","DMSO5":"1750295.619","DMSO6":"1443453.219","CID1":"1931514.513","CID2":"2966805.915","CID3":"3506605.551","CID4":"1702049.412","CID5":"2534281.908","CID6":"1878486.72"},{"Metabolite":"3-oxo-10(R)-hydroxy-octadeca-6E8E12Z-trienoate/3-oxo-10(S)-hydroxy-octadeca-6E8E12Z-trienoate","DMSO1":"1934208.582","DMSO2":"1659478.683","DMSO3":"1817879.448","DMSO4":"1648175.745","DMSO5":"1514664.111","DMSO6":"1606453.245","CID1":"1531214.028","CID2":"1552898.316","CID3":"2321781.051","CID4":"1288835.331","CID5":"1485250.068","CID6":"1431230.838"},{"Metabolite":"C18H32O4(3)","DMSO1":"3124306.935","DMSO2":"2057219.829","DMSO3":"2314483.635","DMSO4":"2109040.626","DMSO5":"2580341.454","DMSO6":"2391386.817","CID1":"2861214.993","CID2":"1930302.246","CID3":"2918483.265","CID4":"2337166.014","CID5":"1761882.708","CID6":"2147038.914"},{"Metabolite":"C20H28O(5)","DMSO1":"6280531.134","DMSO2":"4888686.945","DMSO3":"6889560.948","DMSO4":"5847480.285","DMSO5":"5843389.068","DMSO6":"6411107.688","CID1":"6521299.371","CID2":"6281100.942","CID3":"5812398.246","CID4":"5643959.502","CID5":"5534144.637","CID6":"6029516.238"},{"Metabolite":"C20H28O2(7)","DMSO1":"1433033.475","DMSO2":"1290377.847","DMSO3":"1283731.008","DMSO4":"1141139.172","DMSO5":"1143498.273","DMSO6":"1150592.502","CID1":"1408188.765","CID2":"1254345.522","CID3":"1296439.593","CID4":"1228414.728","CID5":"1196136.603","CID6":"1268841.516"},{"Metabolite":"C20H32O6(8)","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"4-(2-amino-3-hydroxyphenyl)-4-oxobutanoic acid O-glucoside","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"C27H44O2(5)","DMSO1":"813247.287","DMSO2":"560779.629","DMSO3":"478759.518","DMSO4":"673781.442","DMSO5":"657173.733","DMSO6":"657450.234","CID1":"354153.669","CID2":"407020.545","CID3":"357234.888","CID4":"330974.292","CID5":"417737.916","CID6":"345803.226"},{"Metabolite":"C27H46O2(5)","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"C27H44O3(5)","DMSO1":"71147790.26","DMSO2":"48861764.31","DMSO3":"46589759.88","DMSO4":"67406392.91","DMSO5":"59567662.57","DMSO6":"60251867.51","CID1":"18196169.89","CID2":"23793255.46","CID3":"19857748.55","CID4":"12641430.27","CID5":"25096290.1","CID6":"20188023.74"},{"Metabolite":"5-guanidino-2-oxopentanoic acid","DMSO1":"2556466.323","DMSO2":"3428412.798","DMSO3":"3889673.595","DMSO4":"3084740.91","DMSO5":"2854016.862","DMSO6":"2537950.278","CID1":"2393595.996","CID2":"1944605.919","CID3":"2767366.497","CID4":"12730741.55","CID5":"2426312.457","CID6":"2621745.069"},{"Metabolite":"phenylacetaldehyde","DMSO1":"1060433.502","DMSO2":"1811523.306","DMSO3":"1928380.791","DMSO4":"1274291.481","DMSO5":"1728368.022","DMSO6":"1131025.776","CID1":"2711061.081","CID2":"2466539.79","CID3":"2720042.139","CID4":"1665927.408","CID5":"2282398.725","CID6":"1969835.562"},{"Metabolite":"L-serine","DMSO1":"67563112.5","DMSO2":"77501519.79","DMSO3":"80782604.61","DMSO4":"75940035.27","DMSO5":"78574058","DMSO6":"76668155.3","CID1":"133309550.4","CID2":"119688292.6","CID3":"128551803.6","CID4":"109319959.6","CID5":"135346393.5","CID6":"131678470.7"},{"Metabolite":"L-cysteine","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"NN-dimethylglycine","DMSO1":"31909978.5","DMSO2":"32558619.61","DMSO3":"36994251.22","DMSO4":"31661572.87","DMSO5":"35009277.34","DMSO6":"31271093.25","CID1":"45274305.39","CID2":"43161210.5","CID3":"46561345.96","CID4":"24379955.49","CID5":"40192161.82","CID6":"44490144.76"},{"Metabolite":"L-asparagine","DMSO1":"75720809.82","DMSO2":"86030611.36","DMSO3":"77804496.19","DMSO4":"84100055.19","DMSO5":"83159921.28","DMSO6":"78374500.46","CID1":"62458947.27","CID2":"56905020.69","CID3":"49726032.07","CID4":"24586815.23","CID5":"52965871.05","CID6":"46826067.32"},{"Metabolite":"L-homocysteine","DMSO1":"22538.37","DMSO2":"29362.98","DMSO3":"1000","DMSO4":"17802.369","DMSO5":"1000","DMSO6":"49873.227","CID1":"36253.854","CID2":"22449.45","CID3":"1000","CID4":"82488.723","CID5":"19012.578","CID6":"17838.756"},{"Metabolite":"choline","DMSO1":"2440592059","DMSO2":"2877756772","DMSO3":"3515298425","DMSO4":"2456504766","DMSO5":"2670545776","DMSO6":"2446197662","CID1":"2351900090","CID2":"2303661566","CID3":"2518620761","CID4":"1397339615","CID5":"2220768409","CID6":"2042111022"},{"Metabolite":"L-methionine","DMSO1":"202224195","DMSO2":"277899121.4","DMSO3":"365462474.2","DMSO4":"228035276.5","DMSO5":"239650569","DMSO6":"198706859.4","CID1":"248720628","CID2":"245436878.9","CID3":"203802163.6","CID4":"179711559.7","CID5":"221709582.6","CID6":"200184177.6"},{"Metabolite":"L-histidine","DMSO1":"946565070","DMSO2":"1276794492","DMSO3":"1243663482","DMSO4":"1318892339","DMSO5":"1322616448","DMSO6":"1283023494","CID1":"1250607050","CID2":"1428868637","CID3":"941389154.4","CID4":"620790840.5","CID5":"1087336194","CID6":"1117219211"},{"Metabolite":"L-phenylalanine","DMSO1":"1802068146","DMSO2":"2077410706","DMSO3":"2348749964","DMSO4":"1820986441","DMSO5":"1935055049","DMSO6":"1824278867","CID1":"4866771285","CID2":"4205725280","CID3":"4430178800","CID4":"5334646200","CID5":"3507340528","CID6":"3504503673"},{"Metabolite":"Biotin","DMSO1":"2172275.988","DMSO2":"2177508.54","DMSO3":"2354928.78","DMSO4":"2417194.287","DMSO5":"2309736.312","DMSO6":"2349619.485","CID1":"4735681.212","CID2":"4182295.812","CID3":"3086959.617","CID4":"7632561.648","CID5":"4058191.206","CID6":"4393597.776"},{"Metabolite":"S-Adenosyl-L-homocysteine","DMSO1":"1515709.428","DMSO2":"2490161.496","DMSO3":"2762247.561","DMSO4":"1956865.383","DMSO5":"2171866.587","DMSO6":"2286603.717","CID1":"2663071.767","CID2":"1940549.907","CID3":"1946521.929","CID4":"1797397.323","CID5":"2807471.067","CID6":"2586027.24"},{"Metabolite":"S-adenosyl-L-methionine","DMSO1":"1789032.522","DMSO2":"3105885.375","DMSO3":"3781728.948","DMSO4":"2020858.14","DMSO5":"2250117.471","DMSO6":"2130266.37","CID1":"2765695.074","CID2":"2481917.778","CID3":"1667938.62","CID4":"7183397.187","CID5":"2112056.916","CID6":"2304360.642"},{"Metabolite":"Riboflavin","DMSO1":"1617646.653","DMSO2":"2232457.356","DMSO3":"3716416.965","DMSO4":"1735248.606","DMSO5":"2045774.661","DMSO6":"1640087.682","CID1":"3739609.884","CID2":"3260035.512","CID3":"3860119.065","CID4":"2674865.265","CID5":"2403191.763","CID6":"2933884.644"},{"Metabolite":"Folate","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"Coenzyme A","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"L-threonine","DMSO1":"37735341.05","DMSO2":"62928536.8","DMSO3":"76097008.52","DMSO4":"46924512.66","DMSO5":"51315569.24","DMSO6":"40824289.01","CID1":"42716711.77","CID2":"37800690.07","CID3":"34052988.55","CID4":"33442042.61","CID5":"34462231.35","CID6":"35690682.59"},{"Metabolite":"glycine betaine","DMSO1":"6363964594","DMSO2":"6487852748","DMSO3":"7344715155","DMSO4":"6389390150","DMSO5":"6792797934","DMSO6":"6289506683","CID1":"7049816027","CID2":"7603358592","CID3":"7369726947","CID4":"7269588453","CID5":"6981869915","CID6":"6920141872"},{"Metabolite":"L-glutamine","DMSO1":"1005326731","DMSO2":"981951693.8","DMSO3":"920510012.3","DMSO4":"1072723489","DMSO5":"984027210.4","DMSO6":"810953627.9","CID1":"649506511.9","CID2":"728400278.8","CID3":"554199638.7","CID4":"296810692.6","CID5":"590527496.3","CID6":"511991497.1"},{"Metabolite":"Glycerol","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"L-tyrosine","DMSO1":"406244272.9","DMSO2":"621104764.6","DMSO3":"644897302.9","DMSO4":"441024547.4","DMSO5":"559652571.3","DMSO6":"423386462.2","CID1":"929084064.1","CID2":"822520558.3","CID3":"860207657.3","CID4":"614116242.4","CID5":"709018308.4","CID6":"723292888.4"},{"Metabolite":"L-alanine","DMSO1":"110599863","DMSO2":"123206729.1","DMSO3":"114732670.2","DMSO4":"120251290","DMSO5":"123952742.9","DMSO6":"123247130.1","CID1":"139102152.8","CID2":"136170989.2","CID3":"130667398.4","CID4":"139599687.6","CID5":"135409689.2","CID6":"142944912.1"},{"Metabolite":"L-proline","DMSO1":"629942183.9","DMSO2":"588198774.6","DMSO3":"536732420.2","DMSO4":"643081481.3","DMSO5":"766401020","DMSO6":"635154585.7","CID1":"293767635.1","CID2":"277679005.3","CID3":"243912958.4","CID4":"182010953.5","CID5":"277053904.2","CID6":"248735633"},{"Metabolite":"adenosine","DMSO1":"43672183.08","DMSO2":"44634079.14","DMSO3":"38479764.99","DMSO4":"50870032.1","DMSO5":"67696002.01","DMSO6":"80410991.33","CID1":"38380195.59","CID2":"37726413","CID3":"55301546.48","CID4":"35867366.59","CID5":"81978264.65","CID6":"60498104.62"},{"Metabolite":"2-deoxycytidine","DMSO1":"2454993.303","DMSO2":"2543123.001","DMSO3":"3137379.729","DMSO4":"2809866.297","DMSO5":"2922629.073","DMSO6":"2441535.501","CID1":"6635194.74","CID2":"4980825.39","CID3":"7461373.902","CID4":"16275888.47","CID5":"4422630.639","CID6":"4397556.27"},{"Metabolite":"adenine","DMSO1":"27221514.95","DMSO2":"26068013.85","DMSO3":"26500712.35","DMSO4":"29396953.35","DMSO5":"26110032.53","DMSO6":"31987343.73","CID1":"29977695.89","CID2":"25173741.11","CID3":"33554887.77","CID4":"31225510.25","CID5":"30341959.86","CID6":"29662857.06"},{"Metabolite":"Guanine","DMSO1":"1526238315","DMSO2":"1688459746","DMSO3":"1641950311","DMSO4":"1681089903","DMSO5":"1644217132","DMSO6":"1519324371","CID1":"1628314927","CID2":"1765388917","CID3":"1721126834","CID4":"1688876604","CID5":"1762844912","CID6":"1532372273"},{"Metabolite":"cytosine","DMSO1":"14172716.68","DMSO2":"14413589.71","DMSO3":"18313887.74","DMSO4":"16689869.21","DMSO5":"16062149.66","DMSO6":"15427991.52","CID1":"37549282.37","CID2":"28658858.44","CID3":"39335771.17","CID4":"82295292.72","CID5":"24725486.54","CID6":"23939842.96"},{"Metabolite":"thymine/imidazol-4-ylacetate","DMSO1":"1520322.771","DMSO2":"935111.049","DMSO3":"1562836.515","DMSO4":"1871414.682","DMSO5":"1519197.99","DMSO6":"1555509.564","CID1":"7208157.492","CID2":"4690842.786","CID3":"11035781.08","CID4":"31938213.79","CID5":"4205379.786","CID6":"5152766.664"},{"Metabolite":"(R)-carnitine","DMSO1":"1195946951","DMSO2":"1029915748","DMSO3":"1125279464","DMSO4":"1220965286","DMSO5":"1192804102","DMSO6":"1173246502","CID1":"966324886.9","CID2":"1095298411","CID3":"989754090.9","CID4":"465126887.1","CID5":"1032862305","CID6":"954964869.1"},{"Metabolite":"O-acetylcarnitine","DMSO1":"381674264.1","DMSO2":"390351561.9","DMSO3":"465450246.1","DMSO4":"369833969.8","DMSO5":"487404582.9","DMSO6":"452294457.3","CID1":"593300077.7","CID2":"570387858","CID3":"604105390.9","CID4":"503853439.2","CID5":"617438123.3","CID6":"552243519"},{"Metabolite":"propionyl-carnitine","DMSO1":"39868783.23","DMSO2":"44731047.78","DMSO3":"59232287.51","DMSO4":"41002195.16","DMSO5":"47513079.38","DMSO6":"45190440.16","CID1":"97900491.41","CID2":"79494719.24","CID3":"128069941.2","CID4":"443040966.9","CID5":"98984759.06","CID6":"102545820.4"},{"Metabolite":"butyryl carnitine","DMSO1":"26771824.36","DMSO2":"39775125.6","DMSO3":"44680704.84","DMSO4":"30391732.54","DMSO5":"31177079.73","DMSO6":"28154016.65","CID1":"47385939.49","CID2":"46162034.96","CID3":"51953737.1","CID4":"51757289.3","CID5":"41200734.23","CID6":"41750941.68"},{"Metabolite":"3-Hydroxybutyrylcarnitine","DMSO1":"6842089.617","DMSO2":"4989999.483","DMSO3":"5555330.055","DMSO4":"6566290.959","DMSO5":"5795235.999","DMSO6":"5638006.119","CID1":"7189565.139","CID2":"9102135.204","CID3":"6967518.033","CID4":"6778163.07","CID5":"8425593.867","CID6":"7058351.265"},{"Metabolite":"succinyl carnitine","DMSO1":"1289574.219","DMSO2":"654507.822","DMSO3":"1010090.526","DMSO4":"1148936.232","DMSO5":"1036050.453","DMSO6":"1022500.734","CID1":"1678162.251","CID2":"1981467.852","CID3":"1550328.939","CID4":"2249617.776","CID5":"1764963.138","CID6":"1532584.206"},{"Metabolite":"tiglyl carnitine","DMSO1":"4722270.81","DMSO2":"4703664.243","DMSO3":"5342905.758","DMSO4":"4494213.777","DMSO5":"4863767.595","DMSO6":"4518549.594","CID1":"5361735.453","CID2":"5069746.761","CID3":"5005856.04","CID4":"4923689.946","CID5":"5344743.162","CID6":"4361581.314"},{"Metabolite":"3-hydroxy-isovaleryl carnitine","DMSO1":"11604972.47","DMSO2":"9595383.627","DMSO3":"11159413.18","DMSO4":"11370922.33","DMSO5":"12220681.61","DMSO6":"11439933.93","CID1":"13482174.38","CID2":"15412618.83","CID3":"13623617.53","CID4":"11963341.7","CID5":"17006503.32","CID6":"14604625.57"},{"Metabolite":"glutaryl carnitine","DMSO1":"2276007.615","DMSO2":"1540878.189","DMSO3":"1422705.39","DMSO4":"3100307.547","DMSO5":"2415037.263","DMSO6":"2399832.342","CID1":"981165.504","CID2":"1296158.667","CID3":"814368.939","CID4":"1018310.904","CID5":"794631.963","CID6":"795836.748"},{"Metabolite":"octenoyl carnitine","DMSO1":"3530669.847","DMSO2":"2974750.896","DMSO3":"3463927.755","DMSO4":"3758699.829","DMSO5":"3845487.906","DMSO6":"3248602.692","CID1":"2596267.326","CID2":"2304363.684","CID3":"2580162.813","CID4":"2180342.43","CID5":"2315465.661","CID6":"2244436.752"},{"Metabolite":"octanoyl carnitine/L-Octanoylcarnitine","DMSO1":"2075981.874","DMSO2":"1653367.968","DMSO3":"2281164.861","DMSO4":"2194460.256","DMSO5":"2349409.482","DMSO6":"2163901.377","CID1":"1398189.735","CID2":"1455068.07","CID3":"1429670.958","CID4":"833689.173","CID5":"1217480.826","CID6":"1207497.402"},{"Metabolite":"decenoyl carnitine","DMSO1":"531121.71","DMSO2":"399451.506","DMSO3":"552311.841","DMSO4":"630257.514","DMSO5":"575596.446","DMSO6":"568742.907","CID1":"358842.756","CID2":"337342.515","CID3":"315466.203","CID4":"208240.812","CID5":"336513.876","CID6":"277243.731"},{"Metabolite":"decanoyl carnitine","DMSO1":"1117030.911","DMSO2":"793890.216","DMSO3":"1188876.222","DMSO4":"984356.661","DMSO5":"1153730.175","DMSO6":"1023551.565","CID1":"829154.262","CID2":"717825.264","CID3":"710923.062","CID4":"428936.619","CID5":"700244.1","CID6":"597596.442"},{"Metabolite":"tetradecenoyl carnitine","DMSO1":"3077191.077","DMSO2":"1821342.228","DMSO3":"3241297.656","DMSO4":"2787546.615","DMSO5":"2888923.092","DMSO6":"2675343.642","CID1":"3491299.902","CID2":"2967707.292","CID3":"3195347.604","CID4":"3198643.842","CID5":"3182952.648","CID6":"2715921.231"},{"Metabolite":"pendtadenoyl carnitine","DMSO1":"1426844.706","DMSO2":"753328.611","DMSO3":"1348605.372","DMSO4":"1309324.32","DMSO5":"1276700.301","DMSO6":"1449996.489","CID1":"1397972.001","CID2":"1616014.614","CID3":"1457113.458","CID4":"1470444.141","CID5":"1533950.604","CID6":"1486566.543"},{"Metabolite":"L-palmitoylcarnitine","DMSO1":"32621920.32","DMSO2":"24956865.69","DMSO3":"36896473.34","DMSO4":"35980110","DMSO5":"37866989.76","DMSO6":"39060597.11","CID1":"38001729.92","CID2":"42258408.39","CID3":"40300445.39","CID4":"40251647.88","CID5":"43223567.4","CID6":"39748566.01"},{"Metabolite":"3-hydroxyhexadecenoylcarnitine","DMSO1":"1591948.26","DMSO2":"505754.718","DMSO3":"1549805.208","DMSO4":"1430908.509","DMSO5":"873981.222","DMSO6":"1393002.141","CID1":"1748558.391","CID2":"1511839.902","CID3":"1947809.316","CID4":"1657682.508","CID5":"1641295.23","CID6":"1498451.946"},{"Metabolite":"3-hydroxyhexadecanoylcarnitine","DMSO1":"364940.841","DMSO2":"479311.875","DMSO3":"703209.69","DMSO4":"356471.874","DMSO5":"416233.326","DMSO6":"503914.92","CID1":"873942.6","CID2":"705791.151","CID3":"761868.903","CID4":"433581.645","CID5":"656655.822","CID6":"567583.302"},{"Metabolite":"heptadecanoyl carnitine","DMSO1":"2405701.275","DMSO2":"1760696.781","DMSO3":"2712386.913","DMSO4":"2503392.234","DMSO5":"2438481.879","DMSO6":"2596267.059","CID1":"3097531.269","CID2":"3048223.17","CID3":"3084226.344","CID4":"3256620.657","CID5":"3422636.088","CID6":"3062602.722"},{"Metabolite":"stearoylcarnitine","DMSO1":"7461688.605","DMSO2":"5601552.039","DMSO3":"9026453.199","DMSO4":"7977073.794","DMSO5":"8705981.229","DMSO6":"8807800.986","CID1":"10107724.16","CID2":"11220556.28","CID3":"11055033.85","CID4":"10629482.05","CID5":"11658490.06","CID6":"10191095.52"},{"Metabolite":"Tetracosatetraenoyl carnitine","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"tetradecanoyl carnitine(myristoyl carnitine)","DMSO1":"3179101.227","DMSO2":"2523952.383","DMSO3":"3489275.664","DMSO4":"3303317.658","DMSO5":"3193516.584","DMSO6":"3356148.15","CID1":"3448360.113","CID2":"3555607.959","CID3":"3624186.708","CID4":"3330892.911","CID5":"3411801.981","CID6":"3407633.346"},{"Metabolite":"trans-Hexadec-2-enoyl carnitine","DMSO1":"5099888.856","DMSO2":"3867019.881","DMSO3":"5628604.071","DMSO4":"4847196.558","DMSO5":"4618433.274","DMSO6":"5288525.4","CID1":"5141926.572","CID2":"5274739.719","CID3":"5551487.487","CID4":"4316905.038","CID5":"5134721.691","CID6":"5143385.361"},{"Metabolite":"alpha-linolenyl carnitine/gamma-linolenyl carnitine","DMSO1":"2083747.938","DMSO2":"1421616.615","DMSO3":"2165889.372","DMSO4":"2027178.057","DMSO5":"1251352.596","DMSO6":"1790602.491","CID1":"2218959.267","CID2":"1693040.151","CID3":"1847975.91","CID4":"1805595.792","CID5":"1767532.482","CID6":"1901386.818"},{"Metabolite":"Linoleyl carnitine/Linoelaidyl carnitine","DMSO1":"6128854.242","DMSO2":"4609110.402","DMSO3":"7013657.16","DMSO4":"6325982.568","DMSO5":"5383263.282","DMSO6":"5780483.637","CID1":"6877997.493","CID2":"6098143.002","CID3":"6740098.545","CID4":"5487567.144","CID5":"6043232.88","CID6":"6636298.125"},{"Metabolite":"Elaidic carnitine/Vaccenyl carnitine","DMSO1":"25925814.82","DMSO2":"19699743.18","DMSO3":"30348827.79","DMSO4":"27139009.06","DMSO5":"25280513.85","DMSO6":"26600286.1","CID1":"29694184.92","CID2":"30154690.41","CID3":"31480913.3","CID4":"26790679.1","CID5":"31246470.52","CID6":"31568806.36"},{"Metabolite":"lauroyl carnitine","DMSO1":"1285125.657","DMSO2":"1085562.186","DMSO3":"1697466.639","DMSO4":"1420323.273","DMSO5":"1361751.294","DMSO6":"1382661.951","CID1":"1340256.12","CID2":"1167171.933","CID3":"1296248.58","CID4":"993661.794","CID5":"1151527.875","CID6":"1135780.884"},{"Metabolite":"1-methylpyrrolinium","DMSO1":"4991509.095","DMSO2":"6977995.713","DMSO3":"7569219.24","DMSO4":"5600586.681","DMSO5":"5502519.84","DMSO6":"5053734.147","CID1":"6526446.573","CID2":"5364612.192","CID3":"5400326.118","CID4":"12098516.36","CID5":"4622980.17","CID6":"4483508.526"},{"Metabolite":"glycine","DMSO1":"37328436.29","DMSO2":"41394216.53","DMSO3":"49111618.65","DMSO4":"38296474.18","DMSO5":"45232758.19","DMSO6":"41662434.11","CID1":"39135950.94","CID2":"41213768.49","CID3":"48925327.09","CID4":"31837516.2","CID5":"37135032.3","CID6":"43234886"},{"Metabolite":"sarcosine","DMSO1":"8085268.194","DMSO2":"10116973.08","DMSO3":"10357815.49","DMSO4":"9965699.358","DMSO5":"10033048.71","DMSO6":"9141050.691","CID1":"10459118.79","CID2":"11127995.03","CID3":"8490090.666","CID4":"11980114.88","CID5":"9617825.781","CID6":"10353013.99"},{"Metabolite":"nicotinamide nucleotide","DMSO1":"165690.45","DMSO2":"155784.105","DMSO3":"153291.453","DMSO4":"145834.611","DMSO5":"165105.366","DMSO6":"147835.986","CID1":"125092.038","CID2":"135869.904","CID3":"143847.303","CID4":"206014.419","CID5":"146187.702","CID6":"118275.72"},{"Metabolite":"Nicotinamide","DMSO1":"36944944.33","DMSO2":"31766466.77","DMSO3":"40595734.49","DMSO4":"37163748.2","DMSO5":"34944179.75","DMSO6":"42420545.24","CID1":"44563750.62","CID2":"43453141.89","CID3":"47794137.19","CID4":"45280659.24","CID5":"57454315.6","CID6":"61602539.99"},{"Metabolite":"NAD+","DMSO1":"15963478.34","DMSO2":"15036791.71","DMSO3":"17471677.94","DMSO4":"16208926.33","DMSO5":"17151041.9","DMSO6":"16039932.2","CID1":"16783264.2","CID2":"18168677.36","CID3":"16975839.51","CID4":"14541075.62","CID5":"17973536.68","CID6":"16924959.39"},{"Metabolite":"NADP+","DMSO1":"1419909.726","DMSO2":"1337626.293","DMSO3":"1545001.608","DMSO4":"1664079.564","DMSO5":"1602385.302","DMSO6":"1637446.674","CID1":"1234157.097","CID2":"1382550.246","CID3":"1290322.401","CID4":"1445487.099","CID5":"1567010.463","CID6":"1354829.532"},{"Metabolite":"1-methylnicotinamide","DMSO1":"24674.082","DMSO2":"21414.036","DMSO3":"17630.682","DMSO4":"12008.355","DMSO5":"8894.868","DMSO6":"3520.32","CID1":"8923.572","CID2":"1000","CID3":"8174.142","CID4":"35017.086","CID5":"4307.436","CID6":"9640.863"}],
+
+"Metabolites":[{"Metabolite":"2-aminoacrylic acid","Chemical formula":"C3H5NO2"},{"Metabolite":"N-Methylethanolamine phosphate","Chemical formula":"C3H10NO4P"},{"Metabolite":"creatinine","Chemical formula":"C4H7N3O"},{"Metabolite":"creatine","Chemical formula":"C4H9N3O2"},{"Metabolite":"Phosphodimethylethanolamine","Chemical formula":"C4H12NO4P"},{"Metabolite":"5,6-dihydrothymine","Chemical formula":"C5H8N2O2"},{"Metabolite":"2-deoxy-D-ribose","Chemical formula":"C5H10O4"},{"Metabolite":"2-keto-4-methylthiobutyrate","Chemical formula":"C5H8O3S"},{"Metabolite":"L-cysteinylglycine","Chemical formula":"C5H10N2O3S"},{"Metabolite":"choline phosphate","Chemical formula":"C5H14NO4P"},{"Metabolite":"Urocanate","Chemical formula":"C6H6N2O2"},{"Metabolite":"Methylimidazoleacetic acid","Chemical formula":"C6H8N2O2"},{"Metabolite":"4-Imidazolone-5-propanoate","Chemical formula":"C6H8N2O3"},{"Metabolite":"D-Alanyl-D-alanine","Chemical formula":"C6H12N2O3"},{"Metabolite":"citr_L[e]","Chemical formula":"C6H13N3O3"},{"Metabolite":"D-Glucosamine","Chemical formula":"C6H13NO5"},{"Metabolite":"benzoate","Chemical formula":"C7H6O2"},{"Metabolite":"4-trimethylammoniobutanal","Chemical formula":"C7H15NO"},{"Metabolite":"anthranilate","Chemical formula":"C7H7NO2"},{"Metabolite":"N(2)-acetyl-L-ornithine","Chemical formula":"C7H14N2O3"},{"Metabolite":"2-phenylethanamine","Chemical formula":"C8H11N"},{"Metabolite":"dopaminochrome","Chemical formula":"C8H7NO2"},{"Metabolite":"Pyridoxal","Chemical formula":"C8H9NO3"},{"Metabolite":"sn-Glycero-3-phosphocholine","Chemical formula":"C8H20NO6P"},{"Metabolite":"5-amino-1-(5-phospho-D-ribosyl)imidazole","Chemical formula":"C8H14N3O7P"},{"Metabolite":"coumarin","Chemical formula":"C9H6O2"},{"Metabolite":"N6N6N6-Trimethyl-L-lysine","Chemical formula":"C9H20N2O2"},{"Metabolite":"L-Alanyl-L-leucine","Chemical formula":"C9H18N2O3"},{"Metabolite":"3-Hydroxy-N6N6N6-trimethyl-L-lysine","Chemical formula":"C9H20N2O3"},{"Metabolite":"C9H13N5O3(4)","Chemical formula":"C9H13N5O3"},{"Metabolite":"N-methyl-467-trihydroxy-1234-tetrahydroisoquinoline","Chemical formula":"C10H13NO3"},{"Metabolite":"xanthosine","Chemical formula":"C10H12N4O6"},{"Metabolite":"glutathione","Chemical formula":"C10H17N3O6S"},{"Metabolite":"beta-carboline","Chemical formula":"C11H8N2"},{"Metabolite":"N1,N12-diacetylspermidine","Chemical formula":"C11H23N3O2"},{"Metabolite":"lysyl-proline","Chemical formula":"C11H21N3O3"},{"Metabolite":"N-Ribosylnicotinamide","Chemical formula":"C11H14N2O5"},{"Metabolite":"3,5-dihydroxy-3,4-dihydro-1,4-benzothiazine","Chemical formula":"C11H14N2O4S"},{"Metabolite":"5-Methylthioadenosine","Chemical formula":"C11H15N5O3S"},{"Metabolite":"N-acetylneuraminic acid","Chemical formula":"C11H19NO9"},{"Metabolite":"NeuNGc","Chemical formula":"C11H19NO10"},{"Metabolite":"thiamine","Chemical formula":"C12H16N4OS"},{"Metabolite":"S-(2-Methylpropanoyl)-dihydrolipoamide","Chemical formula":"C12H23NO2S2"},{"Metabolite":"12S-HHT","Chemical formula":"C17H28O3"},{"Metabolite":"CDP-ethanolamine","Chemical formula":"C11H20N4O11P2"},{"Metabolite":"Acetyl adenylate","Chemical formula":"C12H16N5O8P"},{"Metabolite":"(S)-2-[5-Amino-1-(5-phospho-D-ribosyl)imidazole-4-carboxamido]succinate","Chemical formula":"C13H19N4O12P"},{"Metabolite":"beta-1-4-mannose-N-acetylglucosamine","Chemical formula":"C14H25NO11"},{"Metabolite":"CMP-N-trimethyl-2-aminoethylphosphonate","Chemical formula":"C14H26N4O10P2"},{"Metabolite":"CDPcholine","Chemical formula":"C14H26N4O11P2"},{"Metabolite":"gama-glutamylglutathione","Chemical formula":"C15H24N4O9S"},{"Metabolite":"5-S-glutathionyl-dopamine","Chemical formula":"C18H26N4O8S"},{"Metabolite":"GSSG","Chemical formula":"C20H32N6O12S2"},{"Metabolite":"CMP-N-acetyl-beta-neuraminate","Chemical formula":"C20H31N4O16P"},{"Metabolite":"Flavin adenine dinucleotide oxidized","Chemical formula":"C27H33N9O15P2"},{"Metabolite":"13-carboxy-gama-tocopherol","Chemical formula":"C28H46O4"},{"Metabolite":"13'-Hydroxy-alpha-tocotrienol","Chemical formula":"C29H44O3"},{"Metabolite":"bilirubin","Chemical formula":"C33H36N4O6"},{"Metabolite":"C4H9NO2(4)","Chemical formula":"C4H9NO2"},{"Metabolite":"Ureidopropionic acid/Glycyl-glycine","Chemical formula":"C4H8N2O3"},{"Metabolite":"histamine","Chemical formula":"C5H9N3"},{"Metabolite":"acetamidopropanal","Chemical formula":"C5H9NO2"},{"Metabolite":"Ornithine","Chemical formula":"C5H12N2O2"},{"Metabolite":"3-Ureidoisobutyrate/Glycylsarcosine","Chemical formula":"C5H10N2O3"},{"Metabolite":"C6H11NO3(4)","Chemical formula":"C6H11NO3"},{"Metabolite":"(R)-mevalonate","Chemical formula":"C6H12O4"},{"Metabolite":"spermidine dialdehyde-2","Chemical formula":"C7H13NO2"},{"Metabolite":"acetylcholine/4-(trimethylammonio)butanoate","Chemical formula":"C7H15NO2"},{"Metabolite":"isoputreanine/putreanine","Chemical formula":"C7H16N2O2"},{"Metabolite":"Glycylproline/L-Prolinylglycine","Chemical formula":"C7H12N2O3"},{"Metabolite":"N-Acetylmethionine","Chemical formula":"C7H13NO3S"},{"Metabolite":"Glycylleucine","Chemical formula":"C8H16N2O3"},{"Metabolite":"gama-L-glutamyl-L-alanine/5-L-Glutamyl-L-alanine-1","Chemical formula":"C8H14N2O5"},{"Metabolite":"C9H8O3(3)","Chemical formula":"C9H8O3"},{"Metabolite":"pseudoecgonine/ecgonine","Chemical formula":"C9H15NO3"},{"Metabolite":"limonene/(+)-alpha-pinene","Chemical formula":"C10H16"},{"Metabolite":"(-)-Salsolinol/NN-dimethyldopaminequinone-1","Chemical formula":"C10H13NO2"},{"Metabolite":"Xanthurenic acid","Chemical formula":"C10H7NO4"},{"Metabolite":"L-kynurenine/Formyl-5-hydroxykynurenamine","Chemical formula":"C10H12N2O3"},{"Metabolite":"sphingosine/(2S)-1-hydroxy-3-oxooctadecan-2-aminium","Chemical formula":"C18H37NO2"},{"Metabolite":"3-oxo-10(R)-hydroxy-octadeca-6E8E12Z-trienoate/3-oxo-10(S)-hydroxy-octadeca-6E8E12Z-trienoate","Chemical formula":"C18H28O4"},{"Metabolite":"C18H32O4(3)","Chemical formula":"C18H32O4"},{"Metabolite":"C20H28O(5)","Chemical formula":"C20H28O"},{"Metabolite":"C20H28O2(7)","Chemical formula":"C20H28O2"},{"Metabolite":"C20H32O6(8)","Chemical formula":"C20H32O6"},{"Metabolite":"4-(2-amino-3-hydroxyphenyl)-4-oxobutanoic acid O-glucoside","Chemical formula":"C16H21NO9"},{"Metabolite":"C27H44O2(5)","Chemical formula":"C27H44O2"},{"Metabolite":"C27H46O2(5)","Chemical formula":"C27H46O2"},{"Metabolite":"C27H44O3(5)","Chemical formula":"C27H44O3"},{"Metabolite":"5-guanidino-2-oxopentanoic acid","Chemical formula":"C6H11N3O3"},{"Metabolite":"phenylacetaldehyde","Chemical formula":"C8H8O"},{"Metabolite":"L-serine","Chemical formula":"C3H7NO3"},{"Metabolite":"L-cysteine","Chemical formula":"C3H7NO2S"},{"Metabolite":"NN-dimethylglycine","Chemical formula":"C4H9NO2"},{"Metabolite":"L-asparagine","Chemical formula":"C4H8N2O3"},{"Metabolite":"L-homocysteine","Chemical formula":"C4H9NO2S"},{"Metabolite":"choline","Chemical formula":"C5H13NO"},{"Metabolite":"L-methionine","Chemical formula":"C5H11NO2S"},{"Metabolite":"L-histidine","Chemical formula":"C6H9N3O2"},{"Metabolite":"L-phenylalanine","Chemical formula":"C9H11NO2"},{"Metabolite":"Biotin","Chemical formula":"C10H16N2O3S"},{"Metabolite":"S-Adenosyl-L-homocysteine","Chemical formula":"C14H20N6O5S"},{"Metabolite":"S-adenosyl-L-methionine","Chemical formula":"C15H22N6O5S"},{"Metabolite":"Riboflavin","Chemical formula":"C17H20N4O6"},{"Metabolite":"Folate","Chemical formula":"C19H19N7O6"},{"Metabolite":"Coenzyme A","Chemical formula":"C21H36N7O16P3S"},{"Metabolite":"L-threonine","Chemical formula":"C4H9NO3"},{"Metabolite":"glycine betaine","Chemical formula":"C5H11NO2"},{"Metabolite":"L-glutamine","Chemical formula":"C5H10N2O3"},{"Metabolite":"Glycerol","Chemical formula":"C3H8O3"},{"Metabolite":"L-tyrosine","Chemical formula":"C9H11NO3"},{"Metabolite":"L-alanine","Chemical formula":"C3H7NO2"},{"Metabolite":"L-proline","Chemical formula":"C5H9NO2"},{"Metabolite":"adenosine","Chemical formula":"C10H13N5O4"},{"Metabolite":"2-deoxycytidine","Chemical formula":"C9H13N3O4"},{"Metabolite":"adenine","Chemical formula":"C5H5N5"},{"Metabolite":"Guanine","Chemical formula":"C5H5N5O"},{"Metabolite":"cytosine","Chemical formula":"C4H5N3O"},{"Metabolite":"thymine/imidazol-4-ylacetate","Chemical formula":"C5H6N2O2"},{"Metabolite":"(R)-carnitine","Chemical formula":"C7H15NO3"},{"Metabolite":"O-acetylcarnitine","Chemical formula":"C9H17NO4"},{"Metabolite":"propionyl-carnitine","Chemical formula":"C10H19NO4"},{"Metabolite":"butyryl carnitine","Chemical formula":"C11H21NO4"},{"Metabolite":"3-Hydroxybutyrylcarnitine","Chemical formula":"C11H21NO5"},{"Metabolite":"succinyl carnitine","Chemical formula":"C11H19NO6"},{"Metabolite":"tiglyl carnitine","Chemical formula":"C12H21NO4"},{"Metabolite":"3-hydroxy-isovaleryl carnitine","Chemical formula":"C12H23NO5"},{"Metabolite":"glutaryl carnitine","Chemical formula":"C12H21NO6"},{"Metabolite":"octenoyl carnitine","Chemical formula":"C15H27NO4"},{"Metabolite":"octanoyl carnitine/L-Octanoylcarnitine","Chemical formula":"C15H29NO4"},{"Metabolite":"decenoyl carnitine","Chemical formula":"C17H31NO4"},{"Metabolite":"decanoyl carnitine","Chemical formula":"C17H33NO4"},{"Metabolite":"tetradecenoyl carnitine","Chemical formula":"C21H39NO4"},{"Metabolite":"pendtadenoyl carnitine","Chemical formula":"C22H43NO4"},{"Metabolite":"L-palmitoylcarnitine","Chemical formula":"C23H45NO4"},{"Metabolite":"3-hydroxyhexadecenoylcarnitine","Chemical formula":"C23H43NO5"},{"Metabolite":"3-hydroxyhexadecanoylcarnitine","Chemical formula":"C23H45NO5"},{"Metabolite":"heptadecanoyl carnitine","Chemical formula":"C24H47NO4"},{"Metabolite":"stearoylcarnitine","Chemical formula":"C25H49NO4"},{"Metabolite":"Tetracosatetraenoyl carnitine","Chemical formula":"C31H53NO4"},{"Metabolite":"tetradecanoyl carnitine(myristoyl carnitine)","Chemical formula":"C21H41NO4"},{"Metabolite":"trans-Hexadec-2-enoyl carnitine","Chemical formula":"C23H43NO4"},{"Metabolite":"alpha-linolenyl carnitine/gamma-linolenyl carnitine","Chemical formula":"C25H43NO4"},{"Metabolite":"Linoleyl carnitine/Linoelaidyl carnitine","Chemical formula":"C25H45NO4"},{"Metabolite":"Elaidic carnitine/Vaccenyl carnitine","Chemical formula":"C25H47NO4"},{"Metabolite":"lauroyl carnitine","Chemical formula":"C19H37NO4"},{"Metabolite":"1-methylpyrrolinium","Chemical formula":"C5H9N"},{"Metabolite":"glycine","Chemical formula":"C2H5NO2"},{"Metabolite":"sarcosine","Chemical formula":"C3H7NO2"},{"Metabolite":"nicotinamide nucleotide","Chemical formula":"C11H15N2O8P"},{"Metabolite":"Nicotinamide","Chemical formula":"C6H6N2O"},{"Metabolite":"NAD+","Chemical formula":"C21H27N7O14P2"},{"Metabolite":"NADP+","Chemical formula":"C21H28N7O17P3"},{"Metabolite":"1-methylnicotinamide","Chemical formula":"C7H8N2O"}]
+}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST002119","ANALYSIS_ID":"AN003468","VERSION":"1","CREATED_ON":"March 31, 2022, 8:01 am"},
+
+"PROJECT":{"PROJECT_TITLE":"MNK2 deficiency potentiates beta-cell regeneration via hypertranslation","PROJECT_SUMMARY":"Regenerating pancreatic beta-cells is a potential curative approach for diabetes. We previously identified the small molecule CID661578 as a potent inducer of beta-cell regeneration but its target and mechanism of action have remained unknown. We now screened 257 million yeast clones and determined that CID661578 targets MAP kinase-interacting serine/threonine kinase 2 (MNK2), an interaction we genetically validated in vivo. CID661578 increased beta-cell neogenesis from ductal cells in zebrafish, neonatal pig islet aggregates and human pancreatic ductal organoids. Mechanistically, we found that CID661578 boosts protein synthesis and regeneration by blocking MNK2 from binding eIF4G in the translation initiation complex at the mRNA cap. Unexpectedly, this blocking activity augmented eIF4E-phosphorylation depending on MNK1 and bolstered the interaction between eIF4E and eIF4G, which is necessary for both hypertranslation and beta-cell regeneration. Taken together, our findings demonstrate a targetable role of MNK2-controlled translation in beta-cell regeneration, a role that warrants further investigation in diabetes.","INSTITUTE":"North Carolina State University","LAST_NAME":"Liu","FIRST_NAME":"Xiaojing","ADDRESS":"Polk Hall, RM 128","EMAIL":"xliu68@ncsu.edu","PHONE":"9195154387"},
+
+"STUDY":{"STUDY_TITLE":"Metabolomics analysis of zebrafish response to CID661578 treatment","STUDY_SUMMARY":"zebrafish larvae were treated with DMSO or CID661578 for 24 hours prior to global metabolomics analysis (n=6). Metabolites were extracted from pools of 10 zebrafish larvae at 5 dpf using a 80% methanol-based extraction method. Samples were dried in speed vac and stored in -80C freezer until ready for LC-MS analysis.","INSTITUTE":"North Carolina State University","LAST_NAME":"Liu","FIRST_NAME":"Xiaojing","ADDRESS":"Polk Hall, RM 128","EMAIL":"xliu68@ncsu.edu","PHONE":"9195154387"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Fish","SUBJECT_SPECIES":"Danio rerio","TAXONOMY_ID":"7955"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"DMSO1",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO1.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO2",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO2.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO3",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO3.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO4",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO4.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO5",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO5.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO6",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO6.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID1",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID1.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID2",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID2.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID3",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID3.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID4",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID4.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID5",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID5.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID6",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID6.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO1_Pos",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO1_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO2_Pos",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO2_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO3_Pos",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO3_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO4_Pos",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO4_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO5_Pos",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO5_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO6_Pos",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO6_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID1_Pos",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID1_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID2_Pos",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID2_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID3_Pos",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID3_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID4_Pos",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID4_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID5_Pos",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID5_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID6_Pos",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID6_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO1_Neg",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO1_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO2_Neg",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO2_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO3_Neg",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO3_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO4_Neg",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO4_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO5_Neg",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO5_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO6_Neg",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO6_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID1_Neg",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID1_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID2_Neg",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID2_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID3_Neg",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID3_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID4_Neg",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID4_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID5_Neg",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID5_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID6_Neg",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID6_Neg.raw"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"zebrafish larvae were treated with DMSO or CID661578 for 24 hours prior to global metabolomics analysis (n=6). Metabolites were extracted from pools of 10 zebrafish larvae at 5 dpf using a 80% methanol/water-based extraction method. Detailed metabolite extraction was described previously using 80% methanol/water as solvent (PMID: 24410464, PMID: 24894601, PMID: 25795660) and dry pellets were stored in -80 °C freezer until ready for LC-MS analysis. Pellets were reconstituted into 30 μL of sample solvent (water:methanol:acetonitrile, 2:1:1, v/v), and 5 μL was injected into the LC-MS.","SAMPLE_TYPE":"new"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Chemicals (DMSO orCID661578) were added to the E3 medium for larvae to reach final concentration of 10 uM. Pools of 10 wild-type (WT) larvae at 5 dpf were used for each of the 6 independent biological replicates for DMSO or CID661578 treatment from 4-5 dpf."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Intracellular metabolites were harvested as described previously using 80% methanol/water as solvent (PMID: 24410464, PMID: 24894601, PMID: 25795660) and dry pellets were stored in -80 °C freezer until ready for LC-MS analysis. For metabolite analysis, pellets were reconstituted into 30 μL of sample solvent (water:methanol:acetonitrile, 2:1:1, v/v), and 5 μL was injected into the LC-MS."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"HILIC method is for general metabolomics analysis.","CHROMATOGRAPHY_TYPE":"HILIC","INSTRUMENT_NAME":"Thermo Dionex Ultimate 3000","COLUMN_NAME":"Waters Xbridge amide (100 × 2.1 mm i.d., 3.5 μm)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive Plus Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"It was operated in the full-scan mode (positive/negative switching) with the resolution set at 70 000 (at m/z 200).LC-MS data were analyzed using Sieve 2.0 (Thermo Scientific), and the integrated area under metabolite peak was used to compare the relative abundance of each metabolite in different samples in the same batch."},
+
+"MS_METABOLITE_DATA":{
+"Units":"ion counts",
+
+"Data":[{"Metabolite":"oxalate","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"Hypotaurine","DMSO1":"761879.631","DMSO2":"2327294.304","DMSO3":"3184240.518","DMSO4":"2475838.044","DMSO5":"2444078.283","DMSO6":"1881496.749","CID1":"4725690.666","CID2":"5685751.566","CID3":"4477629.972","CID4":"5153312.943","CID5":"5510888.379","CID6":"5396613.654"},{"Metabolite":"Taurine","DMSO1":"743383923.9","DMSO2":"886528878.4","DMSO3":"847534604.7","DMSO4":"805760987.1","DMSO5":"834769082.5","DMSO6":"809101836","CID1":"1010428957","CID2":"1017676796","CID3":"872251753.4","CID4":"729989527.2","CID5":"929366811.1","CID6":"943611164.3"},{"Metabolite":"C3H4O2(3)","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"Glycerol 3-phosphate","DMSO1":"37851515.46","DMSO2":"36060163.64","DMSO3":"33907186.82","DMSO4":"36239027.08","DMSO5":"45079268.53","DMSO6":"40007154.68","CID1":"26800478.69","CID2":"33914098.82","CID3":"27055692.31","CID4":"15588866.29","CID5":"40990305.32","CID6":"31225052.54"},{"Metabolite":"O-Phospho-L-serine","DMSO1":"2402060.91","DMSO2":"3539315.634","DMSO3":"2702085.888","DMSO4":"3336374.868","DMSO5":"3635942.217","DMSO6":"3980428.347","CID1":"4479941.397","CID2":"4283416.596","CID3":"4316457.756","CID4":"2266062.864","CID5":"3775321.026","CID6":"3710031.909"},{"Metabolite":"L-erythrulose","DMSO1":"6973812.39","DMSO2":"6081912.981","DMSO3":"6562833.708","DMSO4":"6036172.086","DMSO5":"6248550.72","DMSO6":"6089327.796","CID1":"3752291.076","CID2":"2011018.902","CID3":"1987400.952","CID4":"1168928.667","CID5":"1779280.704","CID6":"1933681.188"},{"Metabolite":"L-threonate","DMSO1":"440530262.2","DMSO2":"525298038.2","DMSO3":"530456514","DMSO4":"495826291.6","DMSO5":"471985219.2","DMSO6":"503347142.9","CID1":"441348842.3","CID2":"549745329.8","CID3":"366825857.1","CID4":"551885892.9","CID5":"431684034.3","CID6":"504659900.3"},{"Metabolite":"allantoate","DMSO1":"6500933.079","DMSO2":"13639464.38","DMSO3":"13703330.72","DMSO4":"6175408.536","DMSO5":"8363096.604","DMSO6":"6323852.088","CID1":"17220034.38","CID2":"7864506.675","CID3":"9326924.721","CID4":"12677504.69","CID5":"8266141.605","CID6":"6256144.74"},{"Metabolite":"D-Erythrose 4-phosphate","DMSO1":"805880.868","DMSO2":"809563.932","DMSO3":"986645.889","DMSO4":"949596.768","DMSO5":"1010784.717","DMSO6":"1011646.644","CID1":"710719.218","CID2":"823575.285","CID3":"743972.889","CID4":"568104.354","CID5":"913675.704","CID6":"936854.571"},{"Metabolite":"N-phosphocreatinate","DMSO1":"214677789.1","DMSO2":"241356957.2","DMSO3":"254012780.3","DMSO4":"314698402","DMSO5":"177706056.9","DMSO6":"77009037.65","CID1":"98263797.91","CID2":"249044435.2","CID3":"130575798.1","CID4":"177398788.6","CID5":"36583973.9","CID6":"32054066.49"},{"Metabolite":"3-methyl-2-oxobutanoate","DMSO1":"19085923.16","DMSO2":"22020163.85","DMSO3":"14518992.48","DMSO4":"16656255.65","DMSO5":"16287869.36","DMSO6":"14189772.46","CID1":"15885982.97","CID2":"15409133.11","CID3":"21877057.97","CID4":"16330267.84","CID5":"16676762.79","CID6":"13742571.39"},{"Metabolite":"beta-hydroxy-beta-methylbutyrate","DMSO1":"27976398.88","DMSO2":"46875382.24","DMSO3":"47059570.87","DMSO4":"32161062.95","DMSO5":"37435326.9","DMSO6":"30177566.33","CID1":"121792813.4","CID2":"123164587.7","CID3":"188392543.2","CID4":"757429581.3","CID5":"116888583.2","CID6":"104708658.3"},{"Metabolite":"Xanthine","DMSO1":"10598299.82","DMSO2":"22525567.45","DMSO3":"16621769.12","DMSO4":"12990568.51","DMSO5":"15245720.12","DMSO6":"14445344.05","CID1":"32511443.68","CID2":"21313207.8","CID3":"27446759.04","CID4":"40365318.67","CID5":"24937271.14","CID6":"22510087.75"},{"Metabolite":"7,9-dihydro-1H-purine-2688(3H)-trione","DMSO1":"400156846","DMSO2":"536930072.3","DMSO3":"432722426.3","DMSO4":"472802758.9","DMSO5":"438713938.6","DMSO6":"436310183.3","CID1":"477918446.6","CID2":"485544758.2","CID3":"460660244","CID4":"415715761.8","CID5":"411984386.3","CID6":"388903118.7"},{"Metabolite":"N-Carbamoyl-L-aspartate","DMSO1":"1000","DMSO2":"1000","DMSO3":"1000","DMSO4":"1000","DMSO5":"1000","DMSO6":"1000","CID1":"1000","CID2":"1000","CID3":"1000","CID4":"1000","CID5":"1000","CID6":"1000"},{"Metabolite":"5-Hydroxyisourate","DMSO1":"60937104.14","DMSO2":"59605634.14","DMSO3":"56253200.92","DMSO4":"64310884.73","DMSO5":"57985403.8","DMSO6":"65353370.96","CID1":"60581219.67","CID2":"57197947.59","CID3":"56213277.78","CID4":"57100482.71","CID5":"58632507.84","CID6":"52236704.77"},{"Metabolite":"5-Phospho-beta-D-ribosylamine","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"(R)-2-hydroxy-4-methylpentanoate","DMSO1":"6464885.262","DMSO2":"8426029.326","DMSO3":"4301010.87","DMSO4":"3830337.84","DMSO5":"3623982.282","DMSO6":"3789514.194","CID1":"5947870.965","CID2":"5562805.257","CID3":"8238937.101","CID4":"18735156.46","CID5":"4931035.497","CID6":"4378998.213"},{"Metabolite":"4-nitrophenolate","DMSO1":"4668426.579","DMSO2":"4618758.711","DMSO3":"4313252.535","DMSO4":"4796153.205","DMSO5":"4212942.339","DMSO6":"4891883.565","CID1":"4807749.78","CID2":"4506479.418","CID3":"5648362.896","CID4":"5748174.372","CID5":"4637004.294","CID6":"5276988.621"},{"Metabolite":"2-methylglutaconic acid","DMSO1":"13591773.83","DMSO2":"11685984.87","DMSO3":"12220802.69","DMSO4":"10961370.54","DMSO5":"11532348.05","DMSO6":"10718479.65","CID1":"9563254.137","CID2":"6977060.727","CID3":"6360630.564","CID4":"4777715.589","CID5":"5668817.838","CID6":"5577231.075"},{"Metabolite":"adipic acid","DMSO1":"6179815.617","DMSO2":"6109907.646","DMSO3":"6585109.335","DMSO4":"6393005.121","DMSO5":"6239905.197","DMSO6":"5709668.556","CID1":"7015280.646","CID2":"6494739.195","CID3":"6807806.451","CID4":"5216835.048","CID5":"5516556.384","CID6":"5687481.621"},{"Metabolite":"lysine","DMSO1":"55171061.35","DMSO2":"83214611.68","DMSO3":"90634748.67","DMSO4":"68262999.95","DMSO5":"73378595.05","DMSO6":"65526432.05","CID1":"76862902.38","CID2":"69140549.09","CID3":"70758408.06","CID4":"152359349.3","CID5":"59438910.03","CID6":"61036900.9"},{"Metabolite":"2-aminomuconate","DMSO1":"5062402.098","DMSO2":"4975814.277","DMSO3":"4530280.62","DMSO4":"5620320.84","DMSO5":"5007928.413","DMSO6":"4822470.228","CID1":"4458204.459","CID2":"4852798.779","CID3":"4962482.667","CID4":"4908352.719","CID5":"4351015.641","CID6":"3968423.433"},{"Metabolite":"2-oxoadipate","DMSO1":"1411313.34","DMSO2":"1784350.542","DMSO3":"1436734.788","DMSO4":"1580826.093","DMSO5":"1512664.692","DMSO6":"1217627.829","CID1":"1672798.914","CID2":"1550464.263","CID3":"1692352.56","CID4":"1352458.185","CID5":"1401282.102","CID6":"1302280.695"},{"Metabolite":"erythro-5-hydroxy-L-lysinium","DMSO1":"676761.915","DMSO2":"981177.981","DMSO3":"826463.88","DMSO4":"932695.485","DMSO5":"924769.953","DMSO6":"825422.037","CID1":"819311.991","CID2":"897829.905","CID3":"679293.216","CID4":"726579.318","CID5":"797455.635","CID6":"807041.793"},{"Metabolite":"arginine","DMSO1":"22040121.47","DMSO2":"41383243.41","DMSO3":"46810640.39","DMSO4":"31415902.64","DMSO5":"30673586.88","DMSO6":"27954673.58","CID1":"33774534.24","CID2":"25866151.87","CID3":"29832529.79","CID4":"140266397.4","CID5":"27024336.07","CID6":"28112776.98"},{"Metabolite":"4-Nitrophenyl sulfate","DMSO1":"208822.404","DMSO2":"222617.931","DMSO3":"257330.1","DMSO4":"290309.304","DMSO5":"192771.231","DMSO6":"173412.975","CID1":"336245.232","CID2":"300344.67","CID3":"245959.74","CID4":"147259.083","CID5":"271861.251","CID6":"263992.947"},{"Metabolite":"L-Fucose 1-phosphate","DMSO1":"292869.03","DMSO2":"391055.703","DMSO3":"321662.91","DMSO4":"249674.316","DMSO5":"341990.457","DMSO6":"327267.207","CID1":"361602.327","CID2":"387680.346","CID3":"433662.762","CID4":"463894.455","CID5":"291255.267","CID6":"293245.179"},{"Metabolite":"D-Glucosamine 6-phosphate","DMSO1":"1484032.047","DMSO2":"2813092.893","DMSO3":"3852135.36","DMSO4":"2607402.594","DMSO5":"2524457.883","DMSO6":"2354028.537","CID1":"3693436.287","CID2":"3993074.247","CID3":"4177325.892","CID4":"5418330.234","CID5":"3972197.946","CID6":"3863936.199"},{"Metabolite":"6-Phosphogluconic acid","DMSO1":"1768596.531","DMSO2":"2133022.263","DMSO3":"2222526.24","DMSO4":"1912396.857","DMSO5":"2288124.432","DMSO6":"3180660.696","CID1":"1924756.191","CID2":"2400944.157","CID3":"2268905.943","CID4":"1283543.634","CID5":"3590830.371","CID6":"3269018.739"},{"Metabolite":"4-hydroxybenzoate/Gentisate aldehyde","DMSO1":"15974968.43","DMSO2":"17033455.39","DMSO3":"15576724.73","DMSO4":"18927868.78","DMSO5":"15808510.12","DMSO6":"15016712.87","CID1":"17638749.05","CID2":"15371569.37","CID3":"20460068.11","CID4":"17769933.27","CID5":"17618721.81","CID6":"17727486.72"},{"Metabolite":"quinolinate","DMSO1":"1913936.871","DMSO2":"1834494.594","DMSO3":"1778766.732","DMSO4":"2198586.087","DMSO5":"1847280.636","DMSO6":"1754662.299","CID1":"1818568.197","CID2":"1859864.622","CID3":"1361030.004","CID4":"3518550.666","CID5":"1554216.474","CID6":"1544089.611"},{"Metabolite":"2-acetamido-5-oxopentanoate","DMSO1":"2211023.166","DMSO2":"1990244.601","DMSO3":"2083954.98","DMSO4":"2415851.07","DMSO5":"2205417.618","DMSO6":"2049197.754","CID1":"1699031.661","CID2":"2208423.663","CID3":"2130596.088","CID4":"2067050.151","CID5":"2043631.617","CID6":"1821638.109"},{"Metabolite":"N-acetyl-L-glutamate","DMSO1":"4185212.715","DMSO2":"4523165.538","DMSO3":"4813249.776","DMSO4":"4025525.52","DMSO5":"4378867.557","DMSO6":"3569415.207","CID1":"4516572.654","CID2":"3763514.985","CID3":"3627866.334","CID4":"3866343.771","CID5":"3203244.414","CID6":"3054573.588"},{"Metabolite":"L-cystathionine","DMSO1":"4014591.336","DMSO2":"9440748.639","DMSO3":"13598295.17","DMSO4":"7376583.528","DMSO5":"8940666.441","DMSO6":"6456666.099","CID1":"13541070.05","CID2":"10301298.2","CID3":"9497167.068","CID4":"20977379.29","CID5":"8423286.711","CID6":"8891313.963"},{"Metabolite":"N1-(5-Phospho-D-ribosyl)glycinamide","DMSO1":"469249.842","DMSO2":"3075007.308","DMSO3":"3845650.737","DMSO4":"862857.264","DMSO5":"2046603.537","DMSO6":"1059498.945","CID1":"2722542.54","CID2":"1950218.331","CID3":"3047108.073","CID4":"639671.682","CID5":"1650600.24","CID6":"2107080.876"},{"Metabolite":"Sedoheptulose 7-phosphate","DMSO1":"12150635.11","DMSO2":"14096864.79","DMSO3":"14324004.58","DMSO4":"14880895.73","DMSO5":"15386812.71","DMSO6":"13287646.41","CID1":"10017924.08","CID2":"14708573.21","CID3":"13935833.99","CID4":"10974080.37","CID5":"11809325.27","CID6":"10140138.18"},{"Metabolite":"sedoheptulose 1,7-bisphosphate","DMSO1":"414537.447","DMSO2":"81795.906","DMSO3":"461671.893","DMSO4":"91518.135","DMSO5":"821340.159","DMSO6":"620236.029","CID1":"150637.299","CID2":"121701.693","CID3":"91377.435","CID4":"97910.43","CID5":"532047.204","CID6":"687762.834"},{"Metabolite":"fructoseglycine","DMSO1":"5459904.534","DMSO2":"3922554.465","DMSO3":"3124870.542","DMSO4":"2703874.545","DMSO5":"1754770.962","DMSO6":"1914800.334","CID1":"1191368.271","CID2":"631029.687","CID3":"751238.901","CID4":"151687.152","CID5":"179477.25","CID6":"107499.069"},{"Metabolite":"Sulfate derivative of norepinephrine","DMSO1":"1000","DMSO2":"1000","DMSO3":"116294.199","DMSO4":"21414.444","DMSO5":"1000","DMSO6":"1000","CID1":"1000","CID2":"33027.087","CID3":"1000","CID4":"1000","CID5":"1000","CID6":"1000"},{"Metabolite":"N2-Formyl-N1-(5-phospho-D-ribosyl)glycinamide","DMSO1":"102235.308","DMSO2":"456606.138","DMSO3":"513376.053","DMSO4":"153016.311","DMSO5":"269799.144","DMSO6":"206573.046","CID1":"214527.837","CID2":"149098.137","CID3":"232732.812","CID4":"46774.728","CID5":"192779.58","CID6":"188280.852"},{"Metabolite":"nonanoate","DMSO1":"57359703.94","DMSO2":"67393148.28","DMSO3":"54333333.84","DMSO4":"65461340.96","DMSO5":"57895112.05","DMSO6":"60671653.12","CID1":"64720222.21","CID2":"54835356.7","CID3":"71859272.61","CID4":"66692611.37","CID5":"57661023.86","CID6":"64705502.47"},{"Metabolite":"4-hydroperoxy-2-nonenal","DMSO1":"14371321.62","DMSO2":"17126908.7","DMSO3":"12835835.63","DMSO4":"10937879.3","DMSO5":"11745345.35","DMSO6":"11598904.57","CID1":"12426788.86","CID2":"11264147.43","CID3":"18346219.51","CID4":"12997787.7","CID5":"11342591.24","CID6":"10106666.15"},{"Metabolite":"Azelaic acid","DMSO1":"11020670.8","DMSO2":"18820609.12","DMSO3":"11229705.94","DMSO4":"11397250.01","DMSO5":"11929477.34","DMSO6":"9469115.322","CID1":"9869281.311","CID2":"10049498.78","CID3":"16706097.45","CID4":"8842000.224","CID5":"10447748.62","CID6":"8852447.133"},{"Metabolite":"(R)-Pantothenate","DMSO1":"39042724.71","DMSO2":"45573621.89","DMSO3":"33199609.36","DMSO4":"54679126.54","DMSO5":"45281086.25","DMSO6":"43647832.7","CID1":"24268482.74","CID2":"22076870.58","CID3":"16640903.11","CID4":"9353461.053","CID5":"19976650.5","CID6":"14855664.62"},{"Metabolite":"carnosine","DMSO1":"83628.312","DMSO2":"295253.985","DMSO3":"354720.039","DMSO4":"88284.327","DMSO5":"123497.055","DMSO6":"121488.552","CID1":"410676.129","CID2":"326889.192","CID3":"313353.294","CID4":"241871.508","CID5":"323469.177","CID6":"335385.087"},{"Metabolite":"gama-L-glutamyl-L-alpha-aminobutyrate","DMSO1":"2686483.611","DMSO2":"6583222.722","DMSO3":"8169330.027","DMSO4":"2911388.769","DMSO5":"4447702.479","DMSO6":"2869704.33","CID1":"8367742.185","CID2":"7059689.388","CID3":"7740706.797","CID4":"5187930.867","CID5":"4419735.468","CID6":"5823429.666"},{"Metabolite":"Galactosylglycerol","DMSO1":"225758.916","DMSO2":"142765.305","DMSO3":"65451.144","DMSO4":"51947.211","DMSO5":"74507.256","DMSO6":"112345.137","CID1":"74403.18","CID2":"1000","CID3":"69736.203","CID4":"61877.862","CID5":"78699.324","CID6":"59508.492"},{"Metabolite":"S-[2-carboxy-1-(1 H-imidazol-4-yl)ethyl]-L-cysteine","DMSO1":"76368.462","DMSO2":"20720.466","DMSO3":"71556.705","DMSO4":"42844.488","DMSO5":"99874.203","DMSO6":"96315.45","CID1":"318584.85","CID2":"124854.306","CID3":"78385.881","CID4":"180549.999","CID5":"106547.712","CID6":"82663.539"},{"Metabolite":"N-acetyl-seryl-aspartate","DMSO1":"4617434.01","DMSO2":"7173204.828","DMSO3":"7955127.174","DMSO4":"5692530.738","DMSO5":"6278963.328","DMSO6":"5158172.79","CID1":"7724979.51","CID2":"7544770.881","CID3":"8380549.362","CID4":"7091892.411","CID5":"5754924.111","CID6":"6369899.304"},{"Metabolite":"3-Deoxy-D-glycero-D-galacto-2-nonulosonic acid","DMSO1":"9338489.298","DMSO2":"12582248.57","DMSO3":"9927133.56","DMSO4":"11854636.3","DMSO5":"11722414.78","DMSO6":"10272536.68","CID1":"8558353.779","CID2":"10977023.71","CID3":"8094221.973","CID4":"7205390.439","CID5":"10354768.88","CID6":"8450914.671"},{"Metabolite":"2-keto-3-deoxy-D-glycero-D-galactononic acid 9-phosphate","DMSO1":"34683.12","DMSO2":"1000","DMSO3":"106301.952","DMSO4":"157929.882","DMSO5":"1000","DMSO6":"1000","CID1":"64390.8","CID2":"1000","CID3":"48456.603","CID4":"1000","CID5":"1000","CID6":"1000"},{"Metabolite":"Perillic acid","DMSO1":"388139.592","DMSO2":"431979","DMSO3":"329525.994","DMSO4":"250126.227","DMSO5":"222679.152","DMSO6":"283260.906","CID1":"245613.663","CID2":"238643.04","CID3":"593490.159","CID4":"194891.307","CID5":"334007.268","CID6":"281106.015"},{"Metabolite":"trans-4,5-epoxy-2(E)-decenal","DMSO1":"619794.561","DMSO2":"675410.778","DMSO3":"537181.731","DMSO4":"609817.371","DMSO5":"587132.154","DMSO6":"536732.61","CID1":"678754.317","CID2":"440548.431","CID3":"821071.716","CID4":"578203.992","CID5":"567355.938","CID6":"454713.459"},{"Metabolite":"caprate","DMSO1":"29930535.23","DMSO2":"31202957","DMSO3":"27766590.68","DMSO4":"33174934.23","DMSO5":"27839383.13","DMSO6":"27593089.58","CID1":"32494502.51","CID2":"28530645.81","CID3":"37979334.43","CID4":"31768997.82","CID5":"30016579.89","CID6":"30857179.65"},{"Metabolite":"kynurenate","DMSO1":"43634.283","DMSO2":"92684.919","DMSO3":"94515.819","DMSO4":"82816.395","DMSO5":"90610.623","DMSO6":"73049.067","CID1":"49297.833","CID2":"55397.424","CID3":"105269.928","CID4":"223270.263","CID5":"61781.943","CID6":"41945.931"},{"Metabolite":"N(omega)-(L-Arginino)succinate","DMSO1":"1462946.796","DMSO2":"1366406.97","DMSO3":"1573378.179","DMSO4":"1467873.483","DMSO5":"1527888.489","DMSO6":"1318232.259","CID1":"1427885.229","CID2":"1459422.387","CID3":"1841644.533","CID4":"6181015.317","CID5":"1351644.801","CID6":"1377741.774"},{"Metabolite":"dIMP","DMSO1":"69571.236","DMSO2":"93850.728","DMSO3":"96202.32","DMSO4":"129531.018","DMSO5":"48588.51","DMSO6":"63600.258","CID1":"95882.436","CID2":"71049.195","CID3":"235380.402","CID4":"21294.399","CID5":"96537.147","CID6":"44682.414"},{"Metabolite":"L-tryptophan","DMSO1":"343610370","DMSO2":"466898199.2","DMSO3":"496798523.6","DMSO4":"391417436.9","DMSO5":"387185957.5","DMSO6":"349588428.7","CID1":"1146398374","CID2":"1000746914","CID3":"1023216337","CID4":"1071896163","CID5":"911965936","CID6":"944622574.6"},{"Metabolite":"laurate","DMSO1":"24193087.85","DMSO2":"24631422.91","DMSO3":"23183099.49","DMSO4":"22290691.62","DMSO5":"20466813.45","DMSO6":"18424385.16","CID1":"23270810.61","CID2":"19807836.55","CID3":"36945717.7","CID4":"24263854.23","CID5":"21965446.23","CID6":"20992154.29"},{"Metabolite":"omega hydroxy dodecanoate (n-C12:0)","DMSO1":"1216762.227","DMSO2":"951030.123","DMSO3":"1009615.836","DMSO4":"868786.005","DMSO5":"1025945.79","DMSO6":"945742.938","CID1":"1338069.588","CID2":"932090.844","CID3":"1917029.136","CID4":"1112776.842","CID5":"929075.673","CID6":"822062.589"},{"Metabolite":"Dodecanedioic acid","DMSO1":"2168713.893","DMSO2":"1963851.477","DMSO3":"1658785.113","DMSO4":"1562531.346","DMSO5":"1613924.448","DMSO6":"2058002.466","CID1":"2257254.006","CID2":"1614903.432","CID3":"2589087.174","CID4":"1733138.04","CID5":"1728812.664","CID6":"1680162.279"},{"Metabolite":"fructosyllysine","DMSO1":"825586.281","DMSO2":"1182807.528","DMSO3":"1091301.588","DMSO4":"731611.368","DMSO5":"810044.844","DMSO6":"711858.372","CID1":"1096868.58","CID2":"839297.016","CID3":"748374.507","CID4":"1280373.462","CID5":"643961.871","CID6":"621893.274"},{"Metabolite":"tetradecenoate (n-C14:1)","DMSO1":"1326769.95","DMSO2":"1058575.809","DMSO3":"969160.899","DMSO4":"908791.248","DMSO5":"766597.827","DMSO6":"617447.775","CID1":"713851.617","CID2":"729501.093","CID3":"1034783.055","CID4":"908560.788","CID5":"706778.085","CID6":"728462.808"},{"Metabolite":"myristate","DMSO1":"51933277.63","DMSO2":"45664762.49","DMSO3":"49707485.45","DMSO4":"40833864.44","DMSO5":"46249067.58","DMSO6":"35874964.45","CID1":"42013259.39","CID2":"34935616.55","CID3":"70537628.72","CID4":"45782368.77","CID5":"36102902.92","CID6":"39055687.75"},{"Metabolite":"6(S)-hydroxy-tetradeca-2E4E8Z-trienoate/6(R)-hydroxy-tetradeca-2E4E8Z-trienoate","DMSO1":"47964.459","DMSO2":"83820.519","DMSO3":"72411.639","DMSO4":"56937.735","DMSO5":"37723.827","DMSO6":"138740.433","CID1":"83901.456","CID2":"103055.238","CID3":"153577.473","CID4":"114872.577","CID5":"48333.345","CID6":"57330.399"},{"Metabolite":"omega hydroxy tetradecanoate (n-C14:0)","DMSO1":"1168265.715","DMSO2":"569556.525","DMSO3":"840317.802","DMSO4":"871250.217","DMSO5":"971819.475","DMSO6":"1010011.176","CID1":"1477726.455","CID2":"646555.956","CID3":"2069095.182","CID4":"1336308.024","CID5":"652543.137","CID6":"720737.451"},{"Metabolite":"3(S)6(R)-dihydroxy-tetradec-8Z-enoate/3(S)6(S)-dihydroxy-tetradec-8Z-enoate","DMSO1":"960161.259","DMSO2":"607324.557","DMSO3":"706906.767","DMSO4":"727119.282","DMSO5":"857897.718","DMSO6":"940366.782","CID1":"1247418.117","CID2":"678664.284","CID3":"1303589.346","CID4":"957646.956","CID5":"687015.837","CID6":"794426.1"},{"Metabolite":"pentadecanoate","DMSO1":"23783902.37","DMSO2":"18607122.46","DMSO3":"19834724.52","DMSO4":"18706625.57","DMSO5":"19005494.34","DMSO6":"16382179.8","CID1":"19396263.19","CID2":"16857509.12","CID3":"25782934.18","CID4":"18787804.86","CID5":"15783530.16","CID6":"16534678.3"},{"Metabolite":"palmitoleate","DMSO1":"38091672.91","DMSO2":"23186804.69","DMSO3":"21169749.69","DMSO4":"18073419.31","DMSO5":"18857809.49","DMSO6":"16643491.12","CID1":"22266249.03","CID2":"25400876.35","CID3":"22667269.19","CID4":"16364722.34","CID5":"18836179.02","CID6":"17354856.66"},{"Metabolite":"palmitate","DMSO1":"1089761902","DMSO2":"1153550004","DMSO3":"1016716453","DMSO4":"862965931.2","DMSO5":"1146680940","DMSO6":"950762874.3","CID1":"847134469.1","CID2":"748278021.2","CID3":"1179893608","CID4":"988026298","CID5":"884608393.4","CID6":"1012239022"},{"Metabolite":"omega hydroxy hexadecanoate (n-C16:0)","DMSO1":"9005177.127","DMSO2":"4976950.086","DMSO3":"7728111.009","DMSO4":"7232233.077","DMSO5":"8133293.967","DMSO6":"7167157.716","CID1":"10229483.24","CID2":"6304718.937","CID3":"13543058.46","CID4":"11776183.81","CID5":"5539172.787","CID6":"6019503.798"},{"Metabolite":"11'-Carboxy-alpha-chromanol","DMSO1":"1691603.184","DMSO2":"1303660.707","DMSO3":"1203144.567","DMSO4":"1007888.367","DMSO5":"1068150.138","DMSO6":"1147563.546","CID1":"1794986.922","CID2":"919962.633","CID3":"2713057.41","CID4":"935530.407","CID5":"1071798.309","CID6":"956251.542"},{"Metabolite":"Hexadecanedioic acid","DMSO1":"4237081.497","DMSO2":"1983742.554","DMSO3":"3167072.418","DMSO4":"2930080.929","DMSO5":"3950065.572","DMSO6":"4169664.906","CID1":"6264996.771","CID2":"2041682.559","CID3":"6734400.192","CID4":"4718447.343","CID5":"2399404.593","CID6":"2832277.137"},{"Metabolite":"margarate","DMSO1":"19133188.37","DMSO2":"19492062.75","DMSO3":"18987127.67","DMSO4":"14182084.14","DMSO5":"16601367.21","DMSO6":"16584010.35","CID1":"18494255.39","CID2":"17260731.36","CID3":"17458774.34","CID4":"16392051.93","CID5":"15726052.49","CID6":"16238489.98"},{"Metabolite":"stearate","DMSO1":"357280637.7","DMSO2":"409664229.1","DMSO3":"360797057.7","DMSO4":"291537542.1","DMSO5":"446670887.4","DMSO6":"395403552","CID1":"260792486.1","CID2":"241547238.8","CID3":"385073328.7","CID4":"337540598.1","CID5":"315307039.8","CID6":"345346716.4"},{"Metabolite":"12,13-epoxy-9-hydroperoxy-10E-octadecenoate","DMSO1":"7153.344","DMSO2":"47041.737","DMSO3":"10387.32","DMSO4":"4646.592","DMSO5":"5976.48","DMSO6":"28446.54","CID1":"56552.076","CID2":"1000","CID3":"54377.046","CID4":"53087.958","CID5":"3563.634","CID6":"16254.723"},{"Metabolite":"estrone 3-sulfate","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"8,11,14-Eicosatrienoic acid (DGLA)","DMSO1":"7241969.565","DMSO2":"5686771.446","DMSO3":"6281663.436","DMSO4":"4633669.758","DMSO5":"5372490.189","DMSO6":"5393991.306","CID1":"6780699.903","CID2":"7554290.202","CID3":"6083913.828","CID4":"4592382.369","CID5":"6003151.332","CID6":"5987089.041"},{"Metabolite":"Eicosenoic acid","DMSO1":"6260595.237","DMSO2":"5896207.731","DMSO3":"6292481.046","DMSO4":"4114862.973","DMSO5":"5437566.249","DMSO6":"5525223.711","CID1":"6217346.433","CID2":"6301322.811","CID3":"5676033.561","CID4":"4649424.06","CID5":"5545858.002","CID6":"5021484.882"},{"Metabolite":"15(S)-Hydroxyeicosatrienoic acid","DMSO1":"1454953.401","DMSO2":"1302936.39","DMSO3":"923784.855","DMSO4":"969255.003","DMSO5":"1021153.923","DMSO6":"994562.361","CID1":"1119265.248","CID2":"1036641.312","CID3":"581750.118","CID4":"846227.736","CID5":"985045.092","CID6":"649217.214"},{"Metabolite":"N-Acetylneuraminate 9-phosphate","DMSO1":"103259.655","DMSO2":"62307.861","DMSO3":"150003.225","DMSO4":"70544.295","DMSO5":"190778.427","DMSO6":"94273.206","CID1":"79346.844","CID2":"61151.007","CID3":"49779.573","CID4":"1000","CID5":"43397.289","CID6":"79802.727"},{"Metabolite":"fructoselysine 3-phosphate","DMSO1":"17720.598","DMSO2":"26539.314","DMSO3":"75886.38","DMSO4":"105257.769","DMSO5":"46419.372","DMSO6":"10662.561","CID1":"80072.727","CID2":"54196.959","CID3":"72916.17","CID4":"69409.809","CID5":"63176.187","CID6":"47454.183"},{"Metabolite":"(R)-S-lactoylglutathionate","DMSO1":"1000","DMSO2":"18069.798","DMSO3":"54763.698","DMSO4":"1000","DMSO5":"41133.822","DMSO6":"16506.174","CID1":"15936.06","CID2":"8079.6","CID3":"13218.984","CID4":"41501.1","CID5":"1000","CID6":"49313.856"},{"Metabolite":"UDP-alpha-D-xylose","DMSO1":"173021.391","DMSO2":"228168.477","DMSO3":"164201.598","DMSO4":"225807.012","DMSO5":"218755.476","DMSO6":"155348.598","CID1":"173269.71","CID2":"159072.453","CID3":"160046.772","CID4":"254205.879","CID5":"183987.522","CID6":"160693.881"},{"Metabolite":"UDP-D-glucuronate","DMSO1":"4804108.407","DMSO2":"4743459.918","DMSO3":"5312402.556","DMSO4":"5322287.502","DMSO5":"6367786.626","DMSO6":"5986060.065","CID1":"6288833.835","CID2":"9448446.228","CID3":"8596127.73","CID4":"5446157.223","CID5":"9317427.948","CID6":"6922257.627"},{"Metabolite":"GDP-D-mannose","DMSO1":"1938844.902","DMSO2":"2045719.419","DMSO3":"1788996.885","DMSO4":"2010024.912","DMSO5":"2208076.011","DMSO6":"2183154.138","CID1":"1940860.995","CID2":"2543322.408","CID3":"2406746.883","CID4":"1957987.638","CID5":"2164230.18","CID6":"1896675.087"},{"Metabolite":"2-hydroxyamino-MeIQx-N2-(beta-1-glucosiduronyl)-2-hydroxyamino-3-8-dimethylimidazo[4-5-f]quinoxaline","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"docosanedioicacid","DMSO1":"32813.631","DMSO2":"32453.712","DMSO3":"26016.048","DMSO4":"26748.789","DMSO5":"36713.535","DMSO6":"92136.756","CID1":"76911.612","CID2":"26252.343","CID3":"53983.533","CID4":"17979.504","CID5":"21783.87","CID6":"87573.663"},{"Metabolite":"lithocholate","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"glycolithocholate","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"glycochenodeoxycholate","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"taurolithocholate","DMSO1":"1000","DMSO2":"1000","DMSO3":"1000","DMSO4":"1000","DMSO5":"1000","DMSO6":"1000","CID1":"1000","CID2":"1000","CID3":"1000","CID4":"1000","CID5":"32007.798","CID6":"1000"},{"Metabolite":"sulfoglycolithocholate","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"cholesterol sulfate","DMSO1":"220781.736","DMSO2":"92910.414","DMSO3":"83915.802","DMSO4":"101949.576","DMSO5":"219198.933","DMSO6":"212745.12","CID1":"221216.04","CID2":"394070.949","CID3":"399995.733","CID4":"111169.62","CID5":"298883.01","CID6":"159193.395"},{"Metabolite":"13-carboxy-alpha-tocopherol","DMSO1":"39342.654","DMSO2":"1000","DMSO3":"1000","DMSO4":"10008.756","DMSO5":"9164.607","DMSO6":"6629.331","CID1":"1000","CID2":"1000","CID3":"1000","CID4":"1000","CID5":"1000","CID6":"1000"},{"Metabolite":"3-oxopropanoate","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"Malonate/3-hydroxypyruvate","DMSO1":"4969248.276","DMSO2":"5927992.296","DMSO3":"5235027.273","DMSO4":"5587400.673","DMSO5":"4963294.587","DMSO6":"5613718.5","CID1":"9251364.747","CID2":"5270360.673","CID3":"10482687.85","CID4":"8081047.98","CID5":"6704047.938","CID6":"5738653.161"},{"Metabolite":"D-glycerate","DMSO1":"27664228.39","DMSO2":"32297141.5","DMSO3":"28797100.66","DMSO4":"27155486.85","DMSO5":"26342827.59","DMSO6":"25610930.6","CID1":"35602204.56","CID2":"30453170.28","CID3":"40773600.41","CID4":"46005302.56","CID5":"27922726.71","CID6":"26362761.47"},{"Metabolite":"1,3-diphosphoglycerate /2,3-diphosphoglycerate /(1,3BPG or2,3BPG)","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"C4H6O3(3)","DMSO1":"20887894.7","DMSO2":"17174062.12","DMSO3":"14892155.19","DMSO4":"12823517.44","DMSO5":"12145994.31","DMSO6":"11322575.64","CID1":"16332566.66","CID2":"10724324.97","CID3":"8586822.798","CID4":"6859838.679","CID5":"6316810.059","CID6":"6071588.448"},{"Metabolite":"C4H8O3(3)","DMSO1":"35357164.88","DMSO2":"55425700.07","DMSO3":"66024461.85","DMSO4":"41272043.41","DMSO5":"40631476.07","DMSO6":"46455716.2","CID1":"101125899.1","CID2":"72417193.12","CID3":"98812555.22","CID4":"78212697.26","CID5":"65046777.3","CID6":"72318412.65"},{"Metabolite":"5-oxoproline/L-1-Pyrroline-3-hydroxy-5-carboxylate","DMSO1":"33807089.99","DMSO2":"43457210.36","DMSO3":"33464489.55","DMSO4":"39661096.7","DMSO5":"36517135.58","DMSO6":"39615811.4","CID1":"29443148.95","CID2":"29296715.75","CID3":"27321797.58","CID4":"31618305.35","CID5":"27850722.97","CID6":"28512766.37"},{"Metabolite":"itaconate/Mesaconate","DMSO1":"15136768.07","DMSO2":"17539019.33","DMSO3":"18492746.56","DMSO4":"16159122.55","DMSO5":"15882925.4","DMSO6":"14279565.8","CID1":"19029537.59","CID2":"17282328.04","CID3":"16908789.38","CID4":"14897062.4","CID5":"13160368.98","CID6":"14130515.17"},{"Metabolite":"L-4-hydroxyglutamate semialdehyde","DMSO1":"795911628.6","DMSO2":"904969401.9","DMSO3":"838166181.1","DMSO4":"879055216.3","DMSO5":"903180195.3","DMSO6":"864995127.9","CID1":"609792992.1","CID2":"674259535.1","CID3":"576768213.4","CID4":"318345626.4","CID5":"593185704.8","CID6":"513855410.6"},{"Metabolite":"C5H10O5(6)","DMSO1":"2215572.792","DMSO2":"1848737.535","DMSO3":"1967521.032","DMSO4":"1788707.808","DMSO5":"1883369.433","DMSO6":"1790386.212","CID1":"1114374.99","CID2":"669982.749","CID3":"756913.173","CID4":"485929.653","CID5":"702056.844","CID6":"689411.256"},{"Metabolite":"L-arabinitol/xylitol/D-ribitol","DMSO1":"3139917.903","DMSO2":"4593532.239","DMSO3":"4456638.888","DMSO4":"4188627.648","DMSO5":"3538677.486","DMSO6":"3697399.698","CID1":"7293277.716","CID2":"7509707.964","CID3":"8185839.87","CID4":"10969158.45","CID5":"8237323.14","CID6":"7708232.079"},{"Metabolite":"L-xylonate/L-lyxonate","DMSO1":"17120316.5","DMSO2":"23484908.95","DMSO3":"21413491.5","DMSO4":"24449020.26","DMSO5":"23052366.39","DMSO6":"20088695.74","CID1":"20682145.31","CID2":"19541615.56","CID3":"17643790.25","CID4":"18334842.77","CID5":"13279833.39","CID6":"13199047.55"},{"Metabolite":"2-deoxy-D-ribose 5-phosphate/2-Deoxy-D-ribose 1-phosphate","DMSO1":"55713.555","DMSO2":"50259.3","DMSO3":"60382.164","DMSO4":"49491.621","DMSO5":"52502.553","DMSO6":"66379.848","CID1":"77858.325","CID2":"76080.213","CID3":"78562.932","CID4":"98431.644","CID5":"73194.399","CID6":"59684.589"},{"Metabolite":"ribose-phosphate","DMSO1":"1917827.958","DMSO2":"2825444.097","DMSO3":"3198317.52","DMSO4":"2442091.161","DMSO5":"2560156.458","DMSO6":"2949311.184","CID1":"3452930.727","CID2":"3208458.582","CID3":"3617658.423","CID4":"3462106.758","CID5":"3920467.692","CID6":"3813963.543"},{"Metabolite":"3-methyl-2-oxopentanoate/4-methyl-2-oxopentanoate(ketoleucine)","DMSO1":"17488814.44","DMSO2":"25545010.74","DMSO3":"32407650.67","DMSO4":"21333599.32","DMSO5":"18774086.68","DMSO6":"19741600.01","CID1":"37682480.91","CID2":"30729588.17","CID3":"45513679.28","CID4":"200674882.2","CID5":"27389007.49","CID6":"34173446.77"},{"Metabolite":"N-Formimidoyl-L-glutamate","DMSO1":"2798203.836","DMSO2":"4183802.379","DMSO3":"3214468.029","DMSO4":"3234878.979","DMSO5":"3233360.646","DMSO6":"3047615.562","CID1":"2782624.377","CID2":"2842296.621","CID3":"2791011.483","CID4":"5043064.038","CID5":"2161474.953","CID6":"2248801.212"},{"Metabolite":"N-acetyl-L-aspartate/2-Amino-3-oxoadipate","DMSO1":"924250927.1","DMSO2":"901512777","DMSO3":"801283529.1","DMSO4":"972088875.4","DMSO5":"910306188.8","DMSO6":"866151164.4","CID1":"845683843.8","CID2":"873100222.7","CID3":"886648548.7","CID4":"888575150.3","CID5":"780747536.7","CID6":"709000594.3"},{"Metabolite":"C6H12O6(5)","DMSO1":"33133697.9","DMSO2":"26400967.38","DMSO3":"24853766.92","DMSO4":"34229936.56","DMSO5":"33626942.84","DMSO6":"31782389.36","CID1":"28481254.93","CID2":"30897755.63","CID3":"28691876.95","CID4":"23492534.26","CID5":"30141690.15","CID6":"26165636.29"},{"Metabolite":"L-Iditol/D-glucitol/galactitol","DMSO1":"1549.218","DMSO2":"1000","DMSO3":"1000","DMSO4":"22040.526","DMSO5":"8636.04","DMSO6":"10163.043","CID1":"1000","CID2":"1394.91","CID3":"1000","CID4":"1000","CID5":"1000","CID6":"1000"},{"Metabolite":"3-dehydro-L-gulonate/D-glucuronate/L-iduronate","DMSO1":"19463022.72","DMSO2":"17522534.31","DMSO3":"15584130.03","DMSO4":"17418658.76","DMSO5":"16363672.29","DMSO6":"21307849.71","CID1":"15322086.24","CID2":"14185193.19","CID3":"12971707.36","CID4":"15425247.2","CID5":"14749409.27","CID6":"14419855.32"},{"Metabolite":"gulonate","DMSO1":"5050913.235","DMSO2":"5312075.496","DMSO3":"6552403.863","DMSO4":"4527248.037","DMSO5":"5571793.695","DMSO6":"4951055.019","CID1":"12110437.78","CID2":"9811169.625","CID3":"8976669.438","CID4":"10581149.44","CID5":"9301061.241","CID6":"9633348.054"},{"Metabolite":"5-Methylthio-5-deoxy-D-ribulose 1-phosphate/5-Methylthio-5-deoxy-D-ribose 1-phosphate","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"Methylisocitric acid/2-methylcitrate","DMSO1":"9282799.752","DMSO2":"9866442.531","DMSO3":"10217847.88","DMSO4":"10662388.45","DMSO5":"10521233.94","DMSO6":"9409083.06","CID1":"28095310.68","CID2":"35745469.55","CID3":"34979652.76","CID4":"51518545.8","CID5":"33852193.63","CID6":"30637848.67"},{"Metabolite":"phenylacetate/(4-hydroxyphenyl)acetaldehyde","DMSO1":"5193400.512","DMSO2":"4760851.947","DMSO3":"3858721.347","DMSO4":"3143186.781","DMSO5":"3223257.96","DMSO6":"3530135.988","CID1":"4999180.374","CID2":"3994683.453","CID3":"7657758.924","CID4":"4364113.02","CID5":"3795045.576","CID6":"3839921.04"},{"Metabolite":"4-Hydroxyphenylacetate/2-Hydroxyphenylacetate/3,4-Dihydroxyphenylacetaldehyde","DMSO1":"4820726.838","DMSO2":"9004284.309","DMSO3":"4250305.227","DMSO4":"4632735.831","DMSO5":"4147653.477","DMSO6":"4866618.492","CID1":"5716685.664","CID2":"4478032.968","CID3":"5361103.686","CID4":"5795575.068","CID5":"4382773.632","CID6":"4552757.688"},{"Metabolite":"N-formylanthranilate/noradrenochrome","DMSO1":"3362844.249","DMSO2":"5284192.626","DMSO3":"5602840.857","DMSO4":"3996616.644","DMSO5":"4782040.956","DMSO6":"4787933.121","CID1":"2837255.664","CID2":"2230174.014","CID3":"2405746.716","CID4":"2476491.06","CID5":"3457911.375","CID6":"2494687.881"},{"Metabolite":"4-hydroxy-2-nonenal/3,4-epoxynonanal","DMSO1":"1888247.895","DMSO2":"3134543.709","DMSO3":"1221631.644","DMSO4":"1496591.931","DMSO5":"1541614.536","DMSO6":"1440549.831","CID1":"1435680.945","CID2":"1387975.032","CID3":"1894118.232","CID4":"1531600.986","CID5":"1468689.759","CID6":"1507378.413"},{"Metabolite":"adrenochrome/N-benzoylglycinate","DMSO1":"218210886.4","DMSO2":"177933556.9","DMSO3":"234281488.9","DMSO4":"192546163.6","DMSO5":"248907029.8","DMSO6":"200048114.8","CID1":"89301102.93","CID2":"46500226.67","CID3":"48981278.04","CID4":"51486394.06","CID5":"40695753.98","CID6":"59500730.64"},{"Metabolite":"4(R)-hydroxy-dodec-6Z-enoate/4(S)-hydroxy-dodec-6Z-enoate","DMSO1":"3864103.5","DMSO2":"4456556.691","DMSO3":"4703869.791","DMSO4":"3665203.023","DMSO5":"3956853.33","DMSO6":"4094636.349","CID1":"5519956.035","CID2":"3612411.09","CID3":"7940517.366","CID4":"4856558.334","CID5":"3675906.813","CID6":"3358867.641"},{"Metabolite":"C14H24O3(4)","DMSO1":"311514.258","DMSO2":"208640.97","DMSO3":"203498.496","DMSO4":"236933.76","DMSO5":"80006.25","DMSO6":"143689.794","CID1":"205714.572","CID2":"173064.531","CID3":"271283.157","CID4":"161707.008","CID5":"183008.238","CID6":"202272.546"},{"Metabolite":"3-oxo-6(R)-hydroxy-tetradec-8-cis-enoate/3-oxo-6(S)-hydroxy-tetradec-8Z-enoate","DMSO1":"696908.037","DMSO2":"703904.934","DMSO3":"660501.135","DMSO4":"638601.405","DMSO5":"551026.74","DMSO6":"516439.686","CID1":"1010796.06","CID2":"476215.881","CID3":"874363.005","CID4":"681487.341","CID5":"589250.481","CID6":"639799.896"},{"Metabolite":"8(R)-hydroxy-hexadeca-2E4E6E10Z-tetraenoate/8(S)-hydroxy-hexadeca-2E4E6E10Z-tetraenoate","DMSO1":"526109.883","DMSO2":"522199.026","DMSO3":"297190.749","DMSO4":"203589.735","DMSO5":"275692.218","DMSO6":"267202.71","CID1":"366930.447","CID2":"298559.82","CID3":"931199.982","CID4":"249930.81","CID5":"304032.765","CID6":"191639.619"},{"Metabolite":"C16H26O3(4)","DMSO1":"472578.57","DMSO2":"444483.993","DMSO3":"423716.838","DMSO4":"445307.427","DMSO5":"393040.8","DMSO6":"455267.322","CID1":"561632.682","CID2":"483429.762","CID3":"734597.595","CID4":"345691.335","CID5":"374916.756","CID6":"381565.995"},{"Metabolite":"3-oxo-8(R)-hydroxy-hexadeca-6E10Z-dienoate/3-oxo-8(S)-hydroxy-hexadeca-6E10Z-dienoate","DMSO1":"360986.664","DMSO2":"417325.896","DMSO3":"434716.269","DMSO4":"348525.099","DMSO5":"270642.687","DMSO6":"413292.492","CID1":"618024.588","CID2":"336349.389","CID3":"829557.906","CID4":"491425.785","CID5":"480387.315","CID6":"361171.026"},{"Metabolite":"linoleic acid/linoelaidic acid (all trans C18:2)/octadecadienoate (n-C18:2)","DMSO1":"58702375.81","DMSO2":"40159833.54","DMSO3":"42104529.28","DMSO4":"29453927.54","DMSO5":"33846757.6","DMSO6":"28243845.36","CID1":"44557005.92","CID2":"47774742.47","CID3":"40944229.29","CID4":"29981820.27","CID5":"33870414.08","CID6":"34119039.58"},{"Metabolite":"oleic acid/elaidate/trans-vaccenate","DMSO1":"258248312.5","DMSO2":"270112753.4","DMSO3":"231095966.9","DMSO4":"159637419","DMSO5":"208660732.8","DMSO6":"185146667.1","CID1":"228350273.7","CID2":"224378868.6","CID3":"209253449","CID4":"154785669.3","CID5":"191488862.7","CID6":"192022020.5"},{"Metabolite":"9(10)-EpOME/12(13)-EpOME","DMSO1":"915444.267","DMSO2":"5311944.873","DMSO3":"587982.708","DMSO4":"539171.226","DMSO5":"1418530.935","DMSO6":"444973.716","CID1":"685575.747","CID2":"420895.377","CID3":"653844.987","CID4":"586478.049","CID5":"542906.415","CID6":"505029.87"},{"Metabolite":"9,10-hydroxyoctadec-12(Z)-enoate/12,13-hydroxyoctadec-9(Z)-enoate","DMSO1":"2886980.31","DMSO2":"3998555.403","DMSO3":"1722055.809","DMSO4":"2085287.193","DMSO5":"3011212.593","DMSO6":"2309772.039","CID1":"2734753.848","CID2":"1432856.394","CID3":"2876520.345","CID4":"2606340.153","CID5":"1374634.239","CID6":"2066117.976"},{"Metabolite":"pristanic acid","DMSO1":"1142745.735","DMSO2":"1174327.056","DMSO3":"1106890.191","DMSO4":"814677.282","DMSO5":"1122028.692","DMSO6":"1099372.962","CID1":"1139765.628","CID2":"1218444.99","CID3":"1261513.422","CID4":"1037849.211","CID5":"1122804.123","CID6":"1008366.978"},{"Metabolite":"C20H30O2(4)","DMSO1":"101840371.1","DMSO2":"61850385.12","DMSO3":"61341426.46","DMSO4":"61548735.01","DMSO5":"65565858.69","DMSO6":"68194121.86","CID1":"65311604.43","CID2":"71475510.68","CID3":"65566241.37","CID4":"55229344.93","CID5":"69876637.43","CID6":"60900918.59"},{"Metabolite":"arachidonic acid","DMSO1":"27973414.56","DMSO2":"19176470.55","DMSO3":"19057313.8","DMSO4":"19586199.42","DMSO5":"20727787.29","DMSO6":"20638389.09","CID1":"18860369.13","CID2":"19972821.19","CID3":"17379383.24","CID4":"14813224.52","CID5":"19801114.69","CID6":"17257905.8"},{"Metabolite":"phytanic acid/arachidic acid","DMSO1":"2838204.822","DMSO2":"3211252.032","DMSO3":"2837492.847","DMSO4":"2403471.294","DMSO5":"3233544.201","DMSO6":"2986227.213","CID1":"2689383.639","CID2":"3018224.937","CID3":"4004809.281","CID4":"3042286.269","CID5":"3242162.484","CID6":"2811442.083"},{"Metabolite":"C20H30O3(6)","DMSO1":"332360.484","DMSO2":"541309.503","DMSO3":"260051.172","DMSO4":"445588.104","DMSO5":"352991.355","DMSO6":"442055.685","CID1":"388383.306","CID2":"307237.293","CID3":"450315.117","CID4":"274821.435","CID5":"455516.544","CID6":"283809.477"},{"Metabolite":"C20H32O3(12)","DMSO1":"50139.276","DMSO2":"113718.474","DMSO3":"106418.841","DMSO4":"150247.8","DMSO5":"90351.648","DMSO6":"103619.928","CID1":"128424.696","CID2":"129579.948","CID3":"117047.466","CID4":"191648.898","CID5":"186934.599","CID6":"121768.011"},{"Metabolite":"C20H30O4(18)","DMSO1":"110945.724","DMSO2":"443304.822","DMSO3":"126561.786","DMSO4":"172850.952","DMSO5":"76606.668","DMSO6":"138354.906","CID1":"155742.609","CID2":"190858.323","CID3":"113940.192","CID4":"131277.861","CID5":"188656.185","CID6":"149982.12"},{"Metabolite":"C20H32O4(21)","DMSO1":"245818.476","DMSO2":"313284.357","DMSO3":"495009.321","DMSO4":"444643.56","DMSO5":"457622.298","DMSO6":"221019.003","CID1":"410892.372","CID2":"387194.808","CID3":"163902.462","CID4":"242817.279","CID5":"352839.915","CID6":"296320.308"},{"Metabolite":"C20H34O4(4)","DMSO1":"91272.753","DMSO2":"1000","DMSO3":"1000","DMSO4":"38923.473","DMSO5":"1000","DMSO6":"1000","CID1":"1000","CID2":"1788.6","CID3":"1000","CID4":"1000","CID5":"1000","CID6":"4545.315"},{"Metabolite":"docosahexaenoate(DHA)","DMSO1":"355478321.6","DMSO2":"219927781.1","DMSO3":"257642065.3","DMSO4":"262664574.3","DMSO5":"279173246.6","DMSO6":"271564493.4","CID1":"243112757.7","CID2":"254122353.1","CID3":"232109313.3","CID4":"195465752.1","CID5":"258748313.9","CID6":"218940877.2"},{"Metabolite":"clupanodonic acid/docosa-4,7,10,13,16-pentaenoic acid","DMSO1":"25340189.15","DMSO2":"17134703.3","DMSO3":"18677352.18","DMSO4":"17021033.63","DMSO5":"19282088.59","DMSO6":"18492182.33","CID1":"19989774.92","CID2":"21477222.73","CID3":"19438732.07","CID4":"13847672.51","CID5":"19862494.74","CID6":"17709952.3"},{"Metabolite":"UDP-D-glucose/UDP-D-galactose","DMSO1":"27332283.21","DMSO2":"26839529.16","DMSO3":"28425055.92","DMSO4":"30351436.77","DMSO5":"30182987.11","DMSO6":"28393871.18","CID1":"24408223.17","CID2":"31063768.22","CID3":"28967443.78","CID4":"26007109.4","CID5":"26935977.61","CID6":"24959609.06"},{"Metabolite":"ADP-mannose/GDP-L-fucose/ADP alpha-D-glucoside","DMSO1":"1807468.281","DMSO2":"1824555.75","DMSO3":"1980365.313","DMSO4":"1669776.294","DMSO5":"1940406.135","DMSO6":"1655335.782","CID1":"1577952.516","CID2":"2053162.554","CID3":"2015585.073","CID4":"1743754.167","CID5":"1800185.142","CID6":"1683392.7"},{"Metabolite":"UDP-N-acetyl-alpha-D-glucosamine/UDP-N-acetyl-alpha-D-galactosamine","DMSO1":"48940381.79","DMSO2":"47705778.16","DMSO3":"48529175.4","DMSO4":"53557479.18","DMSO5":"51239614.09","DMSO6":"47179079.82","CID1":"43489120.29","CID2":"52407987.29","CID3":"46583873.35","CID4":"59176221.83","CID5":"47298162.59","CID6":"46273228.92"},{"Metabolite":"Taurodeoxycholic acid/taurochenodeoxycholate","DMSO1":"2100902.151","DMSO2":"1525220.802","DMSO3":"1360030.92","DMSO4":"1890960.228","DMSO5":"1492835.958","DMSO6":"1847834.259","CID1":"314747.703","CID2":"405141.393","CID3":"311887.8","CID4":"279241.968","CID5":"471502.392","CID6":"309009.51"},{"Metabolite":"C27H46O4(3)","DMSO1":"1000","DMSO2":"1000","DMSO3":"1000","DMSO4":"17482.608","DMSO5":"1000","DMSO6":"2958.669","CID1":"1000","CID2":"1000","CID3":"1000","CID4":"1000","CID5":"1000","CID6":"86266.635"},{"Metabolite":"3alpha-7alpha-12alpha-Trihydroxy-5beta-cholestanoate/3alpha-7alpha-12alpha-25-tetrahydroxy-5beta-cholestane-24-one","DMSO1":"1000","DMSO2":"8992.32","DMSO3":"1000","DMSO4":"7429.56","DMSO5":"8707.908","DMSO6":"3329.844","CID1":"1000","CID2":"1000","CID3":"1000","CID4":"1000","CID5":"6733.8","CID6":"1000"},{"Metabolite":"Ercalcitriol","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"4alpha-5-epoxy-8alpha-hydroperoxytocopherone/7-8-epoxy-8alpha-hydroperoxytocopherone","DMSO1":"1000","DMSO2":"1000","DMSO3":"1000","DMSO4":"1000","DMSO5":"1000","DMSO6":"1000","CID1":"1000","CID2":"1000","CID3":"1000","CID4":"1000","CID5":"3105.933","CID6":"9111.609"},{"Metabolite":"L-isoleucine/L-leucine","DMSO1":"1917663172","DMSO2":"3061144819","DMSO3":"3470673932","DMSO4":"2485956126","DMSO5":"2499572391","DMSO6":"2420581654","CID1":"3690727289","CID2":"3297983285","CID3":"3467240286","CID4":"6321771809","CID5":"3162607987","CID6":"3780573977"},{"Metabolite":"thiosulfate","DMSO1":"163592923.5","DMSO2":"5718597.474","DMSO3":"4489893.291","DMSO4":"5903546.88","DMSO5":"7364818.164","DMSO6":"7065326.148","CID1":"2738258.883","CID2":"5386306.086","CID3":"8999295.063","CID4":"5958439.899","CID5":"10480572.72","CID6":"5532071.331"},{"Metabolite":"Diphosphate","DMSO1":"40923517.87","DMSO2":"73309877.23","DMSO3":"75459468.04","DMSO4":"70870995.98","DMSO5":"80462118.2","DMSO6":"77172275.08","CID1":"70716136.18","CID2":"84073615.18","CID3":"54887999.47","CID4":"63641810.96","CID5":"99941238.23","CID6":"94610464.72"},{"Metabolite":"L-cysteate","DMSO1":"728811.453","DMSO2":"515906.367","DMSO3":"457867.242","DMSO4":"222077.685","DMSO5":"294476.151","DMSO6":"235135.887","CID1":"428920.86","CID2":"343911.639","CID3":"484513.476","CID4":"546550.758","CID5":"267158.997","CID6":"253552.659"},{"Metabolite":"D-Glucuronate 1-phosphate","DMSO1":"881324.097","DMSO2":"618095.202","DMSO3":"531204.048","DMSO4":"673834.689","DMSO5":"652353.504","DMSO6":"779043.12","CID1":"3691890.114","CID2":"5195764.047","CID3":"5101057.962","CID4":"1831621.173","CID5":"4725873.39","CID6":"4294209.648"},{"Metabolite":"N-acetyl-L-cystathionine","DMSO1":"713244.294","DMSO2":"1176862.761","DMSO3":"1544943.312","DMSO4":"963886.26","DMSO5":"993140.043","DMSO6":"750365.559","CID1":"1651696.842","CID2":"1924142.712","CID3":"1537452.759","CID4":"1634990.172","CID5":"1232130.876","CID6":"1237440.435"},{"Metabolite":"dCTP","DMSO1":"99468.105","DMSO2":"57995.73","DMSO3":"87562.542","DMSO4":"74521.269","DMSO5":"119934.27","DMSO6":"72011.268","CID1":"75135.069","CID2":"132768.366","CID3":"95063.223","CID4":"66851.613","CID5":"41661.603","CID6":"25158.174"},{"Metabolite":"L-glutamate","DMSO1":"774213923.1","DMSO2":"887820298","DMSO3":"823373144","DMSO4":"858687817.5","DMSO5":"882921070.5","DMSO6":"844781542.8","CID1":"598096369.7","CID2":"661280555.5","CID3":"565952924.7","CID4":"313196256.1","CID5":"581737155.9","CID6":"504904018.1"},{"Metabolite":"myo-inositol","DMSO1":"31264569.76","DMSO2":"24239033.53","DMSO3":"23265170.44","DMSO4":"32305336.88","DMSO5":"32042280.58","DMSO6":"30463290.98","CID1":"26924246.7","CID2":"29691614","CID3":"27317636.32","CID4":"22332353.55","CID5":"29376510.95","CID6":"25398731.39"},{"Metabolite":"uracil","DMSO1":"2717235.183","DMSO2":"2290628.724","DMSO3":"1959999.06","DMSO4":"2430528.897","DMSO5":"3088320.618","DMSO6":"2782888.155","CID1":"3282854.97","CID2":"3479298.039","CID3":"3288950.373","CID4":"6446931.426","CID5":"3770746.794","CID6":"3606915.741"},{"Metabolite":"aspartate","DMSO1":"208387338.5","DMSO2":"199489459.6","DMSO3":"168049617.3","DMSO4":"233715388.9","DMSO5":"234086072.1","DMSO6":"229568772.5","CID1":"261272115.3","CID2":"281001159.3","CID3":"304921930.8","CID4":"186578303.6","CID5":"260820113.9","CID6":"244857748.3"},{"Metabolite":"5-O-phosphonato-alpha-D-ribofuranosyl diphosphate","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"Hypoxanthine","DMSO1":"857684290","DMSO2":"1114307555","DMSO3":"1048014641","DMSO4":"1142974557","DMSO5":"1018667067","DMSO6":"1086129821","CID1":"910935172.3","CID2":"872054844.9","CID3":"1047828916","CID4":"989184853.5","CID5":"907668091.4","CID6":"781964446.4"},{"Metabolite":"5-Amino-1-(5-Phospho-D-ribosyl)imidazole-4-carboxamide","DMSO1":"12508.764","DMSO2":"33075.42","DMSO3":"28749.774","DMSO4":"33293.298","DMSO5":"8093.544","DMSO6":"65221.104","CID1":"34625.142","CID2":"17016.894","CID3":"11578.32","CID4":"1000","CID5":"117431.856","CID6":"69826.83"},{"Metabolite":"IMP","DMSO1":"25376680.14","DMSO2":"82254729.54","DMSO3":"34474269.01","DMSO4":"21744877.51","DMSO5":"97605129.14","DMSO6":"125698607","CID1":"111332941.9","CID2":"54655431.22","CID3":"81108489.97","CID4":"74061179.11","CID5":"412314150.7","CID6":"367075946"},{"Metabolite":"GMP","DMSO1":"7882033.605","DMSO2":"9265959.003","DMSO3":"7461807.624","DMSO4":"8085356.868","DMSO5":"10754840.15","DMSO6":"16570165.38","CID1":"13926952.6","CID2":"11007963.87","CID3":"14656509.4","CID4":"11039041.92","CID5":"27088941.23","CID6":"23331418.83"},{"Metabolite":"GDP","DMSO1":"9982245.144","DMSO2":"9112406.898","DMSO3":"9573674.55","DMSO4":"9780236.961","DMSO5":"12621161.17","DMSO6":"11388476.31","CID1":"10312302.32","CID2":"11905937.94","CID3":"9615934.908","CID4":"9807727.305","CID5":"11989048.59","CID6":"11310577.76"},{"Metabolite":"GTP","DMSO1":"10317117.97","DMSO2":"6521427.594","DMSO3":"9227729.952","DMSO4":"9827239.764","DMSO5":"12671744.22","DMSO6":"7192347.552","CID1":"5416497.999","CID2":"7652311.98","CID3":"5236491.399","CID4":"6016069.113","CID5":"4058680.755","CID6":"4330472.991"},{"Metabolite":"AMP","DMSO1":"71281414.26","DMSO2":"88326781.36","DMSO3":"75358701.18","DMSO4":"103030499.6","DMSO5":"133223027.3","DMSO6":"167737211.6","CID1":"108081944.7","CID2":"104183960.2","CID3":"110447064.8","CID4":"117387798.7","CID5":"225644897.8","CID6":"212335440.9"},{"Metabolite":"ADP","DMSO1":"95309860.04","DMSO2":"120991797.1","DMSO3":"125304928.3","DMSO4":"126245634.1","DMSO5":"147534050.9","DMSO6":"143795343","CID1":"127317590.9","CID2":"138907423.6","CID3":"136761213.2","CID4":"130697198.1","CID5":"110838221.7","CID6":"106285366.8"},{"Metabolite":"ATP","DMSO1":"311280840.5","DMSO2":"189237046.8","DMSO3":"303384204.7","DMSO4":"235170037.9","DMSO5":"335561965.7","DMSO6":"173295465.1","CID1":"168381415.2","CID2":"233434222.1","CID3":"165318114.5","CID4":"164328825.4","CID5":"92448938.52","CID6":"102492748"},{"Metabolite":"orotate","DMSO1":"519374.922","DMSO2":"356705.469","DMSO3":"510978.936","DMSO4":"470381.304","DMSO5":"490733.538","DMSO6":"460011.303","CID1":"441523.2","CID2":"309998.718","CID3":"536158.359","CID4":"350881.233","CID5":"376618.287","CID6":"352165.065"},{"Metabolite":"CMP","DMSO1":"4038905.283","DMSO2":"4883852.202","DMSO3":"4557605.13","DMSO4":"3993163.617","DMSO5":"4615056.408","DMSO6":"6867866.55","CID1":"6771046.089","CID2":"5834748.852","CID3":"8219674.086","CID4":"6774240.978","CID5":"9562893.267","CID6":"9159492.87"},{"Metabolite":"CDP","DMSO1":"4636451.376","DMSO2":"4586292.213","DMSO3":"4925616.192","DMSO4":"5016757.668","DMSO5":"6740488.968","DMSO6":"6275784.648","CID1":"5829386.04","CID2":"5830771.212","CID3":"6256170.186","CID4":"6293417.775","CID5":"8619427.584","CID6":"7793276.538"},{"Metabolite":"CTP","DMSO1":"7061494.617","DMSO2":"4832463.45","DMSO3":"7352272.887","DMSO4":"7375993.839","DMSO5":"9519601.587","DMSO6":"5213368.584","CID1":"4179263.859","CID2":"6313922.343","CID3":"4341164.304","CID4":"5931243.651","CID5":"3218787.891","CID6":"3471421.884"},{"Metabolite":"UMP","DMSO1":"33309851.34","DMSO2":"32892651.44","DMSO3":"29570342.57","DMSO4":"31549954.65","DMSO5":"33286280.96","DMSO6":"40607710.17","CID1":"34789078.58","CID2":"36602416.08","CID3":"37111622.86","CID4":"38185253.54","CID5":"48136412.39","CID6":"43908299.94"},{"Metabolite":"UDP","DMSO1":"14378824.16","DMSO2":"14810950.31","DMSO3":"16734915.95","DMSO4":"17462771.72","DMSO5":"21478210.24","DMSO6":"21302405.23","CID1":"18280136.32","CID2":"19402941.01","CID3":"19887701.18","CID4":"16829916.28","CID5":"26604486.88","CID6":"24112408.61"},{"Metabolite":"UTP","DMSO1":"26831289.13","DMSO2":"17228525.59","DMSO3":"26541264.85","DMSO4":"22582332.64","DMSO5":"31554772.51","DMSO6":"16896267.52","CID1":"15458173.25","CID2":"20599162.61","CID3":"15033172.67","CID4":"16502503.43","CID5":"10416672.54","CID6":"11009465.83"},{"Metabolite":"dUDP","DMSO1":"446472.918","DMSO2":"196483.284","DMSO3":"147062.214","DMSO4":"208672.077","DMSO5":"212951.67","DMSO6":"206483.943","CID1":"116535.21","CID2":"121177.071","CID3":"380759.967","CID4":"220381.215","CID5":"140305.677","CID6":"87090.786"},{"Metabolite":"inosine","DMSO1":"101463240.5","DMSO2":"126116915.3","DMSO3":"132503349.3","DMSO4":"93985298.87","DMSO5":"155019377.1","DMSO6":"96487069.44","CID1":"176976785.9","CID2":"127336954.8","CID3":"152420398.7","CID4":"129632114.8","CID5":"193378336.3","CID6":"167416764.6"},{"Metabolite":"guanosine","DMSO1":"14405001.87","DMSO2":"21130169.93","DMSO3":"17210785.94","DMSO4":"18096023.31","DMSO5":"18014018.5","DMSO6":"17889524.07","CID1":"25399387.54","CID2":"25308355.81","CID3":"30404882.6","CID4":"53135559.87","CID5":"25688139.17","CID6":"26041909.84"},{"Metabolite":"cytidine","DMSO1":"10309588.1","DMSO2":"10457599.31","DMSO3":"10861601.54","DMSO4":"11733020.5","DMSO5":"12079337.56","DMSO6":"11456427.14","CID1":"15607407.29","CID2":"17929592.54","CID3":"15788142.45","CID4":"27523559.55","CID5":"17833553.22","CID6":"19293324.43"},{"Metabolite":"uridine","DMSO1":"40166002.16","DMSO2":"32506806.78","DMSO3":"34230224.54","DMSO4":"48743048.43","DMSO5":"44591319.62","DMSO6":"49957866.57","CID1":"60022990.08","CID2":"62863778.79","CID3":"55230832.3","CID4":"87415153.55","CID5":"57775892.37","CID6":"63847261.91"},{"Metabolite":"Thymidine","DMSO1":"355391.907","DMSO2":"306650.526","DMSO3":"403081.761","DMSO4":"352952.346","DMSO5":"467420.547","DMSO6":"396041.28","CID1":"2757566.28","CID2":"1595564.019","CID3":"4173019.686","CID4":"11900263.68","CID5":"1446656.649","CID6":"1570161.843"},{"Metabolite":"Deoxyinosine","DMSO1":"1579926.303","DMSO2":"1538667.078","DMSO3":"1576302.081","DMSO4":"1677753.411","DMSO5":"1584762.792","DMSO6":"1533505.329","CID1":"2814823.665","CID2":"2880757.989","CID3":"4230593.472","CID4":"13629210.47","CID5":"2584377.597","CID6":"2555832.342"},{"Metabolite":"Deoxyuridine","DMSO1":"223044.678","DMSO2":"358094.28","DMSO3":"481880.169","DMSO4":"314129.307","DMSO5":"350876.451","DMSO6":"202566.186","CID1":"5180392.989","CID2":"1885776.27","CID3":"5469989.634","CID4":"5337677.697","CID5":"1610554.194","CID6":"1857124.167"},{"Metabolite":"alpha-D-glucose","DMSO1":"81965250.54","DMSO2":"86425526.42","DMSO3":"77651457.27","DMSO4":"78845729.52","DMSO5":"78283734.88","DMSO6":"69600233.64","CID1":"57887771.28","CID2":"31626719.44","CID3":"36658987.43","CID4":"23763785.15","CID5":"26803467.01","CID6":"23825599.45"},{"Metabolite":"G6P/F6P","DMSO1":"90462594.15","DMSO2":"93743210.33","DMSO3":"92307199.13","DMSO4":"93407412.91","DMSO5":"107957590.5","DMSO6":"84390187.78","CID1":"80217457.08","CID2":"88229073.06","CID3":"80196955.16","CID4":"59735429.55","CID5":"91511282.14","CID6":"77991040.2"},{"Metabolite":"beta-D-Fructose 1,6-bisphosphate","DMSO1":"20783151.1","DMSO2":"19736362.68","DMSO3":"24033880.58","DMSO4":"27748057.16","DMSO5":"37358635.89","DMSO6":"32846322.26","CID1":"16344786.81","CID2":"24105967.31","CID3":"16024975.13","CID4":"12472367.72","CID5":"29028712.84","CID6":"27625541.8"},{"Metabolite":"Dihydroxyacetone phosphate","DMSO1":"2268848.157","DMSO2":"2298079.107","DMSO3":"2455291.383","DMSO4":"2775262.803","DMSO5":"3373376.181","DMSO6":"2766462.939","CID1":"1906549.026","CID2":"2285720.793","CID3":"1533396.522","CID4":"1920879.072","CID5":"2894796.474","CID6":"2629656.399"},{"Metabolite":"D-Glycerate 3-phosphate/D-Glycerate 2-phosphate","DMSO1":"19927889.67","DMSO2":"28265174.83","DMSO3":"34041866.93","DMSO4":"29004884.88","DMSO5":"33633410.03","DMSO6":"40402292.64","CID1":"26822061.53","CID2":"29799489.95","CID3":"24217762.93","CID4":"18263089.13","CID5":"33554019.65","CID6":"33617721.77"},{"Metabolite":"Phosphoenolpyruvate","DMSO1":"6199116.12","DMSO2":"7813773.336","DMSO3":"8930758.842","DMSO4":"7222811.595","DMSO5":"6854687.745","DMSO6":"8384232.765","CID1":"5779978.347","CID2":"6279782.382","CID3":"6363780.078","CID4":"4432371.114","CID5":"6778697.361","CID6":"6717046.83"},{"Metabolite":"lactate","DMSO1":"833702949.8","DMSO2":"907585357","DMSO3":"912686521.8","DMSO4":"1001747927","DMSO5":"804738591.7","DMSO6":"859552235.1","CID1":"1068913051","CID2":"942874661.7","CID3":"1095784931","CID4":"1267416407","CID5":"1090924249","CID6":"1088816135"},{"Metabolite":"citrate/isocitrate","DMSO1":"803818661.5","DMSO2":"1059814755","DMSO3":"1154572271","DMSO4":"722485083.9","DMSO5":"898641897","DMSO6":"677495862.7","CID1":"1288146299","CID2":"1052638328","CID3":"1131335362","CID4":"989649164.2","CID5":"721886290.7","CID6":"825573211.6"},{"Metabolite":"cis-aconitate","DMSO1":"6633767.955","DMSO2":"9562969.134","DMSO3":"10226775.27","DMSO4":"6353358.444","DMSO5":"7176690.435","DMSO6":"5419180.659","CID1":"11072519.15","CID2":"9194168.676","CID3":"9084001.08","CID4":"8418253.995","CID5":"5475587.616","CID6":"6005721.108"},{"Metabolite":"2-oxoglutarate","DMSO1":"3433163.7","DMSO2":"2893007.172","DMSO3":"3687835.38","DMSO4":"2836470.234","DMSO5":"2801260.614","DMSO6":"1811393.952","CID1":"2146590.048","CID2":"2308671.117","CID3":"2645886.993","CID4":"1590092.931","CID5":"1723633.26","CID6":"1409428.47"},{"Metabolite":"succinate","DMSO1":"53441688.2","DMSO2":"67334531.75","DMSO3":"66618762.78","DMSO4":"60599988.44","DMSO5":"55163680.45","DMSO6":"51057592.08","CID1":"53250488.23","CID2":"57682653.23","CID3":"49970250.62","CID4":"50744807.89","CID5":"48508907.13","CID6":"46475273.08"},{"Metabolite":"fumarate","DMSO1":"42080109.2","DMSO2":"43955200.19","DMSO3":"47876223.32","DMSO4":"44821067.65","DMSO5":"49376690.77","DMSO6":"44530472.25","CID1":"60197740.49","CID2":"64654453.79","CID3":"60234611.34","CID4":"56146898.67","CID5":"67853003.8","CID6":"64225853.95"},{"Metabolite":"malate","DMSO1":"400049986.9","DMSO2":"432982722.4","DMSO3":"481691697.5","DMSO4":"443315037.7","DMSO5":"471837222.3","DMSO6":"437499934.9","CID1":"570374332.1","CID2":"622498313.4","CID3":"572172903.5","CID4":"565697845.5","CID5":"666593132.3","CID6":"636631108.8"},{"Metabolite":"acetoacetate","DMSO1":"25003539.27","DMSO2":"20835050.02","DMSO3":"15421858.53","DMSO4":"15380908.25","DMSO5":"12800018.73","DMSO6":"10409868.51","CID1":"21346737.62","CID2":"16578550.65","CID3":"15868394.82","CID4":"12079638.59","CID5":"10901278.41","CID6":"9907409.919"},{"Metabolite":"2-Hydroxyglutarate","DMSO1":"6468353.637","DMSO2":"7117461.072","DMSO3":"7355781.819","DMSO4":"6427023.024","DMSO5":"6105615.321","DMSO6":"5404609.155","CID1":"6852493.926","CID2":"6045101.718","CID3":"7661630.16","CID4":"11119573.48","CID5":"5532689.985","CID6":"5099459.238"},{"Metabolite":"dUMP","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"dTMP","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"dTTP","DMSO1":"78289.89","DMSO2":"31910.775","DMSO3":"173077.284","DMSO4":"12203.334","DMSO5":"93847.701","DMSO6":"19825.626","CID1":"53381.355","CID2":"60484.182","CID3":"43933.617","CID4":"94812.06","CID5":"1000","CID6":"27399.528"},{"Metabolite":"dATP","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"ADP-ribose","DMSO1":"553582.683","DMSO2":"200301.291","DMSO3":"232530.087","DMSO4":"213639.81","DMSO5":"281520.588","DMSO6":"261922.383","CID1":"152243.688","CID2":"416814.378","CID3":"228150.171","CID4":"169252.977","CID5":"192392.202","CID6":"232394.115"},{"Metabolite":"NADH","DMSO1":"91683.78","DMSO2":"210002.628","DMSO3":"163873.596","DMSO4":"143399.637","DMSO5":"231152.586","DMSO6":"152841.678","CID1":"124199.928","CID2":"205983.807","CID3":"95543.217","CID4":"21453.63","CID5":"216892.257","CID6":"119423.895"},{"Metabolite":"NADPH","DMSO1":"0","DMSO2":"0","DMSO3":"0","DMSO4":"0","DMSO5":"0","DMSO6":"0","CID1":"0","CID2":"0","CID3":"0","CID4":"0","CID5":"0","CID6":"0"},{"Metabolite":"pyruvate","DMSO1":"14997715.33","DMSO2":"14823997.52","DMSO3":"12161094.77","DMSO4":"12328665.29","DMSO5":"12537214.67","DMSO6":"11176975.01","CID1":"13546814.43","CID2":"12699796.49","CID3":"15272399.44","CID4":"13182870.45","CID5":"12997343.96","CID6":"12256222.04"}],
+
+"Metabolites":[{"Metabolite":"oxalate","Chemical formula":"C2H2O4"},{"Metabolite":"Hypotaurine","Chemical formula":"C2H7NO2S"},{"Metabolite":"Taurine","Chemical formula":"C2H7NO3S"},{"Metabolite":"C3H4O2(3)","Chemical formula":"C3H4O2"},{"Metabolite":"Glycerol 3-phosphate","Chemical formula":"C3H9O6P"},{"Metabolite":"O-Phospho-L-serine","Chemical formula":"C3H8NO6P"},{"Metabolite":"L-erythrulose","Chemical formula":"C4H8O4"},{"Metabolite":"L-threonate","Chemical formula":"C4H8O5"},{"Metabolite":"allantoate","Chemical formula":"C4H8N4O4"},{"Metabolite":"D-Erythrose 4-phosphate","Chemical formula":"C4H9O7P"},{"Metabolite":"N-phosphocreatinate","Chemical formula":"C4H10N3O5P"},{"Metabolite":"3-methyl-2-oxobutanoate","Chemical formula":"C5H8O3"},{"Metabolite":"beta-hydroxy-beta-methylbutyrate","Chemical formula":"C5H10O3"},{"Metabolite":"Xanthine","Chemical formula":"C5H4N4O2"},{"Metabolite":"7,9-dihydro-1H-purine-2688(3H)-trione","Chemical formula":"C5H4N4O3"},{"Metabolite":"N-Carbamoyl-L-aspartate","Chemical formula":"C5H8N2O5"},{"Metabolite":"5-Hydroxyisourate","Chemical formula":"C5H4N4O4"},{"Metabolite":"5-Phospho-beta-D-ribosylamine","Chemical formula":"C5H12NO7P"},{"Metabolite":"(R)-2-hydroxy-4-methylpentanoate","Chemical formula":"C6H12O3"},{"Metabolite":"4-nitrophenolate","Chemical formula":"C6H5NO3"},{"Metabolite":"2-methylglutaconic acid","Chemical formula":"C6H8O4"},{"Metabolite":"adipic acid","Chemical formula":"C6H10O4"},{"Metabolite":"lysine","Chemical formula":"C6H14N2O2"},{"Metabolite":"2-aminomuconate","Chemical formula":"C6H7NO4"},{"Metabolite":"2-oxoadipate","Chemical formula":"C6H8O5"},{"Metabolite":"erythro-5-hydroxy-L-lysinium","Chemical formula":"C6H14N2O3"},{"Metabolite":"arginine","Chemical formula":"C6H14N4O2"},{"Metabolite":"4-Nitrophenyl sulfate","Chemical formula":"C6H5NO6S"},{"Metabolite":"L-Fucose 1-phosphate","Chemical formula":"C6H13O8P"},{"Metabolite":"D-Glucosamine 6-phosphate","Chemical formula":"C6H14NO8P"},{"Metabolite":"6-Phosphogluconic acid","Chemical formula":"C6H13O10P"},{"Metabolite":"4-hydroxybenzoate/Gentisate aldehyde","Chemical formula":"C7H6O3"},{"Metabolite":"quinolinate","Chemical formula":"C7H5NO4"},{"Metabolite":"2-acetamido-5-oxopentanoate","Chemical formula":"C7H11NO4"},{"Metabolite":"N-acetyl-L-glutamate","Chemical formula":"C7H11NO5"},{"Metabolite":"L-cystathionine","Chemical formula":"C7H14N2O4S"},{"Metabolite":"N1-(5-Phospho-D-ribosyl)glycinamide","Chemical formula":"C7H15N2O8P"},{"Metabolite":"Sedoheptulose 7-phosphate","Chemical formula":"C7H15O10P"},{"Metabolite":"sedoheptulose 1,7-bisphosphate","Chemical formula":"C7H16O13P2"},{"Metabolite":"fructoseglycine","Chemical formula":"C8H15NO7"},{"Metabolite":"Sulfate derivative of norepinephrine","Chemical formula":"C8H11NO6S"},{"Metabolite":"N2-Formyl-N1-(5-phospho-D-ribosyl)glycinamide","Chemical formula":"C8H15N2O9P"},{"Metabolite":"nonanoate","Chemical formula":"C9H18O2"},{"Metabolite":"4-hydroperoxy-2-nonenal","Chemical formula":"C9H16O3"},{"Metabolite":"Azelaic acid","Chemical formula":"C9H16O4"},{"Metabolite":"(R)-Pantothenate","Chemical formula":"C9H17NO5"},{"Metabolite":"carnosine","Chemical formula":"C9H14N4O3"},{"Metabolite":"gama-L-glutamyl-L-alpha-aminobutyrate","Chemical formula":"C9H16N2O5"},{"Metabolite":"Galactosylglycerol","Chemical formula":"C9H18O8"},{"Metabolite":"S-[2-carboxy-1-(1 H-imidazol-4-yl)ethyl]-L-cysteine","Chemical formula":"C9H13N3O4S"},{"Metabolite":"N-acetyl-seryl-aspartate","Chemical formula":"C9H14N2O7"},{"Metabolite":"3-Deoxy-D-glycero-D-galacto-2-nonulosonic acid","Chemical formula":"C9H16O9"},{"Metabolite":"2-keto-3-deoxy-D-glycero-D-galactononic acid 9-phosphate","Chemical formula":"C9H17O12P"},{"Metabolite":"Perillic acid","Chemical formula":"C10H14O2"},{"Metabolite":"trans-4,5-epoxy-2(E)-decenal","Chemical formula":"C10H16O2"},{"Metabolite":"caprate","Chemical formula":"C10H20O2"},{"Metabolite":"kynurenate","Chemical formula":"C10H7NO3"},{"Metabolite":"N(omega)-(L-Arginino)succinate","Chemical formula":"C10H18N4O6"},{"Metabolite":"dIMP","Chemical formula":"C10H13N4O7P"},{"Metabolite":"L-tryptophan","Chemical formula":"C11H12N2O2"},{"Metabolite":"laurate","Chemical formula":"C12H24O2"},{"Metabolite":"omega hydroxy dodecanoate (n-C12:0)","Chemical formula":"C12H24O3"},{"Metabolite":"Dodecanedioic acid","Chemical formula":"C12H22O4"},{"Metabolite":"fructosyllysine","Chemical formula":"C12H24N2O7"},{"Metabolite":"tetradecenoate (n-C14:1)","Chemical formula":"C14H26O2"},{"Metabolite":"myristate","Chemical formula":"C14H28O2"},{"Metabolite":"6(S)-hydroxy-tetradeca-2E4E8Z-trienoate/6(R)-hydroxy-tetradeca-2E4E8Z-trienoate","Chemical formula":"C14H22O3"},{"Metabolite":"omega hydroxy tetradecanoate (n-C14:0)","Chemical formula":"C14H28O3"},{"Metabolite":"3(S)6(R)-dihydroxy-tetradec-8Z-enoate/3(S)6(S)-dihydroxy-tetradec-8Z-enoate","Chemical formula":"C14H26O4"},{"Metabolite":"pentadecanoate","Chemical formula":"C15H30O2"},{"Metabolite":"palmitoleate","Chemical formula":"C16H30O2"},{"Metabolite":"palmitate","Chemical formula":"C16H32O2"},{"Metabolite":"omega hydroxy hexadecanoate (n-C16:0)","Chemical formula":"C16H32O3"},{"Metabolite":"11'-Carboxy-alpha-chromanol","Chemical formula":"C16H22O4"},{"Metabolite":"Hexadecanedioic acid","Chemical formula":"C16H30O4"},{"Metabolite":"margarate","Chemical formula":"C17H34O2"},{"Metabolite":"stearate","Chemical formula":"C18H36O2"},{"Metabolite":"12,13-epoxy-9-hydroperoxy-10E-octadecenoate","Chemical formula":"C18H32O5"},{"Metabolite":"estrone 3-sulfate","Chemical formula":"C18H22O5S"},{"Metabolite":"8,11,14-Eicosatrienoic acid (DGLA)","Chemical formula":"C20H34O2"},{"Metabolite":"Eicosenoic acid","Chemical formula":"C20H38O2"},{"Metabolite":"15(S)-Hydroxyeicosatrienoic acid","Chemical formula":"C20H34O3"},{"Metabolite":"N-Acetylneuraminate 9-phosphate","Chemical formula":"C11H20NO12P"},{"Metabolite":"fructoselysine 3-phosphate","Chemical formula":"C12H25N2O10P"},{"Metabolite":"(R)-S-lactoylglutathionate","Chemical formula":"C13H21N3O8S"},{"Metabolite":"UDP-alpha-D-xylose","Chemical formula":"C14H22N2O16P2"},{"Metabolite":"UDP-D-glucuronate","Chemical formula":"C15H22N2O18P2"},{"Metabolite":"GDP-D-mannose","Chemical formula":"C16H25N5O16P2"},{"Metabolite":"2-hydroxyamino-MeIQx-N2-(beta-1-glucosiduronyl)-2-hydroxyamino-3-8-dimethylimidazo[4-5-f]quinoxaline","Chemical formula":"C17H19N5O7"},{"Metabolite":"docosanedioicacid","Chemical formula":"C22H42O4"},{"Metabolite":"lithocholate","Chemical formula":"C24H40O3"},{"Metabolite":"glycolithocholate","Chemical formula":"C26H43NO4"},{"Metabolite":"glycochenodeoxycholate","Chemical formula":"C26H43NO5"},{"Metabolite":"taurolithocholate","Chemical formula":"C26H45NO5S"},{"Metabolite":"sulfoglycolithocholate","Chemical formula":"C26H43NO7S"},{"Metabolite":"cholesterol sulfate","Chemical formula":"C27H46O4S"},{"Metabolite":"13-carboxy-alpha-tocopherol","Chemical formula":"C29H48O4"},{"Metabolite":"3-oxopropanoate","Chemical formula":"C3H4O3"},{"Metabolite":"Malonate/3-hydroxypyruvate","Chemical formula":"C3H4O4"},{"Metabolite":"D-glycerate","Chemical formula":"C3H6O4"},{"Metabolite":"1,3-diphosphoglycerate /2,3-diphosphoglycerate /(1,3BPG or2,3BPG)","Chemical formula":"C3H8O10P2"},{"Metabolite":"C4H6O3(3)","Chemical formula":"C4H6O3"},{"Metabolite":"C4H8O3(3)","Chemical formula":"C4H8O3"},{"Metabolite":"5-oxoproline/L-1-Pyrroline-3-hydroxy-5-carboxylate","Chemical formula":"C5H7NO3"},{"Metabolite":"itaconate/Mesaconate","Chemical formula":"C5H6O4"},{"Metabolite":"L-4-hydroxyglutamate semialdehyde","Chemical formula":"C5H9NO4"},{"Metabolite":"C5H10O5(6)","Chemical formula":"C5H10O5"},{"Metabolite":"L-arabinitol/xylitol/D-ribitol","Chemical formula":"C5H12O5"},{"Metabolite":"L-xylonate/L-lyxonate","Chemical formula":"C5H10O6"},{"Metabolite":"2-deoxy-D-ribose 5-phosphate/2-Deoxy-D-ribose 1-phosphate","Chemical formula":"C5H11O7P"},{"Metabolite":"ribose-phosphate","Chemical formula":"C5H11O8P"},{"Metabolite":"3-methyl-2-oxopentanoate/4-methyl-2-oxopentanoate(ketoleucine)","Chemical formula":"C6H10O3"},{"Metabolite":"N-Formimidoyl-L-glutamate","Chemical formula":"C6H10N2O4"},{"Metabolite":"N-acetyl-L-aspartate/2-Amino-3-oxoadipate","Chemical formula":"C6H9NO5"},{"Metabolite":"C6H12O6(5)","Chemical formula":"C6H12O6"},{"Metabolite":"L-Iditol/D-glucitol/galactitol","Chemical formula":"C6H14O6"},{"Metabolite":"3-dehydro-L-gulonate/D-glucuronate/L-iduronate","Chemical formula":"C6H10O7"},{"Metabolite":"gulonate","Chemical formula":"C6H12O7"},{"Metabolite":"5-Methylthio-5-deoxy-D-ribulose 1-phosphate/5-Methylthio-5-deoxy-D-ribose 1-phosphate","Chemical formula":"C6H13O7PS"},{"Metabolite":"Methylisocitric acid/2-methylcitrate","Chemical formula":"C7H10O7"},{"Metabolite":"phenylacetate/(4-hydroxyphenyl)acetaldehyde","Chemical formula":"C8H8O2"},{"Metabolite":"4-Hydroxyphenylacetate/2-Hydroxyphenylacetate/3,4-Dihydroxyphenylacetaldehyde","Chemical formula":"C8H8O3"},{"Metabolite":"N-formylanthranilate/noradrenochrome","Chemical formula":"C8H7NO3"},{"Metabolite":"4-hydroxy-2-nonenal/3,4-epoxynonanal","Chemical formula":"C9H16O2"},{"Metabolite":"adrenochrome/N-benzoylglycinate","Chemical formula":"C9H9NO3"},{"Metabolite":"4(R)-hydroxy-dodec-6Z-enoate/4(S)-hydroxy-dodec-6Z-enoate","Chemical formula":"C12H22O3"},{"Metabolite":"C14H24O3(4)","Chemical formula":"C14H24O3"},{"Metabolite":"3-oxo-6(R)-hydroxy-tetradec-8-cis-enoate/3-oxo-6(S)-hydroxy-tetradec-8Z-enoate","Chemical formula":"C14H24O4"},{"Metabolite":"8(R)-hydroxy-hexadeca-2E4E6E10Z-tetraenoate/8(S)-hydroxy-hexadeca-2E4E6E10Z-tetraenoate","Chemical formula":"C16H24O3"},{"Metabolite":"C16H26O3(4)","Chemical formula":"C16H26O3"},{"Metabolite":"3-oxo-8(R)-hydroxy-hexadeca-6E10Z-dienoate/3-oxo-8(S)-hydroxy-hexadeca-6E10Z-dienoate","Chemical formula":"C16H26O4"},{"Metabolite":"linoleic acid/linoelaidic acid (all trans C18:2)/octadecadienoate (n-C18:2)","Chemical formula":"C18H32O2"},{"Metabolite":"oleic acid/elaidate/trans-vaccenate","Chemical formula":"C18H34O2"},{"Metabolite":"9(10)-EpOME/12(13)-EpOME","Chemical formula":"C18H32O3"},{"Metabolite":"9,10-hydroxyoctadec-12(Z)-enoate/12,13-hydroxyoctadec-9(Z)-enoate","Chemical formula":"C18H34O4"},{"Metabolite":"pristanic acid","Chemical formula":"C19H38O2"},{"Metabolite":"C20H30O2(4)","Chemical formula":"C20H30O2"},{"Metabolite":"arachidonic acid","Chemical formula":"C20H32O2"},{"Metabolite":"phytanic acid/arachidic acid","Chemical formula":"C20H40O2"},{"Metabolite":"C20H30O3(6)","Chemical formula":"C20H30O3"},{"Metabolite":"C20H32O3(12)","Chemical formula":"C20H32O3"},{"Metabolite":"C20H30O4(18)","Chemical formula":"C20H30O4"},{"Metabolite":"C20H32O4(21)","Chemical formula":"C20H32O4"},{"Metabolite":"C20H34O4(4)","Chemical formula":"C20H34O4"},{"Metabolite":"docosahexaenoate(DHA)","Chemical formula":"C22H32O2"},{"Metabolite":"clupanodonic acid/docosa-4,7,10,13,16-pentaenoic acid","Chemical formula":"C22H34O2"},{"Metabolite":"UDP-D-glucose/UDP-D-galactose","Chemical formula":"C15H24N2O17P2"},{"Metabolite":"ADP-mannose/GDP-L-fucose/ADP alpha-D-glucoside","Chemical formula":"C16H25N5O15P2"},{"Metabolite":"UDP-N-acetyl-alpha-D-glucosamine/UDP-N-acetyl-alpha-D-galactosamine","Chemical formula":"C17H27N3O17P2"},{"Metabolite":"Taurodeoxycholic acid/taurochenodeoxycholate","Chemical formula":"C26H45NO6S"},{"Metabolite":"C27H46O4(3)","Chemical formula":"C27H46O4"},{"Metabolite":"3alpha-7alpha-12alpha-Trihydroxy-5beta-cholestanoate/3alpha-7alpha-12alpha-25-tetrahydroxy-5beta-cholestane-24-one","Chemical formula":"C27H46O5"},{"Metabolite":"Ercalcitriol","Chemical formula":"C28H44O3"},{"Metabolite":"4alpha-5-epoxy-8alpha-hydroperoxytocopherone/7-8-epoxy-8alpha-hydroperoxytocopherone","Chemical formula":"C29H50O5"},{"Metabolite":"L-isoleucine/L-leucine","Chemical formula":"C6H13NO2"},{"Metabolite":"thiosulfate","Chemical formula":"H2O3S2"},{"Metabolite":"Diphosphate","Chemical formula":"H4O7P2"},{"Metabolite":"L-cysteate","Chemical formula":"C3H7NO5S"},{"Metabolite":"D-Glucuronate 1-phosphate","Chemical formula":"C6H11O10P"},{"Metabolite":"N-acetyl-L-cystathionine","Chemical formula":"C9H16N2O5S"},{"Metabolite":"dCTP","Chemical formula":"C9H16N3O13P3"},{"Metabolite":"L-glutamate","Chemical formula":"C5H9NO4"},{"Metabolite":"myo-inositol","Chemical formula":"C6H12O6"},{"Metabolite":"uracil","Chemical formula":"C4H4N2O2"},{"Metabolite":"aspartate","Chemical formula":"C4H7NO4"},{"Metabolite":"5-O-phosphonato-alpha-D-ribofuranosyl diphosphate","Chemical formula":"C5H13O14P3"},{"Metabolite":"Hypoxanthine","Chemical formula":"C5H4N4O"},{"Metabolite":"5-Amino-1-(5-Phospho-D-ribosyl)imidazole-4-carboxamide","Chemical formula":"C9H15N4O8P"},{"Metabolite":"IMP","Chemical formula":"C10H13N4O8P"},{"Metabolite":"GMP","Chemical formula":"C10H14N5O8P"},{"Metabolite":"GDP","Chemical formula":"C10H15N5O11P2"},{"Metabolite":"GTP","Chemical formula":"C10H16N5O14P3"},{"Metabolite":"AMP","Chemical formula":"C10H14N5O7P"},{"Metabolite":"ADP","Chemical formula":"C10H15N5O10P2"},{"Metabolite":"ATP","Chemical formula":"C10H16N5O13P3"},{"Metabolite":"orotate","Chemical formula":"C5H4N2O4"},{"Metabolite":"CMP","Chemical formula":"C9H14N3O8P"},{"Metabolite":"CDP","Chemical formula":"C9H15N3O11P2"},{"Metabolite":"CTP","Chemical formula":"C9H16N3O14P3"},{"Metabolite":"UMP","Chemical formula":"C9H13N2O9P"},{"Metabolite":"UDP","Chemical formula":"C9H14N2O12P2"},{"Metabolite":"UTP","Chemical formula":"C9H15N2O15P3"},{"Metabolite":"dUDP","Chemical formula":"C9H14N2O11P2"},{"Metabolite":"inosine","Chemical formula":"C10H12N4O5"},{"Metabolite":"guanosine","Chemical formula":"C10H13N5O5"},{"Metabolite":"cytidine","Chemical formula":"C9H13N3O5"},{"Metabolite":"uridine","Chemical formula":"C9H12N2O6"},{"Metabolite":"Thymidine","Chemical formula":"C10H14N2O5"},{"Metabolite":"Deoxyinosine","Chemical formula":"C10H12N4O4"},{"Metabolite":"Deoxyuridine","Chemical formula":"C9H12N2O5"},{"Metabolite":"alpha-D-glucose","Chemical formula":"C6H12O6"},{"Metabolite":"G6P/F6P","Chemical formula":"C6H13O9P"},{"Metabolite":"beta-D-Fructose 1,6-bisphosphate","Chemical formula":"C6H14O12P2"},{"Metabolite":"Dihydroxyacetone phosphate","Chemical formula":"C3H7O6P"},{"Metabolite":"D-Glycerate 3-phosphate/D-Glycerate 2-phosphate","Chemical formula":"C3H7O7P"},{"Metabolite":"Phosphoenolpyruvate","Chemical formula":"C3H5O6P"},{"Metabolite":"lactate","Chemical formula":"C3H6O3"},{"Metabolite":"citrate/isocitrate","Chemical formula":"C6H8O7"},{"Metabolite":"cis-aconitate","Chemical formula":"C6H6O6"},{"Metabolite":"2-oxoglutarate","Chemical formula":"C5H6O5"},{"Metabolite":"succinate","Chemical formula":"C4H6O4"},{"Metabolite":"fumarate","Chemical formula":"C4H4O4"},{"Metabolite":"malate","Chemical formula":"C4H6O5"},{"Metabolite":"acetoacetate","Chemical formula":"C4H6O3"},{"Metabolite":"2-Hydroxyglutarate","Chemical formula":"C5H8O5"},{"Metabolite":"dUMP","Chemical formula":"C9H13N2O8P"},{"Metabolite":"dTMP","Chemical formula":"C10H14N2O8P"},{"Metabolite":"dTTP","Chemical formula":"C10H17N2O14P3"},{"Metabolite":"dATP","Chemical formula":"C10H16N5O12P3"},{"Metabolite":"ADP-ribose","Chemical formula":"C15H23N5O14P2"},{"Metabolite":"NADH","Chemical formula":"C21H29N7O14P2"},{"Metabolite":"NADPH","Chemical formula":"C21H30N7O17P3"},{"Metabolite":"pyruvate","Chemical formula":"C3H4O3"}]
+}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST002119","ANALYSIS_ID":"AN003469","VERSION":"1","CREATED_ON":"March 31, 2022, 8:01 am"},
+
+"PROJECT":{"PROJECT_TITLE":"MNK2 deficiency potentiates beta-cell regeneration via hypertranslation","PROJECT_SUMMARY":"Regenerating pancreatic beta-cells is a potential curative approach for diabetes. We previously identified the small molecule CID661578 as a potent inducer of beta-cell regeneration but its target and mechanism of action have remained unknown. We now screened 257 million yeast clones and determined that CID661578 targets MAP kinase-interacting serine/threonine kinase 2 (MNK2), an interaction we genetically validated in vivo. CID661578 increased beta-cell neogenesis from ductal cells in zebrafish, neonatal pig islet aggregates and human pancreatic ductal organoids. Mechanistically, we found that CID661578 boosts protein synthesis and regeneration by blocking MNK2 from binding eIF4G in the translation initiation complex at the mRNA cap. Unexpectedly, this blocking activity augmented eIF4E-phosphorylation depending on MNK1 and bolstered the interaction between eIF4E and eIF4G, which is necessary for both hypertranslation and beta-cell regeneration. Taken together, our findings demonstrate a targetable role of MNK2-controlled translation in beta-cell regeneration, a role that warrants further investigation in diabetes.","INSTITUTE":"North Carolina State University","LAST_NAME":"Liu","FIRST_NAME":"Xiaojing","ADDRESS":"Polk Hall, RM 128","EMAIL":"xliu68@ncsu.edu","PHONE":"9195154387"},
+
+"STUDY":{"STUDY_TITLE":"Metabolomics analysis of zebrafish response to CID661578 treatment","STUDY_SUMMARY":"zebrafish larvae were treated with DMSO or CID661578 for 24 hours prior to global metabolomics analysis (n=6). Metabolites were extracted from pools of 10 zebrafish larvae at 5 dpf using a 80% methanol-based extraction method. Samples were dried in speed vac and stored in -80C freezer until ready for LC-MS analysis.","INSTITUTE":"North Carolina State University","LAST_NAME":"Liu","FIRST_NAME":"Xiaojing","ADDRESS":"Polk Hall, RM 128","EMAIL":"xliu68@ncsu.edu","PHONE":"9195154387"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Fish","SUBJECT_SPECIES":"Danio rerio","TAXONOMY_ID":"7955"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"DMSO1",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO1.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO2",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO2.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO3",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO3.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO4",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO4.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO5",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO5.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO6",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO6.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID1",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID1.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID2",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID2.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID3",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID3.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID4",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID4.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID5",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID5.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID6",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID6.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO1_Pos",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO1_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO2_Pos",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO2_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO3_Pos",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO3_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO4_Pos",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO4_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO5_Pos",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO5_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO6_Pos",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO6_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID1_Pos",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID1_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID2_Pos",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID2_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID3_Pos",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID3_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID4_Pos",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID4_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID5_Pos",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID5_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID6_Pos",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID6_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO1_Neg",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO1_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO2_Neg",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO2_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO3_Neg",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO3_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO4_Neg",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO4_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO5_Neg",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO5_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO6_Neg",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO6_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID1_Neg",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID1_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID2_Neg",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID2_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID3_Neg",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID3_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID4_Neg",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID4_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID5_Neg",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID5_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID6_Neg",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID6_Neg.raw"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"zebrafish larvae were treated with DMSO or CID661578 for 24 hours prior to global metabolomics analysis (n=6). Metabolites were extracted from pools of 10 zebrafish larvae at 5 dpf using a 80% methanol/water-based extraction method. Detailed metabolite extraction was described previously using 80% methanol/water as solvent (PMID: 24410464, PMID: 24894601, PMID: 25795660) and dry pellets were stored in -80 °C freezer until ready for LC-MS analysis. Pellets were reconstituted into 30 μL of sample solvent (water:methanol:acetonitrile, 2:1:1, v/v), and 5 μL was injected into the LC-MS.","SAMPLE_TYPE":"new"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Chemicals (DMSO orCID661578) were added to the E3 medium for larvae to reach final concentration of 10 uM. Pools of 10 wild-type (WT) larvae at 5 dpf were used for each of the 6 independent biological replicates for DMSO or CID661578 treatment from 4-5 dpf."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Intracellular metabolites were harvested as described previously using 80% methanol/water as solvent (PMID: 24410464, PMID: 24894601, PMID: 25795660) and dry pellets were stored in -80 °C freezer until ready for LC-MS analysis. For metabolite analysis, pellets were reconstituted into 30 μL of sample solvent (water:methanol:acetonitrile, 2:1:1, v/v), and 5 μL was injected into the LC-MS."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"HILIC method is for general metabolomics analysis.","CHROMATOGRAPHY_TYPE":"HILIC","INSTRUMENT_NAME":"Thermo Dionex Ultimate 3000","COLUMN_NAME":"Waters Xbridge amide (100 × 2.1 mm i.d., 3.5 μm)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive Plus Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"It was operated in the full-scan mode (positive ion mode only) with the resolution set at 70 000 (at m/z 200).LC-MS data were analyzed using Sieve 2.0 (Thermo Scientific), and the integrated area under metabolite peak was used to compare the relative abundance of each metabolite in different samples in the same batch."},
+
+"MS_METABOLITE_DATA":{
+"Units":"ion counts",
+
+"Data":[{"Metabolite":"acetyl-CoA","DMSO1_Pos":"133063.821","DMSO2_Pos":"125855.106","DMSO3_Pos":"79763.07","DMSO4_Pos":"68044.05","DMSO5_Pos":"96745.416","DMSO6_Pos":"78967.134","CID1_Pos":"88387.719","CID2_Pos":"79334.541","CID3_Pos":"135358.299","CID4_Pos":"91848.972","CID5_Pos":"96118.131","CID6_Pos":"71600.565"},{"Metabolite":"Propanoyl-CoA","DMSO1_Pos":"31221.399","DMSO2_Pos":"43384.341","DMSO3_Pos":"48726.195","DMSO4_Pos":"13642.125","DMSO5_Pos":"23289.864","DMSO6_Pos":"20121.597","CID1_Pos":"55769.403","CID2_Pos":"50613.171","CID3_Pos":"90764.583","CID4_Pos":"196322.619","CID5_Pos":"58947.492","CID6_Pos":"42712.101"},{"Metabolite":"crotonoyl-CoA","DMSO1_Pos":"0","DMSO2_Pos":"0","DMSO3_Pos":"0","DMSO4_Pos":"0","DMSO5_Pos":"0","DMSO6_Pos":"0","CID1_Pos":"0","CID2_Pos":"0","CID3_Pos":"0","CID4_Pos":"0","CID5_Pos":"0","CID6_Pos":"0"},{"Metabolite":"isobutyryl-CoA","DMSO1_Pos":"26807.508","DMSO2_Pos":"40590.513","DMSO3_Pos":"48781.239","DMSO4_Pos":"17954.34","DMSO5_Pos":"35660.157","DMSO6_Pos":"50901.837","CID1_Pos":"109079.532","CID2_Pos":"62423.67","CID3_Pos":"138773.781","CID4_Pos":"91589.316","CID5_Pos":"149320.842","CID6_Pos":"114692.787"},{"Metabolite":"Isovaleryl-CoA","DMSO1_Pos":"28256.169","DMSO2_Pos":"48897.501","DMSO3_Pos":"58418.079","DMSO4_Pos":"25756.686","DMSO5_Pos":"49561.011","DMSO6_Pos":"52287.744","CID1_Pos":"148009.854","CID2_Pos":"107519.577","CID3_Pos":"184149.873","CID4_Pos":"204500.922","CID5_Pos":"235056.744","CID6_Pos":"203805.444"},{"Metabolite":"malonyl-CoA","DMSO1_Pos":"5929.911","DMSO2_Pos":"5647.824","DMSO3_Pos":"6359.547","DMSO4_Pos":"10227.117","DMSO5_Pos":"12042.84","DMSO6_Pos":"1005.96","CID1_Pos":"11133.408","CID2_Pos":"13926.138","CID3_Pos":"8915.946","CID4_Pos":"2133.798","CID5_Pos":"6277.836","CID6_Pos":"6003.504"},{"Metabolite":"(S)-3-hydroxybutanoyl-CoA","DMSO1_Pos":"0","DMSO2_Pos":"0","DMSO3_Pos":"0","DMSO4_Pos":"0","DMSO5_Pos":"0","DMSO6_Pos":"0","CID1_Pos":"0","CID2_Pos":"0","CID3_Pos":"0","CID4_Pos":"0","CID5_Pos":"0","CID6_Pos":"0"},{"Metabolite":"Succinyl-CoA","DMSO1_Pos":"42573.408","DMSO2_Pos":"55697.07","DMSO3_Pos":"57417.471","DMSO4_Pos":"53847.744","DMSO5_Pos":"51236.475","DMSO6_Pos":"48101.928","CID1_Pos":"72384.771","CID2_Pos":"62165.325","CID3_Pos":"89462.058","CID4_Pos":"138883.08","CID5_Pos":"63569.85","CID6_Pos":"51982.62"},{"Metabolite":"Hydroxymethylglutaryl-CoA","DMSO1_Pos":"0","DMSO2_Pos":"0","DMSO3_Pos":"0","DMSO4_Pos":"0","DMSO5_Pos":"0","DMSO6_Pos":"0","CID1_Pos":"0","CID2_Pos":"0","CID3_Pos":"0","CID4_Pos":"0","CID5_Pos":"0","CID6_Pos":"0"}],
+
+"Metabolites":[{"Metabolite":"acetyl-CoA","Chemical formula":"C23H38N7O17P3S"},{"Metabolite":"Propanoyl-CoA","Chemical formula":"C24H40N7O17P3S"},{"Metabolite":"crotonoyl-CoA","Chemical formula":"C25H40N7O17P3S"},{"Metabolite":"isobutyryl-CoA","Chemical formula":"C25H42N7O17P3S"},{"Metabolite":"Isovaleryl-CoA","Chemical formula":"C26H44N7O17P3S"},{"Metabolite":"malonyl-CoA","Chemical formula":"C24H38N7O19P3S"},{"Metabolite":"(S)-3-hydroxybutanoyl-CoA","Chemical formula":"C25H42N7O18P3S"},{"Metabolite":"Succinyl-CoA","Chemical formula":"C25H40N7O19P3S"},{"Metabolite":"Hydroxymethylglutaryl-CoA","Chemical formula":"C27H44N7O20P3S"}]
+}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST002119","ANALYSIS_ID":"AN003470","VERSION":"1","CREATED_ON":"March 31, 2022, 8:01 am"},
+
+"PROJECT":{"PROJECT_TITLE":"MNK2 deficiency potentiates beta-cell regeneration via hypertranslation","PROJECT_SUMMARY":"Regenerating pancreatic beta-cells is a potential curative approach for diabetes. We previously identified the small molecule CID661578 as a potent inducer of beta-cell regeneration but its target and mechanism of action have remained unknown. We now screened 257 million yeast clones and determined that CID661578 targets MAP kinase-interacting serine/threonine kinase 2 (MNK2), an interaction we genetically validated in vivo. CID661578 increased beta-cell neogenesis from ductal cells in zebrafish, neonatal pig islet aggregates and human pancreatic ductal organoids. Mechanistically, we found that CID661578 boosts protein synthesis and regeneration by blocking MNK2 from binding eIF4G in the translation initiation complex at the mRNA cap. Unexpectedly, this blocking activity augmented eIF4E-phosphorylation depending on MNK1 and bolstered the interaction between eIF4E and eIF4G, which is necessary for both hypertranslation and beta-cell regeneration. Taken together, our findings demonstrate a targetable role of MNK2-controlled translation in beta-cell regeneration, a role that warrants further investigation in diabetes.","INSTITUTE":"North Carolina State University","LAST_NAME":"Liu","FIRST_NAME":"Xiaojing","ADDRESS":"Polk Hall, RM 128","EMAIL":"xliu68@ncsu.edu","PHONE":"9195154387"},
+
+"STUDY":{"STUDY_TITLE":"Metabolomics analysis of zebrafish response to CID661578 treatment","STUDY_SUMMARY":"zebrafish larvae were treated with DMSO or CID661578 for 24 hours prior to global metabolomics analysis (n=6). Metabolites were extracted from pools of 10 zebrafish larvae at 5 dpf using a 80% methanol-based extraction method. Samples were dried in speed vac and stored in -80C freezer until ready for LC-MS analysis.","INSTITUTE":"North Carolina State University","LAST_NAME":"Liu","FIRST_NAME":"Xiaojing","ADDRESS":"Polk Hall, RM 128","EMAIL":"xliu68@ncsu.edu","PHONE":"9195154387"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Fish","SUBJECT_SPECIES":"Danio rerio","TAXONOMY_ID":"7955"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"DMSO1",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO1.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO2",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO2.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO3",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO3.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO4",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO4.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO5",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO5.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO6",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO6.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID1",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID1.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID2",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID2.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID3",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID3.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID4",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID4.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID5",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID5.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID6",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID6.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO1_Pos",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO1_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO2_Pos",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO2_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO3_Pos",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO3_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO4_Pos",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO4_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO5_Pos",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO5_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO6_Pos",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO6_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID1_Pos",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID1_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID2_Pos",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID2_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID3_Pos",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID3_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID4_Pos",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID4_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID5_Pos",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID5_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID6_Pos",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID6_Pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO1_Neg",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO1_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO2_Neg",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO2_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO3_Neg",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO3_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO4_Neg",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO4_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO5_Neg",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO5_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"DMSO6_Neg",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"DMSO6_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID1_Neg",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID1_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID2_Neg",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID2_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID3_Neg",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID3_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID4_Neg",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID4_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID5_Neg",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID5_Neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"CID6_Neg",
+"Factors":{"Treatment":"CID661578"},
+"Additional sample data":{"RAW_FILE_NAME":"CID6_Neg.raw"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"zebrafish larvae were treated with DMSO or CID661578 for 24 hours prior to global metabolomics analysis (n=6). Metabolites were extracted from pools of 10 zebrafish larvae at 5 dpf using a 80% methanol/water-based extraction method. Detailed metabolite extraction was described previously using 80% methanol/water as solvent (PMID: 24410464, PMID: 24894601, PMID: 25795660) and dry pellets were stored in -80 °C freezer until ready for LC-MS analysis. Pellets were reconstituted into 30 μL of sample solvent (water:methanol:acetonitrile, 2:1:1, v/v), and 5 μL was injected into the LC-MS.","SAMPLE_TYPE":"new"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"Chemicals (DMSO orCID661578) were added to the E3 medium for larvae to reach final concentration of 10 uM. Pools of 10 wild-type (WT) larvae at 5 dpf were used for each of the 6 independent biological replicates for DMSO or CID661578 treatment from 4-5 dpf."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Intracellular metabolites were harvested as described previously using 80% methanol/water as solvent (PMID: 24410464, PMID: 24894601, PMID: 25795660) and dry pellets were stored in -80 °C freezer until ready for LC-MS analysis. For metabolite analysis, pellets were reconstituted into 30 μL of sample solvent (water:methanol:acetonitrile, 2:1:1, v/v), and 5 μL was injected into the LC-MS."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"HILIC method is for general metabolomics analysis.","CHROMATOGRAPHY_TYPE":"HILIC","INSTRUMENT_NAME":"Thermo Dionex Ultimate 3000","COLUMN_NAME":"Waters Xbridge amide (100 × 2.1 mm i.d., 3.5 μm)"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive Plus Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"It was operated in the full-scan mode (negative ion mode only) with the resolution set at 70 000 (at m/z 200).LC-MS data were analyzed using Sieve 2.0 (Thermo Scientific), and the integrated area under metabolite peak was used to compare the relative abundance of each metabolite in different samples in the same batch."},
+
+"MS_METABOLITE_DATA":{
+"Units":"ion counts",
+
+"Data":[{"Metabolite":"NADH","DMSO1_Neg":"91683.78","DMSO2_Neg":"210002.628","DMSO3_Neg":"163873.596","DMSO4_Neg":"143399.637","DMSO5_Neg":"231152.586","DMSO6_Neg":"152841.678","CID1_Neg":"124199.928","CID2_Neg":"205983.807","CID3_Neg":"95543.217","CID4_Neg":"21453.63","CID5_Neg":"216892.257","CID6_Neg":"119423.895"}],
+
+"Metabolites":[{"Metabolite":"NADH","Chemical formula":"C21H29N7O14P2"}]
+}
+
+}
+

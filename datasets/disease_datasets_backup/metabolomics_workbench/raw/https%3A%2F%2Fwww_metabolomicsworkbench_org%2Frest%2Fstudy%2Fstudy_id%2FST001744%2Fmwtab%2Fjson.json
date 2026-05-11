@@ -1,0 +1,96 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST001744","ANALYSIS_ID":"AN002837","VERSION":"1","CREATED_ON":"April 15, 2021, 5:10 pm"},
+
+"PROJECT":{"PROJECT_TITLE":"X13CMS: Global Tracking of Isotopic Labels in Untargeted Metabolomics","PROJECT_TYPE":"Untargeted metabolomics","PROJECT_SUMMARY":"Studies of isotopically labeled compounds have been fundamental to understanding metabolic pathways and fluxes. They have traditionally, however, been used in conjunction with targeted analyses that identify and quantify a limited number of labeled downstream metabolites. Here we describe an alternative workflow that leverages recent advances in untargeted metabolomic technologies to track the fates of isotopically labeled metabolites in a global, unbiased manner. This untargeted approach can be applied to discover novel biochemical pathways and characterize changes in the fates of labeled metabolites as a function of altered biological conditions such as disease. To facilitate the data analysis, we introduce X13CMS, an extension of the widely used mass spectrometry-based metabolomic software package XCMS. X13CMS uses the XCMS platform to detect metabolite peaks and perform retention-time alignment in liquid chromatography/mass spectrometry (LC/MS) data. With the use of the XCMS output, the program then identifies isotopologue groups that correspond to isotopically labeled compounds. The retrieval of these groups is done without any a priori knowledge besides the following input parameters: (i) the mass difference between the unlabeled and labeled isotopes, (ii) the mass accuracy of the instrument used in the analysis, and (iii) the estimated retention-time reproducibility of the chromatographic method. Despite its name, X13CMS can be used to track any isotopic label. Additionally, it detects differential labeling patterns in biological samples collected from parallel control and experimental conditions. We validated the ability of X13CMS to accurately retrieve labeled metabolites from complex biological matrices both with targeted LC/MS/MS analysis of a subset of the hits identified by the program and with labeled standards spiked into cell extracts. We demonstrate the full functionality of X13CMS with an analysis of cultured rat astrocytes treated with uniformly labeled (U-)13C-glucose during lipopolysaccharide (LPS) challenge. Our results show that out of 223 isotopologue groups enriched from U-13C-glucose, 95 have statistically significant differential labeling patterns in astrocytes challenged with LPS compared to unchallenged control cells. Only two of these groups overlap with the 32 differentially regulated peaks identified by XCMS, indicating that X13CMS uncovers different and complementary information from untargeted metabolomic studies. Like XCMS, X13CMS is implemented in R. It is available from our laboratory website at http://pattilab.wustl.edu/x13cms.php","INSTITUTE":"Washington University in St. Louis","DEPARTMENT":"Chemistry","LABORATORY":"Patti Lab","LAST_NAME":"Cho","FIRST_NAME":"Kevin","ADDRESS":"1 Brookings Drive, Campus Box 1134, St. Louis, MO, 63130, USA","EMAIL":"kevin.cho@wustl.edu","PHONE":"314-935-8813","FUNDING_SOURCE":"NIH","PUBLICATIONS":"https://doi.org/10.1021/ac403384n"},
+
+"STUDY":{"STUDY_TITLE":"X13CMS: Global Tracking of Isotopic Labels in Untargeted Metabolomics","STUDY_TYPE":"Untargeted metabolomics","STUDY_SUMMARY":"Studies of isotopically labeled compounds have been fundamental to understanding metabolic pathways and fluxes. They have traditionally, however, been used in conjunction with targeted analyses that identify and quantify a limited number of labeled downstream metabolites. Here we describe an alternative workflow that leverages recent advances in untargeted metabolomic technologies to track the fates of isotopically labeled metabolites in a global, unbiased manner. This untargeted approach can be applied to discover novel biochemical pathways and characterize changes in the fates of labeled metabolites as a function of altered biological conditions such as disease. To facilitate the data analysis, we introduce X13CMS, an extension of the widely used mass spectrometry-based metabolomic software package XCMS. X13CMS uses the XCMS platform to detect metabolite peaks and perform retention-time alignment in liquid chromatography/mass spectrometry (LC/MS) data. With the use of the XCMS output, the program then identifies isotopologue groups that correspond to isotopically labeled compounds. The retrieval of these groups is done without any a priori knowledge besides the following input parameters: (i) the mass difference between the unlabeled and labeled isotopes, (ii) the mass accuracy of the instrument used in the analysis, and (iii) the estimated retention-time reproducibility of the chromatographic method. Despite its name, X13CMS can be used to track any isotopic label. Additionally, it detects differential labeling patterns in biological samples collected from parallel control and experimental conditions. We validated the ability of X13CMS to accurately retrieve labeled metabolites from complex biological matrices both with targeted LC/MS/MS analysis of a subset of the hits identified by the program and with labeled standards spiked into cell extracts. We demonstrate the full functionality of X13CMS with an analysis of cultured rat astrocytes treated with uniformly labeled (U-)13C-glucose during lipopolysaccharide (LPS) challenge. Our results show that out of 223 isotopologue groups enriched from U-13C-glucose, 95 have statistically significant differential labeling patterns in astrocytes challenged with LPS compared to unchallenged control cells. Only two of these groups overlap with the 32 differentially regulated peaks identified by XCMS, indicating that X13CMS uncovers different and complementary information from untargeted metabolomic studies. Like XCMS, X13CMS is implemented in R. It is available from our laboratory website at http://pattilab.wustl.edu/x13cms.php.","INSTITUTE":"Washington University, St. Louis","LAST_NAME":"Cho","FIRST_NAME":"Kevin","ADDRESS":"1 Brookings Drive, Campus Box 1134, St. Louis, MO, 63130, USA","EMAIL":"kevin.cho@wustl.edu","PHONE":"314-935-8813"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Cultured cells","SUBJECT_SPECIES":"Rattus norvegicus","TAXONOMY_ID":"10116"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"Control",
+"Sample ID":"Ctrl12C1",
+"Factors":{"LPS (ug/mL)":"-","Glucose":"U-12C Glucose"},
+"Additional sample data":{"RAW_FILE_NAME":"Ctrl12C1.mzdata.xml"}
+},
+{
+"Subject ID":"Control",
+"Sample ID":"Ctrl12C2",
+"Factors":{"LPS (ug/mL)":"-","Glucose":"U-12C Glucose"},
+"Additional sample data":{"RAW_FILE_NAME":"Ctrl12C2.mzdata.xml"}
+},
+{
+"Subject ID":"Control",
+"Sample ID":"Ctrl12C3",
+"Factors":{"LPS (ug/mL)":"-","Glucose":"U-12C Glucose"},
+"Additional sample data":{"RAW_FILE_NAME":"Ctrl12C3.mzdata.xml"}
+},
+{
+"Subject ID":"LPS",
+"Sample ID":"LPS12C1",
+"Factors":{"LPS (ug/mL)":"1","Glucose":"U-12C Glucose"},
+"Additional sample data":{"RAW_FILE_NAME":"LPS12C1.mzdata.xml"}
+},
+{
+"Subject ID":"LPS",
+"Sample ID":"LPS12C2",
+"Factors":{"LPS (ug/mL)":"1","Glucose":"U-12C Glucose"},
+"Additional sample data":{"RAW_FILE_NAME":"LPS12C2.mzdata.xml"}
+},
+{
+"Subject ID":"LPS",
+"Sample ID":"LPS12C3",
+"Factors":{"LPS (ug/mL)":"1","Glucose":"U-12C Glucose"},
+"Additional sample data":{"RAW_FILE_NAME":"LPS12C3.mzdata.xml"}
+},
+{
+"Subject ID":"Control",
+"Sample ID":"Ctrl13C1",
+"Factors":{"LPS (ug/mL)":"-","Glucose":"U-13C Glucose"},
+"Additional sample data":{"RAW_FILE_NAME":"Ctrl13C1.mzdata.xml"}
+},
+{
+"Subject ID":"Control",
+"Sample ID":"Ctrl13C2",
+"Factors":{"LPS (ug/mL)":"-","Glucose":"U-13C Glucose"},
+"Additional sample data":{"RAW_FILE_NAME":"Ctrl13C2.mzdata.xml"}
+},
+{
+"Subject ID":"Control",
+"Sample ID":"Ctrl13C3",
+"Factors":{"LPS (ug/mL)":"-","Glucose":"U-13C Glucose"},
+"Additional sample data":{"RAW_FILE_NAME":"Ctrl13C3.mzdata.xml"}
+},
+{
+"Subject ID":"LPS",
+"Sample ID":"LPS13C1",
+"Factors":{"LPS (ug/mL)":"1","Glucose":"U-13C Glucose"},
+"Additional sample data":{"RAW_FILE_NAME":"LPS13C1.mzdata.xml"}
+},
+{
+"Subject ID":"LPS",
+"Sample ID":"LPS13C2",
+"Factors":{"LPS (ug/mL)":"1","Glucose":"U-13C Glucose"},
+"Additional sample data":{"RAW_FILE_NAME":"LPS13C2.mzdata.xml"}
+},
+{
+"Subject ID":"LPS",
+"Sample ID":"LPS13C3",
+"Factors":{"LPS (ug/mL)":"1","Glucose":"U-13C Glucose"},
+"Additional sample data":{"RAW_FILE_NAME":"LPS13C3.mzdata.xml"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Immortalized rat astrocytes (CRL-2005)","SAMPLE_TYPE":"Fibroblasts"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"high-glucose DMEM (Gibco) containing 10% FBS and 1% penicillin/streptomycin (Gibco). Isotopic labeling was achieved through 30 min treatments with media containing 4.5 g/L U-13C-glucose (100% of the total glucose content; Cambridge Isotopes); parallel cultures were treated with 4.5 g/L natural-abundance glucose. Simultaneous to the introduction of the labeled substrate, subsets of both unlabeled and labeled cultures were treated with LPS (added to culture media to a final concentration of 1 μg/mL) for the duration of the labeling protocol."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Cells were then washed with phosphate buffer solution and high-performance liquid chromatography (HPLC)-grade water, quenched with 1 mL cold HPLC-grade methanol, scraped from the plate, and pelleted. Pellets were dried on a SpeedVac and subsequently lyophilized. Dried samples were weighed out and extracted with the solvent volumes adjusted to maintain a ratio of 1 mL of solvent per 1 mg of dried cellular material. The final volume of reconstitution solvent was adjusted to 100 μL per 1 mg of dried material. All cell-culture conditions (unlabeled versus labeled, control versus LPSstimulated) were sampled in triplicate."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"HILIC","INSTRUMENT_NAME":"Agilent 1200","COLUMN_NAME":"Luna Aminopropyl"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Agilent 6520 QTOF","INSTRUMENT_TYPE":"QTOF","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"Mass spectrometry (MS) detection was carried out on an Agilent 6520 Q-TOF in negative ESI (electrospray ionization) mode with the following settings: gas temperature 325 °C, drying gas 5 L/min, nebulizer 15 psi, fragmentor 120 V, skimmer 65 V, capillary voltage −3500 V, and scan rate 1.06 spectra/s. Tandem MS (MS/MS) analyses were carried out with identical ESI parameters, and the following fragmentation and precursor ion selection settings: collision energy 10 V, precursor isolation window 1.3 amu, and scan rate 1.00 spectra/s. X13CMS R-Package was used for data processing","MS_RESULTS_FILE":"ST001744_AN002837_Results.txt UNITS:peak area Has m/z:Yes Has RT:Yes RT units:Seconds"}
+
+}
+

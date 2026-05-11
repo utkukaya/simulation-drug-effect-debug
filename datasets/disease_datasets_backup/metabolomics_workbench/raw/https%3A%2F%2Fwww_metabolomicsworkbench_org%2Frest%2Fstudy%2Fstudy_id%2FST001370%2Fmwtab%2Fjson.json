@@ -1,0 +1,4104 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST001370","ANALYSIS_ID":"AN002286","VERSION":"1","CREATED_ON":"May 5, 2020, 11:00 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Chemotaxonomic profiling of Canadian Alternaria populations using high resolution mass spectrometry","PROJECT_TYPE":"Alternaria metabolomics","PROJECT_SUMMARY":"Alternaria spp. occur as plant pathogens worldwide under field and storage conditions. They lead to food spoilage and also produce several classes of secondary metabolites that contaminate the food production chain. From a food safety perspective, the major challenge with assessing the risk of Alternaria contamination is the lack of a clear consensus on their species-level taxonomy. Furthermore, there are currently no reliable DNA sequencing methods to allow for differentiation of the toxigenic potential of these fungi. To address these issues, we performed metabolomic profiling using liquid chromatography high resolution mass spectrometry (LC-HRMS) on 131 Canadian strains of Alternaria to determine their chemotaxonomy. The Alternaria strains were analyzed using principal component analysis (PCA) and unbiased k-means clustering to identify metabolites with significant differences (P &lt; 0.001) between groups. Four populations or ‘chemotypes’ were identified within the strains studied and several known secondary metabolites of Alternaria were identified as distinguishing metabolites.","INSTITUTE":"Agriculture and Agri-Food Canada","DEPARTMENT":"London Research and Development Centre","LABORATORY":"Natural Products Chemistry","LAST_NAME":"Kelman","FIRST_NAME":"Megan","ADDRESS":"1391 Sandford Street, London, Ontario N5V 4T3, Canada","EMAIL":"megan.kelman@canada.ca","PHONE":"519-953-6722","FUNDING_SOURCE":"Agriculture and Agri-Food Canada","CONTRIBUTORS":"Megan J. Kelman, Justin B. Renaud, Keith A. Seifert, Jonathan Mack, Ken K.-C. Yeung and Mark W. Sumarah"},
+
+"STUDY":{"STUDY_TITLE":"Metabolomic profiling of Canadian species of Alternaria","STUDY_SUMMARY":"This study aims to determine the predominant Alternaria species present in Canadian crops, their subsequent substrate distribution and which secondary metabolites are produced. 131 isolates obtained from the Canadian Collection of Fungal Cultures (CCFC) were grown as three-point inoculations on potato dextrose agar (PDA) and grown in the dark for seven days at 25°C. Each strain was extracted with ethyl acetate containing 1% formic acid, and analyzed by high resolution mass spectrometry (HRMS) in full MS mode in both positive and negative ionization modes at 140K resolution. Data were analyzed using principal component analysis (PCA), and groups were assigned based on k-means clustering analysis. All metabolites detected in the peak lists were investigated for significance (P&lt;0.001) between groups using the Kruskal-Wallace test using Benjamini Hochberg false discovery rate (FDR) correction.","INSTITUTE":"Agriculture and Agri-Food Canada","DEPARTMENT":"London Research and Development Centre","LABORATORY":"Natural Products Chemistry","LAST_NAME":"Kelman","FIRST_NAME":"Megan","ADDRESS":"1391 Sandford Street, London, Ontario N5V 4T3, Canada","EMAIL":"megan.kelman@canada.ca","PHONE":"519-953-6722","NUM_GROUPS":"4","TOTAL_SUBJECTS":"128"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Fungi","SUBJECT_SPECIES":"Alternaria sp.","TAXONOMY_ID":"1715220"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"BBJS14b.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Vaccinium sp"},
+"Additional sample data":{"RAW_FILE_NAME":"BBJS14b.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"BBJS14b.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Vaccinium sp"},
+"Additional sample data":{"RAW_FILE_NAME":"BBJS14b.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"JSP4AR5-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"JSP4AR5-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"JSP4ARA5.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Vitis vinifera"},
+"Additional sample data":{"RAW_FILE_NAME":"JSP4ARA5.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"JSP4ARA5.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Vitis vinifera"},
+"Additional sample data":{"RAW_FILE_NAME":"JSP4ARA5.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5274.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5274.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5274.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5274.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5274-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5274-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5286.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5286.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5286.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5286.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5286-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5286-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5287.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5287.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5287.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5287.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5293.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5293.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5293.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5293.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5295.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5295.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5295.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5295.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5296.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5296.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5296.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5296.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5297.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5297.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5297.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5297.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5299.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5299.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5299.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5299.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5300.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5300.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5300.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5300.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5301.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5301.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5301.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5301.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5303.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5303.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5303.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5303.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5304.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5304.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5304.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5304.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5304-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5304-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5305.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5305.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5305.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5305.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5307.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5307.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5307.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5307.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5307-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5307-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5308.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Malus baccata"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5308.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5308.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Malus baccata"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5308.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5309.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5309.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5309.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5309.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5312.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5312.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5312.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5312.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5312-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5312-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5313.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Lycopersicon esculentum"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5313.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5313.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Lycopersicon esculentum"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5313.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5313-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5313-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5319.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5319.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5319.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5319.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5320.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Daucus carota"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5320.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5320.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Daucus carota"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5320.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5320-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5320-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5321.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Lycopersicon esculentum"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5321.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5321.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Lycopersicon esculentum"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5321.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5321-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5321-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5322.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5322.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5322.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5322.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5322-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5322-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5324.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5324.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5324.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5324.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5324-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5324-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5325.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5325.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5325.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5325.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5325-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5325-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5327.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5327.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5327.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5327.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5337.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5337.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5337.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5337.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5337-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5337-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5365.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5365.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5365.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5365.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5368.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Daucus carota"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5368.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5368.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Daucus carota"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5368.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5368-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5368-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5369.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5369.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5369.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5369.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5369-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5369-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5372.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5372.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5372.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5372.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5372-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5372-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5373.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5373.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5373.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5373.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5373-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5373-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5375.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Unknown"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5375.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5375.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Unknown"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5375.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5377.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5377.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5377.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5377.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5377-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5377-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5378.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5378.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5378.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5378.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5378-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5378-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5379.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Unknown"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5379.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5379.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Unknown"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5379.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5379-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5379-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5380.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5380.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5380.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5380.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5380-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5380-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5381.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5381.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5381.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5381.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5382.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5382.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5382.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5382.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5382-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5382-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5384.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5384.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5384.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5384.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5384-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5384-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5385.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5385.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5385.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5385.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5385-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5385-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5387.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5387.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5387.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5387.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5398.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Malus domestica"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5398.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5398.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Malus domestica"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5398.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5398-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5398-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5399.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Malus domestica"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5399.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5399.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Malus domestica"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5399.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5400.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Malus domestica"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5400.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5400.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Malus domestica"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5400.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5400-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5400-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5401.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Malus domestica"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5401.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5401.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Malus domestica"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5401.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5401-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5401-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5446.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5446.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5446.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5446.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5446-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5446-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5447.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5447.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5447.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5447.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5447-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5447-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5448.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5448.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5448.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5448.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5449.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5449.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5449.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5449.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5449-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5449-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5450.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5450.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5450.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5450.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5451-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5451-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5452.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Avena sativa (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5452.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5452.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Avena sativa (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5452.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5452-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5452-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5453.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Avena sativa (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5453.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5453.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Avena sativa (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5453.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5453-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5453-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5454.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Hard Red Spring)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5454.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5454.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Hard Red Spring)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5454.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5454-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5454-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5456.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5456.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5456.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5456.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5456-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5456-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5457.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5457.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5457.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5457.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5457-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5457-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5458.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5458.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5458.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5458.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5458-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5458-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5459.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5459.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5459.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5459.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5460.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5460.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5460.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5460.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5461.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5461.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5461.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5461.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5461-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5461-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5462.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5462.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5462.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5462.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5463.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Prairie Spring Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5463.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5463.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Prairie Spring Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5463.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5464.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canada Western Prairie Spring Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5464.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5464.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canada Western Prairie Spring Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5464.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5464-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5464-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5465.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canada Western Prairie Spring Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5465.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5465.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canada Western Prairie Spring Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5465.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5466-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5466-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5467.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5467.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5467.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5467.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5468.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5468.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5468.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5468.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5469.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5469.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5469.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5469.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5470.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5470.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5470.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5470.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5470-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5470-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5471.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5471.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5471.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5471.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5471-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5471-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5472.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5472.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5472.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5472.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5473.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5473.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5473.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5473.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5473-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5473-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5474.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5474.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5474.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5474.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5474-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5474-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5475.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5475.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5475.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5475.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5475-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5475-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5476.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5476.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5476.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5476.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5476-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5476-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5477.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5477.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5477.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5477.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5478.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5478.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5478.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5478.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5478-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5478-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5479.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5479.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5479.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5479.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5480.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5480.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5480.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5480.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5481.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5481.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5481.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5481.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5482.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5482.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5482.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5482.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5482-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5482-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5483.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5483.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5483.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5483.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5483-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5483-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5484.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5484.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5484.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5484.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5484-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5484-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5485.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5485.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5485.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5485.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5486-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5486-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5487.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5487.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5487.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5487.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5487-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5487-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5489.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5489.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5489.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5489.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5489-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5489-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5490.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5490.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5490.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5490.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5490-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5490-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5491.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5491.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5491.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5491.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5491-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5491-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5492.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5492.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5492.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5492.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5492-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5492-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5493.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5493.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5493.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5493.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5494.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5494.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5494.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5494.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5494-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5494-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5495.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5495.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5495.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5495.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5495-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5495-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5496.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5496.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5496.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5496.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5497.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Brassica napus (Canada Western Canola)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5497.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5497.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Brassica napus (Canada Western Canola)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5497.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5497-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5497-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5498.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Brassica napus (Canada Western Canola)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5498.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5498.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Brassica napus (Canada Western Canola)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5498.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5498-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5498-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5499.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Brassica napus (Canada Western Canola)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5499.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5499.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Brassica napus (Canada Western Canola)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5499.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5499-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5499-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5500.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canadian Eastern Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5500.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5500.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canadian Eastern Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5500.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5500-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5500-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5502.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canadian Eastern Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5502.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5502.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canadian Eastern Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5502.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5502-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5502-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5503.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Triticum spp. (Canadian Eastern Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5503.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5503.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Triticum spp. (Canadian Eastern Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5503.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5504.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canadian Eastern Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5504.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5504.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canadian Eastern Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5504.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5505.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Brassica napus (Canada Western Canola)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5505.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5505.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Brassica napus (Canada Western Canola)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5505.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5505-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5505-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5506.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Brassica napus (Canada Western Canola)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5506.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5506.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Brassica napus (Canada Western Canola)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5506.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5506-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5506-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5507.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Brassica napus (Canada Western Canola)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5507.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5507.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Brassica napus (Canada Western Canola)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5507.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5507-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5507-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5508.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5508.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5508.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5508.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5508-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5508-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5509.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5509.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5509.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5509.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5509-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5509-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5510.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5510.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5510.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5510.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5510-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5510-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5511.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5511.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5511.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5511.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5512.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Triticum spp. (Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5512.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5512.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Triticum spp. (Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5512.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5512-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5512-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5513.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Avena sativa (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5513.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5513.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Avena sativa (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5513.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5513-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5513-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5514.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5514.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5514.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5514.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5515.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5515.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5515.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5515.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5516.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5516.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5516.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5516.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5517.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5517.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5517.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5517.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5517-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5517-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5518.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5518.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5518.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5518.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5518-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5518-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5519.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5519.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5519.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5519.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5520.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5520.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5520.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5520.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5520-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5520-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5521.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5521.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5521.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5521.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5521-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5521-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MBBC37c.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Vaccinium angustifolium"},
+"Additional sample data":{"RAW_FILE_NAME":"MBBC37c.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MBBC37c.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Vaccinium angustifolium"},
+"Additional sample data":{"RAW_FILE_NAME":"MBBC37c.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MBBC37c-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"MBBC37c-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NS1.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Vitis vinifera"},
+"Additional sample data":{"RAW_FILE_NAME":"NS1.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NS1.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Vitis vinifera"},
+"Additional sample data":{"RAW_FILE_NAME":"NS1.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NS1Foch2-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"NS1Foch2-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NSFoch2.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Vitis vinifera"},
+"Additional sample data":{"RAW_FILE_NAME":"NSFoch2.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NSFoch2.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Vitis vinifera"},
+"Additional sample data":{"RAW_FILE_NAME":"NSFoch2.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"RJS1.2a.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Rubus sp."},
+"Additional sample data":{"RAW_FILE_NAME":"RJS1.2a.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"RJS1.2a.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Rubus sp."},
+"Additional sample data":{"RAW_FILE_NAME":"RJS1.2a.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"RJS14a.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Rubus sp."},
+"Additional sample data":{"RAW_FILE_NAME":"RJS14a.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"RJS14a.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Rubus sp."},
+"Additional sample data":{"RAW_FILE_NAME":"RJS14a.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"RJS14a-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"RJS14a-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"RJS1c.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Rubus sp."},
+"Additional sample data":{"RAW_FILE_NAME":"RJS1c.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"RJS1c.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Rubus sp."},
+"Additional sample data":{"RAW_FILE_NAME":"RJS1c.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"RJS1c-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"RJS1c-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOM2.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Solanum lycopersicum"},
+"Additional sample data":{"RAW_FILE_NAME":"TOM2.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOM2.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Solanum lycopersicum"},
+"Additional sample data":{"RAW_FILE_NAME":"TOM2.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOM2-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"TOM2-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOMSTEM3a.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Solanum lycopersicum"},
+"Additional sample data":{"RAW_FILE_NAME":"TOMSTEM3a.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOMSTEM3a.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Solanum lycopersicum"},
+"Additional sample data":{"RAW_FILE_NAME":"TOMSTEM3a.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOMSTEM3b.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Solanum lycopersicum"},
+"Additional sample data":{"RAW_FILE_NAME":"TOMSTEM3b.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOMSTEM3b.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Solanum lycopersicum"},
+"Additional sample data":{"RAW_FILE_NAME":"TOMSTEM3b.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOMSTEM3b-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"TOMSTEM3b-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOMSTEM3c.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Solanum lycopersicum"},
+"Additional sample data":{"RAW_FILE_NAME":"TOMSTEM3c.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOMSTEM3c.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Solanum lycopersicum"},
+"Additional sample data":{"RAW_FILE_NAME":"TOMSTEM3c.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOMSTEM3d.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Solanum lycopersicum"},
+"Additional sample data":{"RAW_FILE_NAME":"TOMSTEM3d.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOMSTEM3d.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Solanum lycopersicum"},
+"Additional sample data":{"RAW_FILE_NAME":"TOMSTEM3d.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOMSTEM3d-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"TOMSTEM3d-blank.raw"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"The majority of fungal isolates were obtained through the Canadian Collection of Fungal Cultures (CCFC) at the Agriculture and Agri-Food Canada in Ottawa, Ontario Canada. Strains from tomato in London, Ontario were isolated by putting tomato stems and fruit in moist chambers, and aseptically transferring Alternaria hypahe and spores after genus level verification under a dissecting microscope. Nova Scotia and Vineland grape and blueberry material were collected similarly.","SAMPLE_TYPE":"Plant","COLLECTION_LOCATION":"London, Ontario; Ottawa, Ontario; Mt. Thom, Nova Scotia; Vineland, Ontario; P.E.I.; Quebec; Dunmore, Alberta; Edmonton, Alberta; Killam, Alberta; Beechy, Saskatchewan; Corrine, Saskatchewan;","STORAGE_CONDITIONS":"-20℃"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"All fungal strains were grown as three point inoculations on potato dextrose agar (PDA) in the dark at 25°C for seven days, or until colonies reached approximately 4 cm in diameter."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Cultures were extracted by removing six agar plugs from both the centre and edges of the three point inoculations using a 6 mm cork borer. Agar plugs were extracted with ethyl acetate containing 1% formic acid. Extracts were dried under nitrogen, and reconstituted with acetonitrile before filtration by 0.45µm PTFE syringe filters."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"LC-MS conditions for negative and positive ionization modes","CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Agilent 1290 Infinity","COLUMN_NAME":"Agilent Zorbax Eclipse Plus RRHD C18 (2.1 x 50 mm, 1.8Âµm)","FLOW_GRADIENT":"0%B held for 0.5 minutes, increased to 100%B over 3.5 minutes. Hold B at 100% for 1.5 minutes, and then return to 0%B over 0.5 minutes","FLOW_RATE":"0.3 mL/min","COLUMN_TEMPERATURE":"35","SOLVENT_A":"0.1% formic acid in water","SOLVENT_B":"0.1% formic acid in acetonitrile","SAMPLE_INJECTION":"2 µL","CAPILLARY_VOLTAGE":"(-) 3.7 kV; (+) 3.9 kV"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","ACQUISITION_DATE":"2015","DATA_FORMAT":".raw"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"Data were acquired in full MS-SIM mode at 140,000 resolution over a m/z range of 100-1200","CAPILLARY_TEMPERATURE":"400°C","CAPILLARY_VOLTAGE":"3.9 kV","AUTOMATIC_GAIN_CONTROL":"1e6","MS_RESULTS_FILE":"ST001370_AN002286_Results.txt UNITS:Integrated peak area Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST001370","ANALYSIS_ID":"AN002287","VERSION":"1","CREATED_ON":"May 5, 2020, 11:00 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Chemotaxonomic profiling of Canadian Alternaria populations using high resolution mass spectrometry","PROJECT_TYPE":"Alternaria metabolomics","PROJECT_SUMMARY":"Alternaria spp. occur as plant pathogens worldwide under field and storage conditions. They lead to food spoilage and also produce several classes of secondary metabolites that contaminate the food production chain. From a food safety perspective, the major challenge with assessing the risk of Alternaria contamination is the lack of a clear consensus on their species-level taxonomy. Furthermore, there are currently no reliable DNA sequencing methods to allow for differentiation of the toxigenic potential of these fungi. To address these issues, we performed metabolomic profiling using liquid chromatography high resolution mass spectrometry (LC-HRMS) on 131 Canadian strains of Alternaria to determine their chemotaxonomy. The Alternaria strains were analyzed using principal component analysis (PCA) and unbiased k-means clustering to identify metabolites with significant differences (P &lt; 0.001) between groups. Four populations or ‘chemotypes’ were identified within the strains studied and several known secondary metabolites of Alternaria were identified as distinguishing metabolites.","INSTITUTE":"Agriculture and Agri-Food Canada","DEPARTMENT":"London Research and Development Centre","LABORATORY":"Natural Products Chemistry","LAST_NAME":"Kelman","FIRST_NAME":"Megan","ADDRESS":"1391 Sandford Street, London, Ontario N5V 4T3, Canada","EMAIL":"megan.kelman@canada.ca","PHONE":"519-953-6722","FUNDING_SOURCE":"Agriculture and Agri-Food Canada","CONTRIBUTORS":"Megan J. Kelman, Justin B. Renaud, Keith A. Seifert, Jonathan Mack, Ken K.-C. Yeung and Mark W. Sumarah"},
+
+"STUDY":{"STUDY_TITLE":"Metabolomic profiling of Canadian species of Alternaria","STUDY_SUMMARY":"This study aims to determine the predominant Alternaria species present in Canadian crops, their subsequent substrate distribution and which secondary metabolites are produced. 131 isolates obtained from the Canadian Collection of Fungal Cultures (CCFC) were grown as three-point inoculations on potato dextrose agar (PDA) and grown in the dark for seven days at 25°C. Each strain was extracted with ethyl acetate containing 1% formic acid, and analyzed by high resolution mass spectrometry (HRMS) in full MS mode in both positive and negative ionization modes at 140K resolution. Data were analyzed using principal component analysis (PCA), and groups were assigned based on k-means clustering analysis. All metabolites detected in the peak lists were investigated for significance (P&lt;0.001) between groups using the Kruskal-Wallace test using Benjamini Hochberg false discovery rate (FDR) correction.","INSTITUTE":"Agriculture and Agri-Food Canada","DEPARTMENT":"London Research and Development Centre","LABORATORY":"Natural Products Chemistry","LAST_NAME":"Kelman","FIRST_NAME":"Megan","ADDRESS":"1391 Sandford Street, London, Ontario N5V 4T3, Canada","EMAIL":"megan.kelman@canada.ca","PHONE":"519-953-6722","NUM_GROUPS":"4","TOTAL_SUBJECTS":"128"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Fungi","SUBJECT_SPECIES":"Alternaria sp.","TAXONOMY_ID":"1715220"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"-",
+"Sample ID":"BBJS14b.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Vaccinium sp"},
+"Additional sample data":{"RAW_FILE_NAME":"BBJS14b.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"BBJS14b.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Vaccinium sp"},
+"Additional sample data":{"RAW_FILE_NAME":"BBJS14b.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"JSP4AR5-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"JSP4AR5-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"JSP4ARA5.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Vitis vinifera"},
+"Additional sample data":{"RAW_FILE_NAME":"JSP4ARA5.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"JSP4ARA5.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Vitis vinifera"},
+"Additional sample data":{"RAW_FILE_NAME":"JSP4ARA5.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5274.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5274.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5274.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5274.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5274-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5274-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5286.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5286.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5286.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5286.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5286-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5286-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5287.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5287.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5287.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5287.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5293.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5293.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5293.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5293.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5295.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5295.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5295.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5295.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5296.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5296.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5296.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5296.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5297.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5297.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5297.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5297.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5299.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5299.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5299.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5299.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5300.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5300.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5300.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5300.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5301.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5301.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5301.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5301.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5303.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5303.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5303.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5303.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5304.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5304.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5304.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5304.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5304-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5304-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5305.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5305.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5305.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5305.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5307.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5307.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5307.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5307.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5307-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5307-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5308.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Malus baccata"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5308.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5308.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Malus baccata"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5308.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5309.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5309.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5309.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5309.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5312.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5312.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5312.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5312.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5312-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5312-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5313.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Lycopersicon esculentum"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5313.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5313.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Lycopersicon esculentum"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5313.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5313-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5313-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5319.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5319.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5319.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5319.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5320.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Daucus carota"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5320.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5320.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Daucus carota"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5320.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5320-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5320-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5321.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Lycopersicon esculentum"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5321.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5321.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Lycopersicon esculentum"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5321.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5321-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5321-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5322.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5322.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5322.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5322.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5322-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5322-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5324.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5324.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5324.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5324.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5324-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5324-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5325.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5325.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5325.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5325.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5325-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5325-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5327.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5327.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5327.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5327.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5337.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5337.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5337.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5337.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5337-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5337-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5365.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5365.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5365.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5365.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5368.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Daucus carota"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5368.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5368.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Daucus carota"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5368.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5368-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5368-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5369.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5369.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5369.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5369.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5369-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5369-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5372.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5372.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5372.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5372.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5372-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5372-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5373.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5373.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5373.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5373.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5373-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5373-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5375.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Unknown"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5375.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5375.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Unknown"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5375.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5377.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5377.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5377.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5377.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5377-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5377-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5378.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5378.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5378.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5378.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5378-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5378-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5379.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Unknown"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5379.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5379.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Unknown"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5379.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5379-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5379-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5380.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5380.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5380.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5380.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5380-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5380-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5381.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5381.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5381.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5381.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5382.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5382.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5382.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5382.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5382-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5382-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5384.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5384.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5384.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5384.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5384-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5384-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5385.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5385.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5385.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5385.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5385-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5385-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5387.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5387.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5387.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5387.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5398.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Malus domestica"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5398.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5398.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Malus domestica"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5398.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5398-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5398-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5399.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Malus domestica"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5399.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5399.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Malus domestica"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5399.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5400.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Malus domestica"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5400.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5400.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Malus domestica"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5400.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5400-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5400-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5401.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Malus domestica"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5401.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5401.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Malus domestica"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5401.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5401-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5401-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5446.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5446.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5446.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5446.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5446-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5446-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5447.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5447.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5447.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5447.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5447-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5447-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5448.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5448.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5448.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5448.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5449.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5449.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5449.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5449.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5449-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5449-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5450.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5450.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5450.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5450.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5451-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5451-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5452.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Avena sativa (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5452.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5452.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Avena sativa (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5452.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5452-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5452-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5453.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Avena sativa (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5453.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5453.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Avena sativa (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5453.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5453-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5453-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5454.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Hard Red Spring)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5454.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5454.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Hard Red Spring)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5454.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5454-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5454-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5456.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5456.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5456.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5456.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5456-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5456-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5457.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5457.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5457.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5457.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5457-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5457-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5458.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5458.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5458.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5458.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5458-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5458-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5459.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5459.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5459.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5459.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5460.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5460.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5460.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5460.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5461.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5461.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5461.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5461.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5461-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5461-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5462.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5462.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5462.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5462.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5463.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Prairie Spring Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5463.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5463.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Prairie Spring Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5463.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5464.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canada Western Prairie Spring Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5464.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5464.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canada Western Prairie Spring Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5464.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5464-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5464-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5465.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canada Western Prairie Spring Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5465.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5465.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canada Western Prairie Spring Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5465.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5466-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5466-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5467.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5467.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5467.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5467.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5468.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5468.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5468.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5468.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5469.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5469.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5469.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5469.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5470.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5470.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5470.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5470.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5470-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5470-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5471.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5471.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5471.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5471.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5471-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5471-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5472.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5472.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5472.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5472.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5473.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5473.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5473.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5473.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5473-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5473-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5474.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5474.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5474.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5474.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5474-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5474-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5475.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5475.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5475.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5475.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5475-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5475-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5476.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5476.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5476.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5476.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5476-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5476-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5477.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5477.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5477.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5477.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5478.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5478.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5478.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5478.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5478-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5478-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5479.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5479.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5479.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5479.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5480.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5480.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5480.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Red)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5480.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5481.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5481.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5481.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5481.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5482.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5482.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5482.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5482.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5482-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5482-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5483.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5483.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5483.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5483.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5483-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5483-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5484.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5484.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5484.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5484.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5484-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5484-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5485.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5485.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5485.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5485.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5486-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5486-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5487.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5487.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5487.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Triticum spp. (Canada Western Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5487.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5487-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5487-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5489.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5489.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5489.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5489.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5489-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5489-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5490.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5490.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5490.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5490.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5490-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5490-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5491.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5491.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5491.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5491.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5491-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5491-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5492.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5492.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5492.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5492.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5492-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5492-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5493.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5493.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5493.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5493.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5494.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5494.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5494.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5494.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5494-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5494-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5495.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5495.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5495.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5495.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5495-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5495-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5496.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5496.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5496.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Hordeum vulgare L. (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5496.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5497.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Brassica napus (Canada Western Canola)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5497.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5497.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Brassica napus (Canada Western Canola)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5497.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5497-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5497-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5498.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Brassica napus (Canada Western Canola)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5498.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5498.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Brassica napus (Canada Western Canola)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5498.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5498-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5498-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5499.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Brassica napus (Canada Western Canola)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5499.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5499.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Brassica napus (Canada Western Canola)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5499.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5499-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5499-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5500.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canadian Eastern Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5500.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5500.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canadian Eastern Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5500.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5500-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5500-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5502.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canadian Eastern Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5502.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5502.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Triticum spp. (Canadian Eastern Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5502.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5502-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5502-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5503.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Triticum spp. (Canadian Eastern Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5503.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5503.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Triticum spp. (Canadian Eastern Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5503.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5504.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canadian Eastern Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5504.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5504.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Canadian Eastern Red Winter)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5504.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5505.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Brassica napus (Canada Western Canola)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5505.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5505.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Brassica napus (Canada Western Canola)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5505.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5505-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5505-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5506.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Brassica napus (Canada Western Canola)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5506.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5506.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Brassica napus (Canada Western Canola)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5506.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5506-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5506-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5507.fullMS.neg",
+"Factors":{"Group":"3","Host Plant":"Brassica napus (Canada Western Canola)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5507.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5507.fullMS.pos",
+"Factors":{"Group":"3","Host Plant":"Brassica napus (Canada Western Canola)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5507.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5507-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5507-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5508.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5508.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5508.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5508.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5508-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5508-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5509.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5509.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5509.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Triticum spp. (Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5509.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5509-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5509-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5510.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5510.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5510.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5510.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5510-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5510-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5511.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5511.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5511.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Triticum spp. (Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5511.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5512.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Triticum spp. (Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5512.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5512.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Triticum spp. (Amber Durum)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5512.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5512-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5512-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5513.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Avena sativa (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5513.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5513.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Avena sativa (Canada Western)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5513.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5513-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5513-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5514.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5514.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5514.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5514.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5515.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5515.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5515.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5515.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5516.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5516.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5516.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5516.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5517.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5517.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5517.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5517.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5517-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5517-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5518.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5518.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5518.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5518.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5518-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5518-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5519.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5519.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5519.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5519.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5520.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5520.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5520.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Secale cereale (Canada Eastern)"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5520.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5520-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5520-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5521.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5521.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5521.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Perennial"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5521.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"KAS5521-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"KAS5521-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MBBC37c.fullMS.neg",
+"Factors":{"Group":"2","Host Plant":"Vaccinium angustifolium"},
+"Additional sample data":{"RAW_FILE_NAME":"MBBC37c.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MBBC37c.fullMS.pos",
+"Factors":{"Group":"2","Host Plant":"Vaccinium angustifolium"},
+"Additional sample data":{"RAW_FILE_NAME":"MBBC37c.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"MBBC37c-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"MBBC37c-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NS1.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Vitis vinifera"},
+"Additional sample data":{"RAW_FILE_NAME":"NS1.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NS1.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Vitis vinifera"},
+"Additional sample data":{"RAW_FILE_NAME":"NS1.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NS1Foch2-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"NS1Foch2-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NSFoch2.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Vitis vinifera"},
+"Additional sample data":{"RAW_FILE_NAME":"NSFoch2.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"NSFoch2.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Vitis vinifera"},
+"Additional sample data":{"RAW_FILE_NAME":"NSFoch2.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"RJS1.2a.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Rubus sp."},
+"Additional sample data":{"RAW_FILE_NAME":"RJS1.2a.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"RJS1.2a.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Rubus sp."},
+"Additional sample data":{"RAW_FILE_NAME":"RJS1.2a.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"RJS14a.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Rubus sp."},
+"Additional sample data":{"RAW_FILE_NAME":"RJS14a.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"RJS14a.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Rubus sp."},
+"Additional sample data":{"RAW_FILE_NAME":"RJS14a.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"RJS14a-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"RJS14a-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"RJS1c.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Rubus sp."},
+"Additional sample data":{"RAW_FILE_NAME":"RJS1c.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"RJS1c.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Rubus sp."},
+"Additional sample data":{"RAW_FILE_NAME":"RJS1c.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"RJS1c-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"RJS1c-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOM2.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Solanum lycopersicum"},
+"Additional sample data":{"RAW_FILE_NAME":"TOM2.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOM2.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Solanum lycopersicum"},
+"Additional sample data":{"RAW_FILE_NAME":"TOM2.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOM2-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"TOM2-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOMSTEM3a.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Solanum lycopersicum"},
+"Additional sample data":{"RAW_FILE_NAME":"TOMSTEM3a.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOMSTEM3a.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Solanum lycopersicum"},
+"Additional sample data":{"RAW_FILE_NAME":"TOMSTEM3a.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOMSTEM3b.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Solanum lycopersicum"},
+"Additional sample data":{"RAW_FILE_NAME":"TOMSTEM3b.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOMSTEM3b.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Solanum lycopersicum"},
+"Additional sample data":{"RAW_FILE_NAME":"TOMSTEM3b.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOMSTEM3b-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"TOMSTEM3b-blank.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOMSTEM3c.fullMS.neg",
+"Factors":{"Group":"1","Host Plant":"Solanum lycopersicum"},
+"Additional sample data":{"RAW_FILE_NAME":"TOMSTEM3c.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOMSTEM3c.fullMS.pos",
+"Factors":{"Group":"1","Host Plant":"Solanum lycopersicum"},
+"Additional sample data":{"RAW_FILE_NAME":"TOMSTEM3c.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOMSTEM3d.fullMS.neg",
+"Factors":{"Group":"4","Host Plant":"Solanum lycopersicum"},
+"Additional sample data":{"RAW_FILE_NAME":"TOMSTEM3d.fullMS.neg.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOMSTEM3d.fullMS.pos",
+"Factors":{"Group":"4","Host Plant":"Solanum lycopersicum"},
+"Additional sample data":{"RAW_FILE_NAME":"TOMSTEM3d.fullMS.pos.raw"}
+},
+{
+"Subject ID":"-",
+"Sample ID":"TOMSTEM3d-blank",
+"Factors":{"Group":"-","Host Plant":"-"},
+"Additional sample data":{"RAW_FILE_NAME":"TOMSTEM3d-blank.raw"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"The majority of fungal isolates were obtained through the Canadian Collection of Fungal Cultures (CCFC) at the Agriculture and Agri-Food Canada in Ottawa, Ontario Canada. Strains from tomato in London, Ontario were isolated by putting tomato stems and fruit in moist chambers, and aseptically transferring Alternaria hypahe and spores after genus level verification under a dissecting microscope. Nova Scotia and Vineland grape and blueberry material were collected similarly.","SAMPLE_TYPE":"Plant","COLLECTION_LOCATION":"London, Ontario; Ottawa, Ontario; Mt. Thom, Nova Scotia; Vineland, Ontario; P.E.I.; Quebec; Dunmore, Alberta; Edmonton, Alberta; Killam, Alberta; Beechy, Saskatchewan; Corrine, Saskatchewan;","STORAGE_CONDITIONS":"-20℃"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"All fungal strains were grown as three point inoculations on potato dextrose agar (PDA) in the dark at 25°C for seven days, or until colonies reached approximately 4 cm in diameter."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Cultures were extracted by removing six agar plugs from both the centre and edges of the three point inoculations using a 6 mm cork borer. Agar plugs were extracted with ethyl acetate containing 1% formic acid. Extracts were dried under nitrogen, and reconstituted with acetonitrile before filtration by 0.45µm PTFE syringe filters."},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_SUMMARY":"LC-MS conditions for negative and positive ionization modes","CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Agilent 1290 Infinity","COLUMN_NAME":"Agilent Zorbax Eclipse Plus RRHD C18 (2.1 x 50 mm, 1.8Âµm)","FLOW_GRADIENT":"0%B held for 0.5 minutes, increased to 100%B over 3.5 minutes. Hold B at 100% for 1.5 minutes, and then return to 0%B over 0.5 minutes","FLOW_RATE":"0.3 mL/min","COLUMN_TEMPERATURE":"35","SOLVENT_A":"0.1% formic acid in water","SOLVENT_B":"0.1% formic acid in acetonitrile","SAMPLE_INJECTION":"2 µL","CAPILLARY_VOLTAGE":"(-) 3.7 kV; (+) 3.9 kV"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS","ACQUISITION_DATE":"2015","DATA_FORMAT":".raw"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"Data were acquired in full MS-SIM mode at 140,000 resolution over a m/z range of 100-1200","CAPILLARY_TEMPERATURE":"400°C","CAPILLARY_VOLTAGE":"3.7 kV","AUTOMATIC_GAIN_CONTROL":"1e6","MS_RESULTS_FILE":"ST001370_AN002287_Results.txt UNITS:Integrated peak area Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+

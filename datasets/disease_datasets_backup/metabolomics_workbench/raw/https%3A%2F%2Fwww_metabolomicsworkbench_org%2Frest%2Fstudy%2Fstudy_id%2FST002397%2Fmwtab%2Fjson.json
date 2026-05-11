@@ -1,0 +1,86 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST002397","ANALYSIS_ID":"AN003904","VERSION":"1","CREATED_ON":"December 8, 2022, 11:09 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Quantify the absolute abundace of metabolite","PROJECT_SUMMARY":"Quantify the absolute abundace of metabolite of yeast under different specific growth rate.","INSTITUTE":"Shanghai Center for Systems Biomedicine, Shanghai Jiaotong University","LAST_NAME":"Chen","FIRST_NAME":"Min","ADDRESS":"State Key Laboratory of Bioreactor Engineering, East China University of Science and Technology","EMAIL":"mchen531@163.com","PHONE":"18582480786"},
+
+"STUDY":{"STUDY_TITLE":"System-level analysis of flux regulation of yeast show that glycolytic flux is controlled by allosteric regulation and enzyme phosphorylation","STUDY_SUMMARY":"Energy metabolism is central for cellular function and has therefore evolved to be tightly regulated such that energy production can be balanced to energy demand. Energy is being produced in the central carbon metabolism (CCM) and even though there has been extensive studies on how fluxes through the different pathways in this part of metabolism are regulated. There is little understanding of how fluxes are affected by posttranslational modifications and by allosteric regulators. Here we integrated multi-omics data (intracellular metabolome, extracellular metabolome, proteome, phosphoproteome, and fluxome) under 9 different chemostat conditions for building a mathematical model that could map functional regulatory events (FREs) in the Saccharomyces cerevisiae. Using hierarchical analysis combined with the mathematical model, we observed pathway and metabolism-specific flux regulation mechanisms in the CCM. We also found that the glycolytic flux increased with specific growth rate, and this increase was accompanied by a decrease of both metabolites derived FREs and protein phosphorylation level.","INSTITUTE":"Shanghai Center for Systems Biomedicine, Shanghai Jiaotong University","LAST_NAME":"Chen","FIRST_NAME":"Min","ADDRESS":"State Key Laboratory of Bioreactor Engineering, East China University of Science and Technology","EMAIL":"mchen531@163.com","PHONE":"18582480786"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Yeast","SUBJECT_SPECIES":"Saccharomyces cerevisiae","TAXONOMY_ID":"4932","GENDER":"Not applicable"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"Wild-type",
+"Sample ID":"u0.027_pool1_PS",
+"Factors":{"Treatment":"Control"},
+"Additional sample data":{"RAW_FILE_NAME":"u0.027_pool1_PS.raw"}
+},
+{
+"Subject ID":"Wild-type",
+"Sample ID":"u0.051_pool1_PS",
+"Factors":{"Treatment":"Glucose"},
+"Additional sample data":{"RAW_FILE_NAME":"u0.051_pool1_PS.raw"}
+},
+{
+"Subject ID":"Wild-type",
+"Sample ID":"u0.118_pool1_PS",
+"Factors":{"Treatment":"Glucose"},
+"Additional sample data":{"RAW_FILE_NAME":"u0.118_pool1_PS.raw"}
+},
+{
+"Subject ID":"Wild-type",
+"Sample ID":"u0.154_pool1_PS",
+"Factors":{"Treatment":"Glucose"},
+"Additional sample data":{"RAW_FILE_NAME":"u0.154_pool1_PS.raw"}
+},
+{
+"Subject ID":"Wild-type",
+"Sample ID":"u0.207_pool1_PS",
+"Factors":{"Treatment":"Glucose"},
+"Additional sample data":{"RAW_FILE_NAME":"u0.207_pool1_PS.raw"}
+},
+{
+"Subject ID":"Wild-type",
+"Sample ID":"u0.249_pool1_PS",
+"Factors":{"Treatment":"Glucose"},
+"Additional sample data":{"RAW_FILE_NAME":"u0.249_pool1_PS.raw"}
+},
+{
+"Subject ID":"Wild-type",
+"Sample ID":"u0.316_pool1_PS",
+"Factors":{"Treatment":"Glucose"},
+"Additional sample data":{"RAW_FILE_NAME":"u0.316_pool1_PS.raw"}
+},
+{
+"Subject ID":"Wild-type",
+"Sample ID":"u0.355_pool1_PS",
+"Factors":{"Treatment":"Glucose"},
+"Additional sample data":{"RAW_FILE_NAME":"u0.355_pool1_PS.raw"}
+},
+{
+"Subject ID":"Wild-type",
+"Sample ID":"u0.385_pool1_PS",
+"Factors":{"Treatment":"Glucose"},
+"Additional sample data":{"RAW_FILE_NAME":"u0.385_pool1_PS.raw"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Cells were washed with cold PBS and them flash-frozen in liquid N2","SAMPLE_TYPE":"Yeast cells","STORAGE_CONDITIONS":"-80℃"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"For quantification of intracellular metabolite concentrations,1.0 mL-broth samples were rapidly withdrawn and quenched in pre-weighed tubes containing 5 mL cold (−40 °C) pure methanol followed immediately by vigorous vortexing. The quenched samples were rapidly weighed and poured into a filtration device containing a cellulose membrane and previously layered with 15 mL of cold methanol (−40 °C). Subsequently, a vacuum was applied followed by an immediate additional washing step with 15 mL cold methanol (−40 °C). The filter containing the cold washed biomass was then transferred into a 50 mL-falcon tube containing 30 mL of preheated (75 °C) aqueous ethanol solution (75% v/v). 100 μL of 13C cell extract was added to the tube as an internal standard. The tube containing the sample was then tightly closed, shaken vigorously, and placed into a water bath at 95 °C during 3 min for metabolite extraction. The tubes were then cooled using an ice bath and the filter was removed. This extract was then concentrated by complete evaporation of the ethanol–water mixture under vacuum, and resuspended in 500 μL milliQ water. After a first centrifugation at 15000 g for 5 min at 1 °C, the supernatant was transferred into a centrifugal filter unit and centrifuged again at the same conditions. The filtrate was placed into a screw-capped polypropylene vial and stored at −80 °C until further analysis. Samples were analyzed by LC-MS."},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"Total liquids are divided into liquid phase vials.","PROCESSING_STORAGE_CONDITIONS":"4℃","EXTRACT_STORAGE":"On ice"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Waters NanoAcquity","COLUMN_NAME":"Waters Acquity BEH Amide (150 x 2.1mm, 1.7um)","FLOW_RATE":"0.2ml/min","COLUMN_TEMPERATURE":"40","SOLVENT_A":"Ammonium formate （5mM)","SOLVENT_B":"85% Acetonitrile"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo TSQ Quantum Ultra","INSTRUMENT_TYPE":"Triple quadrupole","MS_TYPE":"ESI","ION_MODE":"NEGATIVE","MS_COMMENTS":"Xcalibur"},
+
+"MS_METABOLITE_DATA":{
+"Units":"umol/l",
+
+"Data":[{"Metabolite":"phosphoenolpyruvic acid","u0.027_pool1_PS":"8.618601621","u0.051_pool1_PS":"2.232683467","u0.118_pool1_PS":"1.120280261","u0.154_pool1_PS":"1.760134851","u0.207_pool1_PS":"6.713984464","u0.249_pool1_PS":"0.768511953","u0.316_pool1_PS":"0.347016882","u0.355_pool1_PS":"0.968514442","u0.385_pool1_PS":"1.019077823"},{"Metabolite":"glyceraldehyde 3-phosphate","u0.027_pool1_PS":"0.121460635","u0.051_pool1_PS":"0.045694607","u0.118_pool1_PS":"0.072591789","u0.154_pool1_PS":"0.042970954","u0.207_pool1_PS":"0.16307067","u0.249_pool1_PS":"0.066297482","u0.316_pool1_PS":"0.063039568","u0.355_pool1_PS":"1.445282221","u0.385_pool1_PS":"0.032929685"},{"Metabolite":"3-phospho-D-glyceric acid","u0.027_pool1_PS":"4.635480583","u0.051_pool1_PS":"8.679707733","u0.118_pool1_PS":"5.070640609","u0.154_pool1_PS":"10.45270648","u0.207_pool1_PS":"4.189350549","u0.249_pool1_PS":"3.179532337","u0.316_pool1_PS":"3.087335884","u0.355_pool1_PS":"3.488473162","u0.385_pool1_PS":"3.51207178"},{"Metabolite":"D-erythrose 4-phosphate","u0.027_pool1_PS":"0.093330407","u0.051_pool1_PS":"0.0138","u0.118_pool1_PS":"0.0101","u0.154_pool1_PS":"0.011245","u0.207_pool1_PS":"0.109881056","u0.249_pool1_PS":"0.009675","u0.316_pool1_PS":"0.0085","u0.355_pool1_PS":"0.367645649","u0.385_pool1_PS":"0.430754257"},{"Metabolite":"D-ribose 5-phosphate","u0.027_pool1_PS":"0.324964141","u0.051_pool1_PS":"0.216170497","u0.118_pool1_PS":"0.576211772","u0.154_pool1_PS":"0.333079912","u0.207_pool1_PS":"0.699808488","u0.249_pool1_PS":"1.161806496","u0.316_pool1_PS":"0.515096491","u0.355_pool1_PS":"0.986549867","u0.385_pool1_PS":"1.641584908"},{"Metabolite":"α-D-glucose 6-phosphate","u0.027_pool1_PS":"4.103195807","u0.051_pool1_PS":"8.166494567","u0.118_pool1_PS":"11.48597458","u0.154_pool1_PS":"7.526147112","u0.207_pool1_PS":"10.80558548","u0.249_pool1_PS":"19.73160388","u0.316_pool1_PS":"9.118207763","u0.355_pool1_PS":"9.218333573","u0.385_pool1_PS":"9.50267798"},{"Metabolite":"fructose 6-phosphate","u0.027_pool1_PS":"2.262115348","u0.051_pool1_PS":"1.957638298","u0.118_pool1_PS":"2.451041802","u0.154_pool1_PS":"1.392696194","u0.207_pool1_PS":"7.091994652","u0.249_pool1_PS":"4.84674652","u0.316_pool1_PS":"2.504595383","u0.355_pool1_PS":"4.620218219","u0.385_pool1_PS":"4.637077431"},{"Metabolite":"6-phospho-D-gluconic acid","u0.027_pool1_PS":"0.713146304","u0.051_pool1_PS":"1.204102396","u0.118_pool1_PS":"1.272544054","u0.154_pool1_PS":"1.497844732","u0.207_pool1_PS":"2.515091761","u0.249_pool1_PS":"1.995743245","u0.316_pool1_PS":"0.658659938","u0.355_pool1_PS":"2.626381483","u0.385_pool1_PS":"0.58745655"},{"Metabolite":"sedoheptulose 7-phosphate","u0.027_pool1_PS":"0.27877432","u0.051_pool1_PS":"3.489365414","u0.118_pool1_PS":"8.063400301","u0.154_pool1_PS":"9.214010696","u0.207_pool1_PS":"7.57191164","u0.249_pool1_PS":"13.53878418","u0.316_pool1_PS":"6.38561305","u0.355_pool1_PS":"1.837382897","u0.385_pool1_PS":"2.194246412"},{"Metabolite":"β-D-fructofuranose 1,6-bisphosphate","u0.027_pool1_PS":"0.556389372","u0.051_pool1_PS":"1.062707867","u0.118_pool1_PS":"1.245841842","u0.154_pool1_PS":"1.442486943","u0.207_pool1_PS":"1.497032062","u0.249_pool1_PS":"2.939011244","u0.316_pool1_PS":"2.086310307","u0.355_pool1_PS":"1.497297273","u0.385_pool1_PS":"0.719646884"}],
+
+"Metabolites":[{"Metabolite":"phosphoenolpyruvic acid","retention index":"10.26","quantified m/z":"167.04196","PubChem ID":"1005","KEGG ID":"C00074"},{"Metabolite":"glyceraldehyde 3-phosphate","retention index":"5.2","quantified m/z":"169.05784","PubChem ID":"729 ","KEGG ID":"C00661"},{"Metabolite":"3-phospho-D-glyceric acid","retention index":"9.99","quantified m/z":"185.0572","PubChem ID":"439183  ","KEGG ID":""},{"Metabolite":"D-erythrose 4-phosphate","retention index":"4.4","quantified m/z":"199.08382","PubChem ID":"122357  ","KEGG ID":"C00279"},{"Metabolite":"D-ribose 5-phosphate","retention index":"5.19","quantified m/z":"229.11","PubChem ID":"439167  ","KEGG ID":"C00117"},{"Metabolite":"α-D-glucose 6-phosphate","retention index":"5.15","quantified m/z":"259.13578","PubChem ID":"439958  ","KEGG ID":"C00092"},{"Metabolite":"fructose 6-phosphate","retention index":"5.17","quantified m/z":"259.13578","PubChem ID":"69507  ","KEGG ID":"C00085"},{"Metabolite":"6-phospho-D-gluconic acid","retention index":"9.97","quantified m/z":"275.13518","PubChem ID":"91493  ","KEGG ID":""},{"Metabolite":"sedoheptulose 7-phosphate","retention index":"5.16","quantified m/z":"289.1618","PubChem ID":"165007  ","KEGG ID":"C05382"},{"Metabolite":"β-D-fructofuranose 1,6-bisphosphate","retention index":"13.5","quantified m/z":"339.1157","PubChem ID":"5460765  ","KEGG ID":"C00354"}]
+}
+
+}
+

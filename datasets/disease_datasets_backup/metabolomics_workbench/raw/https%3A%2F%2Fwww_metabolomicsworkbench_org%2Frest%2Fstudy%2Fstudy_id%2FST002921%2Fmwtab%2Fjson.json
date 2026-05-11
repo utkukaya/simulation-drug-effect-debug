@@ -1,0 +1,2532 @@
+{
+"METABOLOMICS WORKBENCH":{"STUDY_ID":"ST002921","ANALYSIS_ID":"AN004791","VERSION":"1","CREATED_ON":"October 10, 2023, 9:15 am"},
+
+"PROJECT":{"PROJECT_TITLE":"Metabolomic Characteristics of Nontuberculous Mycobacterial Pulmonary Disease","PROJECT_SUMMARY":"While the burden of nontuberculous mycobacterial pulmonary disease (NTM-PD) continues to increase, knowledge of biomarkers for NTM-PD remains insufficient. Furthermore, metabolic changes in NTM-PD have not yet been investigated. The identification of specific metabolites and associated metabolic pathways unique to NTM-PD will provide a deeper understanding of its pathogenesis. In this study, we aimed to discover specific metabolic biomarkers for NTM-PD using a metabolomics approach. In this study, we underwent untargeted metabolomic profiling using a liquid chromatography system coupled with the quadrupole-orbitrap mass spectrometer to analyze serum samples from patients with NTM-PD (n = 50), patients with non-NTM bronchiectasis (n = 50), and HC subjects (n = 60). To validate the results, an additional 86 serum samples for each group were analyzed using the same analytical methods. We identified several NTM-PD significant metabolites that differentiate patients with NTM-PD from healthy individuals. The machine learning-based classification model demonstrated the proficiency of the selected metabolic features in distinguishing between patients with NTM-PD and healthy individuals. These findings may contribute to a better understanding of the pathogenesis of NTM-PD and provide insights for the development of novel treatment approaches.","INSTITUTE":"Seoul National University College of Medicine and Hospital","DEPARTMENT":"Department of Clinical Pharmacology and Therapeutics","LAST_NAME":"Jungeun","FIRST_NAME":"Kim","ADDRESS":"101 Daehak-ro, Jongno-gu, Seoul, Korea","EMAIL":"jeunk@snu.ac.kr","PHONE":"+821026965910"},
+
+"STUDY":{"STUDY_TITLE":"Metabolomic Characteristics of Nontuberculous Mycobacterial Pulmonary Disease","STUDY_SUMMARY":"While the burden of nontuberculous mycobacterial pulmonary disease (NTM-PD) continues to increase, knowledge of biomarkers for NTM-PD remains insufficient. Furthermore, metabolic changes in NTM-PD have not yet been investigated. The identification of specific metabolites and associated metabolic pathways unique to NTM-PD will provide a deeper understanding of its pathogenesis. In this study, we aimed to discover specific metabolic biomarkers for NTM-PD using a metabolomics approach. In this study, we underwent untargeted metabolomic profiling using a liquid chromatography system coupled with the quadrupole-orbitrap mass spectrometer to analyze serum samples from patients with NTM-PD (n = 50), patients with non-NTM bronchiectasis (n = 50), and HC subjects (n = 60). To validate the results, an additional 86 serum samples for each group were analyzed using the same analytical methods. We identified several NTM-PD significant metabolites that differentiate patients with NTM-PD from healthy individuals. The machine learning-based classification model demonstrated the proficiency of the selected metabolic features in distinguishing between patients with NTM-PD and healthy individuals. These findings may contribute to a better understanding of the pathogenesis of NTM-PD and provide insights for the development of novel treatment approaches.","INSTITUTE":"Seoul National University College of Medicine and Hospital","LAST_NAME":"Jungeun","FIRST_NAME":"Kim","ADDRESS":"101 Daehak-ro, Jongno-gu, Seoul, Korea","EMAIL":"jeunk@snu.ac.kr","PHONE":"+821026965910","NUM_GROUPS":"3","TOTAL_SUBJECTS":"418"},
+
+"SUBJECT":{"SUBJECT_TYPE":"Human","SUBJECT_SPECIES":"Homo sapiens","TAXONOMY_ID":"9606","GENDER":"Male and female"},
+"SUBJECT_SAMPLE_FACTORS":[
+{
+"Subject ID":"D-T-F-001",
+"Sample ID":"P-Sr-T-F-001",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"19.47","RAW_FILE_NAME":"P-Sr-T-F-001.raw"}
+},
+{
+"Subject ID":"D-T-M-002",
+"Sample ID":"P-Sr-T-M-002",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"22.71","RAW_FILE_NAME":"P-Sr-T-M-002.raw"}
+},
+{
+"Subject ID":"D-T-F-003",
+"Sample ID":"P-Sr-T-F-003",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"20.69","RAW_FILE_NAME":"P-Sr-T-F-003.raw"}
+},
+{
+"Subject ID":"D-T-F-004",
+"Sample ID":"P-Sr-T-F-004",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"15.6","RAW_FILE_NAME":"P-Sr-T-F-004.raw"}
+},
+{
+"Subject ID":"D-T-F-005",
+"Sample ID":"P-Sr-T-F-005",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"21.36","RAW_FILE_NAME":"P-Sr-T-F-005.raw"}
+},
+{
+"Subject ID":"D-T-M-006",
+"Sample ID":"P-Sr-T-M-006",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"19.16","RAW_FILE_NAME":"P-Sr-T-M-006.raw"}
+},
+{
+"Subject ID":"D-T-M-007",
+"Sample ID":"P-Sr-T-M-007",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"21.45","RAW_FILE_NAME":"P-Sr-T-M-007.raw"}
+},
+{
+"Subject ID":"D-T-M-008",
+"Sample ID":"P-Sr-T-M-008",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"16.59","RAW_FILE_NAME":"P-Sr-T-M-008.raw"}
+},
+{
+"Subject ID":"D-T-M-009",
+"Sample ID":"P-Sr-T-M-009",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"24.34","RAW_FILE_NAME":"P-Sr-T-M-009.raw"}
+},
+{
+"Subject ID":"D-T-F-010",
+"Sample ID":"P-Sr-T-F-010",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"19.38","RAW_FILE_NAME":"P-Sr-T-F-010.raw"}
+},
+{
+"Subject ID":"D-T-M-011",
+"Sample ID":"P-Sr-T-M-011",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"23.51","RAW_FILE_NAME":"P-Sr-T-M-011.raw"}
+},
+{
+"Subject ID":"D-T-F-012",
+"Sample ID":"P-Sr-T-F-012",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"22.41","RAW_FILE_NAME":"P-Sr-T-F-012.raw"}
+},
+{
+"Subject ID":"D-T-F-013",
+"Sample ID":"P-Sr-T-F-013",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"23.82","RAW_FILE_NAME":"P-Sr-T-F-013.raw"}
+},
+{
+"Subject ID":"D-T-F-014",
+"Sample ID":"P-Sr-T-F-014",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"19.88","RAW_FILE_NAME":"P-Sr-T-F-014.raw"}
+},
+{
+"Subject ID":"D-T-F-015",
+"Sample ID":"P-Sr-T-F-015",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"20.62","RAW_FILE_NAME":"P-Sr-T-F-015.raw"}
+},
+{
+"Subject ID":"D-T-F-016",
+"Sample ID":"P-Sr-T-F-016",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"20.24","RAW_FILE_NAME":"P-Sr-T-F-016.raw"}
+},
+{
+"Subject ID":"D-T-M-017",
+"Sample ID":"P-Sr-T-M-017",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"21.22","RAW_FILE_NAME":"P-Sr-T-M-017.raw"}
+},
+{
+"Subject ID":"D-T-F-018",
+"Sample ID":"P-Sr-T-F-018",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"17.07","RAW_FILE_NAME":"P-Sr-T-F-018.raw"}
+},
+{
+"Subject ID":"D-T-M-019",
+"Sample ID":"P-Sr-T-M-019",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"22.6","RAW_FILE_NAME":"P-Sr-T-M-019.raw"}
+},
+{
+"Subject ID":"D-T-M-020",
+"Sample ID":"P-Sr-T-M-020",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"21.77","RAW_FILE_NAME":"P-Sr-T-M-020.raw"}
+},
+{
+"Subject ID":"D-T-F-021",
+"Sample ID":"P-Sr-T-F-021",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"21.23","RAW_FILE_NAME":"P-Sr-T-F-021.raw"}
+},
+{
+"Subject ID":"D-T-M-022",
+"Sample ID":"P-Sr-T-M-022",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"21.64","RAW_FILE_NAME":"P-Sr-T-M-022.raw"}
+},
+{
+"Subject ID":"D-T-F-023",
+"Sample ID":"P-Sr-T-F-023",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"21.64","RAW_FILE_NAME":"P-Sr-T-F-023.raw"}
+},
+{
+"Subject ID":"D-T-F-024",
+"Sample ID":"P-Sr-T-F-024",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"26.78","RAW_FILE_NAME":"P-Sr-T-F-024.raw"}
+},
+{
+"Subject ID":"D-T-F-025",
+"Sample ID":"P-Sr-T-F-025",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"19.47","RAW_FILE_NAME":"P-Sr-T-F-025.raw"}
+},
+{
+"Subject ID":"D-T-F-026",
+"Sample ID":"P-Sr-T-F-026",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"21.5","RAW_FILE_NAME":"P-Sr-T-F-026.raw"}
+},
+{
+"Subject ID":"D-T-F-027",
+"Sample ID":"P-Sr-T-F-027",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"17.78","RAW_FILE_NAME":"P-Sr-T-F-027.raw"}
+},
+{
+"Subject ID":"D-T-M-028",
+"Sample ID":"P-Sr-T-M-028",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"23.92","RAW_FILE_NAME":"P-Sr-T-M-028.raw"}
+},
+{
+"Subject ID":"D-T-F-029",
+"Sample ID":"P-Sr-T-F-029",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"20.57","RAW_FILE_NAME":"P-Sr-T-F-029.raw"}
+},
+{
+"Subject ID":"D-T-F-030",
+"Sample ID":"P-Sr-T-F-030",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"20.93","RAW_FILE_NAME":"P-Sr-T-F-030.raw"}
+},
+{
+"Subject ID":"D-T-M-031",
+"Sample ID":"P-Sr-T-M-031",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"22.5","RAW_FILE_NAME":"P-Sr-T-M-031.raw"}
+},
+{
+"Subject ID":"D-T-F-032",
+"Sample ID":"P-Sr-T-F-032",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"20.08","RAW_FILE_NAME":"P-Sr-T-F-032.raw"}
+},
+{
+"Subject ID":"D-T-F-033",
+"Sample ID":"P-Sr-T-F-033",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"20.17","RAW_FILE_NAME":"P-Sr-T-F-033.raw"}
+},
+{
+"Subject ID":"D-T-F-034",
+"Sample ID":"P-Sr-T-F-034",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"21.09","RAW_FILE_NAME":"P-Sr-T-F-034.raw"}
+},
+{
+"Subject ID":"D-T-F-035",
+"Sample ID":"P-Sr-T-F-035",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"20.96","RAW_FILE_NAME":"P-Sr-T-F-035.raw"}
+},
+{
+"Subject ID":"D-T-M-036",
+"Sample ID":"P-Sr-T-M-036",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"21.11","RAW_FILE_NAME":"P-Sr-T-M-036.raw"}
+},
+{
+"Subject ID":"D-T-F-037",
+"Sample ID":"P-Sr-T-F-037",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"21.48","RAW_FILE_NAME":"P-Sr-T-F-037.raw"}
+},
+{
+"Subject ID":"D-T-F-038",
+"Sample ID":"P-Sr-T-F-038",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"14.89","RAW_FILE_NAME":"P-Sr-T-F-038.raw"}
+},
+{
+"Subject ID":"D-T-M-039",
+"Sample ID":"P-Sr-T-M-039",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"21.46","RAW_FILE_NAME":"P-Sr-T-M-039.raw"}
+},
+{
+"Subject ID":"D-T-M-040",
+"Sample ID":"P-Sr-T-M-040",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"20.7","RAW_FILE_NAME":"P-Sr-T-M-040.raw"}
+},
+{
+"Subject ID":"D-T-M-041",
+"Sample ID":"P-Sr-T-M-041",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"21.97","RAW_FILE_NAME":"P-Sr-T-M-041.raw"}
+},
+{
+"Subject ID":"D-T-F-042",
+"Sample ID":"P-Sr-T-F-042",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"19.47","RAW_FILE_NAME":"P-Sr-T-F-042.raw"}
+},
+{
+"Subject ID":"D-T-M-043",
+"Sample ID":"P-Sr-T-M-043",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"21.47","RAW_FILE_NAME":"P-Sr-T-M-043.raw"}
+},
+{
+"Subject ID":"D-T-F-044",
+"Sample ID":"P-Sr-T-F-044",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"20.43","RAW_FILE_NAME":"P-Sr-T-F-044.raw"}
+},
+{
+"Subject ID":"D-T-F-045",
+"Sample ID":"P-Sr-T-F-045",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"22.86","RAW_FILE_NAME":"P-Sr-T-F-045.raw"}
+},
+{
+"Subject ID":"D-T-F-046",
+"Sample ID":"P-Sr-T-F-046",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"19.53","RAW_FILE_NAME":"P-Sr-T-F-046.raw"}
+},
+{
+"Subject ID":"D-T-F-047",
+"Sample ID":"P-Sr-T-F-047",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"18.82","RAW_FILE_NAME":"P-Sr-T-F-047.raw"}
+},
+{
+"Subject ID":"D-T-F-048",
+"Sample ID":"P-Sr-T-F-048",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"23.31","RAW_FILE_NAME":"P-Sr-T-F-048.raw"}
+},
+{
+"Subject ID":"D-T-M-049",
+"Sample ID":"P-Sr-T-M-049",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"17.56","RAW_FILE_NAME":"P-Sr-T-M-049.raw"}
+},
+{
+"Subject ID":"D-T-M-050",
+"Sample ID":"P-Sr-T-M-050",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"27.76","RAW_FILE_NAME":"P-Sr-T-M-050.raw"}
+},
+{
+"Subject ID":"D-B-M-051",
+"Sample ID":"P-Sr-B-M-051",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"22.31","RAW_FILE_NAME":"P-Sr-B-M-051.raw"}
+},
+{
+"Subject ID":"D-B-F-052",
+"Sample ID":"P-Sr-B-F-052",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"21.68","RAW_FILE_NAME":"P-Sr-B-F-052.raw"}
+},
+{
+"Subject ID":"D-B-F-053",
+"Sample ID":"P-Sr-B-F-053",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"19.65","RAW_FILE_NAME":"P-Sr-B-F-053.raw"}
+},
+{
+"Subject ID":"D-B-M-054",
+"Sample ID":"P-Sr-B-M-054",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"26.82","RAW_FILE_NAME":"P-Sr-B-M-054.raw"}
+},
+{
+"Subject ID":"D-B-F-055",
+"Sample ID":"P-Sr-B-F-055",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"24.65","RAW_FILE_NAME":"P-Sr-B-F-055.raw"}
+},
+{
+"Subject ID":"D-B-F-056",
+"Sample ID":"P-Sr-B-F-056",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"23.42","RAW_FILE_NAME":"P-Sr-B-F-056.raw"}
+},
+{
+"Subject ID":"D-B-F-057",
+"Sample ID":"P-Sr-B-F-057",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"20.9","RAW_FILE_NAME":"P-Sr-B-F-057.raw"}
+},
+{
+"Subject ID":"D-B-F-058",
+"Sample ID":"P-Sr-B-F-058",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"20.85","RAW_FILE_NAME":"P-Sr-B-F-058.raw"}
+},
+{
+"Subject ID":"D-B-F-059",
+"Sample ID":"P-Sr-B-F-059",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"24.44","RAW_FILE_NAME":"P-Sr-B-F-059.raw"}
+},
+{
+"Subject ID":"D-B-F-060",
+"Sample ID":"P-Sr-B-F-060",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"25.46","RAW_FILE_NAME":"P-Sr-B-F-060.raw"}
+},
+{
+"Subject ID":"D-B-M-061",
+"Sample ID":"P-Sr-B-M-061",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"24.22","RAW_FILE_NAME":"P-Sr-B-M-061.raw"}
+},
+{
+"Subject ID":"D-B-F-062",
+"Sample ID":"P-Sr-B-F-062",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"23.4","RAW_FILE_NAME":"P-Sr-B-F-062.raw"}
+},
+{
+"Subject ID":"D-B-F-063",
+"Sample ID":"P-Sr-B-F-063",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"24.75","RAW_FILE_NAME":"P-Sr-B-F-063.raw"}
+},
+{
+"Subject ID":"D-B-M-064",
+"Sample ID":"P-Sr-B-M-064",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"22.6","RAW_FILE_NAME":"P-Sr-B-M-064.raw"}
+},
+{
+"Subject ID":"D-B-M-065",
+"Sample ID":"P-Sr-B-M-065",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"18.96","RAW_FILE_NAME":"P-Sr-B-M-065.raw"}
+},
+{
+"Subject ID":"D-B-F-066",
+"Sample ID":"P-Sr-B-F-066",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"20.53","RAW_FILE_NAME":"P-Sr-B-F-066.raw"}
+},
+{
+"Subject ID":"D-B-M-067",
+"Sample ID":"P-Sr-B-M-067",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"24.68","RAW_FILE_NAME":"P-Sr-B-M-067.raw"}
+},
+{
+"Subject ID":"D-B-F-068",
+"Sample ID":"P-Sr-B-F-068",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"17.51","RAW_FILE_NAME":"P-Sr-B-F-068.raw"}
+},
+{
+"Subject ID":"D-B-M-069",
+"Sample ID":"P-Sr-B-M-069",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"29.76","RAW_FILE_NAME":"P-Sr-B-M-069.raw"}
+},
+{
+"Subject ID":"D-B-F-070",
+"Sample ID":"P-Sr-B-F-070",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"22.22","RAW_FILE_NAME":"P-Sr-B-F-070.raw"}
+},
+{
+"Subject ID":"D-B-M-071",
+"Sample ID":"P-Sr-B-M-071",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"22.23","RAW_FILE_NAME":"P-Sr-B-M-071.raw"}
+},
+{
+"Subject ID":"D-B-M-072",
+"Sample ID":"P-Sr-B-M-072",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"22.21","RAW_FILE_NAME":"P-Sr-B-M-072.raw"}
+},
+{
+"Subject ID":"D-B-F-073",
+"Sample ID":"P-Sr-B-F-073",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"22.89","RAW_FILE_NAME":"P-Sr-B-F-073.raw"}
+},
+{
+"Subject ID":"D-B-M-074",
+"Sample ID":"P-Sr-B-M-074",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"25.21","RAW_FILE_NAME":"P-Sr-B-M-074.raw"}
+},
+{
+"Subject ID":"D-B-F-075",
+"Sample ID":"P-Sr-B-F-075",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"23.28","RAW_FILE_NAME":"P-Sr-B-F-075.raw"}
+},
+{
+"Subject ID":"D-B-F-076",
+"Sample ID":"P-Sr-B-F-076",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"24.01","RAW_FILE_NAME":"P-Sr-B-F-076.raw"}
+},
+{
+"Subject ID":"D-B-M-077",
+"Sample ID":"P-Sr-B-M-077",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"21.3","RAW_FILE_NAME":"P-Sr-B-M-077.raw"}
+},
+{
+"Subject ID":"D-B-M-078",
+"Sample ID":"P-Sr-B-M-078",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"23.97","RAW_FILE_NAME":"P-Sr-B-M-078.raw"}
+},
+{
+"Subject ID":"D-B-F-079",
+"Sample ID":"P-Sr-B-F-079",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"26.45","RAW_FILE_NAME":"P-Sr-B-F-079.raw"}
+},
+{
+"Subject ID":"D-B-F-080",
+"Sample ID":"P-Sr-B-F-080",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"20.37","RAW_FILE_NAME":"P-Sr-B-F-080.raw"}
+},
+{
+"Subject ID":"D-B-F-081",
+"Sample ID":"P-Sr-B-F-081",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"25.1","RAW_FILE_NAME":"P-Sr-B-F-081.raw"}
+},
+{
+"Subject ID":"D-B-M-082",
+"Sample ID":"P-Sr-B-M-082",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"21.89","RAW_FILE_NAME":"P-Sr-B-M-082.raw"}
+},
+{
+"Subject ID":"D-B-F-083",
+"Sample ID":"P-Sr-B-F-083",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"25.97","RAW_FILE_NAME":"P-Sr-B-F-083.raw"}
+},
+{
+"Subject ID":"D-B-M-084",
+"Sample ID":"P-Sr-B-M-084",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"17.71","RAW_FILE_NAME":"P-Sr-B-M-084.raw"}
+},
+{
+"Subject ID":"D-B-F-085",
+"Sample ID":"P-Sr-B-F-085",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"26.06","RAW_FILE_NAME":"P-Sr-B-F-085.raw"}
+},
+{
+"Subject ID":"D-B-M-086",
+"Sample ID":"P-Sr-B-M-086",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"19.23","RAW_FILE_NAME":"P-Sr-B-M-086.raw"}
+},
+{
+"Subject ID":"D-B-F-087",
+"Sample ID":"P-Sr-B-F-087",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"19.15","RAW_FILE_NAME":"P-Sr-B-F-087.raw"}
+},
+{
+"Subject ID":"D-B-F-088",
+"Sample ID":"P-Sr-B-F-088",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"17.35","RAW_FILE_NAME":"P-Sr-B-F-088.raw"}
+},
+{
+"Subject ID":"D-B-F-089",
+"Sample ID":"P-Sr-B-F-089",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"20.83","RAW_FILE_NAME":"P-Sr-B-F-089.raw"}
+},
+{
+"Subject ID":"D-B-M-090",
+"Sample ID":"P-Sr-B-M-090",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"25.56","RAW_FILE_NAME":"P-Sr-B-M-090.raw"}
+},
+{
+"Subject ID":"D-B-F-091",
+"Sample ID":"P-Sr-B-F-091",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"20.58","RAW_FILE_NAME":"P-Sr-B-F-091.raw"}
+},
+{
+"Subject ID":"D-B-M-092",
+"Sample ID":"P-Sr-B-M-092",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"22.09","RAW_FILE_NAME":"P-Sr-B-M-092.raw"}
+},
+{
+"Subject ID":"D-B-F-093",
+"Sample ID":"P-Sr-B-F-093",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"26.02","RAW_FILE_NAME":"P-Sr-B-F-093.raw"}
+},
+{
+"Subject ID":"D-B-F-094",
+"Sample ID":"P-Sr-B-F-094",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"25.96","RAW_FILE_NAME":"P-Sr-B-F-094.raw"}
+},
+{
+"Subject ID":"D-B-F-095",
+"Sample ID":"P-Sr-B-F-095",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"16.88","RAW_FILE_NAME":"P-Sr-B-F-095.raw"}
+},
+{
+"Subject ID":"D-B-M-096",
+"Sample ID":"P-Sr-B-M-096",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"23.15","RAW_FILE_NAME":"P-Sr-B-M-096.raw"}
+},
+{
+"Subject ID":"D-B-F-097",
+"Sample ID":"P-Sr-B-F-097",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"23.37","RAW_FILE_NAME":"P-Sr-B-F-097.raw"}
+},
+{
+"Subject ID":"D-B-F-098",
+"Sample ID":"P-Sr-B-F-098",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"22.52","RAW_FILE_NAME":"P-Sr-B-F-098.raw"}
+},
+{
+"Subject ID":"D-B-F-099",
+"Sample ID":"P-Sr-B-F-099",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"20.94","RAW_FILE_NAME":"P-Sr-B-F-099.raw"}
+},
+{
+"Subject ID":"D-B-M-100",
+"Sample ID":"P-Sr-B-M-100",
+"Factors":{"Group":"bronchiectasis","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"20.2","RAW_FILE_NAME":"P-Sr-B-M-100.raw"}
+},
+{
+"Subject ID":"D-C-M-101",
+"Sample ID":"P-Sr-C-M-101",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"24.02","RAW_FILE_NAME":"P-Sr-C-M-101.raw"}
+},
+{
+"Subject ID":"D-C-M-102",
+"Sample ID":"P-Sr-C-M-102",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"26.95","RAW_FILE_NAME":"P-Sr-C-M-102.raw"}
+},
+{
+"Subject ID":"D-C-F-103",
+"Sample ID":"P-Sr-C-F-103",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"22.77","RAW_FILE_NAME":"P-Sr-C-F-103.raw"}
+},
+{
+"Subject ID":"D-C-F-104",
+"Sample ID":"P-Sr-C-F-104",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"20.29","RAW_FILE_NAME":"P-Sr-C-F-104.raw"}
+},
+{
+"Subject ID":"D-C-F-105",
+"Sample ID":"P-Sr-C-F-105",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"23.17","RAW_FILE_NAME":"P-Sr-C-F-105.raw"}
+},
+{
+"Subject ID":"D-C-F-106",
+"Sample ID":"P-Sr-C-F-106",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"23.78","RAW_FILE_NAME":"P-Sr-C-F-106.raw"}
+},
+{
+"Subject ID":"D-C-F-107",
+"Sample ID":"P-Sr-C-F-107",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"21.3","RAW_FILE_NAME":"P-Sr-C-F-107.raw"}
+},
+{
+"Subject ID":"D-C-F-108",
+"Sample ID":"P-Sr-C-F-108",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"25.03","RAW_FILE_NAME":"P-Sr-C-F-108.raw"}
+},
+{
+"Subject ID":"D-C-F-109",
+"Sample ID":"P-Sr-C-F-109",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"22.11","RAW_FILE_NAME":"P-Sr-C-F-109.raw"}
+},
+{
+"Subject ID":"D-C-F-110",
+"Sample ID":"P-Sr-C-F-110",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"16.78","RAW_FILE_NAME":"P-Sr-C-F-110.raw"}
+},
+{
+"Subject ID":"D-C-M-111",
+"Sample ID":"P-Sr-C-M-111",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"27.79","RAW_FILE_NAME":"P-Sr-C-M-111.raw"}
+},
+{
+"Subject ID":"D-C-F-112",
+"Sample ID":"P-Sr-C-F-112",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"23.78","RAW_FILE_NAME":"P-Sr-C-F-112.raw"}
+},
+{
+"Subject ID":"D-C-M-113",
+"Sample ID":"P-Sr-C-M-113",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"24.24","RAW_FILE_NAME":"P-Sr-C-M-113.raw"}
+},
+{
+"Subject ID":"D-C-F-114",
+"Sample ID":"P-Sr-C-F-114",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"19.73","RAW_FILE_NAME":"P-Sr-C-F-114.raw"}
+},
+{
+"Subject ID":"D-C-F-115",
+"Sample ID":"P-Sr-C-F-115",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"25.33","RAW_FILE_NAME":"P-Sr-C-F-115.raw"}
+},
+{
+"Subject ID":"D-C-M-116",
+"Sample ID":"P-Sr-C-M-116",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"20.83","RAW_FILE_NAME":"P-Sr-C-M-116.raw"}
+},
+{
+"Subject ID":"D-C-M-117",
+"Sample ID":"P-Sr-C-M-117",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"24.78","RAW_FILE_NAME":"P-Sr-C-M-117.raw"}
+},
+{
+"Subject ID":"D-C-F-118",
+"Sample ID":"P-Sr-C-F-118",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"25.59","RAW_FILE_NAME":"P-Sr-C-F-118.raw"}
+},
+{
+"Subject ID":"D-C-F-119",
+"Sample ID":"P-Sr-C-F-119",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"26.6","RAW_FILE_NAME":"P-Sr-C-F-119.raw"}
+},
+{
+"Subject ID":"D-C-F-120",
+"Sample ID":"P-Sr-C-F-120",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"22.68","RAW_FILE_NAME":"P-Sr-C-F-120.raw"}
+},
+{
+"Subject ID":"D-C-F-121",
+"Sample ID":"P-Sr-C-F-121",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"18.29","RAW_FILE_NAME":"P-Sr-C-F-121.raw"}
+},
+{
+"Subject ID":"D-C-F-122",
+"Sample ID":"P-Sr-C-F-122",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"18.85","RAW_FILE_NAME":"P-Sr-C-F-122.raw"}
+},
+{
+"Subject ID":"D-C-F-123",
+"Sample ID":"P-Sr-C-F-123",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"22.6","RAW_FILE_NAME":"P-Sr-C-F-123.raw"}
+},
+{
+"Subject ID":"D-C-F-124",
+"Sample ID":"P-Sr-C-F-124",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"31.24","RAW_FILE_NAME":"P-Sr-C-F-124.raw"}
+},
+{
+"Subject ID":"D-C-F-125",
+"Sample ID":"P-Sr-C-F-125",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"19.94","RAW_FILE_NAME":"P-Sr-C-F-125.raw"}
+},
+{
+"Subject ID":"D-C-F-126",
+"Sample ID":"P-Sr-C-F-126",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"19.03","RAW_FILE_NAME":"P-Sr-C-F-126.raw"}
+},
+{
+"Subject ID":"D-C-F-127",
+"Sample ID":"P-Sr-C-F-127",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"26.09","RAW_FILE_NAME":"P-Sr-C-F-127.raw"}
+},
+{
+"Subject ID":"D-C-F-128",
+"Sample ID":"P-Sr-C-F-128",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"31.5","RAW_FILE_NAME":"P-Sr-C-F-128.raw"}
+},
+{
+"Subject ID":"D-C-F-129",
+"Sample ID":"P-Sr-C-F-129",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"24.65","RAW_FILE_NAME":"P-Sr-C-F-129.raw"}
+},
+{
+"Subject ID":"D-C-F-130",
+"Sample ID":"P-Sr-C-F-130",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"23.88","RAW_FILE_NAME":"P-Sr-C-F-130.raw"}
+},
+{
+"Subject ID":"D-C-F-131",
+"Sample ID":"P-Sr-C-F-131",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"20.66","RAW_FILE_NAME":"P-Sr-C-F-131.raw"}
+},
+{
+"Subject ID":"D-C-M-132",
+"Sample ID":"P-Sr-C-M-132",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"25.51","RAW_FILE_NAME":"P-Sr-C-M-132.raw"}
+},
+{
+"Subject ID":"D-C-F-133",
+"Sample ID":"P-Sr-C-F-133",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"21.45","RAW_FILE_NAME":"P-Sr-C-F-133.raw"}
+},
+{
+"Subject ID":"D-C-M-134",
+"Sample ID":"P-Sr-C-M-134",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"22.77","RAW_FILE_NAME":"P-Sr-C-M-134.raw"}
+},
+{
+"Subject ID":"D-C-M-135",
+"Sample ID":"P-Sr-C-M-135",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"22.78","RAW_FILE_NAME":"P-Sr-C-M-135.raw"}
+},
+{
+"Subject ID":"D-C-M-136",
+"Sample ID":"P-Sr-C-M-136",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"22.23","RAW_FILE_NAME":"P-Sr-C-M-136.raw"}
+},
+{
+"Subject ID":"D-C-F-137",
+"Sample ID":"P-Sr-C-F-137",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"19.65","RAW_FILE_NAME":"P-Sr-C-F-137.raw"}
+},
+{
+"Subject ID":"D-C-F-138",
+"Sample ID":"P-Sr-C-F-138",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"22.11","RAW_FILE_NAME":"P-Sr-C-F-138.raw"}
+},
+{
+"Subject ID":"D-C-F-139",
+"Sample ID":"P-Sr-C-F-139",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"20.94","RAW_FILE_NAME":"P-Sr-C-F-139.raw"}
+},
+{
+"Subject ID":"D-C-F-140",
+"Sample ID":"P-Sr-C-F-140",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"24.59","RAW_FILE_NAME":"P-Sr-C-F-140.raw"}
+},
+{
+"Subject ID":"D-C-M-141",
+"Sample ID":"P-Sr-C-M-141",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"23.32","RAW_FILE_NAME":"P-Sr-C-M-141.raw"}
+},
+{
+"Subject ID":"D-C-F-142",
+"Sample ID":"P-Sr-C-F-142",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"27.2","RAW_FILE_NAME":"P-Sr-C-F-142.raw"}
+},
+{
+"Subject ID":"D-C-M-143",
+"Sample ID":"P-Sr-C-M-143",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"23.12","RAW_FILE_NAME":"P-Sr-C-M-143.raw"}
+},
+{
+"Subject ID":"D-C-M-144",
+"Sample ID":"P-Sr-C-M-144",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"24.26","RAW_FILE_NAME":"P-Sr-C-M-144.raw"}
+},
+{
+"Subject ID":"D-C-F-145",
+"Sample ID":"P-Sr-C-F-145",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"26.02","RAW_FILE_NAME":"P-Sr-C-F-145.raw"}
+},
+{
+"Subject ID":"D-C-M-146",
+"Sample ID":"P-Sr-C-M-146",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"24.02","RAW_FILE_NAME":"P-Sr-C-M-146.raw"}
+},
+{
+"Subject ID":"D-C-M-147",
+"Sample ID":"P-Sr-C-M-147",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"27.83","RAW_FILE_NAME":"P-Sr-C-M-147.raw"}
+},
+{
+"Subject ID":"D-C-F-148",
+"Sample ID":"P-Sr-C-F-148",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"17.47","RAW_FILE_NAME":"P-Sr-C-F-148.raw"}
+},
+{
+"Subject ID":"D-C-F-149",
+"Sample ID":"P-Sr-C-F-149",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"21.49","RAW_FILE_NAME":"P-Sr-C-F-149.raw"}
+},
+{
+"Subject ID":"D-C-M-150",
+"Sample ID":"P-Sr-C-M-150",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"23.71","RAW_FILE_NAME":"P-Sr-C-M-150.raw"}
+},
+{
+"Subject ID":"D-C-M-151",
+"Sample ID":"P-Sr-C-M-151",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"23.26","RAW_FILE_NAME":"P-Sr-C-M-151.raw"}
+},
+{
+"Subject ID":"D-C-M-152",
+"Sample ID":"P-Sr-C-M-152",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"23.68","RAW_FILE_NAME":"P-Sr-C-M-152.raw"}
+},
+{
+"Subject ID":"D-C-F-153",
+"Sample ID":"P-Sr-C-F-153",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"27.47","RAW_FILE_NAME":"P-Sr-C-F-153.raw"}
+},
+{
+"Subject ID":"D-C-M-154",
+"Sample ID":"P-Sr-C-M-154",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"25.96","RAW_FILE_NAME":"P-Sr-C-M-154.raw"}
+},
+{
+"Subject ID":"D-C-M-155",
+"Sample ID":"P-Sr-C-M-155",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"26.25","RAW_FILE_NAME":"P-Sr-C-M-155.raw"}
+},
+{
+"Subject ID":"D-C-M-156",
+"Sample ID":"P-Sr-C-M-156",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"27.62","RAW_FILE_NAME":"P-Sr-C-M-156.raw"}
+},
+{
+"Subject ID":"D-C-F-157",
+"Sample ID":"P-Sr-C-F-157",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"21.03","RAW_FILE_NAME":"P-Sr-C-F-157.raw"}
+},
+{
+"Subject ID":"D-C-M-158",
+"Sample ID":"P-Sr-C-M-158",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"24.71","RAW_FILE_NAME":"P-Sr-C-M-158.raw"}
+},
+{
+"Subject ID":"D-C-F-159",
+"Sample ID":"P-Sr-C-F-159",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"19.7","RAW_FILE_NAME":"P-Sr-C-F-159.raw"}
+},
+{
+"Subject ID":"D-C-M-160",
+"Sample ID":"P-Sr-C-M-160",
+"Factors":{"Group":"healthy control","Cohort":"Discovery cohort"},
+"Additional sample data":{"BMI":"23.22","RAW_FILE_NAME":"P-Sr-C-M-160.raw"}
+},
+{
+"Subject ID":"V-C-M-001",
+"Sample ID":"P-Sr-V1-C-M-001",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.6","RAW_FILE_NAME":"P-Sr-V1-C-M-001.raw"}
+},
+{
+"Subject ID":"V-C-F-002",
+"Sample ID":"P-Sr-V1-C-F-002",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21","RAW_FILE_NAME":"P-Sr-V1-C-F-002.raw"}
+},
+{
+"Subject ID":"V-C-M-003",
+"Sample ID":"P-Sr-V1-C-M-003",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"25.42","RAW_FILE_NAME":"P-Sr-V1-C-M-003.raw"}
+},
+{
+"Subject ID":"V-C-M-004",
+"Sample ID":"P-Sr-V1-C-M-004",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"25.95","RAW_FILE_NAME":"P-Sr-V1-C-M-004.raw"}
+},
+{
+"Subject ID":"V-C-F-005",
+"Sample ID":"P-Sr-V1-C-F-005",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.16","RAW_FILE_NAME":"P-Sr-V1-C-F-005.raw"}
+},
+{
+"Subject ID":"V-C-F-006",
+"Sample ID":"P-Sr-V1-C-F-006",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.62","RAW_FILE_NAME":"P-Sr-V1-C-F-006.raw"}
+},
+{
+"Subject ID":"V-C-F-007",
+"Sample ID":"P-Sr-V1-C-F-007",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"25.97","RAW_FILE_NAME":"P-Sr-V1-C-F-007.raw"}
+},
+{
+"Subject ID":"V-C-F-008",
+"Sample ID":"P-Sr-V1-C-F-008",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.81","RAW_FILE_NAME":"P-Sr-V1-C-F-008.raw"}
+},
+{
+"Subject ID":"V-C-M-009",
+"Sample ID":"P-Sr-V1-C-M-009",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"28.34","RAW_FILE_NAME":"P-Sr-V1-C-M-009.raw"}
+},
+{
+"Subject ID":"V-C-M-010",
+"Sample ID":"P-Sr-V1-C-M-010",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.34","RAW_FILE_NAME":"P-Sr-V1-C-M-010.raw"}
+},
+{
+"Subject ID":"V-C-F-011",
+"Sample ID":"P-Sr-V1-C-F-011",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.07","RAW_FILE_NAME":"P-Sr-V1-C-F-011.raw"}
+},
+{
+"Subject ID":"V-C-M-012",
+"Sample ID":"P-Sr-V1-C-M-012",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"24.01","RAW_FILE_NAME":"P-Sr-V1-C-M-012.raw"}
+},
+{
+"Subject ID":"V-C-M-013",
+"Sample ID":"P-Sr-V1-C-M-013",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.41","RAW_FILE_NAME":"P-Sr-V1-C-M-013.raw"}
+},
+{
+"Subject ID":"V-C-M-014",
+"Sample ID":"P-Sr-V1-C-M-014",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.53","RAW_FILE_NAME":"P-Sr-V1-C-M-014.raw"}
+},
+{
+"Subject ID":"V-C-F-015",
+"Sample ID":"P-Sr-V1-C-F-015",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"18.37","RAW_FILE_NAME":"P-Sr-V1-C-F-015.raw"}
+},
+{
+"Subject ID":"V-C-F-016",
+"Sample ID":"P-Sr-V1-C-F-016",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.67","RAW_FILE_NAME":"P-Sr-V1-C-F-016.raw"}
+},
+{
+"Subject ID":"V-C-F-017",
+"Sample ID":"P-Sr-V1-C-F-017",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.95","RAW_FILE_NAME":"P-Sr-V1-C-F-017.raw"}
+},
+{
+"Subject ID":"V-C-F-018",
+"Sample ID":"P-Sr-V1-C-F-018",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.15","RAW_FILE_NAME":"P-Sr-V1-C-F-018.raw"}
+},
+{
+"Subject ID":"V-C-F-019",
+"Sample ID":"P-Sr-V1-C-F-019",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.41","RAW_FILE_NAME":"P-Sr-V1-C-F-019.raw"}
+},
+{
+"Subject ID":"V-C-F-020",
+"Sample ID":"P-Sr-V1-C-F-020",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.31","RAW_FILE_NAME":"P-Sr-V1-C-F-020.raw"}
+},
+{
+"Subject ID":"V-C-F-021",
+"Sample ID":"P-Sr-V1-C-F-021",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"26.96","RAW_FILE_NAME":"P-Sr-V1-C-F-021.raw"}
+},
+{
+"Subject ID":"V-C-F-022",
+"Sample ID":"P-Sr-V1-C-F-022",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.54","RAW_FILE_NAME":"P-Sr-V1-C-F-022.raw"}
+},
+{
+"Subject ID":"V-C-F-023",
+"Sample ID":"P-Sr-V1-C-F-023",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.95","RAW_FILE_NAME":"P-Sr-V1-C-F-023.raw"}
+},
+{
+"Subject ID":"V-C-F-024",
+"Sample ID":"P-Sr-V1-C-F-024",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"26.06","RAW_FILE_NAME":"P-Sr-V1-C-F-024.raw"}
+},
+{
+"Subject ID":"V-C-F-025",
+"Sample ID":"P-Sr-V1-C-F-025",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.52","RAW_FILE_NAME":"P-Sr-V1-C-F-025.raw"}
+},
+{
+"Subject ID":"V-C-F-026",
+"Sample ID":"P-Sr-V1-C-F-026",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.55","RAW_FILE_NAME":"P-Sr-V1-C-F-026.raw"}
+},
+{
+"Subject ID":"V-C-M-027",
+"Sample ID":"P-Sr-V1-C-M-027",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"24.2","RAW_FILE_NAME":"P-Sr-V1-C-M-027.raw"}
+},
+{
+"Subject ID":"V-C-M-028",
+"Sample ID":"P-Sr-V1-C-M-028",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"24.69","RAW_FILE_NAME":"P-Sr-V1-C-M-028.raw"}
+},
+{
+"Subject ID":"V-C-F-029",
+"Sample ID":"P-Sr-V1-C-F-029",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.03","RAW_FILE_NAME":"P-Sr-V1-C-F-029.raw"}
+},
+{
+"Subject ID":"V-C-F-030",
+"Sample ID":"P-Sr-V1-C-F-030",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.35","RAW_FILE_NAME":"P-Sr-V1-C-F-030.raw"}
+},
+{
+"Subject ID":"V-C-F-031",
+"Sample ID":"P-Sr-V1-C-F-031",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.65","RAW_FILE_NAME":"P-Sr-V1-C-F-031.raw"}
+},
+{
+"Subject ID":"V-C-M-032",
+"Sample ID":"P-Sr-V1-C-M-032",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"25.2","RAW_FILE_NAME":"P-Sr-V1-C-M-032.raw"}
+},
+{
+"Subject ID":"V-C-M-033",
+"Sample ID":"P-Sr-V1-C-M-033",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.31","RAW_FILE_NAME":"P-Sr-V1-C-M-033.raw"}
+},
+{
+"Subject ID":"V-C-M-034",
+"Sample ID":"P-Sr-V1-C-M-034",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.15","RAW_FILE_NAME":"P-Sr-V1-C-M-034.raw"}
+},
+{
+"Subject ID":"V-C-M-035",
+"Sample ID":"P-Sr-V1-C-M-035",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.86","RAW_FILE_NAME":"P-Sr-V1-C-M-035.raw"}
+},
+{
+"Subject ID":"V-C-F-036",
+"Sample ID":"P-Sr-V1-C-F-036",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.35","RAW_FILE_NAME":"P-Sr-V1-C-F-036.raw"}
+},
+{
+"Subject ID":"V-C-F-037",
+"Sample ID":"P-Sr-V1-C-F-037",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"24.61","RAW_FILE_NAME":"P-Sr-V1-C-F-037.raw"}
+},
+{
+"Subject ID":"V-C-M-038",
+"Sample ID":"P-Sr-V1-C-M-038",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.29","RAW_FILE_NAME":"P-Sr-V1-C-M-038.raw"}
+},
+{
+"Subject ID":"V-C-F-039",
+"Sample ID":"P-Sr-V1-C-F-039",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"24.35","RAW_FILE_NAME":"P-Sr-V1-C-F-039.raw"}
+},
+{
+"Subject ID":"V-C-F-040",
+"Sample ID":"P-Sr-V1-C-F-040",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"26.1","RAW_FILE_NAME":"P-Sr-V1-C-F-040.raw"}
+},
+{
+"Subject ID":"V-C-M-041",
+"Sample ID":"P-Sr-V1-C-M-041",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.79","RAW_FILE_NAME":"P-Sr-V1-C-M-041.raw"}
+},
+{
+"Subject ID":"V-C-F-042",
+"Sample ID":"P-Sr-V1-C-F-042",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.64","RAW_FILE_NAME":"P-Sr-V1-C-F-042.raw"}
+},
+{
+"Subject ID":"V-C-F-043",
+"Sample ID":"P-Sr-V1-C-F-043",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.45","RAW_FILE_NAME":"P-Sr-V1-C-F-043.raw"}
+},
+{
+"Subject ID":"V-C-F-044",
+"Sample ID":"P-Sr-V2-C-F-130",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.67","RAW_FILE_NAME":"P-Sr-V2-C-F-130.raw"}
+},
+{
+"Subject ID":"V-C-F-045",
+"Sample ID":"P-Sr-V2-C-F-131",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.89","RAW_FILE_NAME":"P-Sr-V2-C-F-131.raw"}
+},
+{
+"Subject ID":"V-C-M-046",
+"Sample ID":"P-Sr-V2-C-M-132",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.22","RAW_FILE_NAME":"P-Sr-V2-C-M-132.raw"}
+},
+{
+"Subject ID":"V-C-F-047",
+"Sample ID":"P-Sr-V2-C-F-133",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.35","RAW_FILE_NAME":"P-Sr-V2-C-F-133.raw"}
+},
+{
+"Subject ID":"V-C-F-048",
+"Sample ID":"P-Sr-V2-C-F-134",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.09","RAW_FILE_NAME":"P-Sr-V2-C-F-134.raw"}
+},
+{
+"Subject ID":"V-C-M-049",
+"Sample ID":"P-Sr-V2-C-M-135",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"25.85","RAW_FILE_NAME":"P-Sr-V2-C-M-135.raw"}
+},
+{
+"Subject ID":"V-C-M-050",
+"Sample ID":"P-Sr-V2-C-M-136",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.99","RAW_FILE_NAME":"P-Sr-V2-C-M-136.raw"}
+},
+{
+"Subject ID":"V-C-F-051",
+"Sample ID":"P-Sr-V2-C-F-137",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.67","RAW_FILE_NAME":"P-Sr-V2-C-F-137.raw"}
+},
+{
+"Subject ID":"V-C-M-052",
+"Sample ID":"P-Sr-V2-C-M-138",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.27","RAW_FILE_NAME":"P-Sr-V2-C-M-138.raw"}
+},
+{
+"Subject ID":"V-C-F-053",
+"Sample ID":"P-Sr-V2-C-F-139",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.05","RAW_FILE_NAME":"P-Sr-V2-C-F-139.raw"}
+},
+{
+"Subject ID":"V-C-F-054",
+"Sample ID":"P-Sr-V2-C-F-140",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.1","RAW_FILE_NAME":"P-Sr-V2-C-F-140.raw"}
+},
+{
+"Subject ID":"V-C-F-055",
+"Sample ID":"P-Sr-V2-C-F-141",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.91","RAW_FILE_NAME":"P-Sr-V2-C-F-141.raw"}
+},
+{
+"Subject ID":"V-C-F-056",
+"Sample ID":"P-Sr-V2-C-F-142",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.01","RAW_FILE_NAME":"P-Sr-V2-C-F-142.raw"}
+},
+{
+"Subject ID":"V-C-M-057",
+"Sample ID":"P-Sr-V2-C-M-143",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"25.05","RAW_FILE_NAME":"P-Sr-V2-C-M-143.raw"}
+},
+{
+"Subject ID":"V-C-F-058",
+"Sample ID":"P-Sr-V2-C-F-144",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.72","RAW_FILE_NAME":"P-Sr-V2-C-F-144.raw"}
+},
+{
+"Subject ID":"V-C-F-059",
+"Sample ID":"P-Sr-V2-C-F-145",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"24.97","RAW_FILE_NAME":"P-Sr-V2-C-F-145.raw"}
+},
+{
+"Subject ID":"V-C-F-060",
+"Sample ID":"P-Sr-V2-C-F-146",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.94","RAW_FILE_NAME":"P-Sr-V2-C-F-146.raw"}
+},
+{
+"Subject ID":"V-C-F-061",
+"Sample ID":"P-Sr-V2-C-F-147",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.84","RAW_FILE_NAME":"P-Sr-V2-C-F-147.raw"}
+},
+{
+"Subject ID":"V-C-F-062",
+"Sample ID":"P-Sr-V2-C-F-148",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"17.47","RAW_FILE_NAME":"P-Sr-V2-C-F-148.raw"}
+},
+{
+"Subject ID":"V-C-M-063",
+"Sample ID":"P-Sr-V2-C-M-149",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.39","RAW_FILE_NAME":"P-Sr-V2-C-M-149.raw"}
+},
+{
+"Subject ID":"V-C-F-064",
+"Sample ID":"P-Sr-V2-C-F-150",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"24.88","RAW_FILE_NAME":"P-Sr-V2-C-F-150.raw"}
+},
+{
+"Subject ID":"V-C-F-065",
+"Sample ID":"P-Sr-V2-C-F-151",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20","RAW_FILE_NAME":"P-Sr-V2-C-F-151.raw"}
+},
+{
+"Subject ID":"V-C-M-066",
+"Sample ID":"P-Sr-V2-C-M-152",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.24","RAW_FILE_NAME":"P-Sr-V2-C-M-152.raw"}
+},
+{
+"Subject ID":"V-C-F-067",
+"Sample ID":"P-Sr-V2-C-F-153",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.77","RAW_FILE_NAME":"P-Sr-V2-C-F-153.raw"}
+},
+{
+"Subject ID":"V-C-F-068",
+"Sample ID":"P-Sr-V2-C-F-154",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.39","RAW_FILE_NAME":"P-Sr-V2-C-F-154.raw"}
+},
+{
+"Subject ID":"V-C-M-069",
+"Sample ID":"P-Sr-V2-C-M-155",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"33.67","RAW_FILE_NAME":"P-Sr-V2-C-M-155.raw"}
+},
+{
+"Subject ID":"V-C-F-070",
+"Sample ID":"P-Sr-V2-C-F-156",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.26","RAW_FILE_NAME":"P-Sr-V2-C-F-156.raw"}
+},
+{
+"Subject ID":"V-C-F-071",
+"Sample ID":"P-Sr-V2-C-F-157",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.58","RAW_FILE_NAME":"P-Sr-V2-C-F-157.raw"}
+},
+{
+"Subject ID":"V-C-F-072",
+"Sample ID":"P-Sr-V2-C-F-158",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.51","RAW_FILE_NAME":"P-Sr-V2-C-F-158.raw"}
+},
+{
+"Subject ID":"V-C-F-073",
+"Sample ID":"P-Sr-V2-C-F-159",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.26","RAW_FILE_NAME":"P-Sr-V2-C-F-159.raw"}
+},
+{
+"Subject ID":"V-C-M-074",
+"Sample ID":"P-Sr-V2-C-M-160",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.72","RAW_FILE_NAME":"P-Sr-V2-C-M-160.raw"}
+},
+{
+"Subject ID":"V-C-F-075",
+"Sample ID":"P-Sr-V2-C-F-161",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"30.14","RAW_FILE_NAME":"P-Sr-V2-C-F-161.raw"}
+},
+{
+"Subject ID":"V-C-F-076",
+"Sample ID":"P-Sr-V2-C-F-162",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"24","RAW_FILE_NAME":"P-Sr-V2-C-F-162.raw"}
+},
+{
+"Subject ID":"V-C-F-077",
+"Sample ID":"P-Sr-V2-C-F-163",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"27.43","RAW_FILE_NAME":"P-Sr-V2-C-F-163.raw"}
+},
+{
+"Subject ID":"V-C-F-078",
+"Sample ID":"P-Sr-V2-C-F-164",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"25.2","RAW_FILE_NAME":"P-Sr-V2-C-F-164.raw"}
+},
+{
+"Subject ID":"V-C-F-079",
+"Sample ID":"P-Sr-V2-C-F-165",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.01","RAW_FILE_NAME":"P-Sr-V2-C-F-165.raw"}
+},
+{
+"Subject ID":"V-C-M-080",
+"Sample ID":"P-Sr-V2-C-M-166",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"25.21","RAW_FILE_NAME":"P-Sr-V2-C-M-166.raw"}
+},
+{
+"Subject ID":"V-C-F-081",
+"Sample ID":"P-Sr-V2-C-F-167",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.93","RAW_FILE_NAME":"P-Sr-V2-C-F-167.raw"}
+},
+{
+"Subject ID":"V-C-M-082",
+"Sample ID":"P-Sr-V2-C-M-168",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"25.89","RAW_FILE_NAME":"P-Sr-V2-C-M-168.raw"}
+},
+{
+"Subject ID":"V-C-M-083",
+"Sample ID":"P-Sr-V2-C-M-169",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"25.97","RAW_FILE_NAME":"P-Sr-V2-C-M-169.raw"}
+},
+{
+"Subject ID":"V-C-F-084",
+"Sample ID":"P-Sr-V2-C-F-170",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.41","RAW_FILE_NAME":"P-Sr-V2-C-F-170.raw"}
+},
+{
+"Subject ID":"V-C-F-085",
+"Sample ID":"P-Sr-V2-C-F-171",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"25.36","RAW_FILE_NAME":"P-Sr-V2-C-F-171.raw"}
+},
+{
+"Subject ID":"V-C-F-086",
+"Sample ID":"P-Sr-V2-C-F-172",
+"Factors":{"Group":"healthy control","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"24.07","RAW_FILE_NAME":"P-Sr-V2-C-F-172.raw"}
+},
+{
+"Subject ID":"V-T-M-087",
+"Sample ID":"P-Sr-V1-T-M-044",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.47","RAW_FILE_NAME":"P-Sr-V1-T-M-044.raw"}
+},
+{
+"Subject ID":"V-T-M-088",
+"Sample ID":"P-Sr-V1-T-M-045",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.7","RAW_FILE_NAME":"P-Sr-V1-T-M-045.raw"}
+},
+{
+"Subject ID":"V-T-F-089",
+"Sample ID":"P-Sr-V1-T-F-046",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.52","RAW_FILE_NAME":"P-Sr-V1-T-F-046.raw"}
+},
+{
+"Subject ID":"V-T-F-090",
+"Sample ID":"P-Sr-V1-T-F-047",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"24.56","RAW_FILE_NAME":"P-Sr-V1-T-F-047.raw"}
+},
+{
+"Subject ID":"V-T-M-091",
+"Sample ID":"P-Sr-V1-T-M-048",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.01","RAW_FILE_NAME":"P-Sr-V1-T-M-048.raw"}
+},
+{
+"Subject ID":"V-T-M-092",
+"Sample ID":"P-Sr-V1-T-M-049",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"24.38","RAW_FILE_NAME":"P-Sr-V1-T-M-049.raw"}
+},
+{
+"Subject ID":"V-T-F-093",
+"Sample ID":"P-Sr-V1-T-F-050",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.43","RAW_FILE_NAME":"P-Sr-V1-T-F-050.raw"}
+},
+{
+"Subject ID":"V-T-M-094",
+"Sample ID":"P-Sr-V1-T-M-051",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.2","RAW_FILE_NAME":"P-Sr-V1-T-M-051.raw"}
+},
+{
+"Subject ID":"V-T-F-095",
+"Sample ID":"P-Sr-V1-T-F-052",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.9","RAW_FILE_NAME":"P-Sr-V1-T-F-052.raw"}
+},
+{
+"Subject ID":"V-T-F-096",
+"Sample ID":"P-Sr-V1-T-F-053",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.63","RAW_FILE_NAME":"P-Sr-V1-T-F-053.raw"}
+},
+{
+"Subject ID":"V-T-M-097",
+"Sample ID":"P-Sr-V1-T-M-054",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.55","RAW_FILE_NAME":"P-Sr-V1-T-M-054.raw"}
+},
+{
+"Subject ID":"V-T-M-098",
+"Sample ID":"P-Sr-V1-T-M-055",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.94","RAW_FILE_NAME":"P-Sr-V1-T-M-055.raw"}
+},
+{
+"Subject ID":"V-T-F-099",
+"Sample ID":"P-Sr-V1-T-F-056",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"14.95","RAW_FILE_NAME":"P-Sr-V1-T-F-056.raw"}
+},
+{
+"Subject ID":"V-T-F-100",
+"Sample ID":"P-Sr-V1-T-F-057",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"17.91","RAW_FILE_NAME":"P-Sr-V1-T-F-057.raw"}
+},
+{
+"Subject ID":"V-T-F-101",
+"Sample ID":"P-Sr-V1-T-F-058",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.67","RAW_FILE_NAME":"P-Sr-V1-T-F-058.raw"}
+},
+{
+"Subject ID":"V-T-F-102",
+"Sample ID":"P-Sr-V1-T-F-059",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"24.09","RAW_FILE_NAME":"P-Sr-V1-T-F-059.raw"}
+},
+{
+"Subject ID":"V-T-M-103",
+"Sample ID":"P-Sr-V1-T-M-060",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.51","RAW_FILE_NAME":"P-Sr-V1-T-M-060.raw"}
+},
+{
+"Subject ID":"V-T-M-104",
+"Sample ID":"P-Sr-V1-T-M-061",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"25.77","RAW_FILE_NAME":"P-Sr-V1-T-M-061.raw"}
+},
+{
+"Subject ID":"V-T-F-105",
+"Sample ID":"P-Sr-V1-T-F-062",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"24.53","RAW_FILE_NAME":"P-Sr-V1-T-F-062.raw"}
+},
+{
+"Subject ID":"V-T-M-106",
+"Sample ID":"P-Sr-V1-T-M-063",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.58","RAW_FILE_NAME":"P-Sr-V1-T-M-063.raw"}
+},
+{
+"Subject ID":"V-T-F-107",
+"Sample ID":"P-Sr-V1-T-F-064",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"18.49","RAW_FILE_NAME":"P-Sr-V1-T-F-064.raw"}
+},
+{
+"Subject ID":"V-T-F-108",
+"Sample ID":"P-Sr-V1-T-F-065",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.07","RAW_FILE_NAME":"P-Sr-V1-T-F-065.raw"}
+},
+{
+"Subject ID":"V-T-M-109",
+"Sample ID":"P-Sr-V1-T-M-066",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"27.03","RAW_FILE_NAME":"P-Sr-V1-T-M-066.raw"}
+},
+{
+"Subject ID":"V-T-M-110",
+"Sample ID":"P-Sr-V1-T-M-067",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.68","RAW_FILE_NAME":"P-Sr-V1-T-M-067.raw"}
+},
+{
+"Subject ID":"V-T-M-111",
+"Sample ID":"P-Sr-V1-T-M-068",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.88","RAW_FILE_NAME":"P-Sr-V1-T-M-068.raw"}
+},
+{
+"Subject ID":"V-T-M-112",
+"Sample ID":"P-Sr-V1-T-M-069",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.41","RAW_FILE_NAME":"P-Sr-V1-T-M-069.raw"}
+},
+{
+"Subject ID":"V-T-F-113",
+"Sample ID":"P-Sr-V1-T-F-070",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.45","RAW_FILE_NAME":"P-Sr-V1-T-F-070.raw"}
+},
+{
+"Subject ID":"V-T-F-114",
+"Sample ID":"P-Sr-V1-T-F-071",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.44","RAW_FILE_NAME":"P-Sr-V1-T-F-071.raw"}
+},
+{
+"Subject ID":"V-T-F-115",
+"Sample ID":"P-Sr-V1-T-F-072",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.12","RAW_FILE_NAME":"P-Sr-V1-T-F-072.raw"}
+},
+{
+"Subject ID":"V-T-F-116",
+"Sample ID":"P-Sr-V1-T-F-073",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.49","RAW_FILE_NAME":"P-Sr-V1-T-F-073.raw"}
+},
+{
+"Subject ID":"V-T-F-117",
+"Sample ID":"P-Sr-V1-T-F-074",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.39","RAW_FILE_NAME":"P-Sr-V1-T-F-074.raw"}
+},
+{
+"Subject ID":"V-T-F-118",
+"Sample ID":"P-Sr-V1-T-F-075",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.7","RAW_FILE_NAME":"P-Sr-V1-T-F-075.raw"}
+},
+{
+"Subject ID":"V-T-M-119",
+"Sample ID":"P-Sr-V1-T-M-076",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"15.5","RAW_FILE_NAME":"P-Sr-V1-T-M-076.raw"}
+},
+{
+"Subject ID":"V-T-F-120",
+"Sample ID":"P-Sr-V1-T-F-077",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.06","RAW_FILE_NAME":"P-Sr-V1-T-F-077.raw"}
+},
+{
+"Subject ID":"V-T-F-121",
+"Sample ID":"P-Sr-V1-T-F-078",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.47","RAW_FILE_NAME":"P-Sr-V1-T-F-078.raw"}
+},
+{
+"Subject ID":"V-T-M-122",
+"Sample ID":"P-Sr-V1-T-M-079",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"15.24","RAW_FILE_NAME":"P-Sr-V1-T-M-079.raw"}
+},
+{
+"Subject ID":"V-T-F-123",
+"Sample ID":"P-Sr-V1-T-F-080",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.9","RAW_FILE_NAME":"P-Sr-V1-T-F-080.raw"}
+},
+{
+"Subject ID":"V-T-F-124",
+"Sample ID":"P-Sr-V1-T-F-081",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.76","RAW_FILE_NAME":"P-Sr-V1-T-F-081.raw"}
+},
+{
+"Subject ID":"V-T-M-125",
+"Sample ID":"P-Sr-V1-T-M-082",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.36","RAW_FILE_NAME":"P-Sr-V1-T-M-082.raw"}
+},
+{
+"Subject ID":"V-T-F-126",
+"Sample ID":"P-Sr-V1-T-F-083",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.9","RAW_FILE_NAME":"P-Sr-V1-T-F-083.raw"}
+},
+{
+"Subject ID":"V-T-F-127",
+"Sample ID":"P-Sr-V1-T-F-084",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"24.58","RAW_FILE_NAME":"P-Sr-V1-T-F-084.raw"}
+},
+{
+"Subject ID":"V-T-F-128",
+"Sample ID":"P-Sr-V1-T-F-085",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.47","RAW_FILE_NAME":"P-Sr-V1-T-F-085.raw"}
+},
+{
+"Subject ID":"V-T-F-129",
+"Sample ID":"P-Sr-V1-T-F-086",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"18.85","RAW_FILE_NAME":"P-Sr-V1-T-F-086.raw"}
+},
+{
+"Subject ID":"V-T-F-130",
+"Sample ID":"P-Sr-V2-T-F-173",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"18.29","RAW_FILE_NAME":"P-Sr-V2-T-F-173.raw"}
+},
+{
+"Subject ID":"V-T-F-131",
+"Sample ID":"P-Sr-V2-T-F-174",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.77","RAW_FILE_NAME":"P-Sr-V2-T-F-174.raw"}
+},
+{
+"Subject ID":"V-T-F-132",
+"Sample ID":"P-Sr-V2-T-F-175",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.39","RAW_FILE_NAME":"P-Sr-V2-T-F-175.raw"}
+},
+{
+"Subject ID":"V-T-F-133",
+"Sample ID":"P-Sr-V2-T-F-176",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"18.65","RAW_FILE_NAME":"P-Sr-V2-T-F-176.raw"}
+},
+{
+"Subject ID":"V-T-M-134",
+"Sample ID":"P-Sr-V2-T-M-177",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"15.29","RAW_FILE_NAME":"P-Sr-V2-T-M-177.raw"}
+},
+{
+"Subject ID":"V-T-M-135",
+"Sample ID":"P-Sr-V2-T-M-178",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"15.55","RAW_FILE_NAME":"P-Sr-V2-T-M-178.raw"}
+},
+{
+"Subject ID":"V-T-F-136",
+"Sample ID":"P-Sr-V2-T-F-179",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"17.08","RAW_FILE_NAME":"P-Sr-V2-T-F-179.raw"}
+},
+{
+"Subject ID":"V-T-F-137",
+"Sample ID":"P-Sr-V2-T-F-180",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"17.83","RAW_FILE_NAME":"P-Sr-V2-T-F-180.raw"}
+},
+{
+"Subject ID":"V-T-F-138",
+"Sample ID":"P-Sr-V2-T-F-181",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.31","RAW_FILE_NAME":"P-Sr-V2-T-F-181.raw"}
+},
+{
+"Subject ID":"V-T-F-139",
+"Sample ID":"P-Sr-V2-T-F-182",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.19","RAW_FILE_NAME":"P-Sr-V2-T-F-182.raw"}
+},
+{
+"Subject ID":"V-T-F-140",
+"Sample ID":"P-Sr-V2-T-F-183",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"17.31","RAW_FILE_NAME":"P-Sr-V2-T-F-183.raw"}
+},
+{
+"Subject ID":"V-T-F-141",
+"Sample ID":"P-Sr-V2-T-F-184",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.91","RAW_FILE_NAME":"P-Sr-V2-T-F-184.raw"}
+},
+{
+"Subject ID":"V-T-F-142",
+"Sample ID":"P-Sr-V2-T-F-185",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.23","RAW_FILE_NAME":"P-Sr-V2-T-F-185.raw"}
+},
+{
+"Subject ID":"V-T-F-143",
+"Sample ID":"P-Sr-V2-T-F-186",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.55","RAW_FILE_NAME":"P-Sr-V2-T-F-186.raw"}
+},
+{
+"Subject ID":"V-T-F-144",
+"Sample ID":"P-Sr-V2-T-F-187",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.59","RAW_FILE_NAME":"P-Sr-V2-T-F-187.raw"}
+},
+{
+"Subject ID":"V-T-F-145",
+"Sample ID":"P-Sr-V2-T-F-188",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"29.97","RAW_FILE_NAME":"P-Sr-V2-T-F-188.raw"}
+},
+{
+"Subject ID":"V-T-F-146",
+"Sample ID":"P-Sr-V2-T-F-189",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.64","RAW_FILE_NAME":"P-Sr-V2-T-F-189.raw"}
+},
+{
+"Subject ID":"V-T-F-147",
+"Sample ID":"P-Sr-V2-T-F-190",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"25.22","RAW_FILE_NAME":"P-Sr-V2-T-F-190.raw"}
+},
+{
+"Subject ID":"V-T-F-148",
+"Sample ID":"P-Sr-V2-T-F-191",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.51","RAW_FILE_NAME":"P-Sr-V2-T-F-191.raw"}
+},
+{
+"Subject ID":"V-T-F-149",
+"Sample ID":"P-Sr-V2-T-F-192",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.38","RAW_FILE_NAME":"P-Sr-V2-T-F-192.raw"}
+},
+{
+"Subject ID":"V-T-F-150",
+"Sample ID":"P-Sr-V2-T-F-193",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"16.49","RAW_FILE_NAME":"P-Sr-V2-T-F-193.raw"}
+},
+{
+"Subject ID":"V-T-F-151",
+"Sample ID":"P-Sr-V2-T-F-194",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"17.63","RAW_FILE_NAME":"P-Sr-V2-T-F-194.raw"}
+},
+{
+"Subject ID":"V-T-F-152",
+"Sample ID":"P-Sr-V2-T-F-195",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.23","RAW_FILE_NAME":"P-Sr-V2-T-F-195.raw"}
+},
+{
+"Subject ID":"V-T-F-153",
+"Sample ID":"P-Sr-V2-T-F-196",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.63","RAW_FILE_NAME":"P-Sr-V2-T-F-196.raw"}
+},
+{
+"Subject ID":"V-T-F-154",
+"Sample ID":"P-Sr-V2-T-F-197",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.05","RAW_FILE_NAME":"P-Sr-V2-T-F-197.raw"}
+},
+{
+"Subject ID":"V-T-F-155",
+"Sample ID":"P-Sr-V2-T-F-198",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.24","RAW_FILE_NAME":"P-Sr-V2-T-F-198.raw"}
+},
+{
+"Subject ID":"V-T-F-156",
+"Sample ID":"P-Sr-V2-T-F-199",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.49","RAW_FILE_NAME":"P-Sr-V2-T-F-199.raw"}
+},
+{
+"Subject ID":"V-T-F-157",
+"Sample ID":"P-Sr-V2-T-F-200",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.27","RAW_FILE_NAME":"P-Sr-V2-T-F-200.raw"}
+},
+{
+"Subject ID":"V-T-F-158",
+"Sample ID":"P-Sr-V2-T-F-201",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.24","RAW_FILE_NAME":"P-Sr-V2-T-F-201.raw"}
+},
+{
+"Subject ID":"V-T-F-159",
+"Sample ID":"P-Sr-V2-T-F-202",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.79","RAW_FILE_NAME":"P-Sr-V2-T-F-202.raw"}
+},
+{
+"Subject ID":"V-T-F-160",
+"Sample ID":"P-Sr-V2-T-F-203",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.48","RAW_FILE_NAME":"P-Sr-V2-T-F-203.raw"}
+},
+{
+"Subject ID":"V-T-F-161",
+"Sample ID":"P-Sr-V2-T-F-204",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"18.06","RAW_FILE_NAME":"P-Sr-V2-T-F-204.raw"}
+},
+{
+"Subject ID":"V-T-M-162",
+"Sample ID":"P-Sr-V2-T-M-205",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"24.24","RAW_FILE_NAME":"P-Sr-V2-T-M-205.raw"}
+},
+{
+"Subject ID":"V-T-M-163",
+"Sample ID":"P-Sr-V2-T-M-206",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"25.39","RAW_FILE_NAME":"P-Sr-V2-T-M-206.raw"}
+},
+{
+"Subject ID":"V-T-M-164",
+"Sample ID":"P-Sr-V2-T-M-207",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.74","RAW_FILE_NAME":"P-Sr-V2-T-M-207.raw"}
+},
+{
+"Subject ID":"V-T-M-165",
+"Sample ID":"P-Sr-V2-T-M-208",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"15.23","RAW_FILE_NAME":"P-Sr-V2-T-M-208.raw"}
+},
+{
+"Subject ID":"V-T-M-166",
+"Sample ID":"P-Sr-V2-T-M-209",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"18.94","RAW_FILE_NAME":"P-Sr-V2-T-M-209.raw"}
+},
+{
+"Subject ID":"V-T-M-167",
+"Sample ID":"P-Sr-V2-T-M-210",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.51","RAW_FILE_NAME":"P-Sr-V2-T-M-210.raw"}
+},
+{
+"Subject ID":"V-T-M-168",
+"Sample ID":"P-Sr-V2-T-M-211",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"17.83","RAW_FILE_NAME":"P-Sr-V2-T-M-211.raw"}
+},
+{
+"Subject ID":"V-T-M-169",
+"Sample ID":"P-Sr-V2-T-M-212",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.75","RAW_FILE_NAME":"P-Sr-V2-T-M-212.raw"}
+},
+{
+"Subject ID":"V-T-M-170",
+"Sample ID":"P-Sr-V2-T-M-213",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.31","RAW_FILE_NAME":"P-Sr-V2-T-M-213.raw"}
+},
+{
+"Subject ID":"V-T-F-171",
+"Sample ID":"P-Sr-V2-T-F-214",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"18.9","RAW_FILE_NAME":"P-Sr-V2-T-F-214.raw"}
+},
+{
+"Subject ID":"V-T-F-172",
+"Sample ID":"P-Sr-V2-T-F-215",
+"Factors":{"Group":"nontuberculous mycobacteria","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.7","RAW_FILE_NAME":"P-Sr-V2-T-F-215.raw"}
+},
+{
+"Subject ID":"V-B-M-173",
+"Sample ID":"P-Sr-V1-B-M-087",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.05","RAW_FILE_NAME":"P-Sr-V1-B-M-087.raw"}
+},
+{
+"Subject ID":"V-B-M-174",
+"Sample ID":"P-Sr-V1-B-M-088",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"27.48","RAW_FILE_NAME":"P-Sr-V1-B-M-088.raw"}
+},
+{
+"Subject ID":"V-B-F-175",
+"Sample ID":"P-Sr-V1-B-F-089",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"24.92","RAW_FILE_NAME":"P-Sr-V1-B-F-089.raw"}
+},
+{
+"Subject ID":"V-B-M-176",
+"Sample ID":"P-Sr-V1-B-M-090",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.16","RAW_FILE_NAME":"P-Sr-V1-B-M-090.raw"}
+},
+{
+"Subject ID":"V-B-M-177",
+"Sample ID":"P-Sr-V1-B-M-091",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.76","RAW_FILE_NAME":"P-Sr-V1-B-M-091.raw"}
+},
+{
+"Subject ID":"V-B-F-178",
+"Sample ID":"P-Sr-V1-B-F-092",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"17.57","RAW_FILE_NAME":"P-Sr-V1-B-F-092.raw"}
+},
+{
+"Subject ID":"V-B-F-179",
+"Sample ID":"P-Sr-V1-B-F-093",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.72","RAW_FILE_NAME":"P-Sr-V1-B-F-093.raw"}
+},
+{
+"Subject ID":"V-B-F-180",
+"Sample ID":"P-Sr-V1-B-F-094",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.75","RAW_FILE_NAME":"P-Sr-V1-B-F-094.raw"}
+},
+{
+"Subject ID":"V-B-F-181",
+"Sample ID":"P-Sr-V1-B-F-095",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.31","RAW_FILE_NAME":"P-Sr-V1-B-F-095.raw"}
+},
+{
+"Subject ID":"V-B-M-182",
+"Sample ID":"P-Sr-V1-B-M-096",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"27.8","RAW_FILE_NAME":"P-Sr-V1-B-M-096.raw"}
+},
+{
+"Subject ID":"V-B-F-183",
+"Sample ID":"P-Sr-V1-B-F-097",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.49","RAW_FILE_NAME":"P-Sr-V1-B-F-097.raw"}
+},
+{
+"Subject ID":"V-B-F-184",
+"Sample ID":"P-Sr-V1-B-F-098",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"18.9","RAW_FILE_NAME":"P-Sr-V1-B-F-098.raw"}
+},
+{
+"Subject ID":"V-B-F-185",
+"Sample ID":"P-Sr-V1-B-F-099",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.36","RAW_FILE_NAME":"P-Sr-V1-B-F-099.raw"}
+},
+{
+"Subject ID":"V-B-M-186",
+"Sample ID":"P-Sr-V1-B-M-100",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.71","RAW_FILE_NAME":"P-Sr-V1-B-M-100.raw"}
+},
+{
+"Subject ID":"V-B-F-187",
+"Sample ID":"P-Sr-V1-B-F-101",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"29.15","RAW_FILE_NAME":"P-Sr-V1-B-F-101.raw"}
+},
+{
+"Subject ID":"V-B-F-188",
+"Sample ID":"P-Sr-V1-B-F-102",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.58","RAW_FILE_NAME":"P-Sr-V1-B-F-102.raw"}
+},
+{
+"Subject ID":"V-B-F-189",
+"Sample ID":"P-Sr-V1-B-F-103",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"26.41","RAW_FILE_NAME":"P-Sr-V1-B-F-103.raw"}
+},
+{
+"Subject ID":"V-B-F-190",
+"Sample ID":"P-Sr-V1-B-F-104",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"16.42","RAW_FILE_NAME":"P-Sr-V1-B-F-104.raw"}
+},
+{
+"Subject ID":"V-B-M-191",
+"Sample ID":"P-Sr-V1-B-M-105",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"17.31","RAW_FILE_NAME":"P-Sr-V1-B-M-105.raw"}
+},
+{
+"Subject ID":"V-B-M-192",
+"Sample ID":"P-Sr-V1-B-M-106",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.56","RAW_FILE_NAME":"P-Sr-V1-B-M-106.raw"}
+},
+{
+"Subject ID":"V-B-M-193",
+"Sample ID":"P-Sr-V1-B-M-107",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.67","RAW_FILE_NAME":"P-Sr-V1-B-M-107.raw"}
+},
+{
+"Subject ID":"V-B-F-194",
+"Sample ID":"P-Sr-V1-B-F-108",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.64","RAW_FILE_NAME":"P-Sr-V1-B-F-108.raw"}
+},
+{
+"Subject ID":"V-B-M-195",
+"Sample ID":"P-Sr-V1-B-M-109",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"28.23","RAW_FILE_NAME":"P-Sr-V1-B-M-109.raw"}
+},
+{
+"Subject ID":"V-B-F-196",
+"Sample ID":"P-Sr-V1-B-F-110",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.73","RAW_FILE_NAME":"P-Sr-V1-B-F-110.raw"}
+},
+{
+"Subject ID":"V-B-F-197",
+"Sample ID":"P-Sr-V1-B-F-111",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.93","RAW_FILE_NAME":"P-Sr-V1-B-F-111.raw"}
+},
+{
+"Subject ID":"V-B-F-198",
+"Sample ID":"P-Sr-V1-B-F-112",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.04","RAW_FILE_NAME":"P-Sr-V1-B-F-112.raw"}
+},
+{
+"Subject ID":"V-B-F-199",
+"Sample ID":"P-Sr-V1-B-F-113",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.66","RAW_FILE_NAME":"P-Sr-V1-B-F-113.raw"}
+},
+{
+"Subject ID":"V-B-M-200",
+"Sample ID":"P-Sr-V1-B-M-114",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"25.27","RAW_FILE_NAME":"P-Sr-V1-B-M-114.raw"}
+},
+{
+"Subject ID":"V-B-M-201",
+"Sample ID":"P-Sr-V1-B-M-115",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.34","RAW_FILE_NAME":"P-Sr-V1-B-M-115.raw"}
+},
+{
+"Subject ID":"V-B-F-202",
+"Sample ID":"P-Sr-V1-B-F-116",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.56","RAW_FILE_NAME":"P-Sr-V1-B-F-116.raw"}
+},
+{
+"Subject ID":"V-B-F-203",
+"Sample ID":"P-Sr-V1-B-F-117",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.09","RAW_FILE_NAME":"P-Sr-V1-B-F-117.raw"}
+},
+{
+"Subject ID":"V-B-F-204",
+"Sample ID":"P-Sr-V1-B-F-118",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"26.76","RAW_FILE_NAME":"P-Sr-V1-B-F-118.raw"}
+},
+{
+"Subject ID":"V-B-F-205",
+"Sample ID":"P-Sr-V1-B-F-119",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.37","RAW_FILE_NAME":"P-Sr-V1-B-F-119.raw"}
+},
+{
+"Subject ID":"V-B-F-206",
+"Sample ID":"P-Sr-V1-B-F-120",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.69","RAW_FILE_NAME":"P-Sr-V1-B-F-120.raw"}
+},
+{
+"Subject ID":"V-B-F-207",
+"Sample ID":"P-Sr-V1-B-F-121",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"18.99","RAW_FILE_NAME":"P-Sr-V1-B-F-121.raw"}
+},
+{
+"Subject ID":"V-B-M-208",
+"Sample ID":"P-Sr-V1-B-M-122",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.47","RAW_FILE_NAME":"P-Sr-V1-B-M-122.raw"}
+},
+{
+"Subject ID":"V-B-F-209",
+"Sample ID":"P-Sr-V1-B-F-123",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.78","RAW_FILE_NAME":"P-Sr-V1-B-F-123.raw"}
+},
+{
+"Subject ID":"V-B-F-210",
+"Sample ID":"P-Sr-V1-B-F-124",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.87","RAW_FILE_NAME":"P-Sr-V1-B-F-124.raw"}
+},
+{
+"Subject ID":"V-B-M-211",
+"Sample ID":"P-Sr-V1-B-M-125",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.55","RAW_FILE_NAME":"P-Sr-V1-B-M-125.raw"}
+},
+{
+"Subject ID":"V-B-F-212",
+"Sample ID":"P-Sr-V1-B-F-126",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.64","RAW_FILE_NAME":"P-Sr-V1-B-F-126.raw"}
+},
+{
+"Subject ID":"V-B-M-213",
+"Sample ID":"P-Sr-V1-B-M-127",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"27.52","RAW_FILE_NAME":"P-Sr-V1-B-M-127.raw"}
+},
+{
+"Subject ID":"V-B-F-214",
+"Sample ID":"P-Sr-V1-B-F-128",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.81","RAW_FILE_NAME":"P-Sr-V1-B-F-128.raw"}
+},
+{
+"Subject ID":"V-B-M-215",
+"Sample ID":"P-Sr-V1-B-M-129",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.21","RAW_FILE_NAME":"P-Sr-V1-B-M-129.raw"}
+},
+{
+"Subject ID":"V-B-M-216",
+"Sample ID":"P-Sr-V2-B-M-216",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"29.96","RAW_FILE_NAME":"P-Sr-V2-B-M-216.raw"}
+},
+{
+"Subject ID":"V-B-M-217",
+"Sample ID":"P-Sr-V2-B-M-217",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.02","RAW_FILE_NAME":"P-Sr-V2-B-M-217.raw"}
+},
+{
+"Subject ID":"V-B-F-218",
+"Sample ID":"P-Sr-V2-B-F-218",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"18.34","RAW_FILE_NAME":"P-Sr-V2-B-F-218.raw"}
+},
+{
+"Subject ID":"V-B-F-219",
+"Sample ID":"P-Sr-V2-B-F-219",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"26.48","RAW_FILE_NAME":"P-Sr-V2-B-F-219.raw"}
+},
+{
+"Subject ID":"V-B-M-220",
+"Sample ID":"P-Sr-V2-B-M-220",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"27.53","RAW_FILE_NAME":"P-Sr-V2-B-M-220.raw"}
+},
+{
+"Subject ID":"V-B-F-221",
+"Sample ID":"P-Sr-V2-B-F-221",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.78","RAW_FILE_NAME":"P-Sr-V2-B-F-221.raw"}
+},
+{
+"Subject ID":"V-B-F-222",
+"Sample ID":"P-Sr-V2-B-F-222",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.36","RAW_FILE_NAME":"P-Sr-V2-B-F-222.raw"}
+},
+{
+"Subject ID":"V-B-F-223",
+"Sample ID":"P-Sr-V2-B-F-223",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"16.56","RAW_FILE_NAME":"P-Sr-V2-B-F-223.raw"}
+},
+{
+"Subject ID":"V-B-F-224",
+"Sample ID":"P-Sr-V2-B-F-224",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.45","RAW_FILE_NAME":"P-Sr-V2-B-F-224.raw"}
+},
+{
+"Subject ID":"V-B-F-225",
+"Sample ID":"P-Sr-V2-B-F-225",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"24.88","RAW_FILE_NAME":"P-Sr-V2-B-F-225.raw"}
+},
+{
+"Subject ID":"V-B-M-226",
+"Sample ID":"P-Sr-V2-B-M-226",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.74","RAW_FILE_NAME":"P-Sr-V2-B-M-226.raw"}
+},
+{
+"Subject ID":"V-B-F-227",
+"Sample ID":"P-Sr-V2-B-F-227",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.55","RAW_FILE_NAME":"P-Sr-V2-B-F-227.raw"}
+},
+{
+"Subject ID":"V-B-F-228",
+"Sample ID":"P-Sr-V2-B-F-228",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"17.71","RAW_FILE_NAME":"P-Sr-V2-B-F-228.raw"}
+},
+{
+"Subject ID":"V-B-F-229",
+"Sample ID":"P-Sr-V2-B-F-229",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.32","RAW_FILE_NAME":"P-Sr-V2-B-F-229.raw"}
+},
+{
+"Subject ID":"V-B-F-230",
+"Sample ID":"P-Sr-V2-B-F-230",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.67","RAW_FILE_NAME":"P-Sr-V2-B-F-230.raw"}
+},
+{
+"Subject ID":"V-B-F-231",
+"Sample ID":"P-Sr-V2-B-F-231",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"24.75","RAW_FILE_NAME":"P-Sr-V2-B-F-231.raw"}
+},
+{
+"Subject ID":"V-B-F-232",
+"Sample ID":"P-Sr-V2-B-F-232",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.24","RAW_FILE_NAME":"P-Sr-V2-B-F-232.raw"}
+},
+{
+"Subject ID":"V-B-F-233",
+"Sample ID":"P-Sr-V2-B-F-233",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"22.21","RAW_FILE_NAME":"P-Sr-V2-B-F-233.raw"}
+},
+{
+"Subject ID":"V-B-F-234",
+"Sample ID":"P-Sr-V2-B-F-234",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"25.63","RAW_FILE_NAME":"P-Sr-V2-B-F-234.raw"}
+},
+{
+"Subject ID":"V-B-F-235",
+"Sample ID":"P-Sr-V2-B-F-235",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"25.85","RAW_FILE_NAME":"P-Sr-V2-B-F-235.raw"}
+},
+{
+"Subject ID":"V-B-M-236",
+"Sample ID":"P-Sr-V2-B-M-236",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.11","RAW_FILE_NAME":"P-Sr-V2-B-M-236.raw"}
+},
+{
+"Subject ID":"V-B-F-237",
+"Sample ID":"P-Sr-V2-B-F-237",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"30.33","RAW_FILE_NAME":"P-Sr-V2-B-F-237.raw"}
+},
+{
+"Subject ID":"V-B-F-238",
+"Sample ID":"P-Sr-V2-B-F-238",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"25.44","RAW_FILE_NAME":"P-Sr-V2-B-F-238.raw"}
+},
+{
+"Subject ID":"V-B-F-239",
+"Sample ID":"P-Sr-V2-B-F-239",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.88","RAW_FILE_NAME":"P-Sr-V2-B-F-239.raw"}
+},
+{
+"Subject ID":"V-B-M-240",
+"Sample ID":"P-Sr-V2-B-M-240",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"19.07","RAW_FILE_NAME":"P-Sr-V2-B-M-240.raw"}
+},
+{
+"Subject ID":"V-B-M-241",
+"Sample ID":"P-Sr-V2-B-M-241",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"24.47","RAW_FILE_NAME":"P-Sr-V2-B-M-241.raw"}
+},
+{
+"Subject ID":"V-B-M-242",
+"Sample ID":"P-Sr-V2-B-M-242",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"24.68","RAW_FILE_NAME":"P-Sr-V2-B-M-242.raw"}
+},
+{
+"Subject ID":"V-B-M-243",
+"Sample ID":"P-Sr-V2-B-M-243",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"26.95","RAW_FILE_NAME":"P-Sr-V2-B-M-243.raw"}
+},
+{
+"Subject ID":"V-B-F-244",
+"Sample ID":"P-Sr-V2-B-F-244",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.12","RAW_FILE_NAME":"P-Sr-V2-B-F-244.raw"}
+},
+{
+"Subject ID":"V-B-F-245",
+"Sample ID":"P-Sr-V2-B-F-245",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.64","RAW_FILE_NAME":"P-Sr-V2-B-F-245.raw"}
+},
+{
+"Subject ID":"V-B-F-246",
+"Sample ID":"P-Sr-V2-B-F-246",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.31","RAW_FILE_NAME":"P-Sr-V2-B-F-246.raw"}
+},
+{
+"Subject ID":"V-B-M-247",
+"Sample ID":"P-Sr-V2-B-M-247",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"21.39","RAW_FILE_NAME":"P-Sr-V2-B-M-247.raw"}
+},
+{
+"Subject ID":"V-B-F-248",
+"Sample ID":"P-Sr-V2-B-F-248",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"30.22","RAW_FILE_NAME":"P-Sr-V2-B-F-248.raw"}
+},
+{
+"Subject ID":"V-B-F-249",
+"Sample ID":"P-Sr-V2-B-F-249",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"16.85","RAW_FILE_NAME":"P-Sr-V2-B-F-249.raw"}
+},
+{
+"Subject ID":"V-B-F-250",
+"Sample ID":"P-Sr-V2-B-F-250",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"18.22","RAW_FILE_NAME":"P-Sr-V2-B-F-250.raw"}
+},
+{
+"Subject ID":"V-B-F-251",
+"Sample ID":"P-Sr-V2-B-F-251",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"23.56","RAW_FILE_NAME":"P-Sr-V2-B-F-251.raw"}
+},
+{
+"Subject ID":"V-B-M-252",
+"Sample ID":"P-Sr-V2-B-M-252",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"25.4","RAW_FILE_NAME":"P-Sr-V2-B-M-252.raw"}
+},
+{
+"Subject ID":"V-B-F-253",
+"Sample ID":"P-Sr-V2-B-F-253",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"29.15","RAW_FILE_NAME":"P-Sr-V2-B-F-253.raw"}
+},
+{
+"Subject ID":"V-B-M-254",
+"Sample ID":"P-Sr-V2-B-M-254",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"25.39","RAW_FILE_NAME":"P-Sr-V2-B-M-254.raw"}
+},
+{
+"Subject ID":"V-B-F-255",
+"Sample ID":"P-Sr-V2-B-F-255",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.08","RAW_FILE_NAME":"P-Sr-V2-B-F-255.raw"}
+},
+{
+"Subject ID":"V-B-F-256",
+"Sample ID":"P-Sr-V2-B-F-256",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.55","RAW_FILE_NAME":"P-Sr-V2-B-F-256.raw"}
+},
+{
+"Subject ID":"V-B-F-257",
+"Sample ID":"P-Sr-V2-B-F-257",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"24.89","RAW_FILE_NAME":"P-Sr-V2-B-F-257.raw"}
+},
+{
+"Subject ID":"V-B-F-258",
+"Sample ID":"P-Sr-V2-B-F-258",
+"Factors":{"Group":"bronchiectasis","Cohort":"Validation cohort"},
+"Additional sample data":{"BMI":"20.71","RAW_FILE_NAME":"P-Sr-V2-B-F-258.raw"}
+}
+],
+"COLLECTION":{"COLLECTION_SUMMARY":"Blood samples were obtained when the patients were diagnosed with NTM-PD or BE during their routine health check-up. The collected samples were incubated at 25°C for 15–30 min and centrifuged at 13,756 × g for 20 min to isolate serum.","SAMPLE_TYPE":"Blood (serum)"},
+
+"TREATMENT":{"TREATMENT_SUMMARY":"NA"},
+
+"SAMPLEPREP":{"SAMPLEPREP_SUMMARY":"The serum samples (500 μL) were stored at −80°C until further analysis. Before metabolomic analysis, the frozen samples were thawed on ice and vortexed. Then, each serum (80 μL) was deproteinized by adding 350 μL prechilled acetonitrile/methanol (1:1, v/v), followed by shaking for 5 min and centrifugation at 18,341 × g for 10 min. Supernatant (400 μL) was transferred to a new tube and then further centrifuged. The resulting supernatant (350 μL) was diluted with equal volume of distilled water, and 150 μL of the final solution was transferred to an autosampler vial for analysis. A pooled quality control (PQC) sample was created by combining 50 μL aliquots from all serum samples. The PQC sample was randomly placed within the sequence after preparation, alongside the analysis samples.","PROCESSING_STORAGE_CONDITIONS":"-80℃","EXTRACT_STORAGE":"On ice"},
+
+"CHROMATOGRAPHY":{"CHROMATOGRAPHY_TYPE":"Reversed phase","INSTRUMENT_NAME":"Thermo Dionex Ultimate 3000","COLUMN_NAME":"Waters ACQUITY UPLC HSS T3 (100 x 2.1mm,1.8um)","SOLVENT_A":"100% water; 0.1% formic acid","SOLVENT_B":"100% methanol; 0.1% formic acid","FLOW_GRADIENT":"% B for 1 min, 5%–95% B for 1–6 min, 95%–98% for 6–12 min, stayed at 98% B for 12–22 min, and equilibrated to the initial condition for 22–25 min.","FLOW_RATE":"0.4ml/min","COLUMN_TEMPERATURE":"50"},
+
+"ANALYSIS":{"ANALYSIS_TYPE":"MS"},
+
+"MS":{"INSTRUMENT_NAME":"Thermo Q Exactive Plus Orbitrap","INSTRUMENT_TYPE":"Orbitrap","MS_TYPE":"ESI","ION_MODE":"POSITIVE","MS_COMMENTS":"Raw data processing, including peak picking, alignment, data cleaning, and metabolite annotation, were carried out using the R package “TidyMass” (version 1.0.6). Missing values were imputed with the values calculated using the k-nearest neighbor (KNN) algorithm.","MS_RESULTS_FILE":"ST002921_AN004791_Results.txt UNITS:Peak area Has m/z:Yes Has RT:Yes RT units:Minutes"}
+
+}
+
