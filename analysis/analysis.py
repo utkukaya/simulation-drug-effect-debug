@@ -204,7 +204,8 @@ class MetaboliticsAnalysis:
               f"({rxn.lower_bound:.6f}, {rxn.upper_bound:.6f})")
 
     # ------------------------------------------------- gene → reactions BFS --
-    def gene_to_reactions(self, drug_id, graph):
+    def gene_to_reactions_old(self, drug_id, graph):
+        
         gene_ids = self.drug_analyzer.drug_target(drug_id)
         allowed_edges = {"transcribed_to", "translated_to",
                          "catalyzes", "catalyzed_by", "part_of"}
@@ -253,6 +254,80 @@ class MetaboliticsAnalysis:
             for r in reactions:
                 writer.writerow([r])
 
+        return blocked_reactions
+        
+        
+    def gene_to_reactions(self, drug_id, graph):
+        """
+        FIX 11: drug_id artık hem tek bir string hem de string listesi
+        olarak gelebilir. Liste geldiğinde tüm ilaçların gen hedefleri
+        birleştirilip aynı BFS'te birlikte işlenir (union of targets).
+        """
+        if not isinstance(drug_id, list):
+            drug_id_list = [drug_id]
+        else:
+            drug_id_list = drug_id
+    
+        gene_ids = set()
+        for d in drug_id_list:
+            targets = self.drug_analyzer.drug_target(d)
+            if not targets:
+                print(f"No targets found for drug: {d}")
+                continue
+            gene_ids.update(targets)
+    
+        if not gene_ids:
+            print(f"No targets found for any drug in: {drug_id_list}")
+            return set()
+    
+        allowed_edges = {"transcribed_to", "translated_to",
+                         "catalyzes", "catalyzed_by", "part_of"}
+    
+        reactions = set()
+        visited   = set()
+        queue     = list(gene_ids)
+    
+        while queue:
+            node = queue.pop(0)
+            if node in visited:
+                continue
+            visited.add(node)
+    
+            v = graph.get_vertex(node)
+            if v is None:
+                continue
+    
+            if v.get_omic_type() == "R":
+                reactions.add(node)
+                continue
+    
+            for e in v.get_outbound_edges():
+                inter = e.get_int_info()["interaction"]["0"]
+                if inter not in allowed_edges:
+                    continue
+    
+                nxt      = e.get_end_vertex().get_id()
+                nxt_type = graph.get_vertex(nxt).get_omic_type()
+    
+                # protein → protein geçişi yasak
+                if v.get_omic_type() == "protein" and nxt_type == "protein":
+                    continue
+    
+                queue.append(nxt)
+    
+        blocked_reactions = {
+            r for r in graph.get_vertices_by_omic_type("R")
+            if r.get_id() in reactions
+        }
+    
+        # CSV log — birden fazla ilaç varsa dosya adında birleştirilir
+        drug_label = "_".join(drug_id_list)
+        with open(f"blocked_reactions_{drug_label}.csv", "w", newline="") as f:
+            writer = csv.writer(f)
+            writer.writerow(["reaction_id"])
+            for r in reactions:
+                writer.writerow([r])
+    
         return blocked_reactions
 
     # ---------------------------------------- blocked reactions → model -----
