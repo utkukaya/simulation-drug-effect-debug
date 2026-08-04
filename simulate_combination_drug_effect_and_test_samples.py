@@ -34,35 +34,6 @@ def save_diff_scores_with_ids(X_diff, y, sample_indices, output_folder, pair_nam
     print(f"✅ Saved {set_name} diff scores for fold {fold_num}: {csv_path}")
 
 
-# def evaluate_and_save_predictions(model_path, X_test_diff, y_test, drug_folder, test_indices):
-#     """Verilen model ile tahmin yapar ve sonuçları txt olarak kaydeder."""
-#     if not os.path.exists(model_path):
-#         print(f"⚠️ Model bulunamadı: {model_path}")
-#         return
-
-#     # Modeli yükle
-#     model = joblib.load(model_path)
-
-#     # Tahmin yap
-#     y_pred = model.predict(X_test_diff)
-
-#     # Sonuçları yaz
-#     # with open(output_file, "w") as f:
-#     #     for i, (true, pred) in enumerate(zip(y_test, y_pred)):
-#     #         f.write(f"Sample {i}: True = {true}, Pred = {pred}\n")
-#     #     same_preds = sum(np.array(y_pred) == np.array(y_test))
-#     #     f.write(f"\n✅ Same predictions as before: {same_preds}/{len(y_test)}\n")
-
-#     # print(f"📄 Predictions saved: {output_file}")
-    
-#     output_file = os.path.join(drug_folder, f"retest_results_fold_{fold_num}.txt")
-#     with open(output_file, "w") as f:
-#         for i, idx in enumerate(test_indices):
-#             f.write(f"Index {idx}: True Label = {y_test[idx]}, Predicted = {y_pred[i]}\n")
-#         same_preds = sum([1 for i, v in enumerate(y_pred) if v == y_test[idx]])
-#         f.write(f"\nSame predictions as before: {same_preds}/{len(test_indices)}\n")
-
-#     print(f"✅ Saved: {output_file}")
 def diff_to_df(diff_scores, feature_order=None):
     """
     diff_scores: list[dict] veya DataFrame
@@ -80,48 +51,11 @@ def diff_to_df(diff_scores, feature_order=None):
 
     return df
 
-# def evaluate_and_save_predictions(
-#     model_path,
-#     X_test_diff,
-#     y_test,
-#     test_indices,
-#     drug_folder,
-#     fold_num
-# ):
-#     ckpt = joblib.load(model_path)
-#     pipeline = ckpt["pipeline"]
-#     feature_order = ckpt["features"]
-
-#     X_test_df = diff_to_df(X_test_diff, feature_order)
-#     y_pred = pipeline.predict(X_test_df)
-
-#     output_file = os.path.join(
-#         drug_folder, f"retest_results_fold_{fold_num}.txt"
-#     )
-
-#     same_preds = 0
-
-#     with open(output_file, "w") as f:
-#         for i, sample_idx in enumerate(test_indices):
-#             true_label = y_test[i]
-#             pred_label = y_pred[i]
-
-#             if sample_idx in test_indices and true_label == pred_label:
-#                 same_preds += 1
-
-#             f.write(
-#                 f"Index {sample_idx}: "
-#                 f"True Label = {true_label}, "
-#                 f"Predicted = {pred_label}\n"
-#             )
-
-#         f.write(f"\nSame predictions: {same_preds}/{len(test_indices)}\n")
-
 
 def evaluate_and_save_predictions(
     model_path,
     X_test_diff,
-    df_test,          # SampleIndex + Label içeren DF
+    df_test,
     drug_folder,
     test_indices,
     fold_num,
@@ -225,8 +159,6 @@ if __name__ == "__main__":
         print("==============================")
 
 
- 
-
         # === 5. Ana sonuç klasörünü oluştur ===
         base_results_dir = (
             f"results_18_04_2026/"
@@ -265,20 +197,8 @@ if __name__ == "__main__":
             X_breast_test_scaled = fold_change_scaler_metab.transform([X_breast_mapped[i] for i in test_index])
             X_tr_test_scaled = fold_change_scaler_gene.transform([X_tr[i] for i in test_index])
                     
-            # X_breast_scaled = fold_change_scaler_metab.fit_transform(X_breast_mapped, y_breast)
-            # X_tr_scaled = fold_change_scaler_gene.fit_transform(X_tr, y_breast)
-
-
             print(f"\n-- Fold {fold_num}/{n_splits} --")
 
-            # Train/test böl
-            # X_breast_train = [X_breast_train_scaled[i] for i in train_index]
-            # X_tr_train = [X_tr_scaled[i] for i in train_index]
-            # y_train = [y_breast[i] for i in train_index]
-
-            # X_breast_test = [X_breast_test_scaled[i] for i in test_index]
-            # X_tr_test = [X_tr_scaled[i] for i in test_index]
-            # y_test = [y_breast[i] for i in test_index]
 
             # --- Train diff score ---
             X_train_transformed = metabolitics_transformer.transform(X=X_breast_train_scaled, X_tr=X_tr_train_scaled, y=y_train)
@@ -301,7 +221,5 @@ if __name__ == "__main__":
 
             classified_file = f"/arf/scratch/acakmak/{existing_model_path}/classified_indices_fold_{fold_num}.txt"
             test_indices = extract_correctly_predicted_cancer_indices(classified_file)
-            # evaluate_and_save_predictions(model_path, X_test_diff, y_breast, drug_folder, test_indices)
             diff_scores_test_drug = pd.read_csv(f"/arf/scratch/acakmak/{drug_folder}/{pair_name}_fold_{fold_num}_test_diff_scores.csv")
             evaluate_and_save_predictions(model_path, X_test_diff, diff_scores_test_drug, drug_folder, test_indices, fold_num, "SampleID")
-            # evaluate_and_save_predictions(model_path, X_test_diff, drug_folder, test_indices, fold_num, "SampleID")

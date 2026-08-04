@@ -38,7 +38,6 @@ def record_classification_indices(y_true, y_pred, indices, file_obj, set_name, l
 
 # === Diff score'ları DataFrame olarak kaydet ===
 def save_diff_scores(diff_scores, indices, y_labels, filename):
-    # Eğer diff_scores dict'lerden oluşuyorsa DataFrame'e çevir
     if isinstance(diff_scores, list) and isinstance(diff_scores[0], dict):
         df = pd.DataFrame(diff_scores)
     elif isinstance(diff_scores, np.ndarray):
@@ -46,12 +45,10 @@ def save_diff_scores(diff_scores, indices, y_labels, filename):
     elif isinstance(diff_scores, pd.DataFrame):
         df = diff_scores.copy()
     else:
-        # Emin olamazsak stringe çevirme fallback
         with open(filename, "w") as f:
             f.write(str(diff_scores))
         return
 
-    # Index ve label bilgilerini ekle
     df.insert(0, "SampleIndex", indices)
     df.insert(1, "Label", y_labels)
     df.to_csv(filename, index=False)
@@ -71,7 +68,6 @@ def diff_to_df(diff_scores, feature_order=None):
     if "Sample_ID" in df.columns:
         df = df.drop(columns=["Sample_ID"])
 
-    # 🔥 Factor varsa onu da güvenlik için drop edebilirsin
     if "Factor" in df.columns:
         df = df.drop(columns=["Factor"])
 
@@ -83,9 +79,6 @@ def diff_to_df(diff_scores, feature_order=None):
 
 
 if __name__ == "__main__":
-    # === TÜM SONUÇLAR BU KLASÖRE GİDECEK ===
-    # results_dir = "results_with_lr_11-01-2026_c_3_coad"
-    # results_dir = "results_with_lr_05-02-2026_c_3_coad"
     disease = "ovarian_cancer"
     results_dir = f"results_18_04_2026/results_with_18_04_2026_xgboost_{disease}_new_25072026"
     os.makedirs(results_dir, exist_ok=True)
@@ -144,28 +137,15 @@ if __name__ == "__main__":
                 print("metabolitics_transformer completed")
                 X_train_diff = diff_score_pipe.fit_transform(X=X_train_transformed, y=y_train)
                 print("geldi 5")
-                # y_train_enc = label_encoder.transform(y_train)
-                # y_test_enc  = label_encoder.transform(y_test)
                 y_train_enc = label_encoder.transform(y_train)
                 y_test_enc  = label_encoder.transform(y_test)
-                # ml_pipeline = Pipeline([
-                #     # ('vect', DictVectorizer(sparse=False)),
-                #     # ('std', StandardScaler()), # sıra değişti 
-                #     ('pca', PCA()),
-                #     ('clf', LogisticRegression(C=0.3e-8, random_state=43))
-                # ])
+
                 ml_pipeline = Pipeline([
                     ("pca", PCA(
                         n_components=0.95,
                         svd_solver="full",
                         random_state=43
                     )),
-                    # ("clf", LogisticRegression(
-                    #     solver="liblinear",
-                    #     C=1e-3,
-                    #     random_state=43,
-                    #     max_iter=1000
-                    # ))
                     ("clf", XGBClassifier(
                         n_estimators=100,
                         max_depth=3,
@@ -179,21 +159,18 @@ if __name__ == "__main__":
                 ])
 
                 start = time.time()
-                # X_train_diff : list[dict]
+
                 X_train_df = diff_to_df(X_train_diff)
 
-                # Feature order SABİTLENİR
                 feature_order = X_train_df.columns.tolist()
 
 
                 ml_pipeline.fit(X_train_df, y_train_enc)
                 print("Fit finished in", time.time() - start, "seconds")
 
-                # ml_pipeline.fit(X_train_diff, y_train)
 
                 # === Model Kaydet ===
                 model_path = os.path.join(results_dir, f"model_fold_{count}.pkl")
-                # joblib.dump(ml_pipeline, model_path)
                 joblib.dump({
                     "pipeline": ml_pipeline,
                     "features": feature_order
@@ -222,13 +199,6 @@ if __name__ == "__main__":
                 with open(indices_file, "w") as f:
                     record_classification_indices(y_test_enc, y_test_pred, test_index, f, "test", label_encoder)
                     record_classification_indices(y_train_enc, y_train_pred, train_index, f, "train", label_encoder)
-
-                # diff_score_file = os.path.join(results_dir, f"react_diff_scores_fold_{count}.txt")
-                # with open(diff_score_file, 'w') as f:
-                #     f.write(f'\nTrain diff score: {X_train_diff}\n')
-                #     f.write(f'\nTest diff score: {X_test_diff}\n')
-                #     f.write(f'\ny_train: {y_train}\n')
-                #     f.write(f'\ny_test: {y_test}\n')
 
                 save_diff_scores(
                     X_train_diff, train_index, y_train_enc, 
