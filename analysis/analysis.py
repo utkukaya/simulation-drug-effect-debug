@@ -166,7 +166,7 @@ class MetaboliticsAnalysis:
                         continue
 
                     for rxn in gene.reactions:
-                        self._suppress_reaction(rxn, factor=0.00001)
+                        self._suppress_reaction(rxn, factor=0.25)
                         MetaboliticsAnalysis.global_stats['updated_reactions'] += 1
 
                 except KeyError:
@@ -349,7 +349,7 @@ class MetaboliticsAnalysis:
             try:
                 rxn = self.model.reactions.get_by_id(rid)
                 MetaboliticsAnalysis.global_stats['blocked_reaction_count'] += 1
-                self._suppress_reaction(rxn, factor=0.00001)
+                self._suppress_reaction(rxn, factor=0.25)
             except KeyError:
                 print(f"Warning: Reaction {rid} not found in model")
 
